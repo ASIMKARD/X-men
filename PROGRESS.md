@@ -5,9 +5,10 @@ approved plan and John's answers are Research-Repo `sessions/2026-12-16-x-men-1/
 `claude/x-men-code-1`). Session: X-Men Code #1 (16 Dec on), its log in Master-Repo `log/x-men-code-1.md`.
 
 - **The rollback:** the tag `v1` on `663fe46`, the app before v3 (checked 16 Dec: `v1` = `main` = `663fe46`).
-- **The template:** copied from template branch `claude/x-men-code-1-tx1-tx2` at `1aceb15`. That is template `main`
-  `6663787` plus T-X1 and T-X2 (`850742f`) and T-X6 (`1aceb15`), all in template PR ASIMKARD/Pull-List-template#25,
-  waiting for John's merge. Once John merges it, the merged commit is copied in and recorded here.
+- **The template:** copied from template branch `claude/x-men-code-1-tx1-tx2` at `88bc428`. That is template `main`
+  `6663787` plus T-X1 and T-X2 (`850742f`), T-X6 (`1aceb15`) and T-X7 (`88bc428`, CI's limit 90 minutes), all in
+  template PR ASIMKARD/Pull-List-template#25, waiting for John's merge. Once John merges it, the merged commit is
+  copied in and recorded here.
 
 ## Where it stands (16 Dec): stage 0, the branch on v3
 
@@ -49,9 +50,13 @@ rows. Nothing goes live: the work reaches `main` only through a pull request Joh
   - Harness: 2,100 assertions, 0 failed, 44 suites (the template's 2,101: on X-Men, 9i-pwa checks X-Men's own icons in one check where the template
     has two on its placeholder icons).
   - Layout suite (Chromium): 752 checks, 0 failed, 15 suites.
+  - **CI:** at `f537f5c`, CI passed the build check, the verify gate and the harness, then was cancelled at the old
+    25-minute limit partway through the layout suite, with nothing failed. Locally the layout suite takes about 40
+    minutes on this data, 19 of them in 45-root. T-X7 raises the limit to 90 minutes.
 - **John's decisions this step (16 Dec):**
   - T-X6: "Approve, add to PR #25".
   - Era colours: "Old colours exactly".
+  - T-X7, CI's time limit: "90 minutes".
 
 ## Where the next step begins
 
