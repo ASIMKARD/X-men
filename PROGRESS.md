@@ -11,11 +11,12 @@ approved plan and John's answers are Research-Repo `sessions/2026-12-16-x-men-1/
   template PR ASIMKARD/Pull-List-template#25, waiting for John's merge. Once John merges it, the merged commit is
   copied in and recorded here.
 
-## Where it stands (17 Dec): stage 0 done; stage 1, every date cited, T-X8 in, the events next
+## Where it stands (17 Dec): stage 0 done; stage 1, every date cited and every row on GCD, T-X8 in, the events next
 
 Stage 0 is complete: the branch `claude/x-men-code-1` holds the template, X-Men's own files and the rows, and its CI
 passed every step at `bfff4ba` (35 minutes, under T-X7's 90-minute limit). Stage 1 is under way: the bundles built in
-(`aa3cb9b`), then every row's dates from the complete GCD fetch, with T-X8 copied in (this commit). Nothing goes live: the
+(`aa3cb9b`), then every row's dates from the complete GCD fetch, with T-X8 copied in (`6adb389`), then the volumes GCD's
+search missed, placed by hand (this commit). Nothing goes live: the
 work reaches `main` only through a pull request John merges, after stage 1's report.
 - **The template's files,** as listed above. X-Men keeps its own `CLAUDE.md`, `README.md` and `PROGRESS.md`, and
   doesn't carry `FEATURE-INVENTORY.md` (the template keeps it).
@@ -39,32 +40,63 @@ work reaches `main` only through a pull request John merges, after stage 1's rep
     - 153 rows are ALT: Age of Apocalypse, Exiles and the Secret Wars minis. Age of X-Man is main continuity (John).
     - 40 flashbacks are placed at their story time (T6 `place`, cited to `v1`).
     - 15 rows are `SPECIAL_NUMBERING`: the #-1s, the #0s, the point issues, and the #900 and #1000 one-shots.
-- **The dates are complete** (Research-Repo `0da04d9`, `dates.json`):
-  - **GCD:** run 3 got through every volume. No issue is left unfetched; what GCD can't place (461 rows in 34
-    volumes it doesn't have, 409 rows with no on-sale date there, 85 issues missing from their series) carries Marvel
-    Database's date alone, cited, and is checked in the next step.
-  - **On sale, by the vote (answer 7):** both sources agree 2,455; they disagree and GCD is taken (a tie) 111; GCD only
-    5; Marvel Database only 1,078; none 0. 72 cover months differ from GCD's key date (Marvel Database's kept, each
-    listed).
-  - **Set aside:** 17 GCD records that are another issue's (key date more than six months from Marvel Database's
-    cover), and Uncanny X-Men (2016) #19's GCD on-sale date (impossible).
-  - **Against `aa3cb9b`:** every issue matches its row by old key, and no cover month, era or arc moved.
-    - 38 on-sale dates changed.
-    - 87 issueIds follow GCD's series name and first year now that GCD's series matches. X-Force (2019) is
-      `x-force-2020-*` (50), and so are X-Men: Legacy (2012) (25), Deadly Genesis (6), The Search for Cyclops (4),
-      X-Men: Alpha (1) and Age of Revelation Finale (1). They were never live: `main` is `v1`, and the old keys didn't
-      change.
+- **The dates are complete, and every row is on GCD** (Research-Repo `dates.json`; `0da04d9`, then `0692ea0`):
+  - **GCD (step 7):** run 3 got through every volume; nothing is left unfetched.
+  - **What GCD's search missed, placed (step 8, Research-Repo `0692ea0`, `gcd-series.json`).** 34 volumes (461 rows) are placed
+    by hand from GCD series searches, each cached:
+    - **Other names:** Uncanny X-Men (1963) is GCD's The Uncanny X-Men (1981), and New X-Men is New X-Men (2001).
+    - **Split volumes:** Cable / Deadpool and Cable & Deadpool; X-Men (1991) and X-Men (2004); the #900 and #1000
+      one-shots.
+    - **Annuals as their own series:** the 1995–2001 annuals (Uncanny X-Men '95 and so on).
+    - **Legacy numbers:** the 2024 relaunches' "1 (701)" now reads as #1. That also corrects Deadpool (2024) #1–10 and
+      Storm (2024) #1–5, which had been matched to the 2023 volumes and set aside.
+    - All 3,649 rows now have a GCD record, and no earlier match was lost. 719 rows still carry Marvel Database's
+      on-sale date alone, because GCD gives none.
+  - **On sale, by the vote (answer 7):**
+    - both sources agree 2,760;
+    - they disagree and GCD is taken (a tie) 165;
+    - GCD only 5;
+    - Marvel Database only 719;
+    - none 0.
+
+    94 cover months differ from GCD's key date (Marvel Database's is kept, each listed).
+  - **Set aside:** 2 GCD records that are another issue's (X-Men: Blue #13 and X-Men: Gold #13, key dates a year off),
+    and Uncanny X-Men (2016) #19's GCD on-sale date (impossible).
+  - **Worth a second look** (Research-Repo `date-checks.json`; nothing changed by it):
+    - 22 on-sale dates four weeks or more apart. Most are the 1970s issues, where GCD's dates run about a month
+      earlier; GCD's is used.
+    - 20 cover months not one to four months after the on-sale date: Wolverine: The Origin #6, Uncanny X-Men Annual
+      #3, and the late Astonishing X-Men issues.
+    - They go into the change report.
+  - **Against `aa3cb9b`:** every issue matches its row by old key, and no cover month, era or arc moved. 38 on-sale
+    dates changed, and 87 issueIds took GCD's series name and first year: X-Force (2019) → `x-force-2020-*` (50),
+    X-Men: Legacy (2012) (25), Deadly Genesis (6), The Search for Cyclops (4), X-Men: Alpha (1) and Age of Revelation
+    Finale (1).
+  - **Against `6adb389`:**
+    - The same 3,750 rows in the same order: 0 positions moved, and no cover month, era or arc.
+    - 54 on-sale dates moved, 32 of them three weeks earlier: Uncanny X-Men 1980–87 and Secret Wars (1984), where GCD
+      is three weeks earlier and the tie goes to GCD.
+    - 296 issueIds changed. `ident()` now takes GCD's name and year only where the whole volume is one GCD series of
+      the same name:
+      - Uncanny X-Men (1963) #142–544 → `uncanny-x-men-1981-*` (243), and its annuals (9);
+      - Uncanny X-Men (2018) → `uncanny-x-men-2019-*` (19);
+      - Cable & Deadpool #1–24 → `cable-and-deadpool-2004-*` (24), one identity for the volume;
+      - Wolverine and the X-Men Annual #1 → `…-annual-2014`.
+  - None of these ids were ever live: `main` is `v1`, and the old keys didn't change.
   - **Research-Repo `924d737`'s type fix:** X-Men (1991) #177–181's three arcs are MAIN, optional, no longer EVENT.
-  - **5 rows are left out, each listed** in Research-Repo `stage1-build.json`: the Twelve's preludes (John, 17 Dec:
-    "Decide at the cross-check"); Phoenix #16 and #17 and X-Men (1991) Annual 2001 (no Marvel Database page); New
-    Mutants Summer Special #1 (cover "Summer 1990").
+  - **5 rows are left out, each listed** in Research-Repo `stage1-build.json`:
+    - the Twelve's preludes (John, 17 Dec: "Decide at the cross-check");
+    - Phoenix #16 and #17 (no Marvel Database page);
+    - New Mutants Summer Special #1 (cover "Summer 1990", and GCD's date is the year alone);
+    - X-Men (1991) Annual 2001, which is the same book as New X-Men (2001) Annual 2001, a row already. X-Men (1991)
+      became New X-Men with #114. GCD's "X-Men 2001" has the cover title "New X-Men Annual 2001", on sale 2001-08-15.
 - **T-X8 is copied in** (template `f4d314b`; John, 17 Dec: "Approve, add to PR #25"): `tools/build.py`, the dataset
   schema, `50-events`, `9d-story-filters`, `BUILD-NOTES.md` and `events/README.md`. X-Men has no event files yet, so
   its build is the same with or without it.
 - **Not built yet:** the events, the gap notes' text, the CBH/CBRO cross-check, the extras list, the phone page and the
   change report.
 - **The gates on this data:**
-  - `build.py --check` fresh: v2, build `dd391de4415e`.
+  - `build.py --check` fresh: v2, build `8fee2ee32098`.
   - The verify gate: 3,750 rows, 0 failures. 6 warnings: the five old era colours under 4.5:1, kept as John chose, and
     credits at 99.1%. The 33 rows without a writer are X-Men #67–93 and the two King-Size Specials (the 1970–75
     reprints), and X-Men '92 (2015) #1–4 (Marvel Database's pages carry no story credits).
@@ -72,6 +104,7 @@ work reaches `main` only through a pull request John merges, after stage 1's rep
     one check where the template has two on its placeholder icons).
   - Layout suite (Chromium): 752 checks, 0 failed, 15 suites.
   - CI on `aa3cb9b` (the bundles): every step passed (run 50043105210, 58 minutes, under the 90-minute limit).
+  - CI on `6adb389` (the dates, T-X8): every step passed (run 50058072530, 46 minutes).
 - **John's decisions:**
   - 16 Dec: T-X6 "Approve, add to PR #25"; era colours "Old colours exactly"; T-X7, CI's time limit, "90 minutes".
   - 17 Dec: the GCD fetch "Resume in 2-hour runs"; Endangered Species "Also add the 9 hosts now"; the open-ended
@@ -83,12 +116,9 @@ work reaches `main` only through a pull request John merges, after stage 1's rep
 
 ## Where the next step begins
 
-**Stage 1, the events.** Nothing is half-made: the dates are complete and T-X8 is in.
-1. **Check what GCD can't place** (Research-Repo `dates.json` flags, `gcd-map.json` `unplaced`):
-   - the Cable '99 and Deadpool/Death '98 annuals, and X-Men (1991) Annual 2001;
-   - the 72 cover months that differ from GCD's;
-   - the 17 GCD records set aside, and Uncanny X-Men (2016) #19's on-sale date.
-2. **The event files.** The first file is a new Research-Repo script, `scripts/events.py`, built on
+**Stage 1, the events.** Nothing is half-made: the dates are complete, every row is on GCD (step 8, this commit) and
+T-X8 is in.
+1. **The event files.** The first file is a new Research-Repo script, `scripts/events.py`, built on
    `events-census.json`. For each of the 43 events (`scripts/events_census.py` maps X-Men's 72 EVENT arcs to them):
    - **The chapters:** the event's own collected edition in its reading order (its Marvel Database page's
      `ReprintOfN`, the omnibus where there is one), the issues whose page names the event in its Event field, and the
@@ -106,5 +136,5 @@ work reaches `main` only through a pull request John merges, after stage 1's rep
    - When the stage closes, the event files go to the template's `events/` by a pull request, the same bytes, hashes
      checked.
    - **The first test:** `50-events` and the verify gate on X-Men's data; `9d-story-filters` boots it.
-3. Then the rest of stage 1, as `PLAN.md` lists it: the change report, the CBH/CBRO cross-check (with the Twelve's
-   preludes), the extras list, the phone page, and the upgrade proof from `v1`.
+2. Then the rest of stage 1, as `PLAN.md` lists it: the change report (with `date-checks.json`'s lists), the CBH/CBRO
+   cross-check (with the Twelve's preludes), the extras list, the phone page, and the upgrade proof from `v1`.
