@@ -4358,7 +4358,7 @@
    "strands": [
     "X-Men"
    ],
-   "type": "EVENT",
+   "type": "MAIN",
    "mo": "O",
    "tier": "Everything",
    "year": "2006",
@@ -4371,7 +4371,7 @@
    "strands": [
     "X-Men"
    ],
-   "type": "EVENT",
+   "type": "MAIN",
    "mo": "O",
    "tier": "Everything",
    "year": "2006"
@@ -4396,7 +4396,7 @@
    "strands": [
     "X-Men"
    ],
-   "type": "EVENT",
+   "type": "MAIN",
    "mo": "O",
    "tier": "Everything",
    "year": "2007"

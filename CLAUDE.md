@@ -1,8 +1,8 @@
 # CLAUDE.md — read this before touching anything
 
 This is the **X-Men** tracker, moving onto Pull-List-template v3 in place (John, 16 Dec 2026). The template is copied
-from its branch `claude/x-men-code-1-tx1-tx2` at `88bc428` (template PR ASIMKARD/Pull-List-template#25: T-X1, T-X2,
-T-X6 and T-X7, waiting for John's merge); once merged, the merged commit is copied and recorded in `PROGRESS.md`. Where the work
+from its branch `claude/x-men-code-1-tx1-tx2` at `f4d314b` (template PR ASIMKARD/Pull-List-template#25: T-X1, T-X2,
+T-X6, T-X7 and T-X8, waiting for John's merge); once merged, the merged commit is copied and recorded in `PROGRESS.md`. Where the work
 stands and where the next step begins: `PROGRESS.md`. The approved plan and John's answers: Research-Repo, branch
 `claude/x-men-code-1`, `sessions/2026-12-16-x-men-1/PLAN.md`; the brief: Master-Repo
 `starter/specs/in-progress/X-Men-Fix-Questions.md` (68 answers; never reopen an answer).
@@ -180,6 +180,9 @@ a running log of what it did, and a word-for-word archive of the session.
   era by its date. Release order is untouched. `BUILD-NOTES.md`, "Event chapters in the event's order".
   An event's "Complete view adds N" note also heads the arc of its first chapter the tracker has, naming the
   event (T9; John, 3 Dec; `data.js` `events[].first`). `BUILD-NOTES.md`, "The event note on its first chapter's arc".
+  A tracker's own row in an event follows the chapter's role and relevance, so it can be Complete only, keeping its id
+  and marks; `events[].alt: true` reads an event in the tracker's ALT order (T-X8; John, 17 Dec). `BUILD-NOTES.md`,
+  "An event's own rows, and an event read in the ALT order".
 - **An era's own colour** (`eras[].colour`, `#RRGGBB`, optional) is drawn exactly
   as given in Pull (John, 12 Oct), and ignored by every other skin. The build warns,
   never fails, when white text on it is under 4.5:1.
