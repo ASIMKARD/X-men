@@ -13,7 +13,7 @@
    "date": {
     "cover": "2024-09",
     "onsale": "2024-07-24",
-    "source": "Marvel Database, \"NYX Vol 2 1\" (rev 11323561, fetched 2026-12-16): cover September 2024; Marvel Database, \"NYX Vol 2 1\" (rev 11323561, fetched 2026-12-16): release date July 24, 2024; on sale 2024-07-24: one source (Marvel Database)"
+    "source": "Marvel Database, \"NYX Vol 2 1\" (rev 11323561, fetched 2026-12-16): cover September 2024; Marvel Database, \"NYX Vol 2 1\" (rev 11323561, fetched 2026-12-16): release date July 24, 2024; Grand Comics Database, \"NYX (2024 series) #1\" (https://www.comics.org/issue/2646910/, fetched 2026-12-16): on sale 2024-07-24; on sale 2024-07-24: both sources agree"
    },
    "credits": {
     "writers": [
@@ -41,7 +41,7 @@
    "date": {
     "cover": "2024-09",
     "onsale": "2024-07-17",
-    "source": "Marvel Database, \"Phoenix Vol 1 1\" (rev 11325312, fetched 2026-12-16): cover September 2024; Marvel Database, \"Phoenix Vol 1 1\" (rev 11325312, fetched 2026-12-16): release date July 17, 2024; on sale 2024-07-17: one source (Marvel Database)"
+    "source": "Marvel Database, \"Phoenix Vol 1 1\" (rev 11325312, fetched 2026-12-16): cover September 2024; Marvel Database, \"Phoenix Vol 1 1\" (rev 11325312, fetched 2026-12-16): release date July 17, 2024; Grand Comics Database, \"Phoenix (2024 series) #1\" (https://www.comics.org/issue/2645714/, fetched 2026-12-16): on sale 2024-07-17; on sale 2024-07-17: both sources agree"
    },
    "credits": {
     "writers": [
@@ -85,7 +85,7 @@
     "key": "FTA||X-Force (2024) #1",
     "arc": "FTA||X-Force v7"
    },
-   "seq": 50
+   "seq": 60
   },
   {
    "issueId": "x-men-2024-1",
@@ -127,7 +127,7 @@
    "date": {
     "cover": "2024-07",
     "onsale": "2024-05-08",
-    "source": "Marvel Database, \"Deadpool Vol 9 2\" (rev 11311859, fetched 2026-12-16): cover July 2024; Marvel Database, \"Deadpool Vol 9 2\" (rev 11311859, fetched 2026-12-16): release date May 8, 2024; Grand Comics Database, \"Deadpool (2024 series) #2\" (https://www.comics.org/issue/2629221/, fetched 2026-12-16): on sale 2024-05-08; on sale 2024-05-08: both sources agree"
+    "source": "Marvel Database, \"Deadpool Vol 9 2\" (rev 11311859, fetched 2026-12-16): cover July 2024; Marvel Database, \"Deadpool Vol 9 2\" (rev 11311859, fetched 2026-12-16): release date May 8, 2024; on sale 2024-05-08: one source (Marvel Database)"
    },
    "credits": {
     "writers": [
@@ -141,7 +141,7 @@
     "key": "FTA||Deadpool (2024) #2",
     "arc": "FTA||Deadpool (2024): Cody Ziglar"
    },
-   "seq": 80
+   "seq": 90
   },
   {
    "issueId": "wolverine-2024-annual-1",
@@ -154,7 +154,7 @@
    "date": {
     "cover": "2024-10",
     "onsale": "2024-08-14",
-    "source": "Marvel Database, \"Wolverine Annual Vol 6 1\" (rev 11336439, fetched 2026-12-16): cover October 2024; Marvel Database, \"Wolverine Annual Vol 6 1\" (rev 11336439, fetched 2026-12-16): release date August 14, 2024; on sale 2024-08-14: one source (Marvel Database)"
+    "source": "Marvel Database, \"Wolverine Annual Vol 6 1\" (rev 11336439, fetched 2026-12-16): cover October 2024; Marvel Database, \"Wolverine Annual Vol 6 1\" (rev 11336439, fetched 2026-12-16): release date August 14, 2024; Grand Comics Database, \"Wolverine Annual (2024 series) #1\" (https://www.comics.org/issue/2651766/, fetched 2026-12-17): on sale 2024-08-14; on sale 2024-08-14: both sources agree"
    },
    "credits": {
     "writers": [
@@ -243,7 +243,7 @@
    "date": {
     "cover": "2024-10",
     "onsale": "2024-08-28",
-    "source": "Marvel Database, \"NYX Vol 2 2\" (rev 11323563, fetched 2026-12-16): cover October 2024; Marvel Database, \"NYX Vol 2 2\" (rev 11323563, fetched 2026-12-16): release date August 28, 2024; on sale 2024-08-28: one source (Marvel Database)"
+    "source": "Marvel Database, \"NYX Vol 2 2\" (rev 11323563, fetched 2026-12-16): cover October 2024; Marvel Database, \"NYX Vol 2 2\" (rev 11323563, fetched 2026-12-16): release date August 28, 2024; Grand Comics Database, \"NYX (2024 series) #2\" (https://www.comics.org/issue/2653546/, fetched 2026-12-16): on sale 2024-08-28; on sale 2024-08-28: both sources agree"
    },
    "credits": {
     "writers": [
@@ -258,7 +258,7 @@
     "key": "FTA||NYX #2",
     "arc": "FTA||NYX v2"
    },
-   "seq": 70
+   "seq": 80
   },
   {
    "issueId": "phoenix-2024-2",
@@ -271,7 +271,7 @@
    "date": {
     "cover": "2024-10",
     "onsale": "2024-08-21",
-    "source": "Marvel Database, \"Phoenix Vol 1 2\" (rev 11325319, fetched 2026-12-16): cover October 2024; Marvel Database, \"Phoenix Vol 1 2\" (rev 11325319, fetched 2026-12-16): release date August 21, 2024; on sale 2024-08-21: one source (Marvel Database)"
+    "source": "Marvel Database, \"Phoenix Vol 1 2\" (rev 11325319, fetched 2026-12-16): cover October 2024; Marvel Database, \"Phoenix Vol 1 2\" (rev 11325319, fetched 2026-12-16): release date August 21, 2024; Grand Comics Database, \"Phoenix (2024 series) #2\" (https://www.comics.org/issue/2652242/, fetched 2026-12-16): on sale 2024-08-21; on sale 2024-08-21: both sources agree"
    },
    "credits": {
     "writers": [
@@ -285,7 +285,7 @@
     "key": "FTA||Phoenix #2",
     "arc": "FTA||Phoenix"
    },
-   "seq": 50
+   "seq": 60
   },
   {
    "issueId": "x-force-2024-2",
@@ -315,7 +315,7 @@
     "key": "FTA||X-Force (2024) #2",
     "arc": "FTA||X-Force v7"
    },
-   "seq": 80
+   "seq": 90
   },
   {
    "issueId": "x-men-2024-2",
@@ -357,7 +357,7 @@
    "date": {
     "cover": "2024-08",
     "onsale": "2024-06-12",
-    "source": "Marvel Database, \"Deadpool Vol 9 3\" (rev 11311860, fetched 2026-12-16): cover August 2024; Marvel Database, \"Deadpool Vol 9 3\" (rev 11311860, fetched 2026-12-16): release date June 12, 2024; Grand Comics Database, \"Deadpool (2024 series) #3\" (https://www.comics.org/issue/2636709/, fetched 2026-12-16): on sale 2024-06-12; on sale 2024-06-12: both sources agree"
+    "source": "Marvel Database, \"Deadpool Vol 9 3\" (rev 11311860, fetched 2026-12-16): cover August 2024; Marvel Database, \"Deadpool Vol 9 3\" (rev 11311860, fetched 2026-12-16): release date June 12, 2024; on sale 2024-06-12: one source (Marvel Database)"
    },
    "credits": {
     "writers": [
@@ -398,7 +398,7 @@
     "key": "FTA||X-Men (2024) #3",
     "arc": "FTA||X-Men v7"
    },
-   "seq": 90
+   "seq": 100
   },
   {
    "issueId": "exceptional-x-men-2024-1",
@@ -411,7 +411,7 @@
    "date": {
     "cover": "2024-11",
     "onsale": "2024-09-04",
-    "source": "Marvel Database, \"Exceptional X-Men Vol 1 1\" (rev 11313525, fetched 2026-12-16): cover November 2024; Marvel Database, \"Exceptional X-Men Vol 1 1\" (rev 11313525, fetched 2026-12-16): release date September 4, 2024; on sale 2024-09-04: one source (Marvel Database)"
+    "source": "Marvel Database, \"Exceptional X-Men Vol 1 1\" (rev 11313525, fetched 2026-12-16): cover November 2024; Marvel Database, \"Exceptional X-Men Vol 1 1\" (rev 11313525, fetched 2026-12-16): release date September 4, 2024; Grand Comics Database, \"Exceptional X-Men (2024 series) #1\" (https://www.comics.org/issue/2655552/, fetched 2026-12-16): on sale 2024-09-04; on sale 2024-09-04: both sources agree"
    },
    "credits": {
     "writers": [
@@ -524,7 +524,7 @@
    "date": {
     "cover": "2024-11",
     "onsale": "2024-09-25",
-    "source": "Marvel Database, \"NYX Vol 2 3\" (rev 11323564, fetched 2026-12-16): cover November 2024; Marvel Database, \"NYX Vol 2 3\" (rev 11323564, fetched 2026-12-16): release date September 25, 2024; on sale 2024-09-25: one source (Marvel Database)"
+    "source": "Marvel Database, \"NYX Vol 2 3\" (rev 11323564, fetched 2026-12-16): cover November 2024; Marvel Database, \"NYX Vol 2 3\" (rev 11323564, fetched 2026-12-16): release date September 25, 2024; Grand Comics Database, \"NYX (2024 series) #3\" (https://www.comics.org/issue/2658797/, fetched 2026-12-16): on sale 2024-09-25; on sale 2024-09-25: both sources agree"
    },
    "credits": {
     "writers": [
@@ -539,7 +539,7 @@
     "key": "FTA||NYX #3",
     "arc": "FTA||NYX v2"
    },
-   "seq": 70
+   "seq": 80
   },
   {
    "issueId": "phoenix-2024-3",
@@ -552,7 +552,7 @@
    "date": {
     "cover": "2024-11",
     "onsale": "2024-09-25",
-    "source": "Marvel Database, \"Phoenix Vol 1 3\" (rev 11325320, fetched 2026-12-16): cover November 2024; Marvel Database, \"Phoenix Vol 1 3\" (rev 11325320, fetched 2026-12-16): release date September 25, 2024; on sale 2024-09-25: one source (Marvel Database)"
+    "source": "Marvel Database, \"Phoenix Vol 1 3\" (rev 11325320, fetched 2026-12-16): cover November 2024; Marvel Database, \"Phoenix Vol 1 3\" (rev 11325320, fetched 2026-12-16): release date September 25, 2024; Grand Comics Database, \"Phoenix (2024 series) #3\" (https://www.comics.org/issue/2658798/, fetched 2026-12-16): on sale 2024-09-25; on sale 2024-09-25: both sources agree"
    },
    "credits": {
     "writers": [
@@ -566,7 +566,7 @@
     "key": "FTA||Phoenix #3",
     "arc": "FTA||Phoenix"
    },
-   "seq": 80
+   "seq": 90
   },
   {
    "issueId": "uncanny-x-men-2024-3",
@@ -593,7 +593,7 @@
     "key": "FTA||Uncanny X-Men (2024) #3",
     "arc": "FTA||Uncanny X-Men v6"
    },
-   "seq": 90
+   "seq": 100
   },
   {
    "issueId": "x-force-2024-3",
@@ -623,7 +623,7 @@
     "key": "FTA||X-Force (2024) #3",
     "arc": "FTA||X-Force v7"
    },
-   "seq": 100
+   "seq": 110
   },
   {
    "issueId": "deadpool-2024-4",
@@ -636,7 +636,7 @@
    "date": {
     "cover": "2024-09",
     "onsale": "2024-07-03",
-    "source": "Marvel Database, \"Deadpool Vol 9 4\" (rev 11311861, fetched 2026-12-16): cover September 2024; Marvel Database, \"Deadpool Vol 9 4\" (rev 11311861, fetched 2026-12-16): release date July 3, 2024; Grand Comics Database, \"Deadpool (2024 series) #4\" (https://www.comics.org/issue/2643447/, fetched 2026-12-16): on sale 2024-07-03; on sale 2024-07-03: both sources agree"
+    "source": "Marvel Database, \"Deadpool Vol 9 4\" (rev 11311861, fetched 2026-12-16): cover September 2024; Marvel Database, \"Deadpool Vol 9 4\" (rev 11311861, fetched 2026-12-16): release date July 3, 2024; on sale 2024-07-03: one source (Marvel Database)"
    },
    "credits": {
     "writers": [
@@ -681,6 +681,2201 @@
    "seq": 50
   },
   {
+   "issueId": "dazzler-2024-1",
+   "series": "Dazzler",
+   "vol": "2024",
+   "num": "1",
+   "title": "Dazzler (2024) #1",
+   "era": "from-the-ashes",
+   "arc": "dazzler-world-tour",
+   "date": {
+    "cover": "2024-11",
+    "onsale": "2024-09-18",
+    "source": "Marvel Database, \"Dazzler Vol 3 1\" (rev 11311406, fetched 2026-12-17): cover November 2024; Marvel Database, \"Dazzler Vol 3 1\" (rev 11311406, fetched 2026-12-17): release date September 18, 2024; Grand Comics Database, \"Dazzler (2024 series) #1\" (https://www.comics.org/issue/2657010/, fetched 2026-12-17): on sale 2024-09-18; on sale 2024-09-18: both sources agree"
+   },
+   "credits": {
+    "writers": [
+     "Jason Loo"
+    ],
+    "artists": [
+     "Rafael Loureiro"
+    ]
+   },
+   "flags": [
+    "SKIP"
+   ],
+   "legacy": {
+    "key": "FTA||From the Ashes minis and solos (bundle) Dazzler + Mystique + Sentinels + Psylocke + Magik + Rogue: Savage Land + Laura Kinney: Wolverine + Hellverine + Cable: Love and Chrome + Weapon X-Men",
+    "arc": "FTA||FtA minis and solos"
+   },
+   "seq": 60
+  },
+  {
+   "issueId": "dazzler-2024-2",
+   "series": "Dazzler",
+   "vol": "2024",
+   "num": "2",
+   "title": "Dazzler (2024) #2",
+   "era": "from-the-ashes",
+   "arc": "dazzler-world-tour",
+   "date": {
+    "cover": "2024-12",
+    "onsale": "2024-10-23",
+    "source": "Marvel Database, \"Dazzler Vol 3 2\" (rev 11311407, fetched 2026-12-17): cover December 2024; Marvel Database, \"Dazzler Vol 3 2\" (rev 11311407, fetched 2026-12-17): release date October 23, 2024; Grand Comics Database, \"Dazzler (2024 series) #2\" (https://www.comics.org/issue/2668481/, fetched 2026-12-17): on sale 2024-10-23; on sale 2024-10-23: both sources agree"
+   },
+   "credits": {
+    "writers": [
+     "Jason Loo"
+    ],
+    "artists": [
+     "Rafael Loureiro"
+    ]
+   },
+   "flags": [
+    "SKIP"
+   ],
+   "legacy": {
+    "key": "FTA||From the Ashes minis and solos (bundle) Dazzler + Mystique + Sentinels + Psylocke + Magik + Rogue: Savage Land + Laura Kinney: Wolverine + Hellverine + Cable: Love and Chrome + Weapon X-Men",
+    "arc": "FTA||FtA minis and solos"
+   },
+   "seq": 110
+  },
+  {
+   "issueId": "dazzler-2024-3",
+   "series": "Dazzler",
+   "vol": "2024",
+   "num": "3",
+   "title": "Dazzler (2024) #3",
+   "era": "from-the-ashes",
+   "arc": "dazzler-world-tour",
+   "date": {
+    "cover": "2025-01",
+    "onsale": "2024-11-27",
+    "source": "Marvel Database, \"Dazzler Vol 3 3\" (rev 11311408, fetched 2026-12-17): cover January 2025; Marvel Database, \"Dazzler Vol 3 3\" (rev 11311408, fetched 2026-12-17): release date November 27, 2024; Grand Comics Database, \"Dazzler (2024 series) #3\" (https://www.comics.org/issue/2682313/, fetched 2026-12-17): on sale 2024-11-27; on sale 2024-11-27: both sources agree"
+   },
+   "credits": {
+    "writers": [
+     "Jason Loo"
+    ],
+    "artists": [
+     "Rafael Loureiro"
+    ]
+   },
+   "flags": [
+    "SKIP"
+   ],
+   "legacy": {
+    "key": "FTA||From the Ashes minis and solos (bundle) Dazzler + Mystique + Sentinels + Psylocke + Magik + Rogue: Savage Land + Laura Kinney: Wolverine + Hellverine + Cable: Love and Chrome + Weapon X-Men",
+    "arc": "FTA||FtA minis and solos"
+   },
+   "seq": 130
+  },
+  {
+   "issueId": "dazzler-2024-4",
+   "series": "Dazzler",
+   "vol": "2024",
+   "num": "4",
+   "title": "Dazzler (2024) #4",
+   "era": "from-the-ashes",
+   "arc": "dazzler-world-tour",
+   "date": {
+    "cover": "2025-02",
+    "onsale": "2024-12-11",
+    "source": "Marvel Database, \"Dazzler Vol 3 4\" (rev 11311409, fetched 2026-12-17): cover February 2025; Marvel Database, \"Dazzler Vol 3 4\" (rev 11311409, fetched 2026-12-17): release date December 11, 2024; Grand Comics Database, \"Dazzler (2024 series) #4\" (https://www.comics.org/issue/2685948/, fetched 2026-12-17): on sale 2024-12-11; on sale 2024-12-11: both sources agree"
+   },
+   "credits": {
+    "writers": [
+     "Jason Loo"
+    ],
+    "artists": [
+     "Rafael Loureiro",
+     "Alan Robinson"
+    ]
+   },
+   "flags": [
+    "SKIP"
+   ],
+   "legacy": {
+    "key": "FTA||From the Ashes minis and solos (bundle) Dazzler + Mystique + Sentinels + Psylocke + Magik + Rogue: Savage Land + Laura Kinney: Wolverine + Hellverine + Cable: Love and Chrome + Weapon X-Men",
+    "arc": "FTA||FtA minis and solos"
+   },
+   "seq": 50
+  },
+  {
+   "issueId": "mystique-2024-1",
+   "series": "Mystique",
+   "vol": "2024",
+   "num": "1",
+   "title": "Mystique (2024) #1",
+   "era": "from-the-ashes",
+   "arc": "mystique-most-wanted",
+   "date": {
+    "cover": "2024-12",
+    "onsale": "2024-10-16",
+    "source": "Marvel Database, \"Mystique Vol 2 1\" (rev 11323541, fetched 2026-12-17): cover December 2024; Marvel Database, \"Mystique Vol 2 1\" (rev 11323541, fetched 2026-12-17): release date October 16, 2024; Grand Comics Database, \"Mystique (2024 series) #1\" (https://www.comics.org/issue/2667491/, fetched 2026-12-17): on sale 2024-10-16; on sale 2024-10-16: both sources agree"
+   },
+   "credits": {
+    "writers": [
+     "Declan Shalvey"
+    ],
+    "artists": [
+     "Declan Shalvey"
+    ]
+   },
+   "flags": [
+    "SKIP"
+   ],
+   "legacy": {
+    "key": "FTA||From the Ashes minis and solos (bundle) Dazzler + Mystique + Sentinels + Psylocke + Magik + Rogue: Savage Land + Laura Kinney: Wolverine + Hellverine + Cable: Love and Chrome + Weapon X-Men",
+    "arc": "FTA||FtA minis and solos"
+   },
+   "seq": 80
+  },
+  {
+   "issueId": "mystique-2024-2",
+   "series": "Mystique",
+   "vol": "2024",
+   "num": "2",
+   "title": "Mystique (2024) #2",
+   "era": "from-the-ashes",
+   "arc": "mystique-most-wanted",
+   "date": {
+    "cover": "2025-01",
+    "onsale": "2024-11-27",
+    "source": "Marvel Database, \"Mystique Vol 2 2\" (rev 11323542, fetched 2026-12-17): cover January 2025; Marvel Database, \"Mystique Vol 2 2\" (rev 11323542, fetched 2026-12-17): release date November 27, 2024; Grand Comics Database, \"Mystique (2024 series) #2\" (https://www.comics.org/issue/2683460/, fetched 2026-12-17): on sale 2024-11-27; on sale 2024-11-27: both sources agree"
+   },
+   "credits": {
+    "writers": [
+     "Declan Shalvey"
+    ],
+    "artists": [
+     "Declan Shalvey"
+    ]
+   },
+   "flags": [
+    "SKIP"
+   ],
+   "legacy": {
+    "key": "FTA||From the Ashes minis and solos (bundle) Dazzler + Mystique + Sentinels + Psylocke + Magik + Rogue: Savage Land + Laura Kinney: Wolverine + Hellverine + Cable: Love and Chrome + Weapon X-Men",
+    "arc": "FTA||FtA minis and solos"
+   },
+   "seq": 140
+  },
+  {
+   "issueId": "mystique-2024-3",
+   "series": "Mystique",
+   "vol": "2024",
+   "num": "3",
+   "title": "Mystique (2024) #3",
+   "era": "from-the-ashes",
+   "arc": "mystique-most-wanted",
+   "date": {
+    "cover": "2025-02",
+    "onsale": "2024-12-25",
+    "source": "Marvel Database, \"Mystique Vol 2 3\" (rev 11323543, fetched 2026-12-17): cover February 2025; Marvel Database, \"Mystique Vol 2 3\" (rev 11323543, fetched 2026-12-17): release date December 25, 2024; Grand Comics Database, \"Mystique (2024 series) #3\" (https://www.comics.org/issue/2689906/, fetched 2026-12-17): on sale 2024-12-25; on sale 2024-12-25: both sources agree"
+   },
+   "credits": {
+    "writers": [
+     "Declan Shalvey"
+    ],
+    "artists": [
+     "Declan Shalvey"
+    ]
+   },
+   "flags": [
+    "SKIP"
+   ],
+   "legacy": {
+    "key": "FTA||From the Ashes minis and solos (bundle) Dazzler + Mystique + Sentinels + Psylocke + Magik + Rogue: Savage Land + Laura Kinney: Wolverine + Hellverine + Cable: Love and Chrome + Weapon X-Men",
+    "arc": "FTA||FtA minis and solos"
+   },
+   "seq": 150
+  },
+  {
+   "issueId": "mystique-2024-4",
+   "series": "Mystique",
+   "vol": "2024",
+   "num": "4",
+   "title": "Mystique (2024) #4",
+   "era": "from-the-ashes",
+   "arc": "mystique-most-wanted",
+   "date": {
+    "cover": "2025-03",
+    "onsale": "2025-01-22",
+    "source": "Marvel Database, \"Mystique Vol 2 4\" (rev 11323544, fetched 2026-12-17): cover March 2025; Marvel Database, \"Mystique Vol 2 4\" (rev 11323544, fetched 2026-12-17): release date January 22, 2025; Grand Comics Database, \"Mystique (2024 series) #4\" (https://www.comics.org/issue/2704126/, fetched 2026-12-17): on sale 2025-01-22; on sale 2025-01-22: both sources agree"
+   },
+   "credits": {
+    "writers": [
+     "Declan Shalvey"
+    ],
+    "artists": [
+     "Declan Shalvey"
+    ]
+   },
+   "flags": [
+    "SKIP"
+   ],
+   "legacy": {
+    "key": "FTA||From the Ashes minis and solos (bundle) Dazzler + Mystique + Sentinels + Psylocke + Magik + Rogue: Savage Land + Laura Kinney: Wolverine + Hellverine + Cable: Love and Chrome + Weapon X-Men",
+    "arc": "FTA||FtA minis and solos"
+   },
+   "seq": 140
+  },
+  {
+   "issueId": "mystique-2024-5",
+   "series": "Mystique",
+   "vol": "2024",
+   "num": "5",
+   "title": "Mystique (2024) #5",
+   "era": "from-the-ashes",
+   "arc": "mystique-most-wanted",
+   "date": {
+    "cover": "2025-04",
+    "onsale": "2025-02-19",
+    "source": "Marvel Database, \"Mystique Vol 2 5\" (rev 11323545, fetched 2026-12-17): cover April 2025; Marvel Database, \"Mystique Vol 2 5\" (rev 11323545, fetched 2026-12-17): release date February 19, 2025; Grand Comics Database, \"Mystique (2024 series) #5\" (https://www.comics.org/issue/2711661/, fetched 2026-12-17): on sale 2025-02-19; on sale 2025-02-19: both sources agree"
+   },
+   "credits": {
+    "writers": [
+     "Declan Shalvey"
+    ],
+    "artists": [
+     "Declan Shalvey"
+    ]
+   },
+   "flags": [
+    "SKIP"
+   ],
+   "legacy": {
+    "key": "FTA||From the Ashes minis and solos (bundle) Dazzler + Mystique + Sentinels + Psylocke + Magik + Rogue: Savage Land + Laura Kinney: Wolverine + Hellverine + Cable: Love and Chrome + Weapon X-Men",
+    "arc": "FTA||FtA minis and solos"
+   },
+   "seq": 90
+  },
+  {
+   "issueId": "sentinels-2024-1",
+   "series": "Sentinels",
+   "vol": "2024",
+   "num": "1",
+   "title": "Sentinels #1",
+   "era": "from-the-ashes",
+   "arc": "sentinels-necessary-monsters",
+   "date": {
+    "cover": "2024-12",
+    "onsale": "2024-10-09",
+    "source": "Marvel Database, \"Sentinels Vol 1 1\" (rev 11327317, fetched 2026-12-17): cover December 2024; Marvel Database, \"Sentinels Vol 1 1\" (rev 11327317, fetched 2026-12-17): release date October 9, 2024; Grand Comics Database, \"Sentinels (2024 series) #1\" (https://www.comics.org/issue/2666241/, fetched 2026-12-17): on sale 2024-10-09; on sale 2024-10-09: both sources agree"
+   },
+   "credits": {
+    "writers": [
+     "Alex Paknadel"
+    ],
+    "artists": [
+     "Justin Mason"
+    ]
+   },
+   "flags": [
+    "SKIP"
+   ],
+   "legacy": {
+    "key": "FTA||From the Ashes minis and solos (bundle) Dazzler + Mystique + Sentinels + Psylocke + Magik + Rogue: Savage Land + Laura Kinney: Wolverine + Hellverine + Cable: Love and Chrome + Weapon X-Men",
+    "arc": "FTA||FtA minis and solos"
+   },
+   "seq": 40
+  },
+  {
+   "issueId": "sentinels-2024-2",
+   "series": "Sentinels",
+   "vol": "2024",
+   "num": "2",
+   "title": "Sentinels #2",
+   "era": "from-the-ashes",
+   "arc": "sentinels-necessary-monsters",
+   "date": {
+    "cover": "2025-01",
+    "onsale": "2024-11-20",
+    "source": "Marvel Database, \"Sentinels Vol 1 2\" (rev 11327318, fetched 2026-12-17): cover January 2025; Marvel Database, \"Sentinels Vol 1 2\" (rev 11327318, fetched 2026-12-17): release date November 20, 2024; Grand Comics Database, \"Sentinels (2024 series) #2\" (https://www.comics.org/issue/2681570/, fetched 2026-12-17): on sale 2024-11-20; on sale 2024-11-20: both sources agree"
+   },
+   "credits": {
+    "writers": [
+     "Alex Paknadel"
+    ],
+    "artists": [
+     "Justin Mason"
+    ]
+   },
+   "flags": [
+    "SKIP"
+   ],
+   "legacy": {
+    "key": "FTA||From the Ashes minis and solos (bundle) Dazzler + Mystique + Sentinels + Psylocke + Magik + Rogue: Savage Land + Laura Kinney: Wolverine + Hellverine + Cable: Love and Chrome + Weapon X-Men",
+    "arc": "FTA||FtA minis and solos"
+   },
+   "seq": 80
+  },
+  {
+   "issueId": "sentinels-2024-3",
+   "series": "Sentinels",
+   "vol": "2024",
+   "num": "3",
+   "title": "Sentinels #3",
+   "era": "from-the-ashes",
+   "arc": "sentinels-necessary-monsters",
+   "date": {
+    "cover": "2025-02",
+    "onsale": "2024-12-18",
+    "source": "Marvel Database, \"Sentinels Vol 1 3\" (rev 11327319, fetched 2026-12-17): cover February 2025; Marvel Database, \"Sentinels Vol 1 3\" (rev 11327319, fetched 2026-12-17): release date December 18, 2024; Grand Comics Database, \"Sentinels (2024 series) #3\" (https://www.comics.org/issue/2688375/, fetched 2026-12-17): on sale 2024-12-18; on sale 2024-12-18: both sources agree"
+   },
+   "credits": {
+    "writers": [
+     "Alex Paknadel"
+    ],
+    "artists": [
+     "Justin Mason"
+    ]
+   },
+   "flags": [
+    "SKIP"
+   ],
+   "legacy": {
+    "key": "FTA||From the Ashes minis and solos (bundle) Dazzler + Mystique + Sentinels + Psylocke + Magik + Rogue: Savage Land + Laura Kinney: Wolverine + Hellverine + Cable: Love and Chrome + Weapon X-Men",
+    "arc": "FTA||FtA minis and solos"
+   },
+   "seq": 110
+  },
+  {
+   "issueId": "sentinels-2024-4",
+   "series": "Sentinels",
+   "vol": "2024",
+   "num": "4",
+   "title": "Sentinels #4",
+   "era": "from-the-ashes",
+   "arc": "sentinels-necessary-monsters",
+   "date": {
+    "cover": "2025-03",
+    "onsale": "2025-01-08",
+    "source": "Marvel Database, \"Sentinels Vol 1 4\" (rev 11327320, fetched 2026-12-17): cover March 2025; Marvel Database, \"Sentinels Vol 1 4\" (rev 11327320, fetched 2026-12-17): release date January 8, 2025; Grand Comics Database, \"Sentinels (2024 series) #4\" (https://www.comics.org/issue/2697971/, fetched 2026-12-17): on sale 2025-01-08; on sale 2025-01-08: both sources agree"
+   },
+   "credits": {
+    "writers": [
+     "Alex Paknadel"
+    ],
+    "artists": [
+     "Justin Mason"
+    ]
+   },
+   "flags": [
+    "SKIP"
+   ],
+   "legacy": {
+    "key": "FTA||From the Ashes minis and solos (bundle) Dazzler + Mystique + Sentinels + Psylocke + Magik + Rogue: Savage Land + Laura Kinney: Wolverine + Hellverine + Cable: Love and Chrome + Weapon X-Men",
+    "arc": "FTA||FtA minis and solos"
+   },
+   "seq": 50
+  },
+  {
+   "issueId": "sentinels-2024-5",
+   "series": "Sentinels",
+   "vol": "2024",
+   "num": "5",
+   "title": "Sentinels #5",
+   "era": "from-the-ashes",
+   "arc": "sentinels-necessary-monsters",
+   "date": {
+    "cover": "2025-04",
+    "onsale": "2025-02-26",
+    "source": "Marvel Database, \"Sentinels Vol 1 5\" (rev 11327321, fetched 2026-12-17): cover April 2025; Marvel Database, \"Sentinels Vol 1 5\" (rev 11327321, fetched 2026-12-17): release date February 26, 2025; Grand Comics Database, \"Sentinels (2024 series) #5\" (https://www.comics.org/issue/2714291/, fetched 2026-12-17): on sale 2025-02-26; on sale 2025-02-26: both sources agree"
+   },
+   "credits": {
+    "writers": [
+     "Alex Paknadel"
+    ],
+    "artists": [
+     "Justin Mason"
+    ]
+   },
+   "flags": [
+    "SKIP"
+   ],
+   "legacy": {
+    "key": "FTA||From the Ashes minis and solos (bundle) Dazzler + Mystique + Sentinels + Psylocke + Magik + Rogue: Savage Land + Laura Kinney: Wolverine + Hellverine + Cable: Love and Chrome + Weapon X-Men",
+    "arc": "FTA||FtA minis and solos"
+   },
+   "seq": 180
+  },
+  {
+   "issueId": "psylocke-2024-1",
+   "series": "Psylocke",
+   "vol": "2024",
+   "num": "1",
+   "title": "Psylocke (2024) #1",
+   "era": "from-the-ashes",
+   "arc": "psylocke-guardian",
+   "date": {
+    "cover": "2025-01",
+    "onsale": "2024-11-13",
+    "source": "Marvel Database, \"Psylocke Vol 2 1\" (rev 11325699, fetched 2026-12-17): cover January 2025; Marvel Database, \"Psylocke Vol 2 1\" (rev 11325699, fetched 2026-12-17): release date November 13, 2024; Grand Comics Database, \"Psylocke (2024 series) #1\" (https://www.comics.org/issue/2677595/, fetched 2026-12-17): on sale 2024-11-13; on sale 2024-11-13: both sources agree"
+   },
+   "credits": {
+    "writers": [
+     "Alyssa Wong"
+    ],
+    "artists": [
+     "Vincenzo Carratù"
+    ]
+   },
+   "flags": [
+    "SKIP"
+   ],
+   "legacy": {
+    "key": "FTA||From the Ashes minis and solos (bundle) Dazzler + Mystique + Sentinels + Psylocke + Magik + Rogue: Savage Land + Laura Kinney: Wolverine + Hellverine + Cable: Love and Chrome + Weapon X-Men",
+    "arc": "FTA||FtA minis and solos"
+   },
+   "seq": 40
+  },
+  {
+   "issueId": "psylocke-2024-2",
+   "series": "Psylocke",
+   "vol": "2024",
+   "num": "2",
+   "title": "Psylocke (2024) #2",
+   "era": "from-the-ashes",
+   "arc": "psylocke-guardian",
+   "date": {
+    "cover": "2025-02",
+    "onsale": "2024-12-18",
+    "source": "Marvel Database, \"Psylocke Vol 2 2\" (rev 11325701, fetched 2026-12-17): cover February 2025; Marvel Database, \"Psylocke Vol 2 2\" (rev 11325701, fetched 2026-12-17): release date December 18, 2024; Grand Comics Database, \"Psylocke (2024 series) #2\" (https://www.comics.org/issue/2687670/, fetched 2026-12-17): on sale 2024-12-18; on sale 2024-12-18: both sources agree"
+   },
+   "credits": {
+    "writers": [
+     "Alyssa Wong"
+    ],
+    "artists": [
+     "Vincenzo Carratù"
+    ]
+   },
+   "flags": [
+    "SKIP"
+   ],
+   "legacy": {
+    "key": "FTA||From the Ashes minis and solos (bundle) Dazzler + Mystique + Sentinels + Psylocke + Magik + Rogue: Savage Land + Laura Kinney: Wolverine + Hellverine + Cable: Love and Chrome + Weapon X-Men",
+    "arc": "FTA||FtA minis and solos"
+   },
+   "seq": 120
+  },
+  {
+   "issueId": "psylocke-2024-3",
+   "series": "Psylocke",
+   "vol": "2024",
+   "num": "3",
+   "title": "Psylocke (2024) #3",
+   "era": "from-the-ashes",
+   "arc": "psylocke-guardian",
+   "date": {
+    "cover": "2025-03",
+    "onsale": "2025-02-05",
+    "source": "Marvel Database, \"Psylocke Vol 2 3\" (rev 11325702, fetched 2026-12-17): cover March 2025; Marvel Database, \"Psylocke Vol 2 3\" (rev 11325702, fetched 2026-12-17): release date January 29, 2025; Grand Comics Database, \"Psylocke (2024 series) #3\" (https://www.comics.org/issue/2706513/, fetched 2026-12-17): on sale 2025-02-05; on sale 2025-02-05: the sources disagree; a tie goes to GCD"
+   },
+   "credits": {
+    "writers": [
+     "Alyssa Wong"
+    ],
+    "artists": [
+     "Vincenzo Carratù"
+    ]
+   },
+   "flags": [
+    "SKIP"
+   ],
+   "legacy": {
+    "key": "FTA||From the Ashes minis and solos (bundle) Dazzler + Mystique + Sentinels + Psylocke + Magik + Rogue: Savage Land + Laura Kinney: Wolverine + Hellverine + Cable: Love and Chrome + Weapon X-Men",
+    "arc": "FTA||FtA minis and solos"
+   },
+   "seq": 200
+  },
+  {
+   "issueId": "psylocke-2024-4",
+   "series": "Psylocke",
+   "vol": "2024",
+   "num": "4",
+   "title": "Psylocke (2024) #4",
+   "era": "from-the-ashes",
+   "arc": "psylocke-guardian",
+   "date": {
+    "cover": "2025-04",
+    "onsale": "2025-02-12",
+    "source": "Marvel Database, \"Psylocke Vol 2 4\" (rev 11325703, fetched 2026-12-17): cover April 2025; Marvel Database, \"Psylocke Vol 2 4\" (rev 11325703, fetched 2026-12-17): release date February 12, 2025; Grand Comics Database, \"Psylocke (2024 series) #4\" (https://www.comics.org/issue/2710102/, fetched 2026-12-17): on sale 2025-02-12; on sale 2025-02-12: both sources agree"
+   },
+   "credits": {
+    "writers": [
+     "Alyssa Wong"
+    ],
+    "artists": [
+     "Moises Hidalgo"
+    ]
+   },
+   "flags": [
+    "SKIP"
+   ],
+   "legacy": {
+    "key": "FTA||From the Ashes minis and solos (bundle) Dazzler + Mystique + Sentinels + Psylocke + Magik + Rogue: Savage Land + Laura Kinney: Wolverine + Hellverine + Cable: Love and Chrome + Weapon X-Men",
+    "arc": "FTA||FtA minis and solos"
+   },
+   "seq": 30
+  },
+  {
+   "issueId": "psylocke-2024-5",
+   "series": "Psylocke",
+   "vol": "2024",
+   "num": "5",
+   "title": "Psylocke (2024) #5",
+   "era": "from-the-ashes",
+   "arc": "psylocke-guardian",
+   "date": {
+    "cover": "2025-05",
+    "onsale": "2025-03-19",
+    "source": "Marvel Database, \"Psylocke Vol 2 5\" (rev 11325705, fetched 2026-12-17): cover May 2025; Marvel Database, \"Psylocke Vol 2 5\" (rev 11325705, fetched 2026-12-17): release date March 19, 2025; Grand Comics Database, \"Psylocke (2024 series) #5\" (https://www.comics.org/issue/2718417/, fetched 2026-12-17): on sale 2025-03-19; on sale 2025-03-19: both sources agree"
+   },
+   "credits": {
+    "writers": [
+     "Alyssa Wong"
+    ],
+    "artists": [
+     "Vincenzo Carratù",
+     "Moises Hidalgo"
+    ]
+   },
+   "flags": [
+    "SKIP"
+   ],
+   "legacy": {
+    "key": "FTA||From the Ashes minis and solos (bundle) Dazzler + Mystique + Sentinels + Psylocke + Magik + Rogue: Savage Land + Laura Kinney: Wolverine + Hellverine + Cable: Love and Chrome + Weapon X-Men",
+    "arc": "FTA||FtA minis and solos"
+   },
+   "seq": 110
+  },
+  {
+   "issueId": "psylocke-2024-6",
+   "series": "Psylocke",
+   "vol": "2024",
+   "num": "6",
+   "title": "Psylocke (2024) #6",
+   "era": "from-the-ashes",
+   "arc": "psylocke-nightmares-of-the-past",
+   "date": {
+    "cover": "2025-06",
+    "onsale": "2025-04-02",
+    "source": "Marvel Database, \"Psylocke Vol 2 6\" (rev 11325706, fetched 2026-12-17): cover June 2025; Marvel Database, \"Psylocke Vol 2 6\" (rev 11325706, fetched 2026-12-17): release date April 2, 2025; Grand Comics Database, \"Psylocke (2024 series) #6\" (https://www.comics.org/issue/2721866/, fetched 2026-12-17): on sale 2025-04-02; on sale 2025-04-02: both sources agree"
+   },
+   "credits": {
+    "writers": [
+     "Alyssa Wong"
+    ],
+    "artists": [
+     "Vincenzo Carratù",
+     "Moises Hidalgo"
+    ]
+   },
+   "flags": [
+    "SKIP"
+   ],
+   "legacy": {
+    "key": "FTA||From the Ashes minis and solos (bundle) Dazzler + Mystique + Sentinels + Psylocke + Magik + Rogue: Savage Land + Laura Kinney: Wolverine + Hellverine + Cable: Love and Chrome + Weapon X-Men",
+    "arc": "FTA||FtA minis and solos"
+   },
+   "seq": 10
+  },
+  {
+   "issueId": "psylocke-2024-7",
+   "series": "Psylocke",
+   "vol": "2024",
+   "num": "7",
+   "title": "Psylocke (2024) #7",
+   "era": "from-the-ashes",
+   "arc": "psylocke-nightmares-of-the-past",
+   "date": {
+    "cover": "2025-07",
+    "onsale": "2025-05-07",
+    "source": "Marvel Database, \"Psylocke Vol 2 7\" (rev 11325707, fetched 2026-12-17): cover July 2025; Marvel Database, \"Psylocke Vol 2 7\" (rev 11325707, fetched 2026-12-17): release date May 7, 2025; Grand Comics Database, \"Psylocke (2024 series) #7\" (https://www.comics.org/issue/2731211/, fetched 2026-12-17): on sale 2025-05-07; on sale 2025-05-07: both sources agree"
+   },
+   "credits": {
+    "writers": [
+     "Alyssa Wong"
+    ],
+    "artists": [
+     "Vincenzo Carratù",
+     "Moises Hidalgo"
+    ]
+   },
+   "flags": [
+    "SKIP"
+   ],
+   "legacy": {
+    "key": "FTA||From the Ashes minis and solos (bundle) Dazzler + Mystique + Sentinels + Psylocke + Magik + Rogue: Savage Land + Laura Kinney: Wolverine + Hellverine + Cable: Love and Chrome + Weapon X-Men",
+    "arc": "FTA||FtA minis and solos"
+   },
+   "seq": 10
+  },
+  {
+   "issueId": "psylocke-2024-8",
+   "series": "Psylocke",
+   "vol": "2024",
+   "num": "8",
+   "title": "Psylocke (2024) #8",
+   "era": "from-the-ashes",
+   "arc": "psylocke-nightmares-of-the-past",
+   "date": {
+    "cover": "2025-08",
+    "onsale": "2025-06-18",
+    "source": "Marvel Database, \"Psylocke Vol 2 8\" (rev 11325708, fetched 2026-12-17): cover August 2025; Marvel Database, \"Psylocke Vol 2 8\" (rev 11325708, fetched 2026-12-17): release date June 18, 2025; Grand Comics Database, \"Psylocke (2024 series) #8\" (https://www.comics.org/issue/2747825/, fetched 2026-12-17): on sale 2025-06-18; on sale 2025-06-18: both sources agree"
+   },
+   "credits": {
+    "writers": [
+     "Alyssa Wong"
+    ],
+    "artists": [
+     "Moises Hidalgo"
+    ]
+   },
+   "flags": [
+    "SKIP"
+   ],
+   "legacy": {
+    "key": "FTA||From the Ashes minis and solos (bundle) Dazzler + Mystique + Sentinels + Psylocke + Magik + Rogue: Savage Land + Laura Kinney: Wolverine + Hellverine + Cable: Love and Chrome + Weapon X-Men",
+    "arc": "FTA||FtA minis and solos"
+   },
+   "seq": 100
+  },
+  {
+   "issueId": "psylocke-2024-9",
+   "series": "Psylocke",
+   "vol": "2024",
+   "num": "9",
+   "title": "Psylocke (2024) #9",
+   "era": "from-the-ashes",
+   "arc": "psylocke-nightmares-of-the-past",
+   "date": {
+    "cover": "2025-09",
+    "onsale": "2025-07-23",
+    "source": "Marvel Database, \"Psylocke Vol 2 9\" (rev 11325710, fetched 2026-12-17): cover September 2025; Marvel Database, \"Psylocke Vol 2 9\" (rev 11325710, fetched 2026-12-17): release date July 23, 2025; Grand Comics Database, \"Psylocke (2024 series) #9\" (https://www.comics.org/issue/2764271/, fetched 2026-12-17): on sale 2025-07-23; on sale 2025-07-23: both sources agree"
+   },
+   "credits": {
+    "writers": [
+     "Alyssa Wong"
+    ],
+    "artists": [
+     "Vincenzo Carratù"
+    ]
+   },
+   "flags": [
+    "SKIP"
+   ],
+   "legacy": {
+    "key": "FTA||From the Ashes minis and solos (bundle) Dazzler + Mystique + Sentinels + Psylocke + Magik + Rogue: Savage Land + Laura Kinney: Wolverine + Hellverine + Cable: Love and Chrome + Weapon X-Men",
+    "arc": "FTA||FtA minis and solos"
+   },
+   "seq": 110
+  },
+  {
+   "issueId": "psylocke-2024-10",
+   "series": "Psylocke",
+   "vol": "2024",
+   "num": "10",
+   "title": "Psylocke (2024) #10",
+   "era": "from-the-ashes",
+   "arc": "psylocke-nightmares-of-the-past",
+   "date": {
+    "cover": "2025-10",
+    "onsale": "2025-08-20",
+    "source": "Marvel Database, \"Psylocke Vol 2 10\" (rev 11325700, fetched 2026-12-17): cover October 2025; Marvel Database, \"Psylocke Vol 2 10\" (rev 11325700, fetched 2026-12-17): release date August 20, 2025; Grand Comics Database, \"Psylocke (2024 series) #10\" (https://www.comics.org/issue/2764270/, fetched 2026-12-17): on sale 2025-08-20; on sale 2025-08-20: both sources agree"
+   },
+   "credits": {
+    "writers": [
+     "Alyssa Wong"
+    ],
+    "artists": [
+     "Vincenzo Carratù"
+    ]
+   },
+   "flags": [
+    "SKIP"
+   ],
+   "legacy": {
+    "key": "FTA||From the Ashes minis and solos (bundle) Dazzler + Mystique + Sentinels + Psylocke + Magik + Rogue: Savage Land + Laura Kinney: Wolverine + Hellverine + Cable: Love and Chrome + Weapon X-Men",
+    "arc": "FTA||FtA minis and solos"
+   },
+   "seq": 70
+  },
+  {
+   "issueId": "magik-2025-1",
+   "series": "Magik",
+   "vol": "2025",
+   "num": "1",
+   "title": "Magik (2025) #1",
+   "era": "from-the-ashes",
+   "arc": "magik-unleashed",
+   "date": {
+    "cover": "2025-03",
+    "onsale": "2025-01-08",
+    "source": "Marvel Database, \"Magik Vol 2 1\" (rev 11320104, fetched 2026-12-17): cover March 2025; Marvel Database, \"Magik Vol 2 1\" (rev 11320104, fetched 2026-12-17): release date January 8, 2025; Grand Comics Database, \"Magik (2025 series) #1\" (https://www.comics.org/issue/2697967/, fetched 2026-12-17): on sale 2025-01-08; on sale 2025-01-08: both sources agree"
+   },
+   "credits": {
+    "writers": [
+     "Ashley Allen"
+    ],
+    "artists": [
+     "Germán Peralta"
+    ]
+   },
+   "flags": [
+    "SKIP"
+   ],
+   "legacy": {
+    "key": "FTA||From the Ashes minis and solos (bundle) Dazzler + Mystique + Sentinels + Psylocke + Magik + Rogue: Savage Land + Laura Kinney: Wolverine + Hellverine + Cable: Love and Chrome + Weapon X-Men",
+    "arc": "FTA||FtA minis and solos"
+   },
+   "seq": 60
+  },
+  {
+   "issueId": "magik-2025-2",
+   "series": "Magik",
+   "vol": "2025",
+   "num": "2",
+   "title": "Magik (2025) #2",
+   "era": "from-the-ashes",
+   "arc": "magik-unleashed",
+   "date": {
+    "cover": "2025-04",
+    "onsale": "2025-02-12",
+    "source": "Marvel Database, \"Magik Vol 2 2\" (rev 11320106, fetched 2026-12-17): cover April 2025; Marvel Database, \"Magik Vol 2 2\" (rev 11320106, fetched 2026-12-17): release date February 12, 2025; Grand Comics Database, \"Magik (2025 series) #2\" (https://www.comics.org/issue/2710082/, fetched 2026-12-17): on sale 2025-02-12; on sale 2025-02-12: both sources agree"
+   },
+   "credits": {
+    "writers": [
+     "Ashley Allen"
+    ],
+    "artists": [
+     "Germán Peralta"
+    ]
+   },
+   "flags": [
+    "SKIP"
+   ],
+   "legacy": {
+    "key": "FTA||From the Ashes minis and solos (bundle) Dazzler + Mystique + Sentinels + Psylocke + Magik + Rogue: Savage Land + Laura Kinney: Wolverine + Hellverine + Cable: Love and Chrome + Weapon X-Men",
+    "arc": "FTA||FtA minis and solos"
+   },
+   "seq": 40
+  },
+  {
+   "issueId": "magik-2025-3",
+   "series": "Magik",
+   "vol": "2025",
+   "num": "3",
+   "title": "Magik (2025) #3",
+   "era": "from-the-ashes",
+   "arc": "magik-unleashed",
+   "date": {
+    "cover": "2025-05",
+    "onsale": "2025-03-19",
+    "source": "Marvel Database, \"Magik Vol 2 3\" (rev 11320107, fetched 2026-12-17): cover May 2025; Marvel Database, \"Magik Vol 2 3\" (rev 11320107, fetched 2026-12-17): release date March 19, 2025; Grand Comics Database, \"Magik (2025 series) #3\" (https://www.comics.org/issue/2718408/, fetched 2026-12-17): on sale 2025-03-19; on sale 2025-03-19: both sources agree"
+   },
+   "credits": {
+    "writers": [
+     "Ashley Allen"
+    ],
+    "artists": [
+     "Germán Peralta"
+    ]
+   },
+   "flags": [
+    "SKIP"
+   ],
+   "legacy": {
+    "key": "FTA||From the Ashes minis and solos (bundle) Dazzler + Mystique + Sentinels + Psylocke + Magik + Rogue: Savage Land + Laura Kinney: Wolverine + Hellverine + Cable: Love and Chrome + Weapon X-Men",
+    "arc": "FTA||FtA minis and solos"
+   },
+   "seq": 120
+  },
+  {
+   "issueId": "magik-2025-4",
+   "series": "Magik",
+   "vol": "2025",
+   "num": "4",
+   "title": "Magik (2025) #4",
+   "era": "from-the-ashes",
+   "arc": "magik-unleashed",
+   "date": {
+    "cover": "2025-06",
+    "onsale": "2025-04-23",
+    "source": "Marvel Database, \"Magik Vol 2 4\" (rev 11320108, fetched 2026-12-17): cover June 2025; Marvel Database, \"Magik Vol 2 4\" (rev 11320108, fetched 2026-12-17): release date April 23, 2025; Grand Comics Database, \"Magik (2025 series) #4\" (https://www.comics.org/issue/2726440/, fetched 2026-12-17): on sale 2025-04-23; on sale 2025-04-23: both sources agree"
+   },
+   "credits": {
+    "writers": [
+     "Ashley Allen"
+    ],
+    "artists": [
+     "Germán Peralta"
+    ]
+   },
+   "flags": [
+    "SKIP"
+   ],
+   "legacy": {
+    "key": "FTA||From the Ashes minis and solos (bundle) Dazzler + Mystique + Sentinels + Psylocke + Magik + Rogue: Savage Land + Laura Kinney: Wolverine + Hellverine + Cable: Love and Chrome + Weapon X-Men",
+    "arc": "FTA||FtA minis and solos"
+   },
+   "seq": 130
+  },
+  {
+   "issueId": "magik-2025-5",
+   "series": "Magik",
+   "vol": "2025",
+   "num": "5",
+   "title": "Magik (2025) #5",
+   "era": "from-the-ashes",
+   "arc": "magik-unleashed",
+   "date": {
+    "cover": "2025-07",
+    "onsale": "2025-05-28",
+    "source": "Marvel Database, \"Magik Vol 2 5\" (rev 11320109, fetched 2026-12-17): cover July 2025; Marvel Database, \"Magik Vol 2 5\" (rev 11320109, fetched 2026-12-17): release date May 28, 2025; Grand Comics Database, \"Magik (2025 series) #5\" (https://www.comics.org/issue/2741302/, fetched 2026-12-17): on sale 2025-05-28; on sale 2025-05-28: both sources agree"
+   },
+   "credits": {
+    "writers": [
+     "Ashley Allen"
+    ],
+    "artists": [
+     "Germán Peralta"
+    ]
+   },
+   "flags": [
+    "SKIP"
+   ],
+   "legacy": {
+    "key": "FTA||From the Ashes minis and solos (bundle) Dazzler + Mystique + Sentinels + Psylocke + Magik + Rogue: Savage Land + Laura Kinney: Wolverine + Hellverine + Cable: Love and Chrome + Weapon X-Men",
+    "arc": "FTA||FtA minis and solos"
+   },
+   "seq": 130
+  },
+  {
+   "issueId": "magik-2025-6",
+   "series": "Magik",
+   "vol": "2025",
+   "num": "6",
+   "title": "Magik (2025) #6",
+   "era": "from-the-ashes",
+   "arc": "magik-shadows-of-resistance",
+   "date": {
+    "cover": "2025-08",
+    "onsale": "2025-06-11",
+    "source": "Marvel Database, \"Magik Vol 2 6\" (rev 11320110, fetched 2026-12-17): cover August 2025; Marvel Database, \"Magik Vol 2 6\" (rev 11320110, fetched 2026-12-17): release date June 11, 2025; Grand Comics Database, \"Magik (2025 series) #6\" (https://www.comics.org/issue/2745527/, fetched 2026-12-17): on sale 2025-06-11; on sale 2025-06-11: both sources agree"
+   },
+   "credits": {
+    "writers": [
+     "Ashley Allen"
+    ],
+    "artists": [
+     "Jesús Hervás"
+    ]
+   },
+   "flags": [
+    "SKIP"
+   ],
+   "legacy": {
+    "key": "FTA||From the Ashes minis and solos (bundle) Dazzler + Mystique + Sentinels + Psylocke + Magik + Rogue: Savage Land + Laura Kinney: Wolverine + Hellverine + Cable: Love and Chrome + Weapon X-Men",
+    "arc": "FTA||FtA minis and solos"
+   },
+   "seq": 50
+  },
+  {
+   "issueId": "magik-2025-7",
+   "series": "Magik",
+   "vol": "2025",
+   "num": "7",
+   "title": "Magik (2025) #7",
+   "era": "from-the-ashes",
+   "arc": "magik-shadows-of-resistance",
+   "date": {
+    "cover": "2025-09",
+    "onsale": "2025-07-09",
+    "source": "Marvel Database, \"Magik Vol 2 7\" (rev 11320111, fetched 2026-12-17): cover September 2025; Marvel Database, \"Magik Vol 2 7\" (rev 11320111, fetched 2026-12-17): release date July 9, 2025; Grand Comics Database, \"Magik (2025 series) #7\" (https://www.comics.org/issue/2755220/, fetched 2026-12-17): on sale 2025-07-09; on sale 2025-07-09: both sources agree"
+   },
+   "credits": {
+    "writers": [
+     "Ashley Allen"
+    ],
+    "artists": [
+     "Germán Peralta"
+    ]
+   },
+   "flags": [
+    "SKIP"
+   ],
+   "legacy": {
+    "key": "FTA||From the Ashes minis and solos (bundle) Dazzler + Mystique + Sentinels + Psylocke + Magik + Rogue: Savage Land + Laura Kinney: Wolverine + Hellverine + Cable: Love and Chrome + Weapon X-Men",
+    "arc": "FTA||FtA minis and solos"
+   },
+   "seq": 40
+  },
+  {
+   "issueId": "magik-2025-8",
+   "series": "Magik",
+   "vol": "2025",
+   "num": "8",
+   "title": "Magik (2025) #8",
+   "era": "from-the-ashes",
+   "arc": "magik-shadows-of-resistance",
+   "date": {
+    "cover": "2025-10",
+    "onsale": "2025-08-13",
+    "source": "Marvel Database, \"Magik Vol 2 8\" (rev 11320112, fetched 2026-12-17): cover October 2025; Marvel Database, \"Magik Vol 2 8\" (rev 11320112, fetched 2026-12-17): release date August 13, 2025; Grand Comics Database, \"Magik (2025 series) #8\" (https://www.comics.org/issue/2763391/, fetched 2026-12-17): on sale 2025-08-13; on sale 2025-08-13: both sources agree"
+   },
+   "credits": {
+    "writers": [
+     "Ashley Allen"
+    ],
+    "artists": [
+     "Matt Horak"
+    ]
+   },
+   "flags": [
+    "SKIP"
+   ],
+   "legacy": {
+    "key": "FTA||From the Ashes minis and solos (bundle) Dazzler + Mystique + Sentinels + Psylocke + Magik + Rogue: Savage Land + Laura Kinney: Wolverine + Hellverine + Cable: Love and Chrome + Weapon X-Men",
+    "arc": "FTA||FtA minis and solos"
+   },
+   "seq": 40
+  },
+  {
+   "issueId": "magik-2025-9",
+   "series": "Magik",
+   "vol": "2025",
+   "num": "9",
+   "title": "Magik (2025) #9",
+   "era": "from-the-ashes",
+   "arc": "magik-shadows-of-resistance",
+   "date": {
+    "cover": "2025-11",
+    "onsale": "2025-09-03",
+    "source": "Marvel Database, \"Magik Vol 2 9\" (rev 11320113, fetched 2026-12-17): cover November 2025; Marvel Database, \"Magik Vol 2 9\" (rev 11320113, fetched 2026-12-17): release date September 3, 2025; Grand Comics Database, \"Magik (2025 series) #9\" (https://www.comics.org/issue/2767594/, fetched 2026-12-17): on sale 2025-09-03; on sale 2025-09-03: both sources agree"
+   },
+   "credits": {
+    "writers": [
+     "Ashley Allen"
+    ],
+    "artists": [
+     "Germán Peralta",
+     "Matt Horak"
+    ]
+   },
+   "flags": [
+    "SKIP"
+   ],
+   "legacy": {
+    "key": "FTA||From the Ashes minis and solos (bundle) Dazzler + Mystique + Sentinels + Psylocke + Magik + Rogue: Savage Land + Laura Kinney: Wolverine + Hellverine + Cable: Love and Chrome + Weapon X-Men",
+    "arc": "FTA||FtA minis and solos"
+   },
+   "seq": 10
+  },
+  {
+   "issueId": "magik-2025-10",
+   "series": "Magik",
+   "vol": "2025",
+   "num": "10",
+   "title": "Magik (2025) #10",
+   "era": "from-the-ashes",
+   "arc": "magik-shadows-of-resistance",
+   "date": {
+    "cover": "2025-11",
+    "onsale": "2025-09-17",
+    "source": "Marvel Database, \"Magik Vol 2 10\" (rev 11348018, fetched 2026-12-17): cover November 2025; Marvel Database, \"Magik Vol 2 10\" (rev 11348018, fetched 2026-12-17): release date September 17, 2025; Grand Comics Database, \"Magik (2025 series) #10\" (https://www.comics.org/issue/2770581/, fetched 2026-12-17): on sale 2025-09-17; on sale 2025-09-17: both sources agree"
+   },
+   "credits": {
+    "writers": [
+     "Ashley Allen"
+    ],
+    "artists": [
+     "Germán Peralta"
+    ]
+   },
+   "flags": [
+    "SKIP"
+   ],
+   "legacy": {
+    "key": "FTA||From the Ashes minis and solos (bundle) Dazzler + Mystique + Sentinels + Psylocke + Magik + Rogue: Savage Land + Laura Kinney: Wolverine + Hellverine + Cable: Love and Chrome + Weapon X-Men",
+    "arc": "FTA||FtA minis and solos"
+   },
+   "seq": 60
+  },
+  {
+   "issueId": "rogue-the-savage-land-2025-1",
+   "series": "Rogue: The Savage Land",
+   "vol": "2025",
+   "num": "1",
+   "title": "Rogue: The Savage Land #1",
+   "era": "from-the-ashes",
+   "arc": "heroes-never-come-home-so-alive",
+   "date": {
+    "cover": "2025-03",
+    "onsale": "2025-01-15",
+    "source": "Marvel Database, \"Rogue: The Savage Land Vol 1 1\" (rev 11326480, fetched 2026-12-17): cover March 2025; Marvel Database, \"Rogue: The Savage Land Vol 1 1\" (rev 11326480, fetched 2026-12-17): release date January 15, 2025; Grand Comics Database, \"Rogue: The Savage Land (2025 series) #1\" (https://www.comics.org/issue/2702007/, fetched 2026-12-17): on sale 2025-01-15; on sale 2025-01-15: both sources agree"
+   },
+   "credits": {
+    "writers": [
+     "Tim Seeley"
+    ],
+    "artists": [
+     "Zulema Lavina"
+    ]
+   },
+   "flags": [
+    "SKIP"
+   ],
+   "legacy": {
+    "key": "FTA||From the Ashes minis and solos (bundle) Dazzler + Mystique + Sentinels + Psylocke + Magik + Rogue: Savage Land + Laura Kinney: Wolverine + Hellverine + Cable: Love and Chrome + Weapon X-Men",
+    "arc": "FTA||FtA minis and solos"
+   },
+   "seq": 100
+  },
+  {
+   "issueId": "rogue-the-savage-land-2025-2",
+   "series": "Rogue: The Savage Land",
+   "vol": "2025",
+   "num": "2",
+   "title": "Rogue: The Savage Land #2",
+   "era": "from-the-ashes",
+   "arc": "heroes-never-come-home-so-alive",
+   "date": {
+    "cover": "2025-04",
+    "onsale": "2025-02-26",
+    "source": "Marvel Database, \"Rogue: The Savage Land Vol 1 2\" (rev 11326481, fetched 2026-12-17): cover April 2025; Marvel Database, \"Rogue: The Savage Land Vol 1 2\" (rev 11326481, fetched 2026-12-17): release date February 26, 2025; Grand Comics Database, \"Rogue: The Savage Land (2025 series) #2\" (https://www.comics.org/issue/2714289/, fetched 2026-12-17): on sale 2025-02-26; on sale 2025-02-26: both sources agree"
+   },
+   "credits": {
+    "writers": [
+     "Tim Seeley"
+    ],
+    "artists": [
+     "Zulema Lavina"
+    ]
+   },
+   "flags": [
+    "SKIP"
+   ],
+   "legacy": {
+    "key": "FTA||From the Ashes minis and solos (bundle) Dazzler + Mystique + Sentinels + Psylocke + Magik + Rogue: Savage Land + Laura Kinney: Wolverine + Hellverine + Cable: Love and Chrome + Weapon X-Men",
+    "arc": "FTA||FtA minis and solos"
+   },
+   "seq": 190
+  },
+  {
+   "issueId": "rogue-the-savage-land-2025-3",
+   "series": "Rogue: The Savage Land",
+   "vol": "2025",
+   "num": "3",
+   "title": "Rogue: The Savage Land #3",
+   "era": "from-the-ashes",
+   "arc": "heroes-never-come-home-so-alive",
+   "date": {
+    "cover": "2025-05",
+    "onsale": "2025-03-26",
+    "source": "Marvel Database, \"Rogue: The Savage Land Vol 1 3\" (rev 11363494, fetched 2026-12-17): cover May 2025; Marvel Database, \"Rogue: The Savage Land Vol 1 3\" (rev 11363494, fetched 2026-12-17): release date March 26, 2025; Grand Comics Database, \"Rogue: The Savage Land (2025 series) #3\" (https://www.comics.org/issue/2720896/, fetched 2026-12-17): on sale 2025-03-26; on sale 2025-03-26: both sources agree"
+   },
+   "credits": {
+    "writers": [
+     "Tim Seeley"
+    ],
+    "artists": [
+     "Zulema Lavina"
+    ]
+   },
+   "flags": [
+    "SKIP"
+   ],
+   "legacy": {
+    "key": "FTA||From the Ashes minis and solos (bundle) Dazzler + Mystique + Sentinels + Psylocke + Magik + Rogue: Savage Land + Laura Kinney: Wolverine + Hellverine + Cable: Love and Chrome + Weapon X-Men",
+    "arc": "FTA||FtA minis and solos"
+   },
+   "seq": 170
+  },
+  {
+   "issueId": "rogue-the-savage-land-2025-4",
+   "series": "Rogue: The Savage Land",
+   "vol": "2025",
+   "num": "4",
+   "title": "Rogue: The Savage Land #4",
+   "era": "from-the-ashes",
+   "arc": "heroes-never-come-home-so-alive",
+   "date": {
+    "cover": "2025-06",
+    "onsale": "2025-04-30",
+    "source": "Marvel Database, \"Rogue: The Savage Land Vol 1 4\" (rev 11326483, fetched 2026-12-17): cover June 2025; Marvel Database, \"Rogue: The Savage Land Vol 1 4\" (rev 11326483, fetched 2026-12-17): release date April 30, 2025; Grand Comics Database, \"Rogue: The Savage Land (2025 series) #4\" (https://www.comics.org/issue/2730022/, fetched 2026-12-17): on sale 2025-04-30; on sale 2025-04-30: both sources agree"
+   },
+   "credits": {
+    "writers": [
+     "Tim Seeley"
+    ],
+    "artists": [
+     "Von Randal"
+    ]
+   },
+   "flags": [
+    "SKIP"
+   ],
+   "legacy": {
+    "key": "FTA||From the Ashes minis and solos (bundle) Dazzler + Mystique + Sentinels + Psylocke + Magik + Rogue: Savage Land + Laura Kinney: Wolverine + Hellverine + Cable: Love and Chrome + Weapon X-Men",
+    "arc": "FTA||FtA minis and solos"
+   },
+   "seq": 170
+  },
+  {
+   "issueId": "rogue-the-savage-land-2025-5",
+   "series": "Rogue: The Savage Land",
+   "vol": "2025",
+   "num": "5",
+   "title": "Rogue: The Savage Land #5",
+   "era": "from-the-ashes",
+   "arc": "heroes-never-come-home-so-alive",
+   "date": {
+    "cover": "2025-07",
+    "onsale": "2025-05-28",
+    "source": "Marvel Database, \"Rogue: The Savage Land Vol 1 5\" (rev 11326484, fetched 2026-12-17): cover July 2025; Marvel Database, \"Rogue: The Savage Land Vol 1 5\" (rev 11326484, fetched 2026-12-17): release date May 28, 2025; Grand Comics Database, \"Rogue: The Savage Land (2025 series) #5\" (https://www.comics.org/issue/2741305/, fetched 2026-12-17): on sale 2025-05-28; on sale 2025-05-28: both sources agree"
+   },
+   "credits": {
+    "writers": [
+     "Tim Seeley"
+    ],
+    "artists": [
+     "Zulema Lavina"
+    ]
+   },
+   "flags": [
+    "SKIP"
+   ],
+   "legacy": {
+    "key": "FTA||From the Ashes minis and solos (bundle) Dazzler + Mystique + Sentinels + Psylocke + Magik + Rogue: Savage Land + Laura Kinney: Wolverine + Hellverine + Cable: Love and Chrome + Weapon X-Men",
+    "arc": "FTA||FtA minis and solos"
+   },
+   "seq": 140
+  },
+  {
+   "issueId": "laura-kinney-wolverine-2025-1",
+   "series": "Laura Kinney: Wolverine",
+   "vol": "2025",
+   "num": "1",
+   "title": "Laura Kinney: Wolverine #1",
+   "era": "from-the-ashes",
+   "arc": "laura-kinney-wolverine-one-mutant-army",
+   "date": {
+    "cover": "2025-02",
+    "onsale": "2024-12-11",
+    "source": "Marvel Database, \"Laura Kinney: Wolverine Vol 1 1\" (rev 11319749, fetched 2026-12-17): cover February 2025; Marvel Database, \"Laura Kinney: Wolverine Vol 1 1\" (rev 11319749, fetched 2026-12-17): release date December 11, 2024; on sale 2024-12-11: one source (Marvel Database)"
+   },
+   "credits": {
+    "writers": [
+     "Erica Schultz"
+    ],
+    "artists": [
+     "Giada Belviso"
+    ]
+   },
+   "flags": [
+    "SKIP"
+   ],
+   "legacy": {
+    "key": "FTA||From the Ashes minis and solos (bundle) Dazzler + Mystique + Sentinels + Psylocke + Magik + Rogue: Savage Land + Laura Kinney: Wolverine + Hellverine + Cable: Love and Chrome + Weapon X-Men",
+    "arc": "FTA||FtA minis and solos"
+   },
+   "seq": 60
+  },
+  {
+   "issueId": "laura-kinney-wolverine-2025-2",
+   "series": "Laura Kinney: Wolverine",
+   "vol": "2025",
+   "num": "2",
+   "title": "Laura Kinney: Wolverine #2",
+   "era": "from-the-ashes",
+   "arc": "laura-kinney-wolverine-one-mutant-army",
+   "date": {
+    "cover": "2025-03",
+    "onsale": "2025-01-15",
+    "source": "Marvel Database, \"Laura Kinney: Wolverine Vol 1 2\" (rev 11319751, fetched 2026-12-17): cover March 2025; Marvel Database, \"Laura Kinney: Wolverine Vol 1 2\" (rev 11319751, fetched 2026-12-17): release date January 15, 2025; on sale 2025-01-15: one source (Marvel Database)"
+   },
+   "credits": {
+    "writers": [
+     "Erica Schultz"
+    ],
+    "artists": [
+     "Giada Belviso"
+    ]
+   },
+   "flags": [
+    "SKIP"
+   ],
+   "legacy": {
+    "key": "FTA||From the Ashes minis and solos (bundle) Dazzler + Mystique + Sentinels + Psylocke + Magik + Rogue: Savage Land + Laura Kinney: Wolverine + Hellverine + Cable: Love and Chrome + Weapon X-Men",
+    "arc": "FTA||FtA minis and solos"
+   },
+   "seq": 110
+  },
+  {
+   "issueId": "laura-kinney-wolverine-2025-3",
+   "series": "Laura Kinney: Wolverine",
+   "vol": "2025",
+   "num": "3",
+   "title": "Laura Kinney: Wolverine #3",
+   "era": "from-the-ashes",
+   "arc": "laura-kinney-wolverine-one-mutant-army",
+   "date": {
+    "cover": "2025-04",
+    "onsale": "2025-02-19",
+    "source": "Marvel Database, \"Laura Kinney: Wolverine Vol 1 3\" (rev 11319752, fetched 2026-12-17): cover April 2025; Marvel Database, \"Laura Kinney: Wolverine Vol 1 3\" (rev 11319752, fetched 2026-12-17): release date February 19, 2025; on sale 2025-02-19: one source (Marvel Database)"
+   },
+   "credits": {
+    "writers": [
+     "Erica Schultz"
+    ],
+    "artists": [
+     "Giada Belviso"
+    ]
+   },
+   "flags": [
+    "SKIP"
+   ],
+   "legacy": {
+    "key": "FTA||From the Ashes minis and solos (bundle) Dazzler + Mystique + Sentinels + Psylocke + Magik + Rogue: Savage Land + Laura Kinney: Wolverine + Hellverine + Cable: Love and Chrome + Weapon X-Men",
+    "arc": "FTA||FtA minis and solos"
+   },
+   "seq": 100
+  },
+  {
+   "issueId": "laura-kinney-wolverine-2025-4",
+   "series": "Laura Kinney: Wolverine",
+   "vol": "2025",
+   "num": "4",
+   "title": "Laura Kinney: Wolverine #4",
+   "era": "from-the-ashes",
+   "arc": "laura-kinney-wolverine-one-mutant-army",
+   "date": {
+    "cover": "2025-05",
+    "onsale": "2025-03-26",
+    "source": "Marvel Database, \"Laura Kinney: Wolverine Vol 1 4\" (rev 11319753, fetched 2026-12-17): cover May 2025; Marvel Database, \"Laura Kinney: Wolverine Vol 1 4\" (rev 11319753, fetched 2026-12-17): release date March 26, 2025; on sale 2025-03-26: one source (Marvel Database)"
+   },
+   "credits": {
+    "writers": [
+     "Erica Schultz"
+    ],
+    "artists": [
+     "Giada Belviso"
+    ]
+   },
+   "flags": [
+    "SKIP"
+   ],
+   "legacy": {
+    "key": "FTA||From the Ashes minis and solos (bundle) Dazzler + Mystique + Sentinels + Psylocke + Magik + Rogue: Savage Land + Laura Kinney: Wolverine + Hellverine + Cable: Love and Chrome + Weapon X-Men",
+    "arc": "FTA||FtA minis and solos"
+   },
+   "seq": 180
+  },
+  {
+   "issueId": "laura-kinney-wolverine-2025-5",
+   "series": "Laura Kinney: Wolverine",
+   "vol": "2025",
+   "num": "5",
+   "title": "Laura Kinney: Wolverine #5",
+   "era": "from-the-ashes",
+   "arc": "laura-kinney-wolverine-one-mutant-army",
+   "date": {
+    "cover": "2025-06",
+    "onsale": "2025-04-09",
+    "source": "Marvel Database, \"Laura Kinney: Wolverine Vol 1 5\" (rev 11319754, fetched 2026-12-17): cover June 2025; Marvel Database, \"Laura Kinney: Wolverine Vol 1 5\" (rev 11319754, fetched 2026-12-17): release date April 9, 2025; on sale 2025-04-09: one source (Marvel Database)"
+   },
+   "credits": {
+    "writers": [
+     "Erica Schultz"
+    ],
+    "artists": [
+     "Giada Belviso"
+    ]
+   },
+   "flags": [
+    "SKIP"
+   ],
+   "legacy": {
+    "key": "FTA||From the Ashes minis and solos (bundle) Dazzler + Mystique + Sentinels + Psylocke + Magik + Rogue: Savage Land + Laura Kinney: Wolverine + Hellverine + Cable: Love and Chrome + Weapon X-Men",
+    "arc": "FTA||FtA minis and solos"
+   },
+   "seq": 50
+  },
+  {
+   "issueId": "laura-kinney-wolverine-2025-6",
+   "series": "Laura Kinney: Wolverine",
+   "vol": "2025",
+   "num": "6",
+   "title": "Laura Kinney: Wolverine #6",
+   "era": "from-the-ashes",
+   "arc": "laura-kinney-wolverine-my-so-called-perfect-life",
+   "date": {
+    "cover": "2025-07",
+    "onsale": "2025-05-07",
+    "source": "Marvel Database, \"Laura Kinney: Wolverine Vol 1 6\" (rev 11319755, fetched 2026-12-17): cover July 2025; Marvel Database, \"Laura Kinney: Wolverine Vol 1 6\" (rev 11319755, fetched 2026-12-17): release date May 7, 2025; on sale 2025-05-07: one source (Marvel Database)"
+   },
+   "credits": {
+    "writers": [
+     "Erica Schultz"
+    ],
+    "artists": [
+     "Giada Belviso"
+    ]
+   },
+   "flags": [
+    "SKIP"
+   ],
+   "legacy": {
+    "key": "FTA||From the Ashes minis and solos (bundle) Dazzler + Mystique + Sentinels + Psylocke + Magik + Rogue: Savage Land + Laura Kinney: Wolverine + Hellverine + Cable: Love and Chrome + Weapon X-Men",
+    "arc": "FTA||FtA minis and solos"
+   },
+   "seq": 20
+  },
+  {
+   "issueId": "laura-kinney-wolverine-2025-7",
+   "series": "Laura Kinney: Wolverine",
+   "vol": "2025",
+   "num": "7",
+   "title": "Laura Kinney: Wolverine #7",
+   "era": "from-the-ashes",
+   "arc": "laura-kinney-wolverine-my-so-called-perfect-life",
+   "date": {
+    "cover": "2025-08",
+    "onsale": "2025-06-04",
+    "source": "Marvel Database, \"Laura Kinney: Wolverine Vol 1 7\" (rev 11319756, fetched 2026-12-17): cover August 2025; Marvel Database, \"Laura Kinney: Wolverine Vol 1 7\" (rev 11319756, fetched 2026-12-17): release date June 4, 2025; on sale 2025-06-04: one source (Marvel Database)"
+   },
+   "credits": {
+    "writers": [
+     "Erica Schultz"
+    ],
+    "artists": [
+     "Giada Belviso"
+    ]
+   },
+   "flags": [
+    "SKIP"
+   ],
+   "legacy": {
+    "key": "FTA||From the Ashes minis and solos (bundle) Dazzler + Mystique + Sentinels + Psylocke + Magik + Rogue: Savage Land + Laura Kinney: Wolverine + Hellverine + Cable: Love and Chrome + Weapon X-Men",
+    "arc": "FTA||FtA minis and solos"
+   },
+   "seq": 10
+  },
+  {
+   "issueId": "laura-kinney-wolverine-2025-8",
+   "series": "Laura Kinney: Wolverine",
+   "vol": "2025",
+   "num": "8",
+   "title": "Laura Kinney: Wolverine #8",
+   "era": "from-the-ashes",
+   "arc": "laura-kinney-wolverine-my-so-called-perfect-life",
+   "date": {
+    "cover": "2025-09",
+    "onsale": "2025-07-09",
+    "source": "Marvel Database, \"Laura Kinney: Wolverine Vol 1 8\" (rev 11319757, fetched 2026-12-17): cover September 2025; Marvel Database, \"Laura Kinney: Wolverine Vol 1 8\" (rev 11319757, fetched 2026-12-17): release date July 9, 2025; on sale 2025-07-09: one source (Marvel Database)"
+   },
+   "credits": {
+    "writers": [
+     "Erica Schultz"
+    ],
+    "artists": [
+     "Giada Belviso"
+    ]
+   },
+   "flags": [
+    "SKIP"
+   ],
+   "legacy": {
+    "key": "FTA||From the Ashes minis and solos (bundle) Dazzler + Mystique + Sentinels + Psylocke + Magik + Rogue: Savage Land + Laura Kinney: Wolverine + Hellverine + Cable: Love and Chrome + Weapon X-Men",
+    "arc": "FTA||FtA minis and solos"
+   },
+   "seq": 50
+  },
+  {
+   "issueId": "laura-kinney-wolverine-2025-9",
+   "series": "Laura Kinney: Wolverine",
+   "vol": "2025",
+   "num": "9",
+   "title": "Laura Kinney: Wolverine #9",
+   "era": "from-the-ashes",
+   "arc": "laura-kinney-wolverine-my-so-called-perfect-life",
+   "date": {
+    "cover": "2025-10",
+    "onsale": "2025-08-13",
+    "source": "Marvel Database, \"Laura Kinney: Wolverine Vol 1 9\" (rev 11319758, fetched 2026-12-17): cover October 2025; Marvel Database, \"Laura Kinney: Wolverine Vol 1 9\" (rev 11319758, fetched 2026-12-17): release date August 13, 2025; on sale 2025-08-13: one source (Marvel Database)"
+   },
+   "credits": {
+    "writers": [
+     "Erica Schultz"
+    ],
+    "artists": [
+     "Giada Belviso"
+    ]
+   },
+   "flags": [
+    "SKIP"
+   ],
+   "legacy": {
+    "key": "FTA||From the Ashes minis and solos (bundle) Dazzler + Mystique + Sentinels + Psylocke + Magik + Rogue: Savage Land + Laura Kinney: Wolverine + Hellverine + Cable: Love and Chrome + Weapon X-Men",
+    "arc": "FTA||FtA minis and solos"
+   },
+   "seq": 50
+  },
+  {
+   "issueId": "laura-kinney-wolverine-2025-10",
+   "series": "Laura Kinney: Wolverine",
+   "vol": "2025",
+   "num": "10",
+   "title": "Laura Kinney: Wolverine #10",
+   "era": "from-the-ashes",
+   "arc": "laura-kinney-wolverine-my-so-called-perfect-life",
+   "date": {
+    "cover": "2025-11",
+    "onsale": "2025-09-03",
+    "source": "Marvel Database, \"Laura Kinney: Wolverine Vol 1 10\" (rev 11319750, fetched 2026-12-17): cover November 2025; Marvel Database, \"Laura Kinney: Wolverine Vol 1 10\" (rev 11319750, fetched 2026-12-17): release date September 3, 2025; on sale 2025-09-03: one source (Marvel Database)"
+   },
+   "credits": {
+    "writers": [
+     "Erica Schultz"
+    ],
+    "artists": [
+     "Giada Belviso"
+    ]
+   },
+   "flags": [
+    "SKIP"
+   ],
+   "legacy": {
+    "key": "FTA||From the Ashes minis and solos (bundle) Dazzler + Mystique + Sentinels + Psylocke + Magik + Rogue: Savage Land + Laura Kinney: Wolverine + Hellverine + Cable: Love and Chrome + Weapon X-Men",
+    "arc": "FTA||FtA minis and solos"
+   },
+   "seq": 20
+  },
+  {
+   "issueId": "hellverine-2024-1",
+   "series": "Hellverine",
+   "vol": "2024",
+   "num": "1",
+   "title": "Hellverine (2024) #1",
+   "era": "from-the-ashes",
+   "arc": "hellverine-resurrection",
+   "date": {
+    "cover": "2024-07",
+    "onsale": "2024-05-29",
+    "source": "Marvel Database, \"Hellverine Vol 1 1\" (rev 11316338, fetched 2026-12-17): cover July 2024; Marvel Database, \"Hellverine Vol 1 1\" (rev 11316338, fetched 2026-12-17): release date May 29, 2024; Grand Comics Database, \"Hellverine (2024 series) #1\" (https://www.comics.org/issue/2633814/, fetched 2026-12-17): on sale 2024-05-29; on sale 2024-05-29: both sources agree"
+   },
+   "credits": {
+    "writers": [
+     "Benjamin Percy"
+    ],
+    "artists": [
+     "Julius Ohta"
+    ]
+   },
+   "flags": [
+    "SKIP"
+   ],
+   "legacy": {
+    "key": "FTA||From the Ashes minis and solos (bundle) Dazzler + Mystique + Sentinels + Psylocke + Magik + Rogue: Savage Land + Laura Kinney: Wolverine + Hellverine + Cable: Love and Chrome + Weapon X-Men",
+    "arc": "FTA||FtA minis and solos"
+   },
+   "seq": 100
+  },
+  {
+   "issueId": "hellverine-2024-2",
+   "series": "Hellverine",
+   "vol": "2024",
+   "num": "2",
+   "title": "Hellverine (2024) #2",
+   "era": "from-the-ashes",
+   "arc": "hellverine-resurrection",
+   "date": {
+    "cover": "2024-08",
+    "onsale": "2024-06-26",
+    "source": "Marvel Database, \"Hellverine Vol 1 2\" (rev 11316339, fetched 2026-12-17): cover August 2024; Marvel Database, \"Hellverine Vol 1 2\" (rev 11316339, fetched 2026-12-17): release date June 26, 2024; Grand Comics Database, \"Hellverine (2024 series) #2\" (https://www.comics.org/issue/2641022/, fetched 2026-12-17): on sale 2024-06-26; on sale 2024-06-26: both sources agree"
+   },
+   "credits": {
+    "writers": [
+     "Benjamin Percy"
+    ],
+    "artists": [
+     "Julius Ohta"
+    ]
+   },
+   "flags": [
+    "SKIP"
+   ],
+   "legacy": {
+    "key": "FTA||From the Ashes minis and solos (bundle) Dazzler + Mystique + Sentinels + Psylocke + Magik + Rogue: Savage Land + Laura Kinney: Wolverine + Hellverine + Cable: Love and Chrome + Weapon X-Men",
+    "arc": "FTA||FtA minis and solos"
+   },
+   "seq": 40
+  },
+  {
+   "issueId": "hellverine-2024-3",
+   "series": "Hellverine",
+   "vol": "2024",
+   "num": "3",
+   "title": "Hellverine (2024) #3",
+   "era": "from-the-ashes",
+   "arc": "hellverine-resurrection",
+   "date": {
+    "cover": "2024-09",
+    "onsale": "2024-07-31",
+    "source": "Marvel Database, \"Hellverine Vol 1 3\" (rev 11316340, fetched 2026-12-17): cover September 2024; Marvel Database, \"Hellverine Vol 1 3\" (rev 11316340, fetched 2026-12-17): release date July 31, 2024; Grand Comics Database, \"Hellverine (2024 series) #3\" (https://www.comics.org/issue/2649061/, fetched 2026-12-17): on sale 2024-07-31; on sale 2024-07-31: both sources agree"
+   },
+   "credits": {
+    "writers": [
+     "Benjamin Percy"
+    ],
+    "artists": [
+     "Julius Ohta"
+    ]
+   },
+   "flags": [
+    "SKIP"
+   ],
+   "legacy": {
+    "key": "FTA||From the Ashes minis and solos (bundle) Dazzler + Mystique + Sentinels + Psylocke + Magik + Rogue: Savage Land + Laura Kinney: Wolverine + Hellverine + Cable: Love and Chrome + Weapon X-Men",
+    "arc": "FTA||FtA minis and solos"
+   },
+   "seq": 70
+  },
+  {
+   "issueId": "hellverine-2024-4",
+   "series": "Hellverine",
+   "vol": "2024",
+   "num": "4",
+   "title": "Hellverine (2024) #4",
+   "era": "from-the-ashes",
+   "arc": "hellverine-resurrection",
+   "date": {
+    "cover": "2024-10",
+    "onsale": "2024-08-14",
+    "source": "Marvel Database, \"Hellverine Vol 1 4\" (rev 11316343, fetched 2026-12-17): cover October 2024; Marvel Database, \"Hellverine Vol 1 4\" (rev 11316343, fetched 2026-12-17): release date August 14, 2024; Grand Comics Database, \"Hellverine (2024 series) #4\" (https://www.comics.org/issue/2652016/, fetched 2026-12-17): on sale 2024-08-14; on sale 2024-08-14: both sources agree"
+   },
+   "credits": {
+    "writers": [
+     "Benjamin Percy"
+    ],
+    "artists": [
+     "Julius Ohta"
+    ]
+   },
+   "flags": [
+    "SKIP"
+   ],
+   "legacy": {
+    "key": "FTA||From the Ashes minis and solos (bundle) Dazzler + Mystique + Sentinels + Psylocke + Magik + Rogue: Savage Land + Laura Kinney: Wolverine + Hellverine + Cable: Love and Chrome + Weapon X-Men",
+    "arc": "FTA||FtA minis and solos"
+   },
+   "seq": 50
+  },
+  {
+   "issueId": "hellverine-2025-1",
+   "series": "Hellverine",
+   "vol": "2025",
+   "num": "1",
+   "title": "Hellverine (2025) #1",
+   "era": "from-the-ashes",
+   "arc": "hellverine-lost-highways",
+   "date": {
+    "cover": "2025-02",
+    "onsale": "2024-12-18",
+    "source": "Marvel Database, \"Hellverine Vol 2 1\" (rev 11316344, fetched 2026-12-17): cover February 2025; Marvel Database, \"Hellverine Vol 2 1\" (rev 11316344, fetched 2026-12-17): release date December 18, 2024; on sale 2024-12-18: one source (Marvel Database)"
+   },
+   "credits": {
+    "writers": [
+     "Benjamin Percy"
+    ],
+    "artists": [
+     "Raffaele Ienco"
+    ]
+   },
+   "flags": [
+    "SKIP"
+   ],
+   "legacy": {
+    "key": "FTA||From the Ashes minis and solos (bundle) Dazzler + Mystique + Sentinels + Psylocke + Magik + Rogue: Savage Land + Laura Kinney: Wolverine + Hellverine + Cable: Love and Chrome + Weapon X-Men",
+    "arc": "FTA||FtA minis and solos"
+   },
+   "seq": 130
+  },
+  {
+   "issueId": "hellverine-2025-2",
+   "series": "Hellverine",
+   "vol": "2025",
+   "num": "2",
+   "title": "Hellverine (2025) #2",
+   "era": "from-the-ashes",
+   "arc": "hellverine-lost-highways",
+   "date": {
+    "cover": "2025-03",
+    "onsale": "2025-01-22",
+    "source": "Marvel Database, \"Hellverine Vol 2 2\" (rev 11316346, fetched 2026-12-17): cover March 2025; Marvel Database, \"Hellverine Vol 2 2\" (rev 11316346, fetched 2026-12-17): release date January 22, 2025; on sale 2025-01-22: one source (Marvel Database)"
+   },
+   "credits": {
+    "writers": [
+     "Benjamin Percy"
+    ],
+    "artists": [
+     "Raffaele Ienco"
+    ]
+   },
+   "flags": [
+    "SKIP"
+   ],
+   "legacy": {
+    "key": "FTA||From the Ashes minis and solos (bundle) Dazzler + Mystique + Sentinels + Psylocke + Magik + Rogue: Savage Land + Laura Kinney: Wolverine + Hellverine + Cable: Love and Chrome + Weapon X-Men",
+    "arc": "FTA||FtA minis and solos"
+   },
+   "seq": 150
+  },
+  {
+   "issueId": "hellverine-2025-3",
+   "series": "Hellverine",
+   "vol": "2025",
+   "num": "3",
+   "title": "Hellverine (2025) #3",
+   "era": "from-the-ashes",
+   "arc": "hellverine-lost-highways",
+   "date": {
+    "cover": "2025-05",
+    "onsale": "2025-02-26",
+    "source": "Marvel Database, \"Hellverine Vol 2 3\" (rev 11316347, fetched 2026-12-17): cover May 2025; Marvel Database, \"Hellverine Vol 2 3\" (rev 11316347, fetched 2026-12-17): release date February 26, 2025; on sale 2025-02-26: one source (Marvel Database)"
+   },
+   "credits": {
+    "writers": [
+     "Benjamin Percy"
+    ],
+    "artists": [
+     "Raffaele Ienco"
+    ]
+   },
+   "flags": [
+    "SKIP"
+   ],
+   "legacy": {
+    "key": "FTA||From the Ashes minis and solos (bundle) Dazzler + Mystique + Sentinels + Psylocke + Magik + Rogue: Savage Land + Laura Kinney: Wolverine + Hellverine + Cable: Love and Chrome + Weapon X-Men",
+    "arc": "FTA||FtA minis and solos"
+   },
+   "seq": 10
+  },
+  {
+   "issueId": "hellverine-2025-4",
+   "series": "Hellverine",
+   "vol": "2025",
+   "num": "4",
+   "title": "Hellverine (2025) #4",
+   "era": "from-the-ashes",
+   "arc": "hellverine-lost-highways",
+   "date": {
+    "cover": "2025-05",
+    "onsale": "2025-03-12",
+    "source": "Marvel Database, \"Hellverine Vol 2 4\" (rev 11316348, fetched 2026-12-17): cover May 2025; Marvel Database, \"Hellverine Vol 2 4\" (rev 11316348, fetched 2026-12-17): release date March 12, 2025; on sale 2025-03-12: one source (Marvel Database)"
+   },
+   "credits": {
+    "writers": [
+     "Benjamin Percy"
+    ],
+    "artists": [
+     "Raffaele Ienco"
+    ]
+   },
+   "flags": [
+    "SKIP"
+   ],
+   "legacy": {
+    "key": "FTA||From the Ashes minis and solos (bundle) Dazzler + Mystique + Sentinels + Psylocke + Magik + Rogue: Savage Land + Laura Kinney: Wolverine + Hellverine + Cable: Love and Chrome + Weapon X-Men",
+    "arc": "FTA||FtA minis and solos"
+   },
+   "seq": 60
+  },
+  {
+   "issueId": "hellverine-2025-5",
+   "series": "Hellverine",
+   "vol": "2025",
+   "num": "5",
+   "title": "Hellverine (2025) #5",
+   "era": "from-the-ashes",
+   "arc": "hellverine-lost-highways",
+   "date": {
+    "cover": "2025-06",
+    "onsale": "2025-04-02",
+    "source": "Marvel Database, \"Hellverine Vol 2 5\" (rev 11316349, fetched 2026-12-17): cover June 2025; Marvel Database, \"Hellverine Vol 2 5\" (rev 11316349, fetched 2026-12-17): release date April 2, 2025; on sale 2025-04-02: one source (Marvel Database)"
+   },
+   "credits": {
+    "writers": [
+     "Benjamin Percy"
+    ],
+    "artists": [
+     "Raffaele Ienco"
+    ]
+   },
+   "flags": [
+    "SKIP"
+   ],
+   "legacy": {
+    "key": "FTA||From the Ashes minis and solos (bundle) Dazzler + Mystique + Sentinels + Psylocke + Magik + Rogue: Savage Land + Laura Kinney: Wolverine + Hellverine + Cable: Love and Chrome + Weapon X-Men",
+    "arc": "FTA||FtA minis and solos"
+   },
+   "seq": 20
+  },
+  {
+   "issueId": "hellverine-2025-6",
+   "series": "Hellverine",
+   "vol": "2025",
+   "num": "6",
+   "title": "Hellverine (2025) #6",
+   "era": "from-the-ashes",
+   "arc": "hellverine-hell-hulk-unleashed",
+   "date": {
+    "cover": "2025-07",
+    "onsale": "2025-05-14",
+    "source": "Marvel Database, \"Hellverine Vol 2 6\" (rev 11316350, fetched 2026-12-17): cover July 2025; Marvel Database, \"Hellverine Vol 2 6\" (rev 11316350, fetched 2026-12-17): release date May 14, 2025; on sale 2025-05-14: one source (Marvel Database)"
+   },
+   "credits": {
+    "writers": [
+     "Benjamin Percy"
+    ],
+    "artists": [
+     "Raffaele Ienco"
+    ]
+   },
+   "flags": [
+    "SKIP"
+   ],
+   "legacy": {
+    "key": "FTA||From the Ashes minis and solos (bundle) Dazzler + Mystique + Sentinels + Psylocke + Magik + Rogue: Savage Land + Laura Kinney: Wolverine + Hellverine + Cable: Love and Chrome + Weapon X-Men",
+    "arc": "FTA||FtA minis and solos"
+   },
+   "seq": 60
+  },
+  {
+   "issueId": "hellverine-2025-7",
+   "series": "Hellverine",
+   "vol": "2025",
+   "num": "7",
+   "title": "Hellverine (2025) #7",
+   "era": "from-the-ashes",
+   "arc": "hellverine-hell-hulk-unleashed",
+   "date": {
+    "cover": "2025-08",
+    "onsale": "2025-06-04",
+    "source": "Marvel Database, \"Hellverine Vol 2 7\" (rev 11316351, fetched 2026-12-17): cover August 2025; Marvel Database, \"Hellverine Vol 2 7\" (rev 11316351, fetched 2026-12-17): release date June 4, 2025; on sale 2025-06-04: one source (Marvel Database)"
+   },
+   "credits": {
+    "writers": [
+     "Benjamin Percy"
+    ],
+    "artists": [
+     "Raffaele Ienco"
+    ]
+   },
+   "flags": [
+    "SKIP"
+   ],
+   "legacy": {
+    "key": "FTA||From the Ashes minis and solos (bundle) Dazzler + Mystique + Sentinels + Psylocke + Magik + Rogue: Savage Land + Laura Kinney: Wolverine + Hellverine + Cable: Love and Chrome + Weapon X-Men",
+    "arc": "FTA||FtA minis and solos"
+   },
+   "seq": 20
+  },
+  {
+   "issueId": "hellverine-2025-8",
+   "series": "Hellverine",
+   "vol": "2025",
+   "num": "8",
+   "title": "Hellverine (2025) #8",
+   "era": "from-the-ashes",
+   "arc": "hellverine-hell-hulk-unleashed",
+   "date": {
+    "cover": "2025-09",
+    "onsale": "2025-07-02",
+    "source": "Marvel Database, \"Hellverine Vol 2 8\" (rev 11316352, fetched 2026-12-17): cover September 2025; Marvel Database, \"Hellverine Vol 2 8\" (rev 11316352, fetched 2026-12-17): release date July 2, 2025; on sale 2025-07-02: one source (Marvel Database)"
+   },
+   "credits": {
+    "writers": [
+     "Benjamin Percy"
+    ],
+    "artists": [
+     "Raffaele Ienco"
+    ]
+   },
+   "flags": [
+    "SKIP"
+   ],
+   "legacy": {
+    "key": "FTA||From the Ashes minis and solos (bundle) Dazzler + Mystique + Sentinels + Psylocke + Magik + Rogue: Savage Land + Laura Kinney: Wolverine + Hellverine + Cable: Love and Chrome + Weapon X-Men",
+    "arc": "FTA||FtA minis and solos"
+   },
+   "seq": 10
+  },
+  {
+   "issueId": "hellverine-2025-9",
+   "series": "Hellverine",
+   "vol": "2025",
+   "num": "9",
+   "title": "Hellverine (2025) #9",
+   "era": "from-the-ashes",
+   "arc": "hellverine-hell-hulk-unleashed",
+   "date": {
+    "cover": "2025-10",
+    "onsale": "2025-08-06",
+    "source": "Marvel Database, \"Hellverine Vol 2 9\" (rev 11316353, fetched 2026-12-17): cover October 2025; Marvel Database, \"Hellverine Vol 2 9\" (rev 11316353, fetched 2026-12-17): release date August 6, 2025; on sale 2025-08-06: one source (Marvel Database)"
+   },
+   "credits": {
+    "writers": [
+     "Benjamin Percy"
+    ],
+    "artists": [
+     "Raffaele Ienco"
+    ]
+   },
+   "flags": [
+    "SKIP"
+   ],
+   "legacy": {
+    "key": "FTA||From the Ashes minis and solos (bundle) Dazzler + Mystique + Sentinels + Psylocke + Magik + Rogue: Savage Land + Laura Kinney: Wolverine + Hellverine + Cable: Love and Chrome + Weapon X-Men",
+    "arc": "FTA||FtA minis and solos"
+   },
+   "seq": 10
+  },
+  {
+   "issueId": "hellverine-2025-10",
+   "series": "Hellverine",
+   "vol": "2025",
+   "num": "10",
+   "title": "Hellverine (2025) #10",
+   "era": "from-the-ashes",
+   "arc": "hellverine-hell-hulk-unleashed",
+   "date": {
+    "cover": "2025-11",
+    "onsale": "2025-09-10",
+    "source": "Marvel Database, \"Hellverine Vol 2 10\" (rev 11316345, fetched 2026-12-17): cover November 2025; Marvel Database, \"Hellverine Vol 2 10\" (rev 11316345, fetched 2026-12-17): release date September 10, 2025; on sale 2025-09-10: one source (Marvel Database)"
+   },
+   "credits": {
+    "writers": [
+     "Benjamin Percy"
+    ],
+    "artists": [
+     "Raffaele Ienco"
+    ]
+   },
+   "flags": [
+    "SKIP"
+   ],
+   "legacy": {
+    "key": "FTA||From the Ashes minis and solos (bundle) Dazzler + Mystique + Sentinels + Psylocke + Magik + Rogue: Savage Land + Laura Kinney: Wolverine + Hellverine + Cable: Love and Chrome + Weapon X-Men",
+    "arc": "FTA||FtA minis and solos"
+   },
+   "seq": 50
+  },
+  {
+   "issueId": "cable-love-and-chrome-2025-1",
+   "series": "Cable: Love and Chrome",
+   "vol": "2025",
+   "num": "1",
+   "title": "Cable: Love and Chrome #1",
+   "era": "from-the-ashes",
+   "arc": "cable-love-and-chrome",
+   "date": {
+    "cover": "2025-03",
+    "onsale": "2025-01-01",
+    "source": "Marvel Database, \"Cable: Love and Chrome Vol 1 1\" (rev 11308217, fetched 2026-12-17): cover March 2025; Marvel Database, \"Cable: Love and Chrome Vol 1 1\" (rev 11308217, fetched 2026-12-17): release date January 1, 2025; Grand Comics Database, \"Cable: Love and Chrome (2025 series) #1\" (https://www.comics.org/issue/2692875/, fetched 2026-12-17): on sale 2025-01-01; on sale 2025-01-01: both sources agree"
+   },
+   "credits": {
+    "writers": [
+     "David Pepose"
+    ],
+    "artists": [
+     "Mike Henderson"
+    ]
+   },
+   "flags": [
+    "SKIP"
+   ],
+   "legacy": {
+    "key": "FTA||From the Ashes minis and solos (bundle) Dazzler + Mystique + Sentinels + Psylocke + Magik + Rogue: Savage Land + Laura Kinney: Wolverine + Hellverine + Cable: Love and Chrome + Weapon X-Men",
+    "arc": "FTA||FtA minis and solos"
+   },
+   "seq": 10
+  },
+  {
+   "issueId": "cable-love-and-chrome-2025-2",
+   "series": "Cable: Love and Chrome",
+   "vol": "2025",
+   "num": "2",
+   "title": "Cable: Love and Chrome #2",
+   "era": "from-the-ashes",
+   "arc": "cable-love-and-chrome",
+   "date": {
+    "cover": "2025-04",
+    "onsale": "2025-02-12",
+    "source": "Marvel Database, \"Cable: Love and Chrome Vol 1 2\" (rev 11308218, fetched 2026-12-17): cover April 2025; Marvel Database, \"Cable: Love and Chrome Vol 1 2\" (rev 11308218, fetched 2026-12-17): release date February 12, 2025; Grand Comics Database, \"Cable: Love and Chrome (2025 series) #2\" (https://www.comics.org/issue/2710495/, fetched 2026-12-17): on sale 2025-02-12; on sale 2025-02-12: both sources agree"
+   },
+   "credits": {
+    "writers": [
+     "David Pepose"
+    ],
+    "artists": [
+     "Mike Henderson"
+    ]
+   },
+   "flags": [
+    "SKIP"
+   ],
+   "legacy": {
+    "key": "FTA||From the Ashes minis and solos (bundle) Dazzler + Mystique + Sentinels + Psylocke + Magik + Rogue: Savage Land + Laura Kinney: Wolverine + Hellverine + Cable: Love and Chrome + Weapon X-Men",
+    "arc": "FTA||FtA minis and solos"
+   },
+   "seq": 50
+  },
+  {
+   "issueId": "cable-love-and-chrome-2025-3",
+   "series": "Cable: Love and Chrome",
+   "vol": "2025",
+   "num": "3",
+   "title": "Cable: Love and Chrome #3",
+   "era": "from-the-ashes",
+   "arc": "cable-love-and-chrome",
+   "date": {
+    "cover": "2025-05",
+    "onsale": "2025-03-19",
+    "source": "Marvel Database, \"Cable: Love and Chrome Vol 1 3\" (rev 11308219, fetched 2026-12-17): cover May 2025; Marvel Database, \"Cable: Love and Chrome Vol 1 3\" (rev 11308219, fetched 2026-12-17): release date March 19, 2025; Grand Comics Database, \"Cable: Love and Chrome (2025 series) #3\" (https://www.comics.org/issue/2718411/, fetched 2026-12-17): on sale 2025-03-19; on sale 2025-03-19: both sources agree"
+   },
+   "credits": {
+    "writers": [
+     "David Pepose"
+    ],
+    "artists": [
+     "Mike Henderson"
+    ]
+   },
+   "flags": [
+    "SKIP"
+   ],
+   "legacy": {
+    "key": "FTA||From the Ashes minis and solos (bundle) Dazzler + Mystique + Sentinels + Psylocke + Magik + Rogue: Savage Land + Laura Kinney: Wolverine + Hellverine + Cable: Love and Chrome + Weapon X-Men",
+    "arc": "FTA||FtA minis and solos"
+   },
+   "seq": 130
+  },
+  {
+   "issueId": "cable-love-and-chrome-2025-4",
+   "series": "Cable: Love and Chrome",
+   "vol": "2025",
+   "num": "4",
+   "title": "Cable: Love and Chrome #4",
+   "era": "from-the-ashes",
+   "arc": "cable-love-and-chrome",
+   "date": {
+    "cover": "2025-06",
+    "onsale": "2025-04-16",
+    "source": "Marvel Database, \"Cable: Love and Chrome Vol 1 4\" (rev 11308220, fetched 2026-12-17): cover June 2025; Marvel Database, \"Cable: Love and Chrome Vol 1 4\" (rev 11308220, fetched 2026-12-17): release date April 16, 2025; Grand Comics Database, \"Cable: Love and Chrome (2025 series) #4\" (https://www.comics.org/issue/2724423/, fetched 2026-12-17): on sale 2025-04-16; on sale 2025-04-16: both sources agree"
+   },
+   "credits": {
+    "writers": [
+     "David Pepose"
+    ],
+    "artists": [
+     "Mike Henderson"
+    ]
+   },
+   "flags": [
+    "SKIP"
+   ],
+   "legacy": {
+    "key": "FTA||From the Ashes minis and solos (bundle) Dazzler + Mystique + Sentinels + Psylocke + Magik + Rogue: Savage Land + Laura Kinney: Wolverine + Hellverine + Cable: Love and Chrome + Weapon X-Men",
+    "arc": "FTA||FtA minis and solos"
+   },
+   "seq": 90
+  },
+  {
+   "issueId": "cable-love-and-chrome-2025-5",
+   "series": "Cable: Love and Chrome",
+   "vol": "2025",
+   "num": "5",
+   "title": "Cable: Love and Chrome #5",
+   "era": "from-the-ashes",
+   "arc": "cable-love-and-chrome",
+   "date": {
+    "cover": "2025-07",
+    "onsale": "2025-05-28",
+    "source": "Marvel Database, \"Cable: Love and Chrome Vol 1 5\" (rev 11308221, fetched 2026-12-17): cover July 2025; Marvel Database, \"Cable: Love and Chrome Vol 1 5\" (rev 11308221, fetched 2026-12-17): release date May 28, 2025; Grand Comics Database, \"Cable: Love and Chrome (2025 series) #5\" (https://www.comics.org/issue/2741299/, fetched 2026-12-17): on sale 2025-05-28; on sale 2025-05-28: both sources agree"
+   },
+   "credits": {
+    "writers": [
+     "David Pepose"
+    ],
+    "artists": [
+     "Mike Henderson"
+    ]
+   },
+   "flags": [
+    "SKIP"
+   ],
+   "legacy": {
+    "key": "FTA||From the Ashes minis and solos (bundle) Dazzler + Mystique + Sentinels + Psylocke + Magik + Rogue: Savage Land + Laura Kinney: Wolverine + Hellverine + Cable: Love and Chrome + Weapon X-Men",
+    "arc": "FTA||FtA minis and solos"
+   },
+   "seq": 150
+  },
+  {
+   "issueId": "weapon-x-men-2025-1",
+   "series": "Weapon X-Men",
+   "vol": "2025",
+   "num": "1",
+   "title": "Weapon X-Men (2025) #1",
+   "era": "from-the-ashes",
+   "arc": "weapon-x-men-the-real-thing",
+   "date": {
+    "cover": "2025-04",
+    "onsale": "2025-02-19",
+    "source": "Marvel Database, \"Weapon X-Men Vol 2 1\" (rev 11335643, fetched 2026-12-17): cover April 2025; Marvel Database, \"Weapon X-Men Vol 2 1\" (rev 11335643, fetched 2026-12-17): release date February 19, 2025; Grand Comics Database, \"Weapon X-Men (2025 series) #1\" (https://www.comics.org/issue/2711515/, fetched 2026-12-17): on sale 2025-02-19; on sale 2025-02-19: both sources agree"
+   },
+   "credits": {
+    "writers": [
+     "Joe Casey"
+    ],
+    "artists": [
+     "ChrisCross"
+    ]
+   },
+   "flags": [
+    "SKIP"
+   ],
+   "legacy": {
+    "key": "FTA||From the Ashes minis and solos (bundle) Dazzler + Mystique + Sentinels + Psylocke + Magik + Rogue: Savage Land + Laura Kinney: Wolverine + Hellverine + Cable: Love and Chrome + Weapon X-Men",
+    "arc": "FTA||FtA minis and solos"
+   },
+   "seq": 110
+  },
+  {
+   "issueId": "weapon-x-men-2025-2",
+   "series": "Weapon X-Men",
+   "vol": "2025",
+   "num": "2",
+   "title": "Weapon X-Men (2025) #2",
+   "era": "from-the-ashes",
+   "arc": "weapon-x-men-the-real-thing",
+   "date": {
+    "cover": "2025-05",
+    "onsale": "2025-03-26",
+    "source": "Marvel Database, \"Weapon X-Men Vol 2 2\" (rev 11335644, fetched 2026-12-17): cover May 2025; Marvel Database, \"Weapon X-Men Vol 2 2\" (rev 11335644, fetched 2026-12-17): release date March 26, 2025; Grand Comics Database, \"Weapon X-Men (2025 series) #2\" (https://www.comics.org/issue/2719426/, fetched 2026-12-17): on sale 2025-03-26; on sale 2025-03-26: both sources agree"
+   },
+   "credits": {
+    "writers": [
+     "Joe Casey"
+    ],
+    "artists": [
+     "ChrisCross"
+    ]
+   },
+   "flags": [
+    "SKIP"
+   ],
+   "legacy": {
+    "key": "FTA||From the Ashes minis and solos (bundle) Dazzler + Mystique + Sentinels + Psylocke + Magik + Rogue: Savage Land + Laura Kinney: Wolverine + Hellverine + Cable: Love and Chrome + Weapon X-Men",
+    "arc": "FTA||FtA minis and solos"
+   },
+   "seq": 190
+  },
+  {
+   "issueId": "weapon-x-men-2025-3",
+   "series": "Weapon X-Men",
+   "vol": "2025",
+   "num": "3",
+   "title": "Weapon X-Men (2025) #3",
+   "era": "from-the-ashes",
+   "arc": "weapon-x-men-the-real-thing",
+   "date": {
+    "cover": "2025-06",
+    "onsale": "2025-04-30",
+    "source": "Marvel Database, \"Weapon X-Men Vol 2 3\" (rev 11335645, fetched 2026-12-17): cover June 2025; Marvel Database, \"Weapon X-Men Vol 2 3\" (rev 11335645, fetched 2026-12-17): release date April 30, 2025; Grand Comics Database, \"Weapon X-Men (2025 series) #3\" (https://www.comics.org/issue/2729523/, fetched 2026-12-17): on sale 2025-04-30; on sale 2025-04-30: both sources agree"
+   },
+   "credits": {
+    "writers": [
+     "Joe Casey"
+    ],
+    "artists": [
+     "ChrisCross"
+    ]
+   },
+   "flags": [
+    "SKIP"
+   ],
+   "legacy": {
+    "key": "FTA||From the Ashes minis and solos (bundle) Dazzler + Mystique + Sentinels + Psylocke + Magik + Rogue: Savage Land + Laura Kinney: Wolverine + Hellverine + Cable: Love and Chrome + Weapon X-Men",
+    "arc": "FTA||FtA minis and solos"
+   },
+   "seq": 180
+  },
+  {
+   "issueId": "weapon-x-men-2025-4",
+   "series": "Weapon X-Men",
+   "vol": "2025",
+   "num": "4",
+   "title": "Weapon X-Men (2025) #4",
+   "era": "from-the-ashes",
+   "arc": "weapon-x-men-the-real-thing",
+   "date": {
+    "cover": "2025-07",
+    "onsale": "2025-05-21",
+    "source": "Marvel Database, \"Weapon X-Men Vol 2 4\" (rev 11335646, fetched 2026-12-17): cover July 2025; Marvel Database, \"Weapon X-Men Vol 2 4\" (rev 11335646, fetched 2026-12-17): release date May 21, 2025; Grand Comics Database, \"Weapon X-Men (2025 series) #4\" (https://www.comics.org/issue/2738038/, fetched 2026-12-17): on sale 2025-05-21; on sale 2025-05-21: both sources agree"
+   },
+   "credits": {
+    "writers": [
+     "Joe Casey"
+    ],
+    "artists": [
+     "ChrisCross"
+    ]
+   },
+   "flags": [
+    "SKIP"
+   ],
+   "legacy": {
+    "key": "FTA||From the Ashes minis and solos (bundle) Dazzler + Mystique + Sentinels + Psylocke + Magik + Rogue: Savage Land + Laura Kinney: Wolverine + Hellverine + Cable: Love and Chrome + Weapon X-Men",
+    "arc": "FTA||FtA minis and solos"
+   },
+   "seq": 110
+  },
+  {
+   "issueId": "weapon-x-men-2025-5",
+   "series": "Weapon X-Men",
+   "vol": "2025",
+   "num": "5",
+   "title": "Weapon X-Men (2025) #5",
+   "era": "from-the-ashes",
+   "arc": "weapon-x-men-the-real-thing",
+   "date": {
+    "cover": "2025-08",
+    "onsale": "2025-06-18",
+    "source": "Marvel Database, \"Weapon X-Men Vol 2 5\" (rev 11335647, fetched 2026-12-17): cover August 2025; Marvel Database, \"Weapon X-Men Vol 2 5\" (rev 11335647, fetched 2026-12-17): release date June 18, 2025; Grand Comics Database, \"Weapon X-Men (2025 series) #5\" (https://www.comics.org/issue/2747114/, fetched 2026-12-17): on sale 2025-06-18; on sale 2025-06-18: both sources agree"
+   },
+   "credits": {
+    "writers": [
+     "Joe Casey"
+    ],
+    "artists": [
+     "ChrisCross"
+    ]
+   },
+   "flags": [
+    "SKIP"
+   ],
+   "legacy": {
+    "key": "FTA||From the Ashes minis and solos (bundle) Dazzler + Mystique + Sentinels + Psylocke + Magik + Rogue: Savage Land + Laura Kinney: Wolverine + Hellverine + Cable: Love and Chrome + Weapon X-Men",
+    "arc": "FTA||FtA minis and solos"
+   },
+   "seq": 110
+  },
+  {
    "issueId": "storm-2024-1",
    "series": "Storm",
    "vol": "2024",
@@ -719,7 +2914,7 @@
    "date": {
     "cover": "2024-12",
     "onsale": "2024-10-09",
-    "source": "Marvel Database, \"Exceptional X-Men Vol 1 2\" (rev 11313530, fetched 2026-12-16): cover December 2024; Marvel Database, \"Exceptional X-Men Vol 1 2\" (rev 11313530, fetched 2026-12-16): release date October 9, 2024; on sale 2024-10-09: one source (Marvel Database)"
+    "source": "Marvel Database, \"Exceptional X-Men Vol 1 2\" (rev 11313530, fetched 2026-12-16): cover December 2024; Marvel Database, \"Exceptional X-Men Vol 1 2\" (rev 11313530, fetched 2026-12-16): release date October 9, 2024; Grand Comics Database, \"Exceptional X-Men (2024 series) #2\" (https://www.comics.org/issue/2666239/, fetched 2026-12-16): on sale 2024-10-09; on sale 2024-10-09: both sources agree"
    },
    "credits": {
     "writers": [
@@ -733,7 +2928,7 @@
     "key": "FTA||Exceptional X-Men #2",
     "arc": "FTA||Exceptional X-Men"
    },
-   "seq": 40
+   "seq": 50
   },
   {
    "issueId": "wolverine-2024-2",
@@ -760,7 +2955,7 @@
     "key": "FTA||Wolverine (2024) #2",
     "arc": "FTA||Wolverine v8"
    },
-   "seq": 70
+   "seq": 90
   },
   {
    "issueId": "x-factor-2024-3",
@@ -790,7 +2985,7 @@
     "key": "FTA||X-Factor (2024) #3",
     "arc": "FTA||X-Factor v5"
    },
-   "seq": 90
+   "seq": 120
   },
   {
    "issueId": "nyx-2024-4",
@@ -803,7 +2998,7 @@
    "date": {
     "cover": "2024-12",
     "onsale": "2024-10-30",
-    "source": "Marvel Database, \"NYX Vol 2 4\" (rev 11323565, fetched 2026-12-16): cover December 2024; Marvel Database, \"NYX Vol 2 4\" (rev 11323565, fetched 2026-12-16): release date October 30, 2024; on sale 2024-10-30: one source (Marvel Database)"
+    "source": "Marvel Database, \"NYX Vol 2 4\" (rev 11323565, fetched 2026-12-16): cover December 2024; Marvel Database, \"NYX Vol 2 4\" (rev 11323565, fetched 2026-12-16): release date October 30, 2024; Grand Comics Database, \"NYX (2024 series) #4\" (https://www.comics.org/issue/2671077/, fetched 2026-12-16): on sale 2024-10-30; on sale 2024-10-30: both sources agree"
    },
    "credits": {
     "writers": [
@@ -818,7 +3013,7 @@
     "key": "FTA||NYX #4",
     "arc": "FTA||NYX v2"
    },
-   "seq": 110
+   "seq": 140
   },
   {
    "issueId": "phoenix-2024-4",
@@ -831,7 +3026,7 @@
    "date": {
     "cover": "2024-12",
     "onsale": "2024-10-09",
-    "source": "Marvel Database, \"Phoenix Vol 1 4\" (rev 11325321, fetched 2026-12-16): cover December 2024; Marvel Database, \"Phoenix Vol 1 4\" (rev 11325321, fetched 2026-12-16): release date October 9, 2024; on sale 2024-10-09: one source (Marvel Database)"
+    "source": "Marvel Database, \"Phoenix Vol 1 4\" (rev 11325321, fetched 2026-12-16): cover December 2024; Marvel Database, \"Phoenix Vol 1 4\" (rev 11325321, fetched 2026-12-16): release date October 9, 2024; Grand Comics Database, \"Phoenix (2024 series) #4\" (https://www.comics.org/issue/2664303/, fetched 2026-12-16): on sale 2024-10-09; on sale 2024-10-09: both sources agree"
    },
    "credits": {
     "writers": [
@@ -845,7 +3040,7 @@
     "key": "FTA||Phoenix #4",
     "arc": "FTA||Phoenix"
    },
-   "seq": 50
+   "seq": 60
   },
   {
    "issueId": "uncanny-x-men-2024-4",
@@ -872,7 +3067,7 @@
     "key": "FTA||Uncanny X-Men (2024) #4",
     "arc": "FTA||Uncanny X-Men v6"
    },
-   "seq": 80
+   "seq": 100
   },
   {
    "issueId": "x-force-2024-4",
@@ -902,7 +3097,7 @@
     "key": "FTA||X-Force (2024) #4",
     "arc": "FTA||X-Force v7"
    },
-   "seq": 60
+   "seq": 70
   },
   {
    "issueId": "deadpool-2024-5",
@@ -915,7 +3110,7 @@
    "date": {
     "cover": "2024-10",
     "onsale": "2024-08-21",
-    "source": "Marvel Database, \"Deadpool Vol 9 5\" (rev 11311862, fetched 2026-12-16): cover October 2024; Marvel Database, \"Deadpool Vol 9 5\" (rev 11311862, fetched 2026-12-16): release date August 21, 2024; Grand Comics Database, \"Deadpool (2024 series) #5\" (https://www.comics.org/issue/2653185/, fetched 2026-12-16): on sale 2024-08-21; on sale 2024-08-21: both sources agree"
+    "source": "Marvel Database, \"Deadpool Vol 9 5\" (rev 11311862, fetched 2026-12-16): cover October 2024; Marvel Database, \"Deadpool Vol 9 5\" (rev 11311862, fetched 2026-12-16): release date August 21, 2024; on sale 2024-08-21: one source (Marvel Database)"
    },
    "credits": {
     "writers": [
@@ -929,7 +3124,7 @@
     "key": "FTA||Deadpool (2024) #5",
     "arc": "FTA||Deadpool (2024): Cody Ziglar"
    },
-   "seq": 60
+   "seq": 70
   },
   {
    "issueId": "uncanny-x-men-2024-5",
@@ -956,7 +3151,7 @@
     "key": "FTA||Uncanny X-Men (2024) #5",
     "arc": "FTA||Uncanny X-Men v6"
    },
-   "seq": 40
+   "seq": 50
   },
   {
    "issueId": "x-men-2024-5",
@@ -1010,7 +3205,7 @@
     "key": "FTA||X-Men (2024) #6",
     "arc": "FTA||X-Men v7"
    },
-   "seq": 100
+   "seq": 130
   },
   {
    "issueId": "storm-2024-2",
@@ -1037,7 +3232,7 @@
     "key": "FTA||Storm (2024) #2",
     "arc": "FTA||Storm solo"
    },
-   "seq": 70
+   "seq": 90
   },
   {
    "issueId": "exceptional-x-men-2024-3",
@@ -1050,7 +3245,7 @@
    "date": {
     "cover": "2025-01",
     "onsale": "2024-11-20",
-    "source": "Marvel Database, \"Exceptional X-Men Vol 1 3\" (rev 11313531, fetched 2026-12-16): cover January 2025; Marvel Database, \"Exceptional X-Men Vol 1 3\" (rev 11313531, fetched 2026-12-16): release date November 20, 2024; on sale 2024-11-20: one source (Marvel Database)"
+    "source": "Marvel Database, \"Exceptional X-Men Vol 1 3\" (rev 11313531, fetched 2026-12-16): cover January 2025; Marvel Database, \"Exceptional X-Men Vol 1 3\" (rev 11313531, fetched 2026-12-16): release date November 20, 2024; Grand Comics Database, \"Exceptional X-Men (2024 series) #3\" (https://www.comics.org/issue/2680857/, fetched 2026-12-16): on sale 2024-11-20; on sale 2024-11-20: both sources agree"
    },
    "credits": {
     "writers": [
@@ -1064,7 +3259,7 @@
     "key": "FTA||Exceptional X-Men #3",
     "arc": "FTA||Exceptional X-Men"
    },
-   "seq": 80
+   "seq": 100
   },
   {
    "issueId": "wolverine-2024-3",
@@ -1091,7 +3286,7 @@
     "key": "FTA||Wolverine (2024) #3",
     "arc": "FTA||Wolverine v8"
    },
-   "seq": 90
+   "seq": 110
   },
   {
    "issueId": "x-factor-2024-4",
@@ -1134,7 +3329,7 @@
    "date": {
     "cover": "2025-01",
     "onsale": "2024-11-13",
-    "source": "Marvel Database, \"NYX Vol 2 5\" (rev 11323566, fetched 2026-12-16): cover January 2025; Marvel Database, \"NYX Vol 2 5\" (rev 11323566, fetched 2026-12-16): release date November 13, 2024; on sale 2024-11-13: one source (Marvel Database)"
+    "source": "Marvel Database, \"NYX Vol 2 5\" (rev 11323566, fetched 2026-12-16): cover January 2025; Marvel Database, \"NYX Vol 2 5\" (rev 11323566, fetched 2026-12-16): release date November 13, 2024; Grand Comics Database, \"NYX (2024 series) #5\" (https://www.comics.org/issue/2674705/, fetched 2026-12-16): on sale 2024-11-13; on sale 2024-11-13: both sources agree"
    },
    "credits": {
     "writers": [
@@ -1149,7 +3344,7 @@
     "key": "FTA||NYX #5",
     "arc": "FTA||NYX v2"
    },
-   "seq": 50
+   "seq": 60
   },
   {
    "issueId": "phoenix-2024-5",
@@ -1162,7 +3357,7 @@
    "date": {
     "cover": "2025-01",
     "onsale": "2024-11-20",
-    "source": "Marvel Database, \"Phoenix Vol 1 5\" (rev 11325322, fetched 2026-12-16): cover January 2025; Marvel Database, \"Phoenix Vol 1 5\" (rev 11325322, fetched 2026-12-16): release date November 20, 2024; on sale 2024-11-20: one source (Marvel Database)"
+    "source": "Marvel Database, \"Phoenix Vol 1 5\" (rev 11325322, fetched 2026-12-16): cover January 2025; Marvel Database, \"Phoenix Vol 1 5\" (rev 11325322, fetched 2026-12-16): release date November 20, 2024; Grand Comics Database, \"Phoenix (2024 series) #5\" (https://www.comics.org/issue/2679849/, fetched 2026-12-16): on sale 2024-11-20; on sale 2024-11-20: both sources agree"
    },
    "credits": {
     "writers": [
@@ -1177,7 +3372,7 @@
     "key": "FTA||Phoenix #5",
     "arc": "FTA||Phoenix"
    },
-   "seq": 100
+   "seq": 120
   },
   {
    "issueId": "x-force-2024-5",
@@ -1220,7 +3415,7 @@
    "date": {
     "cover": "2024-11",
     "onsale": "2024-09-18",
-    "source": "Marvel Database, \"Deadpool Vol 9 6\" (rev 11311863, fetched 2026-12-16): cover November 2024; Marvel Database, \"Deadpool Vol 9 6\" (rev 11311863, fetched 2026-12-16): release date September 18, 2024; Grand Comics Database, \"Deadpool (2024 series) #6\" (https://www.comics.org/issue/2658301/, fetched 2026-12-16): on sale 2024-09-18; on sale 2024-09-18: both sources agree"
+    "source": "Marvel Database, \"Deadpool Vol 9 6\" (rev 11311863, fetched 2026-12-16): cover November 2024; Marvel Database, \"Deadpool Vol 9 6\" (rev 11311863, fetched 2026-12-16): release date September 18, 2024; on sale 2024-09-18: one source (Marvel Database)"
    },
    "credits": {
     "writers": [
@@ -1234,7 +3429,7 @@
     "key": "FTA||Deadpool (2024) #6",
     "arc": "FTA||Deadpool (2024): Cody Ziglar"
    },
-   "seq": 60
+   "seq": 70
   },
   {
    "issueId": "phoenix-2024-6",
@@ -1247,7 +3442,7 @@
    "date": {
     "cover": "2025-02",
     "onsale": "2024-12-11",
-    "source": "Marvel Database, \"Phoenix Vol 1 6\" (rev 11325323, fetched 2026-12-16): cover February 2025; Marvel Database, \"Phoenix Vol 1 6\" (rev 11325323, fetched 2026-12-16): release date December 11, 2024; on sale 2024-12-11: one source (Marvel Database)"
+    "source": "Marvel Database, \"Phoenix Vol 1 6\" (rev 11325323, fetched 2026-12-16): cover February 2025; Marvel Database, \"Phoenix Vol 1 6\" (rev 11325323, fetched 2026-12-16): release date December 11, 2024; Grand Comics Database, \"Phoenix (2024 series) #6\" (https://www.comics.org/issue/2685949/, fetched 2026-12-16): on sale 2024-12-11; on sale 2024-12-11: both sources agree"
    },
    "credits": {
     "writers": [
@@ -1261,7 +3456,7 @@
     "key": "FTA||Phoenix #6",
     "arc": "FTA||Phoenix"
    },
-   "seq": 50
+   "seq": 70
   },
   {
    "issueId": "uncanny-x-men-2024-6",
@@ -1288,7 +3483,7 @@
     "key": "FTA||Uncanny X-Men (2024) #6",
     "arc": "FTA||Uncanny X-Men v6"
    },
-   "seq": 110
+   "seq": 150
   },
   {
    "id": "gap-uncanny-x-men-2024-7-gap-note",
@@ -1302,7 +3497,7 @@
    "date": {
     "cover": "2025-01"
    },
-   "seq": 115
+   "seq": 155
   },
   {
    "issueId": "x-men-2024-7",
@@ -1413,7 +3608,7 @@
     "key": "FTA||Uncanny X-Men (2024) #7",
     "arc": "FTA||Raid on Graymalkin"
    },
-   "seq": 60
+   "seq": 80
   },
   {
    "id": "gap-uncanny-x-men-2024-8-gap-note",
@@ -1427,7 +3622,7 @@
    "date": {
     "cover": "2025-02"
    },
-   "seq": 65
+   "seq": 85
   },
   {
    "issueId": "x-men-2024-9",
@@ -1454,7 +3649,7 @@
     "key": "FTA||X-Men (2024) #9",
     "arc": "FTA||Raid on Graymalkin"
    },
-   "seq": 100
+   "seq": 160
   },
   {
    "issueId": "uncanny-x-men-2024-8",
@@ -1481,7 +3676,7 @@
     "key": "FTA||Uncanny X-Men (2024) #8",
     "arc": "FTA||Raid on Graymalkin"
    },
-   "seq": 30
+   "seq": 70
   },
   {
    "issueId": "storm-2024-3",
@@ -1508,7 +3703,7 @@
     "key": "FTA||Storm (2024) #3",
     "arc": "FTA||Storm solo"
    },
-   "seq": 70
+   "seq": 90
   },
   {
    "issueId": "exceptional-x-men-2024-4",
@@ -1521,7 +3716,7 @@
    "date": {
     "cover": "2025-02",
     "onsale": "2024-12-25",
-    "source": "Marvel Database, \"Exceptional X-Men Vol 1 4\" (rev 11313532, fetched 2026-12-16): cover February 2025; Marvel Database, \"Exceptional X-Men Vol 1 4\" (rev 11313532, fetched 2026-12-16): release date December 25, 2024; on sale 2024-12-25: one source (Marvel Database)"
+    "source": "Marvel Database, \"Exceptional X-Men Vol 1 4\" (rev 11313532, fetched 2026-12-16): cover February 2025; Marvel Database, \"Exceptional X-Men Vol 1 4\" (rev 11313532, fetched 2026-12-16): release date December 25, 2024; Grand Comics Database, \"Exceptional X-Men (2024 series) #4\" (https://www.comics.org/issue/2689139/, fetched 2026-12-16): on sale 2024-12-25; on sale 2024-12-25: both sources agree"
    },
    "credits": {
     "writers": [
@@ -1535,7 +3730,7 @@
     "key": "FTA||Exceptional X-Men #4",
     "arc": "FTA||Exceptional X-Men"
    },
-   "seq": 110
+   "seq": 170
   },
   {
    "issueId": "wolverine-2024-4",
@@ -1592,7 +3787,7 @@
     "key": "FTA||X-Factor (2024) #5",
     "arc": "FTA||X-Factor v5"
    },
-   "seq": 80
+   "seq": 100
   },
   {
    "issueId": "nyx-2024-6",
@@ -1605,7 +3800,7 @@
    "date": {
     "cover": "2025-02",
     "onsale": "2024-12-04",
-    "source": "Marvel Database, \"NYX Vol 2 6\" (rev 11323567, fetched 2026-12-16): cover February 2025; Marvel Database, \"NYX Vol 2 6\" (rev 11323567, fetched 2026-12-16): release date December 4, 2024; on sale 2024-12-04: one source (Marvel Database)"
+    "source": "Marvel Database, \"NYX Vol 2 6\" (rev 11323567, fetched 2026-12-16): cover February 2025; Marvel Database, \"NYX Vol 2 6\" (rev 11323567, fetched 2026-12-16): release date December 4, 2024; Grand Comics Database, \"NYX (2024 series) #6\" (https://www.comics.org/issue/2684046/, fetched 2026-12-16): on sale 2024-12-04; on sale 2024-12-04: both sources agree"
    },
    "credits": {
     "writers": [
@@ -1663,7 +3858,7 @@
    "date": {
     "cover": "2024-12",
     "onsale": "2024-10-02",
-    "source": "Marvel Database, \"Deadpool Vol 9 7\" (rev 11311864, fetched 2026-12-16): cover December 2024; Marvel Database, \"Deadpool Vol 9 7\" (rev 11311864, fetched 2026-12-16): release date October 2, 2024; Grand Comics Database, \"Deadpool (2024 series) #7\" (https://www.comics.org/issue/2662229/, fetched 2026-12-16): on sale 2024-10-02; on sale 2024-10-02: both sources agree"
+    "source": "Marvel Database, \"Deadpool Vol 9 7\" (rev 11311864, fetched 2026-12-16): cover December 2024; Marvel Database, \"Deadpool Vol 9 7\" (rev 11311864, fetched 2026-12-16): release date October 2, 2024; on sale 2024-10-02: one source (Marvel Database)"
    },
    "credits": {
     "writers": [
@@ -1691,7 +3886,7 @@
    "date": {
     "cover": "2025-03",
     "onsale": "2025-01-22",
-    "source": "Marvel Database, \"Phoenix Vol 1 7\" (rev 11325324, fetched 2026-12-16): cover March 2025; Marvel Database, \"Phoenix Vol 1 7\" (rev 11325324, fetched 2026-12-16): release date January 22, 2025; on sale 2025-01-22: one source (Marvel Database)"
+    "source": "Marvel Database, \"Phoenix Vol 1 7\" (rev 11325324, fetched 2026-12-16): cover March 2025; Marvel Database, \"Phoenix Vol 1 7\" (rev 11325324, fetched 2026-12-16): release date January 22, 2025; Grand Comics Database, \"Phoenix (2024 series) #7\" (https://www.comics.org/issue/2702790/, fetched 2026-12-16): on sale 2025-01-22; on sale 2025-01-22: both sources agree"
    },
    "credits": {
     "writers": [
@@ -1705,7 +3900,397 @@
     "key": "FTA||Phoenix #7",
     "arc": "FTA||Phoenix"
    },
+   "seq": 160
+  },
+  {
+   "issueId": "deadpool-wolverine-2025-1",
+   "series": "Deadpool / Wolverine",
+   "vol": "2025",
+   "num": "1",
+   "title": "Deadpool/Wolverine #1",
+   "era": "from-the-ashes",
+   "arc": "deadpool-wolverine-a-time-of-stryfe",
+   "date": {
+    "cover": "2025-03",
+    "onsale": "2025-01-01",
+    "source": "Marvel Database, \"Deadpool/Wolverine Vol 1 1\" (rev 11311921, fetched 2026-12-17): cover March 2025; Marvel Database, \"Deadpool/Wolverine Vol 1 1\" (rev 11311921, fetched 2026-12-17): release date January 1, 2025; Grand Comics Database, \"Deadpool / Wolverine (2025 series) #1\" (https://www.comics.org/issue/2692876/, fetched 2026-12-17): on sale 2025-01-01; on sale 2025-01-01: both sources agree"
+   },
+   "credits": {
+    "writers": [
+     "Benjamin Percy"
+    ],
+    "artists": [
+     "Joshua Cassara"
+    ]
+   },
+   "flags": [
+    "SKIP"
+   ],
+   "legacy": {
+    "key": "FTA||Deadpool/Wolverine (bundle) Deadpool/Wolverine (2025) + WWIII",
+    "arc": "FTA||Deadpool/Wolverine"
+   },
+   "seq": 20
+  },
+  {
+   "issueId": "deadpool-wolverine-2025-2",
+   "series": "Deadpool / Wolverine",
+   "vol": "2025",
+   "num": "2",
+   "title": "Deadpool/Wolverine #2",
+   "era": "from-the-ashes",
+   "arc": "deadpool-wolverine-a-time-of-stryfe",
+   "date": {
+    "cover": "2025-04",
+    "onsale": "2025-02-12",
+    "source": "Marvel Database, \"Deadpool/Wolverine Vol 1 2\" (rev 11311923, fetched 2026-12-17): cover April 2025; Marvel Database, \"Deadpool/Wolverine Vol 1 2\" (rev 11311923, fetched 2026-12-17): release date February 12, 2025; Grand Comics Database, \"Deadpool / Wolverine (2025 series) #2\" (https://www.comics.org/issue/2710023/, fetched 2026-12-17): on sale 2025-02-12; on sale 2025-02-12: both sources agree"
+   },
+   "credits": {
+    "writers": [
+     "Benjamin Percy"
+    ],
+    "artists": [
+     "Joshua Cassara"
+    ]
+   },
+   "flags": [
+    "SKIP"
+   ],
+   "legacy": {
+    "key": "FTA||Deadpool/Wolverine (bundle) Deadpool/Wolverine (2025) + WWIII",
+    "arc": "FTA||Deadpool/Wolverine"
+   },
+   "seq": 60
+  },
+  {
+   "issueId": "deadpool-wolverine-2025-3",
+   "series": "Deadpool / Wolverine",
+   "vol": "2025",
+   "num": "3",
+   "title": "Deadpool/Wolverine #3",
+   "era": "from-the-ashes",
+   "arc": "deadpool-wolverine-a-time-of-stryfe",
+   "date": {
+    "cover": "2025-05",
+    "onsale": "2025-03-19",
+    "source": "Marvel Database, \"Deadpool/Wolverine Vol 1 3\" (rev 11311924, fetched 2026-12-17): cover May 2025; Marvel Database, \"Deadpool/Wolverine Vol 1 3\" (rev 11311924, fetched 2026-12-17): release date March 19, 2025; Grand Comics Database, \"Deadpool / Wolverine (2025 series) #3\" (https://www.comics.org/issue/2717878/, fetched 2026-12-17): on sale 2025-03-19; on sale 2025-03-19: both sources agree"
+   },
+   "credits": {
+    "writers": [
+     "Benjamin Percy"
+    ],
+    "artists": [
+     "Joshua Cassara"
+    ]
+   },
+   "flags": [
+    "SKIP"
+   ],
+   "legacy": {
+    "key": "FTA||Deadpool/Wolverine (bundle) Deadpool/Wolverine (2025) + WWIII",
+    "arc": "FTA||Deadpool/Wolverine"
+   },
+   "seq": 140
+  },
+  {
+   "issueId": "deadpool-wolverine-2025-4",
+   "series": "Deadpool / Wolverine",
+   "vol": "2025",
+   "num": "4",
+   "title": "Deadpool/Wolverine #4",
+   "era": "from-the-ashes",
+   "arc": "deadpool-wolverine-a-time-of-stryfe",
+   "date": {
+    "cover": "2025-06",
+    "onsale": "2025-04-23",
+    "source": "Marvel Database, \"Deadpool/Wolverine Vol 1 4\" (rev 11311925, fetched 2026-12-17): cover June 2025; Marvel Database, \"Deadpool/Wolverine Vol 1 4\" (rev 11311925, fetched 2026-12-17): release date April 23, 2025; Grand Comics Database, \"Deadpool / Wolverine (2025 series) #4\" (https://www.comics.org/issue/2727936/, fetched 2026-12-17): on sale 2025-04-23; on sale 2025-04-23: both sources agree"
+   },
+   "credits": {
+    "writers": [
+     "Benjamin Percy"
+    ],
+    "artists": [
+     "Joshua Cassara"
+    ]
+   },
+   "flags": [
+    "SKIP"
+   ],
+   "legacy": {
+    "key": "FTA||Deadpool/Wolverine (bundle) Deadpool/Wolverine (2025) + WWIII",
+    "arc": "FTA||Deadpool/Wolverine"
+   },
+   "seq": 140
+  },
+  {
+   "issueId": "deadpool-wolverine-2025-5",
+   "series": "Deadpool / Wolverine",
+   "vol": "2025",
+   "num": "5",
+   "title": "Deadpool/Wolverine #5",
+   "era": "from-the-ashes",
+   "arc": "deadpool-wolverine-a-time-of-stryfe",
+   "date": {
+    "cover": "2025-07",
+    "onsale": "2025-05-28",
+    "source": "Marvel Database, \"Deadpool/Wolverine Vol 1 5\" (rev 11311926, fetched 2026-12-17): cover July 2025; Marvel Database, \"Deadpool/Wolverine Vol 1 5\" (rev 11311926, fetched 2026-12-17): release date May 28, 2025; Grand Comics Database, \"Deadpool / Wolverine (2025 series) #5\" (https://www.comics.org/issue/2739805/, fetched 2026-12-17): on sale 2025-05-28; on sale 2025-05-28: both sources agree"
+   },
+   "credits": {
+    "writers": [
+     "Benjamin Percy"
+    ],
+    "artists": [
+     "Joshua Cassara"
+    ]
+   },
+   "flags": [
+    "SKIP"
+   ],
+   "legacy": {
+    "key": "FTA||Deadpool/Wolverine (bundle) Deadpool/Wolverine (2025) + WWIII",
+    "arc": "FTA||Deadpool/Wolverine"
+   },
+   "seq": 160
+  },
+  {
+   "issueId": "deadpool-wolverine-2025-6",
+   "series": "Deadpool / Wolverine",
+   "vol": "2025",
+   "num": "6",
+   "title": "Deadpool/Wolverine #6",
+   "era": "from-the-ashes",
+   "arc": "deadpool-wolverine-a-time-of-stryfe",
+   "date": {
+    "cover": "2025-08",
+    "onsale": "2025-06-11",
+    "source": "Marvel Database, \"Deadpool/Wolverine Vol 1 6\" (rev 11311927, fetched 2026-12-17): cover August 2025; Marvel Database, \"Deadpool/Wolverine Vol 1 6\" (rev 11311927, fetched 2026-12-17): release date June 11, 2025; Grand Comics Database, \"Deadpool / Wolverine (2025 series) #6\" (https://www.comics.org/issue/2745435/, fetched 2026-12-17): on sale 2025-06-11; on sale 2025-06-11: both sources agree"
+   },
+   "credits": {
+    "writers": [
+     "Benjamin Percy"
+    ],
+    "artists": [
+     "Robert Gill"
+    ]
+   },
+   "flags": [
+    "SKIP"
+   ],
+   "legacy": {
+    "key": "FTA||Deadpool/Wolverine (bundle) Deadpool/Wolverine (2025) + WWIII",
+    "arc": "FTA||Deadpool/Wolverine"
+   },
+   "seq": 60
+  },
+  {
+   "issueId": "deadpool-wolverine-2025-7",
+   "series": "Deadpool / Wolverine",
+   "vol": "2025",
+   "num": "7",
+   "title": "Deadpool/Wolverine #7",
+   "era": "from-the-ashes",
+   "arc": "deadpool-wolverine-a-time-of-stryfe",
+   "date": {
+    "cover": "2025-09",
+    "onsale": "2025-07-16",
+    "source": "Marvel Database, \"Deadpool/Wolverine Vol 1 7\" (rev 11311928, fetched 2026-12-17): cover September 2025; Marvel Database, \"Deadpool/Wolverine Vol 1 7\" (rev 11311928, fetched 2026-12-17): release date July 16, 2025; Grand Comics Database, \"Deadpool / Wolverine (2025 series) #7\" (https://www.comics.org/issue/2756266/, fetched 2026-12-17): on sale 2025-07-16; on sale 2025-07-16: both sources agree"
+   },
+   "credits": {
+    "writers": [
+     "Benjamin Percy"
+    ],
+    "artists": [
+     "Robert Gill"
+    ]
+   },
+   "flags": [
+    "SKIP"
+   ],
+   "legacy": {
+    "key": "FTA||Deadpool/Wolverine (bundle) Deadpool/Wolverine (2025) + WWIII",
+    "arc": "FTA||Deadpool/Wolverine"
+   },
+   "seq": 70
+  },
+  {
+   "issueId": "deadpool-wolverine-2025-8",
+   "series": "Deadpool / Wolverine",
+   "vol": "2025",
+   "num": "8",
+   "title": "Deadpool/Wolverine #8",
+   "era": "from-the-ashes",
+   "arc": "deadpool-wolverine-a-time-of-stryfe",
+   "date": {
+    "cover": "2025-10",
+    "onsale": "2025-08-27",
+    "source": "Marvel Database, \"Deadpool/Wolverine Vol 1 8\" (rev 11311929, fetched 2026-12-17): cover October 2025; Marvel Database, \"Deadpool/Wolverine Vol 1 8\" (rev 11311929, fetched 2026-12-17): release date August 27, 2025; Grand Comics Database, \"Deadpool / Wolverine (2025 series) #8\" (https://www.comics.org/issue/2765893/, fetched 2026-12-17): on sale 2025-08-27; on sale 2025-08-27: both sources agree"
+   },
+   "credits": {
+    "writers": [
+     "Benjamin Percy"
+    ],
+    "artists": [
+     "Joshua Cassara"
+    ]
+   },
+   "flags": [
+    "SKIP"
+   ],
+   "legacy": {
+    "key": "FTA||Deadpool/Wolverine (bundle) Deadpool/Wolverine (2025) + WWIII",
+    "arc": "FTA||Deadpool/Wolverine"
+   },
+   "seq": 100
+  },
+  {
+   "issueId": "deadpool-wolverine-2025-9",
+   "series": "Deadpool / Wolverine",
+   "vol": "2025",
+   "num": "9",
+   "title": "Deadpool/Wolverine #9",
+   "era": "from-the-ashes",
+   "arc": "deadpool-wolverine-a-time-of-stryfe",
+   "date": {
+    "cover": "2025-11",
+    "onsale": "2025-09-17",
+    "source": "Marvel Database, \"Deadpool/Wolverine Vol 1 9\" (rev 11311930, fetched 2026-12-17): cover November 2025; Marvel Database, \"Deadpool/Wolverine Vol 1 9\" (rev 11311930, fetched 2026-12-17): release date September 17, 2025; Grand Comics Database, \"Deadpool / Wolverine (2025 series) #9\" (https://www.comics.org/issue/2770482/, fetched 2026-12-17): on sale 2025-09-17; on sale 2025-09-17: both sources agree"
+   },
+   "credits": {
+    "writers": [
+     "Benjamin Percy"
+    ],
+    "artists": [
+     "Robert Gill"
+    ]
+   },
+   "flags": [
+    "SKIP"
+   ],
+   "legacy": {
+    "key": "FTA||Deadpool/Wolverine (bundle) Deadpool/Wolverine (2025) + WWIII",
+    "arc": "FTA||Deadpool/Wolverine"
+   },
+   "seq": 70
+  },
+  {
+   "issueId": "deadpool-wolverine-2025-10",
+   "series": "Deadpool / Wolverine",
+   "vol": "2025",
+   "num": "10",
+   "title": "Deadpool/Wolverine #10",
+   "era": "from-the-ashes",
+   "arc": "deadpool-wolverine-a-time-of-stryfe",
+   "date": {
+    "cover": "2025-12",
+    "onsale": "2025-10-01",
+    "source": "Marvel Database, \"Deadpool/Wolverine Vol 1 10\" (rev 11311922, fetched 2026-12-17): cover December 2025; Marvel Database, \"Deadpool/Wolverine Vol 1 10\" (rev 11311922, fetched 2026-12-17): release date October 1, 2025; Grand Comics Database, \"Deadpool / Wolverine (2025 series) #10\" (https://www.comics.org/issue/2773147/, fetched 2026-12-17): on sale 2025-10-01; on sale 2025-10-01: both sources agree"
+   },
+   "credits": {
+    "writers": [
+     "Benjamin Percy"
+    ],
+    "artists": [
+     "Joshua Cassara"
+    ]
+   },
+   "flags": [
+    "SKIP"
+   ],
+   "legacy": {
+    "key": "FTA||Deadpool/Wolverine (bundle) Deadpool/Wolverine (2025) + WWIII",
+    "arc": "FTA||Deadpool/Wolverine"
+   },
+   "seq": 10
+  },
+  {
+   "issueId": "deadpool-and-wolverine-wwiii-2024-1",
+   "series": "Deadpool & Wolverine: WWIII",
+   "vol": "2024",
+   "num": "1",
+   "title": "Deadpool & Wolverine: WWIII #1",
+   "era": "from-the-ashes",
+   "arc": "deadpool-and-wolverine-wwiii",
+   "date": {
+    "cover": "2024-07",
+    "onsale": "2024-05-01",
+    "source": "Marvel Database, \"Deadpool & Wolverine: WWIII Vol 1 1\" (rev 11311480, fetched 2026-12-17): cover July 2024; Marvel Database, \"Deadpool & Wolverine: WWIII Vol 1 1\" (rev 11311480, fetched 2026-12-17): release date May 1, 2024; Grand Comics Database, \"Deadpool & Wolverine: WWIII (2024 series) #1\" (https://www.comics.org/issue/2627390/, fetched 2026-12-17): on sale 2024-05-01; on sale 2024-05-01: both sources agree"
+   },
+   "credits": {
+    "writers": [
+     "Joe Kelly"
+    ],
+    "artists": [
+     "Adam Kubert"
+    ]
+   },
+   "flags": [
+    "SKIP"
+   ],
+   "legacy": {
+    "key": "FTA||Deadpool/Wolverine (bundle) Deadpool/Wolverine (2025) + WWIII",
+    "arc": "FTA||Deadpool/Wolverine"
+   },
    "seq": 80
+  },
+  {
+   "issueId": "deadpool-and-wolverine-wwiii-2024-2",
+   "series": "Deadpool & Wolverine: WWIII",
+   "vol": "2024",
+   "num": "2",
+   "title": "Deadpool & Wolverine: WWIII #2",
+   "era": "from-the-ashes",
+   "arc": "deadpool-and-wolverine-wwiii",
+   "date": {
+    "cover": "2024-08",
+    "onsale": "2024-06-12",
+    "source": "Marvel Database, \"Deadpool & Wolverine: WWIII Vol 1 2\" (rev 11311481, fetched 2026-12-17): cover August 2024; Marvel Database, \"Deadpool & Wolverine: WWIII Vol 1 2\" (rev 11311481, fetched 2026-12-17): release date June 12, 2024; Grand Comics Database, \"Deadpool & Wolverine: WWIII (2024 series) #2\" (https://www.comics.org/issue/2636718/, fetched 2026-12-17): on sale 2024-06-12; on sale 2024-06-12: both sources agree"
+   },
+   "credits": {
+    "writers": [
+     "Joe Kelly"
+    ],
+    "artists": [
+     "Adam Kubert"
+    ]
+   },
+   "flags": [
+    "SKIP"
+   ],
+   "legacy": {
+    "key": "FTA||Deadpool/Wolverine (bundle) Deadpool/Wolverine (2025) + WWIII",
+    "arc": "FTA||Deadpool/Wolverine"
+   },
+   "seq": 30
+  },
+  {
+   "issueId": "deadpool-and-wolverine-wwiii-2024-3",
+   "series": "Deadpool & Wolverine: WWIII",
+   "vol": "2024",
+   "num": "3",
+   "title": "Deadpool & Wolverine: WWIII #3",
+   "era": "from-the-ashes",
+   "arc": "deadpool-and-wolverine-wwiii",
+   "date": {
+    "cover": "2024-09",
+    "onsale": "2024-07-24",
+    "source": "Marvel Database, \"Deadpool & Wolverine: WWIII Vol 1 3\" (rev 11311482, fetched 2026-12-17): cover September 2024; Marvel Database, \"Deadpool & Wolverine: WWIII Vol 1 3\" (rev 11311482, fetched 2026-12-17): release date July 24, 2024; Grand Comics Database, \"Deadpool & Wolverine: WWIII (2024 series) #3\" (https://www.comics.org/issue/2647691/, fetched 2026-12-17): on sale 2024-07-24; on sale 2024-07-24: both sources agree"
+   },
+   "credits": {
+    "writers": [
+     "Joe Kelly"
+    ],
+    "artists": [
+     "Adam Kubert"
+    ]
+   },
+   "flags": [
+    "SKIP"
+   ],
+   "legacy": {
+    "key": "FTA||Deadpool/Wolverine (bundle) Deadpool/Wolverine (2025) + WWIII",
+    "arc": "FTA||Deadpool/Wolverine"
+   },
+   "seq": 50
   },
   {
    "issueId": "storm-2024-4",
@@ -1732,7 +4317,7 @@
     "key": "FTA||Storm (2024) #4",
     "arc": "FTA||Storm solo"
    },
-   "seq": 60
+   "seq": 120
   },
   {
    "issueId": "exceptional-x-men-2024-5",
@@ -1745,7 +4330,7 @@
    "date": {
     "cover": "2025-03",
     "onsale": "2025-01-15",
-    "source": "Marvel Database, \"Exceptional X-Men Vol 1 5\" (rev 11313533, fetched 2026-12-16): cover March 2025; Marvel Database, \"Exceptional X-Men Vol 1 5\" (rev 11313533, fetched 2026-12-16): release date January 15, 2025; on sale 2025-01-15: one source (Marvel Database)"
+    "source": "Marvel Database, \"Exceptional X-Men Vol 1 5\" (rev 11313533, fetched 2026-12-16): cover March 2025; Marvel Database, \"Exceptional X-Men Vol 1 5\" (rev 11313533, fetched 2026-12-16): release date January 15, 2025; Grand Comics Database, \"Exceptional X-Men (2024 series) #5\" (https://www.comics.org/issue/2701998/, fetched 2026-12-16): on sale 2025-01-15; on sale 2025-01-15: both sources agree"
    },
    "credits": {
     "writers": [
@@ -1759,7 +4344,7 @@
     "key": "FTA||Exceptional X-Men #5",
     "arc": "FTA||Exceptional X-Men"
    },
-   "seq": 70
+   "seq": 130
   },
   {
    "issueId": "wolverine-2024-5",
@@ -1786,7 +4371,7 @@
     "key": "FTA||Wolverine (2024) #5",
     "arc": "FTA||Wolverine v8"
    },
-   "seq": 40
+   "seq": 80
   },
   {
    "issueId": "x-factor-2024-6",
@@ -1816,7 +4401,7 @@
     "key": "FTA||X-Factor (2024) #6",
     "arc": "FTA||X-Factor v5"
    },
-   "seq": 10
+   "seq": 30
   },
   {
    "issueId": "nyx-2024-7",
@@ -1829,7 +4414,7 @@
    "date": {
     "cover": "2025-03",
     "onsale": "2025-01-08",
-    "source": "Marvel Database, \"NYX Vol 2 7\" (rev 11323568, fetched 2026-12-16): cover March 2025; Marvel Database, \"NYX Vol 2 7\" (rev 11323568, fetched 2026-12-16): release date January 8, 2025; on sale 2025-01-08: one source (Marvel Database)"
+    "source": "Marvel Database, \"NYX Vol 2 7\" (rev 11323568, fetched 2026-12-16): cover March 2025; Marvel Database, \"NYX Vol 2 7\" (rev 11323568, fetched 2026-12-16): release date January 8, 2025; Grand Comics Database, \"NYX (2024 series) #7\" (https://www.comics.org/issue/2694886/, fetched 2026-12-16): on sale 2025-01-08; on sale 2025-01-08: both sources agree"
    },
    "credits": {
     "writers": [
@@ -1844,7 +4429,7 @@
     "key": "FTA||NYX #7",
     "arc": "FTA||NYX v2"
    },
-   "seq": 50
+   "seq": 90
   },
   {
    "issueId": "x-force-2024-7",
@@ -1874,7 +4459,7 @@
     "key": "FTA||X-Force (2024) #7",
     "arc": "FTA||X-Force v7"
    },
-   "seq": 20
+   "seq": 40
   },
   {
    "issueId": "deadpool-2024-8",
@@ -1887,7 +4472,7 @@
    "date": {
     "cover": "2025-01",
     "onsale": "2024-11-13",
-    "source": "Marvel Database, \"Deadpool Vol 9 8\" (rev 11311865, fetched 2026-12-16): cover January 2025; Marvel Database, \"Deadpool Vol 9 8\" (rev 11311865, fetched 2026-12-16): release date November 13, 2024; Grand Comics Database, \"Deadpool (2024 series) #8\" (https://www.comics.org/issue/2679001/, fetched 2026-12-16): on sale 2024-11-13; on sale 2024-11-13: both sources agree"
+    "source": "Marvel Database, \"Deadpool Vol 9 8\" (rev 11311865, fetched 2026-12-16): cover January 2025; Marvel Database, \"Deadpool Vol 9 8\" (rev 11311865, fetched 2026-12-16): release date November 13, 2024; on sale 2024-11-13: one source (Marvel Database)"
    },
    "credits": {
     "writers": [
@@ -1902,7 +4487,7 @@
     "key": "FTA||Deadpool (2024) #8",
     "arc": "FTA||Deadpool (2024): Cody Ziglar"
    },
-   "seq": 60
+   "seq": 70
   },
   {
    "issueId": "phoenix-2024-8",
@@ -1915,7 +4500,7 @@
    "date": {
     "cover": "2025-04",
     "onsale": "2025-02-05",
-    "source": "Marvel Database, \"Phoenix Vol 1 8\" (rev 11325325, fetched 2026-12-16): cover April 2025; Marvel Database, \"Phoenix Vol 1 8\" (rev 11325325, fetched 2026-12-16): release date February 5, 2025; on sale 2025-02-05: one source (Marvel Database)"
+    "source": "Marvel Database, \"Phoenix Vol 1 8\" (rev 11325325, fetched 2026-12-16): cover April 2025; Marvel Database, \"Phoenix Vol 1 8\" (rev 11325325, fetched 2026-12-16): release date February 5, 2025; Grand Comics Database, \"Phoenix (2024 series) #8\" (https://www.comics.org/issue/2707470/, fetched 2026-12-16): on sale 2025-02-05; on sale 2025-02-05: both sources agree"
    },
    "credits": {
     "writers": [
@@ -1956,7 +4541,7 @@
     "key": "FTA||Uncanny X-Men (2024) #9",
     "arc": "FTA||Uncanny X-Men v6"
    },
-   "seq": 90
+   "seq": 170
   },
   {
    "issueId": "x-men-2024-10",
@@ -1983,7 +4568,7 @@
     "key": "FTA||X-Men (2024) #10",
     "arc": "FTA||X-Men v7"
    },
-   "seq": 100
+   "seq": 180
   },
   {
    "issueId": "x-men-2024-11",
@@ -2010,7 +4595,7 @@
     "key": "FTA||X-Men (2024) #11",
     "arc": "FTA||X-Men v7"
    },
-   "seq": 30
+   "seq": 70
   },
   {
    "issueId": "storm-2024-5",
@@ -2037,7 +4622,7 @@
     "key": "FTA||Storm (2024) #5",
     "arc": "FTA||Storm solo"
    },
-   "seq": 50
+   "seq": 120
   },
   {
    "id": "gap-storm-2024-6-gap-note",
@@ -2051,7 +4636,7 @@
    "date": {
     "cover": "2025-04"
    },
-   "seq": 55
+   "seq": 125
   },
   {
    "issueId": "exceptional-x-men-2024-6",
@@ -2064,7 +4649,7 @@
    "date": {
     "cover": "2025-04",
     "onsale": "2025-02-19",
-    "source": "Marvel Database, \"Exceptional X-Men Vol 1 6\" (rev 11313534, fetched 2026-12-16): cover April 2025; Marvel Database, \"Exceptional X-Men Vol 1 6\" (rev 11313534, fetched 2026-12-16): release date February 19, 2025; on sale 2025-02-19: one source (Marvel Database)"
+    "source": "Marvel Database, \"Exceptional X-Men Vol 1 6\" (rev 11313534, fetched 2026-12-16): cover April 2025; Marvel Database, \"Exceptional X-Men Vol 1 6\" (rev 11313534, fetched 2026-12-16): release date February 19, 2025; Grand Comics Database, \"Exceptional X-Men (2024 series) #6\" (https://www.comics.org/issue/2711665/, fetched 2026-12-16): on sale 2025-02-19; on sale 2025-02-19: both sources agree"
    },
    "credits": {
     "writers": [
@@ -2078,7 +4663,7 @@
     "key": "FTA||Exceptional X-Men #6",
     "arc": "FTA||Exceptional X-Men"
    },
-   "seq": 60
+   "seq": 130
   },
   {
    "id": "gap-exceptional-x-men-7-gap-note",
@@ -2092,7 +4677,7 @@
    "date": {
     "cover": "2025-04"
    },
-   "seq": 65
+   "seq": 135
   },
   {
    "issueId": "wolverine-2024-6",
@@ -2149,7 +4734,7 @@
     "key": "FTA||X-Factor (2024) #7",
     "arc": "FTA||X-Factor v5"
    },
-   "seq": 70
+   "seq": 140
   },
   {
    "id": "gap-x-factor-2024-8-gap-note",
@@ -2163,7 +4748,7 @@
    "date": {
     "cover": "2025-04"
    },
-   "seq": 75
+   "seq": 145
   },
   {
    "issueId": "nyx-2024-8",
@@ -2176,7 +4761,7 @@
    "date": {
     "cover": "2025-04",
     "onsale": "2025-02-19",
-    "source": "Marvel Database, \"NYX Vol 2 8\" (rev 11323569, fetched 2026-12-16): cover April 2025; Marvel Database, \"NYX Vol 2 8\" (rev 11323569, fetched 2026-12-16): release date February 19, 2025; on sale 2025-02-19: one source (Marvel Database)"
+    "source": "Marvel Database, \"NYX Vol 2 8\" (rev 11323569, fetched 2026-12-16): cover April 2025; Marvel Database, \"NYX Vol 2 8\" (rev 11323569, fetched 2026-12-16): release date February 19, 2025; Grand Comics Database, \"NYX (2024 series) #8\" (https://www.comics.org/issue/2711306/, fetched 2026-12-16): on sale 2025-02-19; on sale 2025-02-19: both sources agree"
    },
    "credits": {
     "writers": [
@@ -2191,7 +4776,7 @@
     "key": "FTA||NYX #8",
     "arc": "FTA||NYX v2"
    },
-   "seq": 80
+   "seq": 150
   },
   {
    "id": "gap-nyx-9-gap-note",
@@ -2205,7 +4790,7 @@
    "date": {
     "cover": "2025-04"
    },
-   "seq": 85
+   "seq": 155
   },
   {
    "issueId": "x-force-2024-8",
@@ -2235,7 +4820,7 @@
     "key": "FTA||X-Force (2024) #8",
     "arc": "FTA||X-Force v7"
    },
-   "seq": 90
+   "seq": 160
   },
   {
    "id": "gap-x-force-2024-9-gap-note",
@@ -2249,7 +4834,7 @@
    "date": {
     "cover": "2025-04"
    },
-   "seq": 95
+   "seq": 165
   },
   {
    "issueId": "deadpool-2024-9",
@@ -2262,7 +4847,7 @@
    "date": {
     "cover": "2025-02",
     "onsale": "2024-12-18",
-    "source": "Marvel Database, \"Deadpool Vol 9 9\" (rev 11311866, fetched 2026-12-16): cover February 2025; Marvel Database, \"Deadpool Vol 9 9\" (rev 11311866, fetched 2026-12-16): release date December 18, 2024; Grand Comics Database, \"Deadpool (2024 series) #9\" (https://www.comics.org/issue/2688369/, fetched 2026-12-16): on sale 2024-12-18; on sale 2024-12-18: both sources agree"
+    "source": "Marvel Database, \"Deadpool Vol 9 9\" (rev 11311866, fetched 2026-12-16): cover February 2025; Marvel Database, \"Deadpool Vol 9 9\" (rev 11311866, fetched 2026-12-16): release date December 18, 2024; on sale 2024-12-18: one source (Marvel Database)"
    },
    "credits": {
     "writers": [
@@ -2277,7 +4862,7 @@
     "key": "FTA||Deadpool (2024) #9",
     "arc": "FTA||Deadpool (2024): Cody Ziglar"
    },
-   "seq": 90
+   "seq": 140
   },
   {
    "issueId": "phoenix-2024-9",
@@ -2290,7 +4875,7 @@
    "date": {
     "cover": "2025-05",
     "onsale": "2025-03-12",
-    "source": "Marvel Database, \"Phoenix Vol 1 9\" (rev 11325326, fetched 2026-12-16): cover May 2025; Marvel Database, \"Phoenix Vol 1 9\" (rev 11325326, fetched 2026-12-16): release date March 12, 2025; on sale 2025-03-12: one source (Marvel Database)"
+    "source": "Marvel Database, \"Phoenix Vol 1 9\" (rev 11325326, fetched 2026-12-16): cover May 2025; Marvel Database, \"Phoenix Vol 1 9\" (rev 11325326, fetched 2026-12-16): release date March 12, 2025; Grand Comics Database, \"Phoenix (2024 series) #9\" (https://www.comics.org/issue/2717312/, fetched 2026-12-16): on sale 2025-03-12; on sale 2025-03-12: both sources agree"
    },
    "credits": {
     "writers": [
@@ -2304,7 +4889,7 @@
     "key": "FTA||Phoenix #9",
     "arc": "FTA||Phoenix"
    },
-   "seq": 50
+   "seq": 70
   },
   {
    "issueId": "uncanny-x-men-2024-10",
@@ -2331,7 +4916,7 @@
     "key": "FTA||Uncanny X-Men (2024) #10",
     "arc": "FTA||Uncanny X-Men v6"
    },
-   "seq": 100
+   "seq": 170
   },
   {
    "id": "gap-uncanny-x-men-2024-11-gap-note",
@@ -2345,7 +4930,7 @@
    "date": {
     "cover": "2025-04"
    },
-   "seq": 105
+   "seq": 175
   },
   {
    "issueId": "x-men-2024-12",
@@ -2372,7 +4957,7 @@
     "key": "FTA||X-Men (2024) #12",
     "arc": "FTA||X-Men v7"
    },
-   "seq": 110
+   "seq": 200
   },
   {
    "id": "gap-x-men-2024-13-gap-note",
@@ -2386,7 +4971,7 @@
    "date": {
     "cover": "2025-04"
    },
-   "seq": 115
+   "seq": 205
   },
   {
    "issueId": "uncanny-x-men-2024-11",
@@ -2414,7 +4999,7 @@
     "key": "FTA||Uncanny X-Men (2024) #11",
     "arc": "FTA||X-Manhunt"
    },
-   "seq": 10
+   "seq": 20
   },
   {
    "issueId": "nyx-2024-9",
@@ -2427,7 +5012,7 @@
    "date": {
     "cover": "2025-05",
     "onsale": "2025-03-05",
-    "source": "Marvel Database, \"NYX Vol 2 9\" (rev 11363431, fetched 2026-12-16): cover May 2025; Marvel Database, \"NYX Vol 2 9\" (rev 11363431, fetched 2026-12-16): release date March 5, 2025; on sale 2025-03-05: one source (Marvel Database)"
+    "source": "Marvel Database, \"NYX Vol 2 9\" (rev 11363431, fetched 2026-12-16): cover May 2025; Marvel Database, \"NYX Vol 2 9\" (rev 11363431, fetched 2026-12-16): release date March 5, 2025; Grand Comics Database, \"NYX (2024 series) #9\" (https://www.comics.org/issue/2716224/, fetched 2026-12-16): on sale 2025-03-05; on sale 2025-03-05: both sources agree"
    },
    "credits": {
     "writers": [
@@ -2442,7 +5027,7 @@
     "key": "FTA||NYX #9",
     "arc": "FTA||X-Manhunt"
    },
-   "seq": 20
+   "seq": 30
   },
   {
    "issueId": "storm-2024-6",
@@ -2469,7 +5054,7 @@
     "key": "FTA||Storm (2024) #6",
     "arc": "FTA||X-Manhunt"
    },
-   "seq": 30
+   "seq": 40
   },
   {
    "issueId": "x-men-2024-13",
@@ -2496,7 +5081,7 @@
     "key": "FTA||X-Men (2024) #13",
     "arc": "FTA||X-Manhunt"
    },
-   "seq": 60
+   "seq": 80
   },
   {
    "issueId": "x-factor-2024-8",
@@ -2523,7 +5108,7 @@
     "key": "FTA||X-Factor (2024) #8",
     "arc": "FTA||X-Manhunt"
    },
-   "seq": 70
+   "seq": 90
   },
   {
    "issueId": "x-force-2024-9",
@@ -2550,7 +5135,7 @@
     "key": "FTA||X-Force (2024) #9",
     "arc": "FTA||X-Manhunt"
    },
-   "seq": 90
+   "seq": 150
   },
   {
    "issueId": "exceptional-x-men-2024-7",
@@ -2563,7 +5148,7 @@
    "date": {
     "cover": "2025-05",
     "onsale": "2025-03-19",
-    "source": "Marvel Database, \"Exceptional X-Men Vol 1 7\" (rev 11313535, fetched 2026-12-16): cover May 2025; Marvel Database, \"Exceptional X-Men Vol 1 7\" (rev 11313535, fetched 2026-12-16): release date March 19, 2025; on sale 2025-03-19: one source (Marvel Database)"
+    "source": "Marvel Database, \"Exceptional X-Men Vol 1 7\" (rev 11313535, fetched 2026-12-16): cover May 2025; Marvel Database, \"Exceptional X-Men Vol 1 7\" (rev 11313535, fetched 2026-12-16): release date March 19, 2025; Grand Comics Database, \"Exceptional X-Men (2024 series) #7\" (https://www.comics.org/issue/2718414/, fetched 2026-12-16): on sale 2025-03-19; on sale 2025-03-19: both sources agree"
    },
    "credits": {
     "writers": [
@@ -2578,7 +5163,7 @@
     "key": "FTA||Exceptional X-Men #7",
     "arc": "FTA||X-Manhunt"
    },
-   "seq": 100
+   "seq": 160
   },
   {
    "issueId": "x-manhunt-omega-2025-1",
@@ -2609,7 +5194,7 @@
     "key": "FTA||X-Manhunt Omega #1",
     "arc": "FTA||X-Manhunt"
    },
-   "seq": 110
+   "seq": 200
   },
   {
    "issueId": "wolverine-2024-7",
@@ -2636,7 +5221,7 @@
     "key": "FTA||Wolverine (2024) #7",
     "arc": "FTA||Wolverine v8"
    },
-   "seq": 40
+   "seq": 50
   },
   {
    "issueId": "deadpool-2024-10",
@@ -2663,7 +5248,7 @@
     "key": "FTA||Deadpool (2024) #10",
     "arc": "FTA||Deadpool (2024): Cody Ziglar"
    },
-   "seq": 110
+   "seq": 190
   },
   {
    "issueId": "phoenix-2024-10",
@@ -2676,7 +5261,7 @@
    "date": {
     "cover": "2025-06",
     "onsale": "2025-04-09",
-    "source": "Marvel Database, \"Phoenix Vol 1 10\" (rev 11325313, fetched 2026-12-16): cover June 2025; Marvel Database, \"Phoenix Vol 1 10\" (rev 11325313, fetched 2026-12-16): release date April 9, 2025; on sale 2025-04-09: one source (Marvel Database)"
+    "source": "Marvel Database, \"Phoenix Vol 1 10\" (rev 11325313, fetched 2026-12-16): cover June 2025; Marvel Database, \"Phoenix Vol 1 10\" (rev 11325313, fetched 2026-12-16): release date April 9, 2025; Grand Comics Database, \"Phoenix (2024 series) #10\" (https://www.comics.org/issue/2722790/, fetched 2026-12-16): on sale 2025-04-09; on sale 2025-04-09: both sources agree"
    },
    "credits": {
     "writers": [
@@ -2690,7 +5275,7 @@
     "key": "FTA||Phoenix #10",
     "arc": "FTA||Phoenix"
    },
-   "seq": 30
+   "seq": 60
   },
   {
    "issueId": "storm-2024-7",
@@ -2717,7 +5302,7 @@
     "key": "FTA||Storm (2024) #7",
     "arc": "FTA||Storm solo"
    },
-   "seq": 40
+   "seq": 70
   },
   {
    "issueId": "exceptional-x-men-2024-8",
@@ -2730,7 +5315,7 @@
    "date": {
     "cover": "2025-06",
     "onsale": "2025-04-16",
-    "source": "Marvel Database, \"Exceptional X-Men Vol 1 8\" (rev 11313536, fetched 2026-12-16): cover June 2025; Marvel Database, \"Exceptional X-Men Vol 1 8\" (rev 11313536, fetched 2026-12-16): release date April 16, 2025; on sale 2025-04-16: one source (Marvel Database)"
+    "source": "Marvel Database, \"Exceptional X-Men Vol 1 8\" (rev 11313536, fetched 2026-12-16): cover June 2025; Marvel Database, \"Exceptional X-Men Vol 1 8\" (rev 11313536, fetched 2026-12-16): release date April 16, 2025; Grand Comics Database, \"Exceptional X-Men (2024 series) #8\" (https://www.comics.org/issue/2723954/, fetched 2026-12-16): on sale 2025-04-16; on sale 2025-04-16: both sources agree"
    },
    "credits": {
     "writers": [
@@ -2744,7 +5329,7 @@
     "key": "FTA||Exceptional X-Men #8",
     "arc": "FTA||Exceptional X-Men"
    },
-   "seq": 60
+   "seq": 100
   },
   {
    "issueId": "wolverine-2024-8",
@@ -2773,7 +5358,7 @@
     "key": "FTA||Wolverine (2024) #8",
     "arc": "FTA||Wolverine v8"
    },
-   "seq": 70
+   "seq": 110
   },
   {
    "issueId": "x-factor-2024-9",
@@ -2803,7 +5388,7 @@
     "key": "FTA||X-Factor (2024) #9",
     "arc": "FTA||X-Factor v5"
    },
-   "seq": 80
+   "seq": 120
   },
   {
    "issueId": "nyx-2024-10",
@@ -2816,7 +5401,7 @@
    "date": {
     "cover": "2025-06",
     "onsale": "2025-04-30",
-    "source": "Marvel Database, \"NYX Vol 2 10\" (rev 11323562, fetched 2026-12-16): cover June 2025; Marvel Database, \"NYX Vol 2 10\" (rev 11323562, fetched 2026-12-16): release date April 30, 2025; on sale 2025-04-30: one source (Marvel Database)"
+    "source": "Marvel Database, \"NYX Vol 2 10\" (rev 11323562, fetched 2026-12-16): cover June 2025; Marvel Database, \"NYX Vol 2 10\" (rev 11323562, fetched 2026-12-16): release date April 30, 2025; Grand Comics Database, \"NYX (2024 series) #10\" (https://www.comics.org/issue/2729524/, fetched 2026-12-16): on sale 2025-04-30; on sale 2025-04-30: both sources agree"
    },
    "credits": {
     "writers": [
@@ -2831,7 +5416,7 @@
     "key": "FTA||NYX #10",
     "arc": "FTA||NYX v2"
    },
-   "seq": 110
+   "seq": 190
   },
   {
    "issueId": "x-force-2024-10",
@@ -2863,7 +5448,7 @@
     "key": "FTA||X-Force (2024) #10",
     "arc": "FTA||X-Force v7"
    },
-   "seq": 90
+   "seq": 150
   },
   {
    "issueId": "deadpool-2024-11",
@@ -2890,7 +5475,7 @@
     "key": "FTA||Deadpool (2024) #11",
     "arc": "FTA||Deadpool (2024): Cody Ziglar"
    },
-   "seq": 40
+   "seq": 80
   },
   {
    "issueId": "phoenix-2024-11",
@@ -2903,7 +5488,7 @@
    "date": {
     "cover": "2025-07",
     "onsale": "2025-05-14",
-    "source": "Marvel Database, \"Phoenix Vol 1 11\" (rev 11325314, fetched 2026-12-16): cover July 2025; Marvel Database, \"Phoenix Vol 1 11\" (rev 11325314, fetched 2026-12-16): release date May 14, 2025; on sale 2025-05-14: one source (Marvel Database)"
+    "source": "Marvel Database, \"Phoenix Vol 1 11\" (rev 11325314, fetched 2026-12-16): cover July 2025; Marvel Database, \"Phoenix Vol 1 11\" (rev 11325314, fetched 2026-12-16): release date May 14, 2025; Grand Comics Database, \"Phoenix (2024 series) #11\" (https://www.comics.org/issue/2733668/, fetched 2026-12-16): on sale 2025-05-14; on sale 2025-05-14: both sources agree"
    },
    "credits": {
     "writers": [
@@ -2917,7 +5502,7 @@
     "key": "FTA||Phoenix #11",
     "arc": "FTA||Phoenix"
    },
-   "seq": 40
+   "seq": 70
   },
   {
    "issueId": "uncanny-x-men-2024-12",
@@ -2944,7 +5529,7 @@
     "key": "FTA||Uncanny X-Men (2024) #12",
     "arc": "FTA||Uncanny X-Men v6"
    },
-   "seq": 120
+   "seq": 210
   },
   {
    "issueId": "x-men-2024-14",
@@ -2971,7 +5556,7 @@
     "key": "FTA||X-Men (2024) #14",
     "arc": "FTA||X-Men v7"
    },
-   "seq": 10
+   "seq": 30
   },
   {
    "issueId": "giant-size-x-men-2025-1",
@@ -2984,7 +5569,7 @@
    "date": {
     "cover": "2025-07",
     "onsale": "2025-05-28",
-    "source": "Marvel Database, \"Giant-Size X-Men Vol 3 1\" (rev 11315778, fetched 2026-12-16): cover July 2025; Marvel Database, \"Giant-Size X-Men Vol 3 1\" (rev 11315778, fetched 2026-12-16): release date May 28, 2025; on sale 2025-05-28: one source (Marvel Database)"
+    "source": "Marvel Database, \"Giant-Size X-Men Vol 3 1\" (rev 11315778, fetched 2026-12-16): cover July 2025; Marvel Database, \"Giant-Size X-Men Vol 3 1\" (rev 11315778, fetched 2026-12-16): release date May 28, 2025; Grand Comics Database, \"Giant-Size X-Men (2025 series) #1\" (https://www.comics.org/issue/2740014/, fetched 2026-12-16): on sale 2025-05-28; on sale 2025-05-28: both sources agree"
    },
    "credits": {
     "writers": [
@@ -3002,7 +5587,7 @@
     "key": "FTA||Giant-Size X-Men (2025) #1 ",
     "arc": "FTA||Giant-Size X-Men (2025) specials"
    },
-   "seq": 90
+   "seq": 170
   },
   {
    "issueId": "storm-2024-8",
@@ -3030,7 +5615,7 @@
     "key": "FTA||Storm (2024) #8",
     "arc": "FTA||Storm solo"
    },
-   "seq": 10
+   "seq": 30
   },
   {
    "issueId": "exceptional-x-men-2024-9",
@@ -3043,7 +5628,7 @@
    "date": {
     "cover": "2025-07",
     "onsale": "2025-05-21",
-    "source": "Marvel Database, \"Exceptional X-Men Vol 1 9\" (rev 11313537, fetched 2026-12-16): cover July 2025; Marvel Database, \"Exceptional X-Men Vol 1 9\" (rev 11313537, fetched 2026-12-16): release date May 21, 2025; on sale 2025-05-21: one source (Marvel Database)"
+    "source": "Marvel Database, \"Exceptional X-Men Vol 1 9\" (rev 11313537, fetched 2026-12-16): cover July 2025; Marvel Database, \"Exceptional X-Men Vol 1 9\" (rev 11313537, fetched 2026-12-16): release date May 21, 2025; Grand Comics Database, \"Exceptional X-Men (2024 series) #9\" (https://www.comics.org/issue/2738718/, fetched 2026-12-16): on sale 2025-05-21; on sale 2025-05-21: both sources agree"
    },
    "credits": {
     "writers": [
@@ -3057,7 +5642,7 @@
     "key": "FTA||Exceptional X-Men #9",
     "arc": "FTA||Exceptional X-Men"
    },
-   "seq": 80
+   "seq": 120
   },
   {
    "issueId": "wolverine-2024-9",
@@ -3084,7 +5669,7 @@
     "key": "FTA||Wolverine (2024) #9",
     "arc": "FTA||Wolverine v8"
    },
-   "seq": 50
+   "seq": 80
   },
   {
    "issueId": "x-factor-2024-10",
@@ -3114,7 +5699,7 @@
     "key": "FTA||X-Factor (2024) #10",
     "arc": "FTA||X-Factor v5"
    },
-   "seq": 60
+   "seq": 90
   },
   {
    "issueId": "deadpool-2024-12",
@@ -3141,7 +5726,7 @@
     "key": "FTA||Deadpool (2024) #12",
     "arc": "FTA||Deadpool (2024): Cody Ziglar"
    },
-   "seq": 80
+   "seq": 100
   },
   {
    "issueId": "phoenix-2024-12",
@@ -3154,7 +5739,7 @@
    "date": {
     "cover": "2025-08",
     "onsale": "2025-06-11",
-    "source": "Marvel Database, \"Phoenix Vol 1 12\" (rev 11325315, fetched 2026-12-16): cover August 2025; Marvel Database, \"Phoenix Vol 1 12\" (rev 11325315, fetched 2026-12-16): release date June 11, 2025; on sale 2025-06-11: one source (Marvel Database)"
+    "source": "Marvel Database, \"Phoenix Vol 1 12\" (rev 11325315, fetched 2026-12-16): cover August 2025; Marvel Database, \"Phoenix Vol 1 12\" (rev 11325315, fetched 2026-12-16): release date June 11, 2025; Grand Comics Database, \"Phoenix (2024 series) #12\" (https://www.comics.org/issue/2745437/, fetched 2026-12-16): on sale 2025-06-11; on sale 2025-06-11: both sources agree"
    },
    "credits": {
     "writers": [
@@ -3168,7 +5753,7 @@
     "key": "FTA||Phoenix #12",
     "arc": "FTA||Phoenix"
    },
-   "seq": 30
+   "seq": 70
   },
   {
    "issueId": "phoenix-2024-13",
@@ -3181,7 +5766,7 @@
    "date": {
     "cover": "2025-09",
     "onsale": "2025-07-23",
-    "source": "Marvel Database, \"Phoenix Vol 1 13\" (rev 11325316, fetched 2026-12-16): cover September 2025; Marvel Database, \"Phoenix Vol 1 13\" (rev 11325316, fetched 2026-12-16): release date July 23, 2025; on sale 2025-07-23: one source (Marvel Database)"
+    "source": "Marvel Database, \"Phoenix Vol 1 13\" (rev 11325316, fetched 2026-12-16): cover September 2025; Marvel Database, \"Phoenix Vol 1 13\" (rev 11325316, fetched 2026-12-16): release date July 23, 2025; Grand Comics Database, \"Phoenix (2024 series) #13\" (https://www.comics.org/issue/2757093/, fetched 2026-12-16): on sale 2025-07-23; on sale 2025-07-23: both sources agree"
    },
    "credits": {
     "writers": [
@@ -3195,7 +5780,7 @@
     "key": "FTA||Phoenix #13",
     "arc": "FTA||Phoenix"
    },
-   "seq": 70
+   "seq": 120
   },
   {
    "issueId": "uncanny-x-men-2024-13",
@@ -3222,7 +5807,7 @@
     "key": "FTA||Uncanny X-Men (2024) #13",
     "arc": "FTA||Uncanny X-Men v6"
    },
-   "seq": 50
+   "seq": 80
   },
   {
    "issueId": "uncanny-x-men-2024-14",
@@ -3249,7 +5834,7 @@
     "key": "FTA||Uncanny X-Men (2024) #14",
     "arc": "FTA||Uncanny X-Men v6"
    },
-   "seq": 70
+   "seq": 100
   },
   {
    "issueId": "x-men-2024-15",
@@ -3277,7 +5862,7 @@
     "key": "FTA||X-Men (2024) #15",
     "arc": "FTA||X-Men v7"
    },
-   "seq": 100
+   "seq": 160
   },
   {
    "issueId": "giant-size-dark-phoenix-saga-2025-1",
@@ -3290,7 +5875,7 @@
    "date": {
     "cover": "2025-08",
     "onsale": "2025-06-11",
-    "source": "Marvel Database, \"Giant-Size Dark Phoenix Saga Vol 1 1\" (rev 11315708, fetched 2026-12-16): cover August 2025; Marvel Database, \"Giant-Size Dark Phoenix Saga Vol 1 1\" (rev 11315708, fetched 2026-12-16): release date June 11, 2025; on sale 2025-06-11: one source (Marvel Database)"
+    "source": "Marvel Database, \"Giant-Size Dark Phoenix Saga Vol 1 1\" (rev 11315708, fetched 2026-12-16): cover August 2025; Marvel Database, \"Giant-Size Dark Phoenix Saga Vol 1 1\" (rev 11315708, fetched 2026-12-16): release date June 11, 2025; Grand Comics Database, \"Giant-Size Dark Phoenix Saga (2025 series) #1\" (https://www.comics.org/issue/2738316/, fetched 2026-12-16): on sale 2025-06-11; on sale 2025-06-11: both sources agree"
    },
    "credits": {
     "writers": [
@@ -3307,7 +5892,7 @@
     "key": "FTA||Giant-Size Dark Phoenix Saga #1 ",
     "arc": "FTA||Giant-Size X-Men (2025) specials"
    },
-   "seq": 40
+   "seq": 80
   },
   {
    "issueId": "storm-2024-9",
@@ -3334,7 +5919,7 @@
     "key": "FTA||Storm (2024) #9",
     "arc": "FTA||Storm solo"
    },
-   "seq": 10
+   "seq": 30
   },
   {
    "issueId": "exceptional-x-men-2024-10",
@@ -3347,7 +5932,7 @@
    "date": {
     "cover": "2025-08",
     "onsale": "2025-06-11",
-    "source": "Marvel Database, \"Exceptional X-Men Vol 1 10\" (rev 11313526, fetched 2026-12-16): cover August 2025; Marvel Database, \"Exceptional X-Men Vol 1 10\" (rev 11313526, fetched 2026-12-16): release date June 11, 2025; on sale 2025-06-11: one source (Marvel Database)"
+    "source": "Marvel Database, \"Exceptional X-Men Vol 1 10\" (rev 11313526, fetched 2026-12-16): cover August 2025; Marvel Database, \"Exceptional X-Men Vol 1 10\" (rev 11313526, fetched 2026-12-16): release date June 11, 2025; Grand Comics Database, \"Exceptional X-Men (2024 series) #10\" (https://www.comics.org/issue/2745525/, fetched 2026-12-16): on sale 2025-06-11; on sale 2025-06-11: both sources agree"
    },
    "credits": {
     "writers": [
@@ -3362,7 +5947,7 @@
     "key": "FTA||Exceptional X-Men #10",
     "arc": "FTA||Exceptional X-Men"
    },
-   "seq": 50
+   "seq": 90
   },
   {
    "issueId": "wolverine-2024-10",
@@ -3389,7 +5974,7 @@
     "key": "FTA||Wolverine (2024) #10",
     "arc": "FTA||Wolverine v8"
    },
-   "seq": 60
+   "seq": 120
   },
   {
    "issueId": "deadpool-2024-13",
@@ -3416,7 +6001,7 @@
     "key": "FTA||Deadpool (2024) #13",
     "arc": "FTA||Deadpool (2024): Cody Ziglar"
    },
-   "seq": 20
+   "seq": 40
   },
   {
    "issueId": "phoenix-2024-14",
@@ -3429,7 +6014,7 @@
    "date": {
     "cover": "2025-10",
     "onsale": "2025-08-27",
-    "source": "Marvel Database, \"Phoenix Vol 1 14\" (rev 11325317, fetched 2026-12-16): cover October 2025; Marvel Database, \"Phoenix Vol 1 14\" (rev 11325317, fetched 2026-12-16): release date August 27, 2025; on sale 2025-08-27: one source (Marvel Database)"
+    "source": "Marvel Database, \"Phoenix Vol 1 14\" (rev 11325317, fetched 2026-12-16): cover October 2025; Marvel Database, \"Phoenix Vol 1 14\" (rev 11325317, fetched 2026-12-16): release date August 27, 2025; Grand Comics Database, \"Phoenix (2024 series) #14\" (https://www.comics.org/issue/2765900/, fetched 2026-12-16): on sale 2025-08-27; on sale 2025-08-27: both sources agree"
    },
    "credits": {
     "writers": [
@@ -3443,7 +6028,7 @@
     "key": "FTA||Phoenix #14",
     "arc": "FTA||Phoenix"
    },
-   "seq": 60
+   "seq": 110
   },
   {
    "issueId": "uncanny-x-men-2024-15",
@@ -3470,7 +6055,7 @@
     "key": "FTA||Uncanny X-Men (2024) #15",
     "arc": "FTA||Uncanny X-Men v6"
    },
-   "seq": 100
+   "seq": 180
   },
   {
    "issueId": "uncanny-x-men-2024-16",
@@ -3498,7 +6083,7 @@
     "key": "FTA||Uncanny X-Men (2024) #16",
     "arc": "FTA||Uncanny X-Men v6"
    },
-   "seq": 80
+   "seq": 140
   },
   {
    "issueId": "x-men-2024-16",
@@ -3525,7 +6110,7 @@
     "key": "FTA||X-Men (2024) #16",
     "arc": "FTA||X-Men v7"
    },
-   "seq": 20
+   "seq": 40
   },
   {
    "issueId": "x-men-hellfire-vigil-2025-1",
@@ -3569,7 +6154,7 @@
     "key": "FTA||X-Men: Hellfire Vigil #1",
     "arc": "FTA||Hellfire Vigil (2025)"
    },
-   "seq": 10
+   "seq": 20
   },
   {
    "issueId": "giant-size-age-of-apocalypse-2025-1",
@@ -3582,7 +6167,7 @@
    "date": {
     "cover": "2025-08",
     "onsale": "2025-06-25",
-    "source": "Marvel Database, \"Giant-Size Age of Apocalypse Vol 1 1\" (rev 11315693, fetched 2026-12-16): cover August 2025; Marvel Database, \"Giant-Size Age of Apocalypse Vol 1 1\" (rev 11315693, fetched 2026-12-16): release date June 25, 2025; on sale 2025-06-25: one source (Marvel Database)"
+    "source": "Marvel Database, \"Giant-Size Age of Apocalypse Vol 1 1\" (rev 11315693, fetched 2026-12-16): cover August 2025; Marvel Database, \"Giant-Size Age of Apocalypse Vol 1 1\" (rev 11315693, fetched 2026-12-16): release date June 25, 2025; Grand Comics Database, \"Giant-Size Age of Apocalypse (2025 series) #1\" (https://www.comics.org/issue/2743922/, fetched 2026-12-16): on sale 2025-06-25; on sale 2025-06-25: both sources agree"
    },
    "credits": {
     "writers": [
@@ -3600,7 +6185,7 @@
     "key": "FTA||Giant-Size Age of Apocalypse #1 ",
     "arc": "FTA||Giant-Size X-Men (2025) specials"
    },
-   "seq": 90
+   "seq": 150
   },
   {
    "issueId": "storm-2024-10",
@@ -3627,7 +6212,7 @@
     "key": "FTA||Storm (2024) #10",
     "arc": "FTA||Storm solo"
    },
-   "seq": 80
+   "seq": 130
   },
   {
    "issueId": "exceptional-x-men-2024-11",
@@ -3640,7 +6225,7 @@
    "date": {
     "cover": "2025-09",
     "onsale": "2025-07-16",
-    "source": "Marvel Database, \"Exceptional X-Men Vol 1 11\" (rev 11313527, fetched 2026-12-16): cover September 2025; Marvel Database, \"Exceptional X-Men Vol 1 11\" (rev 11313527, fetched 2026-12-16): release date July 16, 2025; on sale 2025-07-16: one source (Marvel Database)"
+    "source": "Marvel Database, \"Exceptional X-Men Vol 1 11\" (rev 11313527, fetched 2026-12-16): cover September 2025; Marvel Database, \"Exceptional X-Men Vol 1 11\" (rev 11313527, fetched 2026-12-16): release date July 16, 2025; Grand Comics Database, \"Exceptional X-Men (2024 series) #11\" (https://www.comics.org/issue/2756450/, fetched 2026-12-16): on sale 2025-07-16; on sale 2025-07-16: both sources agree"
    },
    "credits": {
     "writers": [
@@ -3654,7 +6239,7 @@
     "key": "FTA||Exceptional X-Men #11",
     "arc": "FTA||Exceptional X-Men"
    },
-   "seq": 40
+   "seq": 80
   },
   {
    "issueId": "wolverine-2024-11",
@@ -3681,7 +6266,7 @@
     "key": "FTA||Wolverine (2024) #11",
     "arc": "FTA||Wolverine v8"
    },
-   "seq": 90
+   "seq": 140
   },
   {
    "issueId": "deadpool-2024-14",
@@ -3708,7 +6293,7 @@
     "key": "FTA||Deadpool (2024) #14",
     "arc": "FTA||Deadpool (2024): Cody Ziglar"
    },
-   "seq": 30
+   "seq": 50
   },
   {
    "issueId": "phoenix-2024-15",
@@ -3721,7 +6306,7 @@
    "date": {
     "cover": "2025-11",
     "onsale": "2025-09-17",
-    "source": "Marvel Database, \"Phoenix Vol 1 15\" (rev 11325318, fetched 2026-12-16): cover November 2025; Marvel Database, \"Phoenix Vol 1 15\" (rev 11325318, fetched 2026-12-16): release date September 17, 2025; on sale 2025-09-17: one source (Marvel Database)"
+    "source": "Marvel Database, \"Phoenix Vol 1 15\" (rev 11325318, fetched 2026-12-16): cover November 2025; Marvel Database, \"Phoenix Vol 1 15\" (rev 11325318, fetched 2026-12-16): release date September 17, 2025; Grand Comics Database, \"Phoenix (2024 series) #15\" (https://www.comics.org/issue/2770485/, fetched 2026-12-16): on sale 2025-09-17; on sale 2025-09-17: both sources agree"
    },
    "credits": {
     "writers": [
@@ -3735,7 +6320,7 @@
     "key": "FTA||Phoenix #15",
     "arc": "FTA||Phoenix"
    },
-   "seq": 30
+   "seq": 80
   },
   {
    "issueId": "uncanny-x-men-2024-17",
@@ -3762,7 +6347,7 @@
     "key": "FTA||Uncanny X-Men (2024) #17",
     "arc": "FTA||Uncanny X-Men v6"
    },
-   "seq": 30
+   "seq": 60
   },
   {
    "issueId": "x-men-2024-17",
@@ -3789,7 +6374,7 @@
     "key": "FTA||X-Men (2024) #17",
     "arc": "FTA||X-Men v7"
    },
-   "seq": 20
+   "seq": 40
   },
   {
    "issueId": "uncanny-x-men-2024-18",
@@ -3816,7 +6401,7 @@
     "key": "FTA||Uncanny X-Men (2024) #18",
     "arc": "FTA||Uncanny X-Men v6"
    },
-   "seq": 100
+   "seq": 150
   },
   {
    "issueId": "giant-size-house-of-m-2025-1",
@@ -3829,7 +6414,7 @@
    "date": {
     "cover": "2025-09",
     "onsale": "2025-07-16",
-    "source": "Marvel Database, \"Giant-Size House of M Vol 1 1\" (rev 11315725, fetched 2026-12-16): cover September 2025; Marvel Database, \"Giant-Size House of M Vol 1 1\" (rev 11315725, fetched 2026-12-16): release date July 16, 2025; on sale 2025-07-16: one source (Marvel Database)"
+    "source": "Marvel Database, \"Giant-Size House of M Vol 1 1\" (rev 11315725, fetched 2026-12-16): cover September 2025; Marvel Database, \"Giant-Size House of M Vol 1 1\" (rev 11315725, fetched 2026-12-16): release date July 16, 2025; Grand Comics Database, \"Giant-Size House of M (2025 series) #1\" (https://www.comics.org/issue/2749706/, fetched 2026-12-16): on sale 2025-07-16; on sale 2025-07-16: both sources agree"
    },
    "credits": {
     "writers": [
@@ -3846,7 +6431,7 @@
     "key": "FTA||Giant-Size House of M #1 ",
     "arc": "FTA||Giant-Size X-Men (2025) specials"
    },
-   "seq": 50
+   "seq": 90
   },
   {
    "issueId": "storm-2024-11",
@@ -3874,7 +6459,7 @@
     "key": "FTA||Storm (2024) #11",
     "arc": "FTA||Storm solo"
    },
-   "seq": 10
+   "seq": 20
   },
   {
    "issueId": "exceptional-x-men-2024-12",
@@ -3887,7 +6472,7 @@
    "date": {
     "cover": "2025-10",
     "onsale": "2025-08-20",
-    "source": "Marvel Database, \"Exceptional X-Men Vol 1 12\" (rev 11313528, fetched 2026-12-16): cover October 2025; Marvel Database, \"Exceptional X-Men Vol 1 12\" (rev 11313528, fetched 2026-12-16): release date August 20, 2025; on sale 2025-08-20: one source (Marvel Database)"
+    "source": "Marvel Database, \"Exceptional X-Men Vol 1 12\" (rev 11313528, fetched 2026-12-16): cover October 2025; Marvel Database, \"Exceptional X-Men Vol 1 12\" (rev 11313528, fetched 2026-12-16): release date August 20, 2025; Grand Comics Database, \"Exceptional X-Men (2024 series) #12\" (https://www.comics.org/issue/2764273/, fetched 2026-12-16): on sale 2025-08-20; on sale 2025-08-20: both sources agree"
    },
    "credits": {
     "writers": [
@@ -3901,7 +6486,7 @@
     "key": "FTA||Exceptional X-Men #12",
     "arc": "FTA||Exceptional X-Men"
    },
-   "seq": 40
+   "seq": 80
   },
   {
    "issueId": "wolverine-2024-12",
@@ -3928,7 +6513,7 @@
     "key": "FTA||Wolverine (2024) #12",
     "arc": "FTA||Wolverine v8"
    },
-   "seq": 50
+   "seq": 90
   },
   {
    "issueId": "deadpool-2024-15",
@@ -3960,7 +6545,7 @@
     "key": "FTA||Deadpool (2024) #15",
     "arc": "FTA||Deadpool (2024): Cody Ziglar"
    },
-   "seq": 100
+   "seq": 160
   },
   {
    "issueId": "x-men-2024-18",
@@ -3987,7 +6572,7 @@
     "key": "FTA||X-Men (2024) #18",
     "arc": "FTA||X-Men v7"
    },
-   "seq": 70
+   "seq": 130
   },
   {
    "issueId": "uncanny-x-men-2024-19",
@@ -4014,7 +6599,7 @@
     "key": "FTA||Uncanny X-Men (2024) #19",
     "arc": "FTA||Uncanny X-Men v6"
    },
-   "seq": 20
+   "seq": 30
   },
   {
    "issueId": "uncanny-x-men-2024-20",
@@ -4041,7 +6626,7 @@
     "key": "FTA||Uncanny X-Men (2024) #20",
     "arc": "FTA||Uncanny X-Men v6"
    },
-   "seq": 10
+   "seq": 30
   },
   {
    "issueId": "giant-size-x-men-2025-2",
@@ -4054,7 +6639,7 @@
    "date": {
     "cover": "2025-10",
     "onsale": "2025-08-13",
-    "source": "Marvel Database, \"Giant-Size X-Men Vol 3 2\" (rev 11315779, fetched 2026-12-16): cover October 2025; Marvel Database, \"Giant-Size X-Men Vol 3 2\" (rev 11315779, fetched 2026-12-16): release date August 13, 2025; on sale 2025-08-13: one source (Marvel Database)"
+    "source": "Marvel Database, \"Giant-Size X-Men Vol 3 2\" (rev 11315779, fetched 2026-12-16): cover October 2025; Marvel Database, \"Giant-Size X-Men Vol 3 2\" (rev 11315779, fetched 2026-12-16): release date August 13, 2025; Grand Comics Database, \"Giant-Size X-Men (2025 series) #2\" (https://www.comics.org/issue/2763104/, fetched 2026-12-16): on sale 2025-08-13; on sale 2025-08-13: both sources agree"
    },
    "credits": {
     "writers": [
@@ -4071,7 +6656,7 @@
     "key": "FTA||Giant-Size X-Men Finale #1 ",
     "arc": "FTA||Giant-Size X-Men (2025) specials"
    },
-   "seq": 30
+   "seq": 60
   },
   {
    "issueId": "storm-2024-12",
@@ -4098,7 +6683,7 @@
     "key": "FTA||Storm (2024) #12",
     "arc": "FTA||Storm solo"
    },
-   "seq": 50
+   "seq": 100
   },
   {
    "issueId": "wolverine-2024-13",
@@ -4126,7 +6711,7 @@
     "key": "FTA||Wolverine (2024) #13",
     "arc": "FTA||Wolverine v8"
    },
-   "seq": 20
+   "seq": 40
   },
   {
    "issueId": "x-men-2024-19",
@@ -4153,7 +6738,7 @@
     "key": "FTA||X-Men (2024) #19",
     "arc": "FTA||X-Men v7"
    },
-   "seq": 20
+   "seq": 30
   },
   {
    "issueId": "uncanny-x-men-2024-21",
@@ -4181,7 +6766,7 @@
     "key": "FTA||Uncanny X-Men (2024) #21",
     "arc": "FTA||Uncanny X-Men v6"
    },
-   "seq": 40
+   "seq": 90
   },
   {
    "issueId": "x-men-age-of-revelation-2025-0",
@@ -4213,7 +6798,7 @@
    "flags": [
     "SPECIAL_NUMBERING"
    ],
-   "seq": 60
+   "seq": 100
   }
  ]
 }
