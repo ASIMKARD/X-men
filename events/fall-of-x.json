@@ -12,13 +12,14 @@
    "date": {
     "cover": "2023-07",
     "onsale": "2023-05-06",
-    "source": "Marvel Database, \"Free Comic Book Day 2023: Avengers/X-Men Vol 1 1\" (rev 11315017, fetched 2026-12-17): cover July 2023; Marvel Database, \"Free Comic Book Day 2023: Avengers/X-Men Vol 1 1\" (rev 11315017, fetched 2026-12-17): release date May 6, 2023; Grand Comics Database, \"Free Comic Book Day 2023: Avengers / X-Men (2023 series) #1\" (https://www.comics.org/issue/2523359/, fetched 2026-12-17): on sale 2023-05-06; on sale 2023-05-06: both sources agree"
+    "source": "Marvel Database, \"Free Comic Book Day 2023: Avengers/X-Men Vol 1 1\" (rev 11315017, fetched 2026-12-18): cover July 2023; Marvel Database, \"Free Comic Book Day 2023: Avengers/X-Men Vol 1 1\" (rev 11315017, fetched 2026-12-18): release date May 6, 2023; Grand Comics Database, \"Free Comic Book Day 2023: Avengers / X-Men (2023 series) #1\" (https://www.comics.org/issue/2523359/, fetched 2026-12-17): on sale 2023-05-06; on sale 2023-05-06: both sources agree"
    },
    "order": 1,
    "role": "tie-in",
    "relevant": [
     "x-men"
    ],
+   "seq": 101,
    "credits": {
     "writers": [
      "Gerry Duggan",
@@ -100,13 +101,14 @@
    "date": {
     "cover": "2023-10",
     "onsale": "2023-08-02",
-    "source": "Marvel Database, \"Astonishing Iceman Vol 1 1\" (rev 11305051, fetched 2026-12-17): cover October 2023; Marvel Database, \"Astonishing Iceman Vol 1 1\" (rev 11305051, fetched 2026-12-17): release date August 2, 2023; Grand Comics Database, \"Astonishing Iceman (2023 series) #1\" (https://www.comics.org/issue/2560615/, fetched 2026-12-17): on sale 2023-08-02; on sale 2023-08-02: both sources agree"
+    "source": "Marvel Database, \"Astonishing Iceman Vol 1 1\" (rev 11305051, fetched 2026-12-18): cover October 2023; Marvel Database, \"Astonishing Iceman Vol 1 1\" (rev 11305051, fetched 2026-12-18): release date August 2, 2023; Grand Comics Database, \"Astonishing Iceman (2023 series) #1\" (https://www.comics.org/issue/2560615/, fetched 2026-12-17): on sale 2023-08-02; on sale 2023-08-02: both sources agree"
    },
    "order": 4,
    "role": "tie-in",
    "relevant": [
     "x-men"
    ],
+   "seq": 101,
    "credits": {
     "writers": [
      "Steve Orlando"
@@ -150,7 +152,7 @@
    "date": {
     "cover": "2023-10",
     "onsale": "2023-08-09",
-    "source": "Marvel Database, \"Children of the Vault Vol 1 1\" (rev 11309802, fetched 2026-12-17): cover October 2023; Marvel Database, \"Children of the Vault Vol 1 1\" (rev 11309802, fetched 2026-12-17): release date August 9, 2023; Grand Comics Database, \"Children of the Vault (2023 series) #1\" (https://www.comics.org/issue/2562527/, fetched 2026-12-17): on sale 2023-08-09; on sale 2023-08-09: both sources agree"
+    "source": "Marvel Database, \"Children of the Vault Vol 1 1\" (rev 11309802, fetched 2026-12-18): cover October 2023; Marvel Database, \"Children of the Vault Vol 1 1\" (rev 11309802, fetched 2026-12-18): release date August 9, 2023; Grand Comics Database, \"Children of the Vault (2023 series) #1\" (https://www.comics.org/issue/2562527/, fetched 2026-12-17): on sale 2023-08-09; on sale 2023-08-09: both sources agree"
    },
    "order": 6,
    "role": "tie-in",
@@ -200,7 +202,7 @@
    "date": {
     "cover": "2023-10",
     "onsale": "2023-08-16",
-    "source": "Marvel Database, \"Uncanny Avengers Vol 4 1\" (rev 11334030, fetched 2026-12-17): cover October 2023; Marvel Database, \"Uncanny Avengers Vol 4 1\" (rev 11334030, fetched 2026-12-17): release date August 16, 2023; Grand Comics Database, \"Uncanny Avengers (2023 series) #1\" (https://www.comics.org/issue/2563953/, fetched 2026-12-17): on sale 2023-08-16; on sale 2023-08-16: both sources agree"
+    "source": "Marvel Database, \"Uncanny Avengers Vol 4 1\" (rev 11334030, fetched 2026-12-18): cover October 2023; Marvel Database, \"Uncanny Avengers Vol 4 1\" (rev 11334030, fetched 2026-12-18): release date August 16, 2023; Grand Comics Database, \"Uncanny Avengers (2023 series) #1\" (https://www.comics.org/issue/2563953/, fetched 2026-12-17): on sale 2023-08-16; on sale 2023-08-16: both sources agree"
    },
    "order": 8,
    "role": "tie-in",
@@ -224,7 +226,7 @@
    "date": {
     "cover": "2023-10",
     "onsale": "2023-08-16",
-    "source": "Marvel Database, \"Dark X-Men Vol 2 1\" (rev 11311216, fetched 2026-12-17): cover October 2023; Marvel Database, \"Dark X-Men Vol 2 1\" (rev 11311216, fetched 2026-12-17): release date August 16, 2023; Grand Comics Database, \"Dark X-Men (2023 series) #1\" (https://www.comics.org/issue/2563957/, fetched 2026-12-17): on sale 2023-08-16; on sale 2023-08-16: both sources agree"
+    "source": "Marvel Database, \"Dark X-Men Vol 2 1\" (rev 11311216, fetched 2026-12-18): cover October 2023; Marvel Database, \"Dark X-Men Vol 2 1\" (rev 11311216, fetched 2026-12-18): release date August 16, 2023; Grand Comics Database, \"Dark X-Men (2023 series) #1\" (https://www.comics.org/issue/2563957/, fetched 2026-12-17): on sale 2023-08-16; on sale 2023-08-16: both sources agree"
    },
    "order": 9,
    "role": "tie-in",
@@ -250,13 +252,14 @@
    "date": {
     "cover": "2023-10",
     "onsale": "2023-08-16",
-    "source": "Marvel Database, \"Alpha Flight Vol 5 1\" (rev 11303353, fetched 2026-12-17): cover October 2023; Marvel Database, \"Alpha Flight Vol 5 1\" (rev 11303353, fetched 2026-12-17): release date August 16, 2023; Grand Comics Database, \"Alpha Flight (2023 series) #1\" (https://www.comics.org/issue/2564015/, fetched 2026-12-17): on sale 2023-08-16; on sale 2023-08-16: both sources agree"
+    "source": "Marvel Database, \"Alpha Flight Vol 5 1\" (rev 11303353, fetched 2026-12-18): cover October 2023; Marvel Database, \"Alpha Flight Vol 5 1\" (rev 11303353, fetched 2026-12-18): release date August 16, 2023; Grand Comics Database, \"Alpha Flight (2023 series) #1\" (https://www.comics.org/issue/2564015/, fetched 2026-12-17): on sale 2023-08-16; on sale 2023-08-16: both sources agree"
    },
    "order": 10,
    "role": "tie-in",
    "relevant": [
     "x-men"
    ],
+   "seq": 601,
    "credits": {
     "writers": [
      "Ed Brisson"
@@ -300,7 +303,7 @@
    "date": {
     "cover": "2023-10",
     "onsale": "2023-08-23",
-    "source": "Marvel Database, \"Realm of X Vol 1 1\" (rev 11326257, fetched 2026-12-17): cover October 2023; Marvel Database, \"Realm of X Vol 1 1\" (rev 11326257, fetched 2026-12-17): release date August 23, 2023; Grand Comics Database, \"Realm of X (2023 series) #1\" (https://www.comics.org/issue/2564970/, fetched 2026-12-17): on sale 2023-08-23; on sale 2023-08-23: both sources agree"
+    "source": "Marvel Database, \"Realm of X Vol 1 1\" (rev 11326257, fetched 2026-12-18): cover October 2023; Marvel Database, \"Realm of X Vol 1 1\" (rev 11326257, fetched 2026-12-18): release date August 23, 2023; Grand Comics Database, \"Realm of X (2023 series) #1\" (https://www.comics.org/issue/2564970/, fetched 2026-12-17): on sale 2023-08-23; on sale 2023-08-23: both sources agree"
    },
    "order": 12,
    "role": "tie-in",
@@ -350,13 +353,14 @@
    "date": {
     "cover": "2023-10",
     "onsale": "2023-08-23",
-    "source": "Marvel Database, \"Jean Grey Vol 2 1\" (rev 11319223, fetched 2026-12-17): cover October 2023; Marvel Database, \"Jean Grey Vol 2 1\" (rev 11319223, fetched 2026-12-17): release date August 23, 2023; Grand Comics Database, \"Jean Grey (2023 series) #1\" (https://www.comics.org/issue/2564994/, fetched 2026-12-18): on sale 2023-08-23; on sale 2023-08-23: both sources agree"
+    "source": "Marvel Database, \"Jean Grey Vol 2 1\" (rev 11319223, fetched 2026-12-18): cover October 2023; Marvel Database, \"Jean Grey Vol 2 1\" (rev 11319223, fetched 2026-12-18): release date August 23, 2023; Grand Comics Database, \"Jean Grey (2023 series) #1\" (https://www.comics.org/issue/2564994/, fetched 2026-12-18): on sale 2023-08-23; on sale 2023-08-23: both sources agree"
    },
    "order": 14,
    "role": "tie-in",
    "relevant": [
     "x-men"
    ],
+   "seq": 1001,
    "credits": {
     "writers": [
      "Louise Simonson"
@@ -400,7 +404,7 @@
    "date": {
     "cover": "2023-10",
     "onsale": "2023-08-30",
-    "source": "Marvel Database, \"Ms. Marvel: The New Mutant Vol 1 1\" (rev 11323374, fetched 2026-12-17): cover October 2023; Marvel Database, \"Ms. Marvel: The New Mutant Vol 1 1\" (rev 11323374, fetched 2026-12-17): release date August 30, 2023; Grand Comics Database, \"Ms. Marvel: The New Mutant (2023 series) #1\" (https://www.comics.org/issue/2565934/, fetched 2026-12-17): on sale 2023-08-30; on sale 2023-08-30: both sources agree"
+    "source": "Marvel Database, \"Ms. Marvel: The New Mutant Vol 1 1\" (rev 11323374, fetched 2026-12-18): cover October 2023; Marvel Database, \"Ms. Marvel: The New Mutant Vol 1 1\" (rev 11323374, fetched 2026-12-18): release date August 30, 2023; Grand Comics Database, \"Ms. Marvel: The New Mutant (2023 series) #1\" (https://www.comics.org/issue/2565934/, fetched 2026-12-17): on sale 2023-08-30; on sale 2023-08-30: both sources agree"
    },
    "order": 16,
    "role": "tie-in",
@@ -452,7 +456,7 @@
    "date": {
     "cover": "2023-11",
     "onsale": "2023-09-13",
-    "source": "Marvel Database, \"Children of the Vault Vol 1 2\" (rev 11309803, fetched 2026-12-17): cover November 2023; Marvel Database, \"Children of the Vault Vol 1 2\" (rev 11309803, fetched 2026-12-17): release date September 13, 2023; Grand Comics Database, \"Children of the Vault (2023 series) #2\" (https://www.comics.org/issue/2568496/, fetched 2026-12-17): on sale 2023-09-13; on sale 2023-09-13: both sources agree"
+    "source": "Marvel Database, \"Children of the Vault Vol 1 2\" (rev 11309803, fetched 2026-12-18): cover November 2023; Marvel Database, \"Children of the Vault Vol 1 2\" (rev 11309803, fetched 2026-12-18): release date September 13, 2023; Grand Comics Database, \"Children of the Vault (2023 series) #2\" (https://www.comics.org/issue/2568496/, fetched 2026-12-17): on sale 2023-09-13; on sale 2023-09-13: both sources agree"
    },
    "order": 18,
    "role": "tie-in",
@@ -527,7 +531,7 @@
    "date": {
     "cover": "2023-11",
     "onsale": "2023-09-20",
-    "source": "Marvel Database, \"Uncanny Avengers Vol 4 2\" (rev 11334031, fetched 2026-12-17): cover November 2023; Marvel Database, \"Uncanny Avengers Vol 4 2\" (rev 11334031, fetched 2026-12-17): release date September 20, 2023; Grand Comics Database, \"Uncanny Avengers (2023 series) #2\" (https://www.comics.org/issue/2569718/, fetched 2026-12-17): on sale 2023-09-20; on sale 2023-09-20: both sources agree"
+    "source": "Marvel Database, \"Uncanny Avengers Vol 4 2\" (rev 11334031, fetched 2026-12-18): cover November 2023; Marvel Database, \"Uncanny Avengers Vol 4 2\" (rev 11334031, fetched 2026-12-18): release date September 20, 2023; Grand Comics Database, \"Uncanny Avengers (2023 series) #2\" (https://www.comics.org/issue/2569718/, fetched 2026-12-17): on sale 2023-09-20; on sale 2023-09-20: both sources agree"
    },
    "order": 21,
    "role": "tie-in",
@@ -550,7 +554,7 @@
    "date": {
     "cover": "2023-11",
     "onsale": "2023-09-20",
-    "source": "Marvel Database, \"Dark X-Men Vol 2 2\" (rev 11311217, fetched 2026-12-17): cover November 2023; Marvel Database, \"Dark X-Men Vol 2 2\" (rev 11311217, fetched 2026-12-17): release date September 20, 2023; Grand Comics Database, \"Dark X-Men (2023 series) #2\" (https://www.comics.org/issue/2569712/, fetched 2026-12-17): on sale 2023-09-20; on sale 2023-09-20: both sources agree"
+    "source": "Marvel Database, \"Dark X-Men Vol 2 2\" (rev 11311217, fetched 2026-12-18): cover November 2023; Marvel Database, \"Dark X-Men Vol 2 2\" (rev 11311217, fetched 2026-12-18): release date September 20, 2023; Grand Comics Database, \"Dark X-Men (2023 series) #2\" (https://www.comics.org/issue/2569712/, fetched 2026-12-17): on sale 2023-09-20; on sale 2023-09-20: both sources agree"
    },
    "order": 22,
    "role": "tie-in",
@@ -626,13 +630,14 @@
    "date": {
     "cover": "2023-11",
     "onsale": "2023-09-20",
-    "source": "Marvel Database, \"Alpha Flight Vol 5 2\" (rev 11303354, fetched 2026-12-17): cover November 2023; Marvel Database, \"Alpha Flight Vol 5 2\" (rev 11303354, fetched 2026-12-17): release date September 20, 2023; Grand Comics Database, \"Alpha Flight (2023 series) #2\" (https://www.comics.org/issue/2569709/, fetched 2026-12-17): on sale 2023-09-20; on sale 2023-09-20: both sources agree"
+    "source": "Marvel Database, \"Alpha Flight Vol 5 2\" (rev 11303354, fetched 2026-12-18): cover November 2023; Marvel Database, \"Alpha Flight Vol 5 2\" (rev 11303354, fetched 2026-12-18): release date September 20, 2023; Grand Comics Database, \"Alpha Flight (2023 series) #2\" (https://www.comics.org/issue/2569709/, fetched 2026-12-17): on sale 2023-09-20; on sale 2023-09-20: both sources agree"
    },
    "order": 25,
    "role": "tie-in",
    "relevant": [
     "x-men"
    ],
+   "seq": 801,
    "credits": {
     "writers": [
      "Ed Brisson"
@@ -651,13 +656,14 @@
    "date": {
     "cover": "2023-11",
     "onsale": "2023-09-20",
-    "source": "Marvel Database, \"Uncanny Spider-Man Vol 1 1\" (rev 11334073, fetched 2026-12-17): cover November 2023; Marvel Database, \"Uncanny Spider-Man Vol 1 1\" (rev 11334073, fetched 2026-12-17): release date September 20, 2023; Grand Comics Database, \"Uncanny Spider-Man (2023 series) #1\" (https://www.comics.org/issue/2569708/, fetched 2026-12-18): on sale 2023-09-20; on sale 2023-09-20: both sources agree"
+    "source": "Marvel Database, \"Uncanny Spider-Man Vol 1 1\" (rev 11334073, fetched 2026-12-18): cover November 2023; Marvel Database, \"Uncanny Spider-Man Vol 1 1\" (rev 11334073, fetched 2026-12-18): release date September 20, 2023; Grand Comics Database, \"Uncanny Spider-Man (2023 series) #1\" (https://www.comics.org/issue/2569708/, fetched 2026-12-18): on sale 2023-09-20; on sale 2023-09-20: both sources agree"
    },
    "order": 26,
    "role": "tie-in",
    "relevant": [
     "x-men"
    ],
+   "seq": 802,
    "credits": {
     "writers": [
      "Simon Spurrier"
@@ -676,7 +682,7 @@
    "date": {
     "cover": "2023-11",
     "onsale": "2023-09-27",
-    "source": "Marvel Database, \"Realm of X Vol 1 2\" (rev 11326258, fetched 2026-12-17): cover November 2023; Marvel Database, \"Realm of X Vol 1 2\" (rev 11326258, fetched 2026-12-17): release date September 27, 2023; Grand Comics Database, \"Realm of X (2023 series) #2\" (https://www.comics.org/issue/2571178/, fetched 2026-12-17): on sale 2023-09-27; on sale 2023-09-27: both sources agree"
+    "source": "Marvel Database, \"Realm of X Vol 1 2\" (rev 11326258, fetched 2026-12-18): cover November 2023; Marvel Database, \"Realm of X Vol 1 2\" (rev 11326258, fetched 2026-12-18): release date September 27, 2023; Grand Comics Database, \"Realm of X (2023 series) #2\" (https://www.comics.org/issue/2571178/, fetched 2026-12-17): on sale 2023-09-27; on sale 2023-09-27: both sources agree"
    },
    "order": 27,
    "role": "tie-in",
@@ -701,7 +707,7 @@
    "date": {
     "cover": "2023-11",
     "onsale": "2023-09-27",
-    "source": "Marvel Database, \"Ms. Marvel: The New Mutant Vol 1 2\" (rev 11323375, fetched 2026-12-17): cover November 2023; Marvel Database, \"Ms. Marvel: The New Mutant Vol 1 2\" (rev 11323375, fetched 2026-12-17): release date September 27, 2023; Grand Comics Database, \"Ms. Marvel: The New Mutant (2023 series) #2\" (https://www.comics.org/issue/2570906/, fetched 2026-12-17): on sale 2023-09-27; on sale 2023-09-27: both sources agree"
+    "source": "Marvel Database, \"Ms. Marvel: The New Mutant Vol 1 2\" (rev 11323375, fetched 2026-12-18): cover November 2023; Marvel Database, \"Ms. Marvel: The New Mutant Vol 1 2\" (rev 11323375, fetched 2026-12-18): release date September 27, 2023; Grand Comics Database, \"Ms. Marvel: The New Mutant (2023 series) #2\" (https://www.comics.org/issue/2570906/, fetched 2026-12-17): on sale 2023-09-27; on sale 2023-09-27: both sources agree"
    },
    "order": 28,
    "role": "tie-in",
@@ -728,13 +734,14 @@
    "date": {
     "cover": "2023-11",
     "onsale": "2023-09-27",
-    "source": "Marvel Database, \"Jean Grey Vol 2 2\" (rev 11319224, fetched 2026-12-17): cover November 2023; Marvel Database, \"Jean Grey Vol 2 2\" (rev 11319224, fetched 2026-12-17): release date September 27, 2023; Grand Comics Database, \"Jean Grey (2023 series) #2\" (https://www.comics.org/issue/2571174/, fetched 2026-12-18): on sale 2023-09-27; on sale 2023-09-27: both sources agree"
+    "source": "Marvel Database, \"Jean Grey Vol 2 2\" (rev 11319224, fetched 2026-12-18): cover November 2023; Marvel Database, \"Jean Grey Vol 2 2\" (rev 11319224, fetched 2026-12-18): release date September 27, 2023; Grand Comics Database, \"Jean Grey (2023 series) #2\" (https://www.comics.org/issue/2571174/, fetched 2026-12-18): on sale 2023-09-27; on sale 2023-09-27: both sources agree"
    },
    "order": 29,
    "role": "tie-in",
    "relevant": [
     "x-men"
    ],
+   "seq": 1001,
    "credits": {
     "writers": [
      "Louise Simonson"
@@ -881,7 +888,7 @@
    "date": {
     "cover": "2023-12",
     "onsale": "2023-10-18",
-    "source": "Marvel Database, \"Children of the Vault Vol 1 3\" (rev 11309804, fetched 2026-12-17): cover December 2023; Marvel Database, \"Children of the Vault Vol 1 3\" (rev 11309804, fetched 2026-12-17): release date October 18, 2023; Grand Comics Database, \"Children of the Vault (2023 series) #3\" (https://www.comics.org/issue/2574277/, fetched 2026-12-17): on sale 2023-10-18; on sale 2023-10-18: both sources agree"
+    "source": "Marvel Database, \"Children of the Vault Vol 1 3\" (rev 11309804, fetched 2026-12-18): cover December 2023; Marvel Database, \"Children of the Vault Vol 1 3\" (rev 11309804, fetched 2026-12-18): release date October 18, 2023; Grand Comics Database, \"Children of the Vault (2023 series) #3\" (https://www.comics.org/issue/2574277/, fetched 2026-12-17): on sale 2023-10-18; on sale 2023-10-18: both sources agree"
    },
    "order": 35,
    "role": "tie-in",
@@ -906,11 +913,12 @@
    "date": {
     "cover": "2023-11",
     "onsale": "2023-10-18",
-    "source": "Marvel Database, \"Invincible Iron Man Vol 5 11\" (rev 11318297, fetched 2026-12-17): cover November 2023; Marvel Database, \"Invincible Iron Man Vol 5 11\" (rev 11318297, fetched 2026-12-17): release date October 18, 2023; Grand Comics Database, \"Invincible Iron Man (2023 series) #11 (661)\" (https://www.comics.org/issue/2574268/, fetched 2026-12-18): on sale 2023-10-18; on sale 2023-10-18: both sources agree"
+    "source": "Marvel Database, \"Invincible Iron Man Vol 5 11\" (rev 11318297, fetched 2026-12-18): cover November 2023; Marvel Database, \"Invincible Iron Man Vol 5 11\" (rev 11318297, fetched 2026-12-18): release date October 18, 2023; Grand Comics Database, \"Invincible Iron Man (2023 series) #11 (661)\" (https://www.comics.org/issue/2574268/, fetched 2026-12-18): on sale 2023-10-18; on sale 2023-10-18: both sources agree"
    },
    "order": 36,
    "role": "tie-in",
    "relevant": [],
+   "seq": 1000001,
    "credits": {
     "writers": [
      "Gerry Duggan"
@@ -929,7 +937,7 @@
    "date": {
     "cover": "2023-12",
     "onsale": "2023-10-25",
-    "source": "Marvel Database, \"Uncanny Avengers Vol 4 3\" (rev 11334032, fetched 2026-12-17): cover December 2023; Marvel Database, \"Uncanny Avengers Vol 4 3\" (rev 11334032, fetched 2026-12-17): release date October 25, 2023; Grand Comics Database, \"Uncanny Avengers (2023 series) #3\" (https://www.comics.org/issue/2574702/, fetched 2026-12-17): on sale 2023-10-25; on sale 2023-10-25: both sources agree"
+    "source": "Marvel Database, \"Uncanny Avengers Vol 4 3\" (rev 11334032, fetched 2026-12-18): cover December 2023; Marvel Database, \"Uncanny Avengers Vol 4 3\" (rev 11334032, fetched 2026-12-18): release date October 25, 2023; Grand Comics Database, \"Uncanny Avengers (2023 series) #3\" (https://www.comics.org/issue/2574702/, fetched 2026-12-17): on sale 2023-10-25; on sale 2023-10-25: both sources agree"
    },
    "order": 37,
    "role": "tie-in",
@@ -952,7 +960,7 @@
    "date": {
     "cover": "2023-12",
     "onsale": "2023-10-25",
-    "source": "Marvel Database, \"Dark X-Men Vol 2 3\" (rev 11311218, fetched 2026-12-17): cover December 2023; Marvel Database, \"Dark X-Men Vol 2 3\" (rev 11311218, fetched 2026-12-17): release date October 25, 2023; Grand Comics Database, \"Dark X-Men (2023 series) #3\" (https://www.comics.org/issue/2574692/, fetched 2026-12-17): on sale 2023-10-25; on sale 2023-10-25: both sources agree"
+    "source": "Marvel Database, \"Dark X-Men Vol 2 3\" (rev 11311218, fetched 2026-12-18): cover December 2023; Marvel Database, \"Dark X-Men Vol 2 3\" (rev 11311218, fetched 2026-12-18): release date October 25, 2023; Grand Comics Database, \"Dark X-Men (2023 series) #3\" (https://www.comics.org/issue/2574692/, fetched 2026-12-17): on sale 2023-10-25; on sale 2023-10-25: both sources agree"
    },
    "order": 38,
    "role": "tie-in",
@@ -977,7 +985,7 @@
    "date": {
     "cover": "2023-12",
     "onsale": "2023-10-25",
-    "source": "Marvel Database, \"Realm of X Vol 1 3\" (rev 11326259, fetched 2026-12-17): cover December 2023; Marvel Database, \"Realm of X Vol 1 3\" (rev 11326259, fetched 2026-12-17): release date October 25, 2023; Grand Comics Database, \"Realm of X (2023 series) #3\" (https://www.comics.org/issue/2574700/, fetched 2026-12-17): on sale 2023-10-25; on sale 2023-10-25: both sources agree"
+    "source": "Marvel Database, \"Realm of X Vol 1 3\" (rev 11326259, fetched 2026-12-18): cover December 2023; Marvel Database, \"Realm of X Vol 1 3\" (rev 11326259, fetched 2026-12-18): release date October 25, 2023; Grand Comics Database, \"Realm of X (2023 series) #3\" (https://www.comics.org/issue/2574700/, fetched 2026-12-17): on sale 2023-10-25; on sale 2023-10-25: both sources agree"
    },
    "order": 39,
    "role": "tie-in",
@@ -1002,7 +1010,7 @@
    "date": {
     "cover": "2023-12",
     "onsale": "2023-10-25",
-    "source": "Marvel Database, \"Ms. Marvel: The New Mutant Vol 1 3\" (rev 11323376, fetched 2026-12-17): cover December 2023; Marvel Database, \"Ms. Marvel: The New Mutant Vol 1 3\" (rev 11323376, fetched 2026-12-17): release date October 25, 2023; Grand Comics Database, \"Ms. Marvel: The New Mutant (2023 series) #3\" (https://www.comics.org/issue/2575009/, fetched 2026-12-17): on sale 2023-10-25; on sale 2023-10-25: both sources agree"
+    "source": "Marvel Database, \"Ms. Marvel: The New Mutant Vol 1 3\" (rev 11323376, fetched 2026-12-18): cover December 2023; Marvel Database, \"Ms. Marvel: The New Mutant Vol 1 3\" (rev 11323376, fetched 2026-12-18): release date October 25, 2023; Grand Comics Database, \"Ms. Marvel: The New Mutant (2023 series) #3\" (https://www.comics.org/issue/2575009/, fetched 2026-12-17): on sale 2023-10-25; on sale 2023-10-25: both sources agree"
    },
    "order": 40,
    "role": "tie-in",
@@ -1029,13 +1037,14 @@
    "date": {
     "cover": "2023-12",
     "onsale": "2023-10-25",
-    "source": "Marvel Database, \"Alpha Flight Vol 5 3\" (rev 11303355, fetched 2026-12-17): cover December 2023; Marvel Database, \"Alpha Flight Vol 5 3\" (rev 11303355, fetched 2026-12-17): release date October 25, 2023; Grand Comics Database, \"Alpha Flight (2023 series) #3\" (https://www.comics.org/issue/2574690/, fetched 2026-12-17): on sale 2023-10-25; on sale 2023-10-25: both sources agree"
+    "source": "Marvel Database, \"Alpha Flight Vol 5 3\" (rev 11303355, fetched 2026-12-18): cover December 2023; Marvel Database, \"Alpha Flight Vol 5 3\" (rev 11303355, fetched 2026-12-18): release date October 25, 2023; Grand Comics Database, \"Alpha Flight (2023 series) #3\" (https://www.comics.org/issue/2574690/, fetched 2026-12-17): on sale 2023-10-25; on sale 2023-10-25: both sources agree"
    },
    "order": 41,
    "role": "tie-in",
    "relevant": [
     "x-men"
    ],
+   "seq": 1001,
    "credits": {
     "writers": [
      "Ed Brisson"
@@ -1054,13 +1063,14 @@
    "date": {
     "cover": "2023-12",
     "onsale": "2023-10-25",
-    "source": "Marvel Database, \"Jean Grey Vol 2 3\" (rev 11319225, fetched 2026-12-17): cover December 2023; Marvel Database, \"Jean Grey Vol 2 3\" (rev 11319225, fetched 2026-12-17): release date October 25, 2023; Grand Comics Database, \"Jean Grey (2023 series) #3\" (https://www.comics.org/issue/2574693/, fetched 2026-12-18): on sale 2023-10-25; on sale 2023-10-25: both sources agree"
+    "source": "Marvel Database, \"Jean Grey Vol 2 3\" (rev 11319225, fetched 2026-12-18): cover December 2023; Marvel Database, \"Jean Grey Vol 2 3\" (rev 11319225, fetched 2026-12-18): release date October 25, 2023; Grand Comics Database, \"Jean Grey (2023 series) #3\" (https://www.comics.org/issue/2574693/, fetched 2026-12-18): on sale 2023-10-25; on sale 2023-10-25: both sources agree"
    },
    "order": 42,
    "role": "tie-in",
    "relevant": [
     "x-men"
    ],
+   "seq": 1002,
    "credits": {
     "writers": [
      "Louise Simonson"
@@ -1079,13 +1089,14 @@
    "date": {
     "cover": "2023-12",
     "onsale": "2023-10-25",
-    "source": "Marvel Database, \"Uncanny Spider-Man Vol 1 2\" (rev 11334074, fetched 2026-12-17): cover December 2023; Marvel Database, \"Uncanny Spider-Man Vol 1 2\" (rev 11334074, fetched 2026-12-17): release date October 25, 2023; Grand Comics Database, \"Uncanny Spider-Man (2023 series) #2\" (https://www.comics.org/issue/2574706/, fetched 2026-12-18): on sale 2023-10-25; on sale 2023-10-25: both sources agree"
+    "source": "Marvel Database, \"Uncanny Spider-Man Vol 1 2\" (rev 11334074, fetched 2026-12-18): cover December 2023; Marvel Database, \"Uncanny Spider-Man Vol 1 2\" (rev 11334074, fetched 2026-12-18): release date October 25, 2023; Grand Comics Database, \"Uncanny Spider-Man (2023 series) #2\" (https://www.comics.org/issue/2574706/, fetched 2026-12-18): on sale 2023-10-25; on sale 2023-10-25: both sources agree"
    },
    "order": 43,
    "role": "tie-in",
    "relevant": [
     "x-men"
    ],
+   "seq": 1003,
    "credits": {
     "writers": [
      "Simon Spurrier"
@@ -1154,7 +1165,7 @@
    "date": {
     "cover": "2024-01",
     "onsale": "2023-11-15",
-    "source": "Marvel Database, \"Uncanny Avengers Vol 4 4\" (rev 11334033, fetched 2026-12-17): cover January 2024; Marvel Database, \"Uncanny Avengers Vol 4 4\" (rev 11334033, fetched 2026-12-17): release date November 15, 2023; Grand Comics Database, \"Uncanny Avengers (2023 series) #4\" (https://www.comics.org/issue/2580055/, fetched 2026-12-17): on sale 2023-11-15; on sale 2023-11-15: both sources agree"
+    "source": "Marvel Database, \"Uncanny Avengers Vol 4 4\" (rev 11334033, fetched 2026-12-18): cover January 2024; Marvel Database, \"Uncanny Avengers Vol 4 4\" (rev 11334033, fetched 2026-12-18): release date November 15, 2023; Grand Comics Database, \"Uncanny Avengers (2023 series) #4\" (https://www.comics.org/issue/2580055/, fetched 2026-12-17): on sale 2023-11-15; on sale 2023-11-15: both sources agree"
    },
    "order": 46,
    "role": "tie-in",
@@ -1177,7 +1188,7 @@
    "date": {
     "cover": "2024-01",
     "onsale": "2023-11-15",
-    "source": "Marvel Database, \"Dark X-Men Vol 2 4\" (rev 11311220, fetched 2026-12-17): cover January 2024; Marvel Database, \"Dark X-Men Vol 2 4\" (rev 11311220, fetched 2026-12-17): release date November 15, 2023; Grand Comics Database, \"Dark X-Men (2023 series) #4\" (https://www.comics.org/issue/2580046/, fetched 2026-12-17): on sale 2023-11-15; on sale 2023-11-15: both sources agree"
+    "source": "Marvel Database, \"Dark X-Men Vol 2 4\" (rev 11311220, fetched 2026-12-18): cover January 2024; Marvel Database, \"Dark X-Men Vol 2 4\" (rev 11311220, fetched 2026-12-18): release date November 15, 2023; Grand Comics Database, \"Dark X-Men (2023 series) #4\" (https://www.comics.org/issue/2580046/, fetched 2026-12-17): on sale 2023-11-15; on sale 2023-11-15: both sources agree"
    },
    "order": 47,
    "role": "tie-in",
@@ -1202,7 +1213,7 @@
    "date": {
     "cover": "2024-01",
     "onsale": "2023-11-15",
-    "source": "Marvel Database, \"Children of the Vault Vol 1 4\" (rev 11309805, fetched 2026-12-17): cover January 2024; Marvel Database, \"Children of the Vault Vol 1 4\" (rev 11309805, fetched 2026-12-17): release date November 15, 2023; Grand Comics Database, \"Children of the Vault (2023 series) #4\" (https://www.comics.org/issue/2583526/, fetched 2026-12-17): on sale 2023-11-15; on sale 2023-11-15: both sources agree"
+    "source": "Marvel Database, \"Children of the Vault Vol 1 4\" (rev 11309805, fetched 2026-12-18): cover January 2024; Marvel Database, \"Children of the Vault Vol 1 4\" (rev 11309805, fetched 2026-12-18): release date November 15, 2023; Grand Comics Database, \"Children of the Vault (2023 series) #4\" (https://www.comics.org/issue/2583526/, fetched 2026-12-17): on sale 2023-11-15; on sale 2023-11-15: both sources agree"
    },
    "order": 48,
    "role": "tie-in",
@@ -1277,13 +1288,14 @@
    "date": {
     "cover": "2024-01",
     "onsale": "2023-11-08",
-    "source": "Marvel Database, \"Uncanny Spider-Man Vol 1 3\" (rev 11334075, fetched 2026-12-17): cover January 2024; Marvel Database, \"Uncanny Spider-Man Vol 1 3\" (rev 11334075, fetched 2026-12-17): release date November 8, 2023; Grand Comics Database, \"Uncanny Spider-Man (2023 series) #3\" (https://www.comics.org/issue/2577566/, fetched 2026-12-18): on sale 2023-11-08; on sale 2023-11-08: both sources agree"
+    "source": "Marvel Database, \"Uncanny Spider-Man Vol 1 3\" (rev 11334075, fetched 2026-12-18): cover January 2024; Marvel Database, \"Uncanny Spider-Man Vol 1 3\" (rev 11334075, fetched 2026-12-18): release date November 8, 2023; Grand Comics Database, \"Uncanny Spider-Man (2023 series) #3\" (https://www.comics.org/issue/2577566/, fetched 2026-12-18): on sale 2023-11-08; on sale 2023-11-08: both sources agree"
    },
    "order": 51,
    "role": "tie-in",
    "relevant": [
     "x-men"
    ],
+   "seq": 701,
    "credits": {
     "writers": [
      "Simon Spurrier"
@@ -1302,13 +1314,14 @@
    "date": {
     "cover": "2024-01",
     "onsale": "2023-11-15",
-    "source": "Marvel Database, \"Alpha Flight Vol 5 4\" (rev 11303356, fetched 2026-12-17): cover January 2024; Marvel Database, \"Alpha Flight Vol 5 4\" (rev 11303356, fetched 2026-12-17): release date November 15, 2023; Grand Comics Database, \"Alpha Flight (2023 series) #4\" (https://www.comics.org/issue/2580023/, fetched 2026-12-17): on sale 2023-11-15; on sale 2023-11-15: both sources agree"
+    "source": "Marvel Database, \"Alpha Flight Vol 5 4\" (rev 11303356, fetched 2026-12-18): cover January 2024; Marvel Database, \"Alpha Flight Vol 5 4\" (rev 11303356, fetched 2026-12-18): release date November 15, 2023; Grand Comics Database, \"Alpha Flight (2023 series) #4\" (https://www.comics.org/issue/2580023/, fetched 2026-12-17): on sale 2023-11-15; on sale 2023-11-15: both sources agree"
    },
    "order": 52,
    "role": "tie-in",
    "relevant": [
     "x-men"
    ],
+   "seq": 702,
    "credits": {
     "writers": [
      "Ed Brisson"
@@ -1327,13 +1340,14 @@
    "date": {
     "cover": "2024-01",
     "onsale": "2023-11-15",
-    "source": "Marvel Database, \"Jean Grey Vol 2 4\" (rev 11319226, fetched 2026-12-17): cover January 2024; Marvel Database, \"Jean Grey Vol 2 4\" (rev 11319226, fetched 2026-12-17): release date November 15, 2023; Grand Comics Database, \"Jean Grey (2023 series) #4\" (https://www.comics.org/issue/2580048/, fetched 2026-12-18): on sale 2023-11-15; on sale 2023-11-15: both sources agree"
+    "source": "Marvel Database, \"Jean Grey Vol 2 4\" (rev 11319226, fetched 2026-12-18): cover January 2024; Marvel Database, \"Jean Grey Vol 2 4\" (rev 11319226, fetched 2026-12-18): release date November 15, 2023; Grand Comics Database, \"Jean Grey (2023 series) #4\" (https://www.comics.org/issue/2580048/, fetched 2026-12-18): on sale 2023-11-15; on sale 2023-11-15: both sources agree"
    },
    "order": 53,
    "role": "tie-in",
    "relevant": [
     "x-men"
    ],
+   "seq": 703,
    "credits": {
     "writers": [
      "Louise Simonson"
@@ -1377,11 +1391,12 @@
    "date": {
     "cover": "2024-01",
     "onsale": "2023-11-22",
-    "source": "Marvel Database, \"Invincible Iron Man Vol 5 12\" (rev 11318298, fetched 2026-12-17): cover January 2024; Marvel Database, \"Invincible Iron Man Vol 5 12\" (rev 11318298, fetched 2026-12-17): release date November 22, 2023; Grand Comics Database, \"Invincible Iron Man (2023 series) #12 (662)\" (https://www.comics.org/issue/2581914/, fetched 2026-12-18): on sale 2023-11-22; on sale 2023-11-22: both sources agree"
+    "source": "Marvel Database, \"Invincible Iron Man Vol 5 12\" (rev 11318298, fetched 2026-12-18): cover January 2024; Marvel Database, \"Invincible Iron Man Vol 5 12\" (rev 11318298, fetched 2026-12-18): release date November 22, 2023; Grand Comics Database, \"Invincible Iron Man (2023 series) #12 (662)\" (https://www.comics.org/issue/2581914/, fetched 2026-12-18): on sale 2023-11-22; on sale 2023-11-22: both sources agree"
    },
    "order": 55,
    "role": "tie-in",
    "relevant": [],
+   "seq": 801,
    "credits": {
     "writers": [
      "Gerry Duggan"
@@ -1400,13 +1415,14 @@
    "date": {
     "cover": "2024-01",
     "onsale": "2023-11-22",
-    "source": "Marvel Database, \"Uncanny Spider-Man Vol 1 4\" (rev 11334076, fetched 2026-12-17): cover January 2024; Marvel Database, \"Uncanny Spider-Man Vol 1 4\" (rev 11334076, fetched 2026-12-17): release date November 22, 2023; Grand Comics Database, \"Uncanny Spider-Man (2023 series) #4\" (https://www.comics.org/issue/2581920/, fetched 2026-12-18): on sale 2023-11-22; on sale 2023-11-22: both sources agree"
+    "source": "Marvel Database, \"Uncanny Spider-Man Vol 1 4\" (rev 11334076, fetched 2026-12-18): cover January 2024; Marvel Database, \"Uncanny Spider-Man Vol 1 4\" (rev 11334076, fetched 2026-12-18): release date November 22, 2023; Grand Comics Database, \"Uncanny Spider-Man (2023 series) #4\" (https://www.comics.org/issue/2581920/, fetched 2026-12-18): on sale 2023-11-22; on sale 2023-11-22: both sources agree"
    },
    "order": 56,
    "role": "tie-in",
    "relevant": [
     "x-men"
    ],
+   "seq": 802,
    "credits": {
     "writers": [
      "Simon Spurrier"
@@ -1425,7 +1441,7 @@
    "date": {
     "cover": "2024-01",
     "onsale": "2023-11-29",
-    "source": "Marvel Database, \"Realm of X Vol 1 4\" (rev 11326260, fetched 2026-12-17): cover January 2024; Marvel Database, \"Realm of X Vol 1 4\" (rev 11326260, fetched 2026-12-17): release date November 29, 2023; Grand Comics Database, \"Realm of X (2023 series) #4\" (https://www.comics.org/issue/2585394/, fetched 2026-12-17): on sale 2023-11-29; on sale 2023-11-29: both sources agree"
+    "source": "Marvel Database, \"Realm of X Vol 1 4\" (rev 11326260, fetched 2026-12-18): cover January 2024; Marvel Database, \"Realm of X Vol 1 4\" (rev 11326260, fetched 2026-12-18): release date November 29, 2023; Grand Comics Database, \"Realm of X (2023 series) #4\" (https://www.comics.org/issue/2585394/, fetched 2026-12-17): on sale 2023-11-29; on sale 2023-11-29: both sources agree"
    },
    "order": 57,
    "role": "tie-in",
@@ -1451,7 +1467,7 @@
    "date": {
     "cover": "2024-01",
     "onsale": "2023-11-29",
-    "source": "Marvel Database, \"Ms. Marvel: The New Mutant Vol 1 4\" (rev 11323377, fetched 2026-12-17): cover January 2024; Marvel Database, \"Ms. Marvel: The New Mutant Vol 1 4\" (rev 11323377, fetched 2026-12-17): release date November 29, 2023; Grand Comics Database, \"Ms. Marvel: The New Mutant (2023 series) #4\" (https://www.comics.org/issue/2585585/, fetched 2026-12-17): on sale 2023-11-29; on sale 2023-11-29: both sources agree"
+    "source": "Marvel Database, \"Ms. Marvel: The New Mutant Vol 1 4\" (rev 11323377, fetched 2026-12-18): cover January 2024; Marvel Database, \"Ms. Marvel: The New Mutant Vol 1 4\" (rev 11323377, fetched 2026-12-18): release date November 29, 2023; Grand Comics Database, \"Ms. Marvel: The New Mutant (2023 series) #4\" (https://www.comics.org/issue/2585585/, fetched 2026-12-17): on sale 2023-11-29; on sale 2023-11-29: both sources agree"
    },
    "order": 58,
    "role": "tie-in",
@@ -1478,7 +1494,7 @@
    "date": {
     "cover": "2024-02",
     "onsale": "2023-12-13",
-    "source": "Marvel Database, \"Dark X-Men Vol 2 5\" (rev 11311221, fetched 2026-12-17): cover February 2024; Marvel Database, \"Dark X-Men Vol 2 5\" (rev 11311221, fetched 2026-12-17): release date December 13, 2023; Grand Comics Database, \"Dark X-Men (2023 series) #5\" (https://www.comics.org/issue/2589135/, fetched 2026-12-17): on sale 2023-12-13; on sale 2023-12-13: both sources agree"
+    "source": "Marvel Database, \"Dark X-Men Vol 2 5\" (rev 11311221, fetched 2026-12-18): cover February 2024; Marvel Database, \"Dark X-Men Vol 2 5\" (rev 11311221, fetched 2026-12-18): release date December 13, 2023; Grand Comics Database, \"Dark X-Men (2023 series) #5\" (https://www.comics.org/issue/2589135/, fetched 2026-12-17): on sale 2023-12-13; on sale 2023-12-13: both sources agree"
    },
    "order": 59,
    "role": "tie-in",
@@ -1528,7 +1544,7 @@
    "date": {
     "cover": "2024-02",
     "onsale": "2023-12-20",
-    "source": "Marvel Database, \"Uncanny Avengers Vol 4 5\" (rev 11334034, fetched 2026-12-17): cover February 2024; Marvel Database, \"Uncanny Avengers Vol 4 5\" (rev 11334034, fetched 2026-12-17): release date December 20, 2023; Grand Comics Database, \"Uncanny Avengers (2023 series) #5\" (https://www.comics.org/issue/2590812/, fetched 2026-12-17): on sale 2023-12-20; on sale 2023-12-20: both sources agree"
+    "source": "Marvel Database, \"Uncanny Avengers Vol 4 5\" (rev 11334034, fetched 2026-12-18): cover February 2024; Marvel Database, \"Uncanny Avengers Vol 4 5\" (rev 11334034, fetched 2026-12-18): release date December 20, 2023; Grand Comics Database, \"Uncanny Avengers (2023 series) #5\" (https://www.comics.org/issue/2590812/, fetched 2026-12-17): on sale 2023-12-20; on sale 2023-12-20: both sources agree"
    },
    "order": 61,
    "role": "tie-in",
@@ -1626,13 +1642,14 @@
    "date": {
     "cover": "2024-02",
     "onsale": "2023-12-06",
-    "source": "Marvel Database, \"Alpha Flight Vol 5 5\" (rev 11303357, fetched 2026-12-17): cover February 2024; Marvel Database, \"Alpha Flight Vol 5 5\" (rev 11303357, fetched 2026-12-17): release date December 6, 2023; Grand Comics Database, \"Alpha Flight (2023 series) #5\" (https://www.comics.org/issue/2587609/, fetched 2026-12-17): on sale 2023-12-06; on sale 2023-12-06: both sources agree"
+    "source": "Marvel Database, \"Alpha Flight Vol 5 5\" (rev 11303357, fetched 2026-12-18): cover February 2024; Marvel Database, \"Alpha Flight Vol 5 5\" (rev 11303357, fetched 2026-12-18): release date December 6, 2023; Grand Comics Database, \"Alpha Flight (2023 series) #5\" (https://www.comics.org/issue/2587609/, fetched 2026-12-17): on sale 2023-12-06; on sale 2023-12-06: both sources agree"
    },
    "order": 65,
    "role": "tie-in",
    "relevant": [
     "x-men"
    ],
+   "seq": 601,
    "credits": {
     "writers": [
      "Ed Brisson"
@@ -1652,11 +1669,12 @@
    "date": {
     "cover": "2024-02",
     "onsale": "2023-12-06",
-    "source": "Marvel Database, \"Invincible Iron Man Vol 5 13\" (rev 11318299, fetched 2026-12-17): cover February 2024; Marvel Database, \"Invincible Iron Man Vol 5 13\" (rev 11318299, fetched 2026-12-17): release date December 6, 2023; Grand Comics Database, \"Invincible Iron Man (2023 series) #13 (663)\" (https://www.comics.org/issue/2587610/, fetched 2026-12-18): on sale 2023-12-06; on sale 2023-12-06: both sources agree"
+    "source": "Marvel Database, \"Invincible Iron Man Vol 5 13\" (rev 11318299, fetched 2026-12-18): cover February 2024; Marvel Database, \"Invincible Iron Man Vol 5 13\" (rev 11318299, fetched 2026-12-18): release date December 6, 2023; Grand Comics Database, \"Invincible Iron Man (2023 series) #13 (663)\" (https://www.comics.org/issue/2587610/, fetched 2026-12-18): on sale 2023-12-06; on sale 2023-12-06: both sources agree"
    },
    "order": 66,
    "role": "tie-in",
    "relevant": [],
+   "seq": 602,
    "credits": {
     "writers": [
      "Gerry Duggan"
@@ -1675,13 +1693,14 @@
    "date": {
     "cover": "2024-02",
     "onsale": "2023-12-20",
-    "source": "Marvel Database, \"Uncanny Spider-Man Vol 1 5\" (rev 11334077, fetched 2026-12-17): cover February 2024; Marvel Database, \"Uncanny Spider-Man Vol 1 5\" (rev 11334077, fetched 2026-12-17): release date December 20, 2023; Grand Comics Database, \"Uncanny Spider-Man (2023 series) #5\" (https://www.comics.org/issue/2590813/, fetched 2026-12-18): on sale 2023-12-20; on sale 2023-12-20: both sources agree"
+    "source": "Marvel Database, \"Uncanny Spider-Man Vol 1 5\" (rev 11334077, fetched 2026-12-18): cover February 2024; Marvel Database, \"Uncanny Spider-Man Vol 1 5\" (rev 11334077, fetched 2026-12-18): release date December 20, 2023; Grand Comics Database, \"Uncanny Spider-Man (2023 series) #5\" (https://www.comics.org/issue/2590813/, fetched 2026-12-18): on sale 2023-12-20; on sale 2023-12-20: both sources agree"
    },
    "order": 67,
    "role": "tie-in",
    "relevant": [
     "x-men"
    ],
+   "seq": 603,
    "credits": {
     "writers": [
      "Simon Spurrier"

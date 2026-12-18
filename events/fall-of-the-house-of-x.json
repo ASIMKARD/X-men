@@ -87,13 +87,14 @@
    "date": {
     "cover": "2024-03",
     "onsale": "2024-01-17",
-    "source": "Marvel Database, \"Cable Vol 5 1\" (rev 11308191, fetched 2026-12-17): cover March 2024; Marvel Database, \"Cable Vol 5 1\" (rev 11308191, fetched 2026-12-17): release date January 17, 2024; Grand Comics Database, \"Cable (2024 series) #1\" (https://www.comics.org/issue/2600099/, fetched 2026-12-17): on sale 2024-01-17; on sale 2024-01-17: both sources agree"
+    "source": "Marvel Database, \"Cable Vol 5 1\" (rev 11308191, fetched 2026-12-18): cover March 2024; Marvel Database, \"Cable Vol 5 1\" (rev 11308191, fetched 2026-12-18): release date January 17, 2024; Grand Comics Database, \"Cable (2024 series) #1\" (https://www.comics.org/issue/2600099/, fetched 2026-12-17): on sale 2024-01-17; on sale 2024-01-17: both sources agree"
    },
    "order": 4,
    "role": "tie-in",
    "relevant": [
     "x-men"
    ],
+   "seq": 601,
    "credits": {
     "writers": [
      "Fabian Nicieza"
@@ -112,11 +113,12 @@
    "date": {
     "cover": "2024-03",
     "onsale": "2024-01-17",
-    "source": "Marvel Database, \"Invincible Iron Man Vol 5 14\" (rev 11318301, fetched 2026-12-17): cover March 2024; Marvel Database, \"Invincible Iron Man Vol 5 14\" (rev 11318301, fetched 2026-12-17): release date January 17, 2024; Grand Comics Database, \"Invincible Iron Man (2023 series) #14 (664)\" (https://www.comics.org/issue/2600116/, fetched 2026-12-18): on sale 2024-01-17; on sale 2024-01-17: both sources agree"
+    "source": "Marvel Database, \"Invincible Iron Man Vol 5 14\" (rev 11318301, fetched 2026-12-18): cover March 2024; Marvel Database, \"Invincible Iron Man Vol 5 14\" (rev 11318301, fetched 2026-12-18): release date January 17, 2024; Grand Comics Database, \"Invincible Iron Man (2023 series) #14 (664)\" (https://www.comics.org/issue/2600116/, fetched 2026-12-18): on sale 2024-01-17; on sale 2024-01-17: both sources agree"
    },
    "order": 5,
    "role": "tie-in",
    "relevant": [],
+   "seq": 602,
    "credits": {
     "writers": [
      "Gerry Duggan"
@@ -135,13 +137,14 @@
    "date": {
     "cover": "2024-03",
     "onsale": "2024-01-24",
-    "source": "Marvel Database, \"Resurrection of Magneto Vol 1 1\" (rev 11326329, fetched 2026-12-17): cover March 2024; Marvel Database, \"Resurrection of Magneto Vol 1 1\" (rev 11326329, fetched 2026-12-17): release date January 24, 2024; Grand Comics Database, \"Resurrection of Magneto (2024 series) #1\" (https://www.comics.org/issue/2603159/, fetched 2026-12-18): on sale 2024-01-24; on sale 2024-01-24: both sources agree"
+    "source": "Marvel Database, \"Resurrection of Magneto Vol 1 1\" (rev 11326329, fetched 2026-12-18): cover March 2024; Marvel Database, \"Resurrection of Magneto Vol 1 1\" (rev 11326329, fetched 2026-12-18): release date January 24, 2024; Grand Comics Database, \"Resurrection of Magneto (2024 series) #1\" (https://www.comics.org/issue/2603159/, fetched 2026-12-18): on sale 2024-01-24; on sale 2024-01-24: both sources agree"
    },
    "order": 6,
    "role": "tie-in",
    "relevant": [
     "x-men"
    ],
+   "seq": 603,
    "credits": {
     "writers": [
      "Al Ewing"
@@ -160,13 +163,14 @@
    "date": {
     "cover": "2024-03",
     "onsale": "2024-01-31",
-    "source": "Marvel Database, \"Dead X-Men Vol 1 1\" (rev 11311426, fetched 2026-12-17): cover March 2024; Marvel Database, \"Dead X-Men Vol 1 1\" (rev 11311426, fetched 2026-12-17): release date January 31, 2024; Grand Comics Database, \"Dead X-Men (2024 series) #1\" (https://www.comics.org/issue/2605653/, fetched 2026-12-17): on sale 2024-01-31; on sale 2024-01-31: both sources agree"
+    "source": "Marvel Database, \"Dead X-Men Vol 1 1\" (rev 11311426, fetched 2026-12-18): cover March 2024; Marvel Database, \"Dead X-Men Vol 1 1\" (rev 11311426, fetched 2026-12-18): release date January 31, 2024; Grand Comics Database, \"Dead X-Men (2024 series) #1\" (https://www.comics.org/issue/2605653/, fetched 2026-12-17): on sale 2024-01-31; on sale 2024-01-31: both sources agree"
    },
    "order": 7,
    "role": "tie-in",
    "relevant": [
     "x-men"
    ],
+   "seq": 604,
    "credits": {
     "writers": [
      "Steve Foxe"
@@ -262,13 +266,14 @@
    "date": {
     "cover": "2024-04",
     "onsale": "2024-02-28",
-    "source": "Marvel Database, \"Cable Vol 5 2\" (rev 11308192, fetched 2026-12-17): cover April 2024; Marvel Database, \"Cable Vol 5 2\" (rev 11308192, fetched 2026-12-17): release date February 28, 2024; Grand Comics Database, \"Cable (2024 series) #2\" (https://www.comics.org/issue/2612501/, fetched 2026-12-17): on sale 2024-02-28; on sale 2024-02-28: both sources agree"
+    "source": "Marvel Database, \"Cable Vol 5 2\" (rev 11308192, fetched 2026-12-18): cover April 2024; Marvel Database, \"Cable Vol 5 2\" (rev 11308192, fetched 2026-12-18): release date February 28, 2024; Grand Comics Database, \"Cable (2024 series) #2\" (https://www.comics.org/issue/2612501/, fetched 2026-12-17): on sale 2024-02-28; on sale 2024-02-28: both sources agree"
    },
    "order": 11,
    "role": "tie-in",
    "relevant": [
     "x-men"
    ],
+   "seq": 601,
    "credits": {
     "writers": [
      "Fabian Nicieza"
@@ -288,13 +293,14 @@
    "date": {
     "cover": "2024-04",
     "onsale": "2024-02-28",
-    "source": "Marvel Database, \"Dead X-Men Vol 1 2\" (rev 11311427, fetched 2026-12-17): cover April 2024; Marvel Database, \"Dead X-Men Vol 1 2\" (rev 11311427, fetched 2026-12-17): release date February 28, 2024; Grand Comics Database, \"Dead X-Men (2024 series) #2\" (https://www.comics.org/issue/2612514/, fetched 2026-12-17): on sale 2024-02-28; on sale 2024-02-28: both sources agree"
+    "source": "Marvel Database, \"Dead X-Men Vol 1 2\" (rev 11311427, fetched 2026-12-18): cover April 2024; Marvel Database, \"Dead X-Men Vol 1 2\" (rev 11311427, fetched 2026-12-18): release date February 28, 2024; Grand Comics Database, \"Dead X-Men (2024 series) #2\" (https://www.comics.org/issue/2612514/, fetched 2026-12-17): on sale 2024-02-28; on sale 2024-02-28: both sources agree"
    },
    "order": 12,
    "role": "tie-in",
    "relevant": [
     "x-men"
    ],
+   "seq": 602,
    "credits": {
     "writers": [
      "Steve Foxe"
@@ -315,11 +321,12 @@
    "date": {
     "cover": "2024-04",
     "onsale": "2024-02-28",
-    "source": "Marvel Database, \"Invincible Iron Man Vol 5 15\" (rev 11318302, fetched 2026-12-17): cover April 2024; Marvel Database, \"Invincible Iron Man Vol 5 15\" (rev 11318302, fetched 2026-12-17): release date February 28, 2024; Grand Comics Database, \"Invincible Iron Man (2023 series) #15 (665)\" (https://www.comics.org/issue/2612523/, fetched 2026-12-18): on sale 2024-02-28; on sale 2024-02-28: both sources agree"
+    "source": "Marvel Database, \"Invincible Iron Man Vol 5 15\" (rev 11318302, fetched 2026-12-18): cover April 2024; Marvel Database, \"Invincible Iron Man Vol 5 15\" (rev 11318302, fetched 2026-12-18): release date February 28, 2024; Grand Comics Database, \"Invincible Iron Man (2023 series) #15 (665)\" (https://www.comics.org/issue/2612523/, fetched 2026-12-18): on sale 2024-02-28; on sale 2024-02-28: both sources agree"
    },
    "order": 13,
    "role": "tie-in",
    "relevant": [],
+   "seq": 603,
    "credits": {
     "writers": [
      "Gerry Duggan"
@@ -338,13 +345,14 @@
    "date": {
     "cover": "2024-04",
     "onsale": "2024-02-28",
-    "source": "Marvel Database, \"Resurrection of Magneto Vol 1 2\" (rev 11326330, fetched 2026-12-17): cover April 2024; Marvel Database, \"Resurrection of Magneto Vol 1 2\" (rev 11326330, fetched 2026-12-17): release date February 28, 2024; Grand Comics Database, \"Resurrection of Magneto (2024 series) #2\" (https://www.comics.org/issue/2612533/, fetched 2026-12-18): on sale 2024-02-28; on sale 2024-02-28: both sources agree"
+    "source": "Marvel Database, \"Resurrection of Magneto Vol 1 2\" (rev 11326330, fetched 2026-12-18): cover April 2024; Marvel Database, \"Resurrection of Magneto Vol 1 2\" (rev 11326330, fetched 2026-12-18): release date February 28, 2024; Grand Comics Database, \"Resurrection of Magneto (2024 series) #2\" (https://www.comics.org/issue/2612533/, fetched 2026-12-18): on sale 2024-02-28; on sale 2024-02-28: both sources agree"
    },
    "order": 14,
    "role": "tie-in",
    "relevant": [
     "x-men"
    ],
+   "seq": 604,
    "credits": {
     "writers": [
      "Al Ewing"
@@ -464,13 +472,14 @@
    "date": {
     "cover": "2024-05",
     "onsale": "2024-03-06",
-    "source": "Marvel Database, \"Ms. Marvel: Mutant Menace Vol 1 1\" (rev 11323357, fetched 2026-12-17): cover May 2024; Marvel Database, \"Ms. Marvel: Mutant Menace Vol 1 1\" (rev 11323357, fetched 2026-12-17): release date March 6, 2024; Grand Comics Database, \"Ms. Marvel: Mutant Menace (2024 series) #1\" (https://www.comics.org/issue/2614038/, fetched 2026-12-18): on sale 2024-03-06; on sale 2024-03-06: both sources agree"
+    "source": "Marvel Database, \"Ms. Marvel: Mutant Menace Vol 1 1\" (rev 11323357, fetched 2026-12-18): cover May 2024; Marvel Database, \"Ms. Marvel: Mutant Menace Vol 1 1\" (rev 11323357, fetched 2026-12-18): release date March 6, 2024; Grand Comics Database, \"Ms. Marvel: Mutant Menace (2024 series) #1\" (https://www.comics.org/issue/2614038/, fetched 2026-12-18): on sale 2024-03-06; on sale 2024-03-06: both sources agree"
    },
    "order": 19,
    "role": "tie-in",
    "relevant": [
     "x-men"
    ],
+   "seq": 601,
    "credits": {
     "writers": [
      "Iman Vellani",
@@ -490,13 +499,14 @@
    "date": {
     "cover": "2024-05",
     "onsale": "2024-03-13",
-    "source": "Marvel Database, \"Dead X-Men Vol 1 3\" (rev 11311428, fetched 2026-12-17): cover May 2024; Marvel Database, \"Dead X-Men Vol 1 3\" (rev 11311428, fetched 2026-12-17): release date March 13, 2024; Grand Comics Database, \"Dead X-Men (2024 series) #3\" (https://www.comics.org/issue/2616329/, fetched 2026-12-17): on sale 2024-03-13; on sale 2024-03-13: both sources agree"
+    "source": "Marvel Database, \"Dead X-Men Vol 1 3\" (rev 11311428, fetched 2026-12-18): cover May 2024; Marvel Database, \"Dead X-Men Vol 1 3\" (rev 11311428, fetched 2026-12-18): release date March 13, 2024; Grand Comics Database, \"Dead X-Men (2024 series) #3\" (https://www.comics.org/issue/2616329/, fetched 2026-12-17): on sale 2024-03-13; on sale 2024-03-13: both sources agree"
    },
    "order": 20,
    "role": "tie-in",
    "relevant": [
     "x-men"
    ],
+   "seq": 602,
    "credits": {
     "writers": [
      "Steve Foxe"
@@ -518,11 +528,12 @@
    "date": {
     "cover": "2024-05",
     "onsale": "2024-03-20",
-    "source": "Marvel Database, \"Invincible Iron Man Vol 5 16\" (rev 11318303, fetched 2026-12-17): cover May 2024; Marvel Database, \"Invincible Iron Man Vol 5 16\" (rev 11318303, fetched 2026-12-17): release date March 20, 2024; Grand Comics Database, \"Invincible Iron Man (2023 series) #16 (666)\" (https://www.comics.org/issue/2617360/, fetched 2026-12-18): on sale 2024-03-20; on sale 2024-03-20: both sources agree"
+    "source": "Marvel Database, \"Invincible Iron Man Vol 5 16\" (rev 11318303, fetched 2026-12-18): cover May 2024; Marvel Database, \"Invincible Iron Man Vol 5 16\" (rev 11318303, fetched 2026-12-18): release date March 20, 2024; Grand Comics Database, \"Invincible Iron Man (2023 series) #16 (666)\" (https://www.comics.org/issue/2617360/, fetched 2026-12-18): on sale 2024-03-20; on sale 2024-03-20: both sources agree"
    },
    "order": 21,
    "role": "tie-in",
    "relevant": [],
+   "seq": 603,
    "credits": {
     "writers": [
      "Gerry Duggan"
@@ -541,13 +552,14 @@
    "date": {
     "cover": "2024-05",
     "onsale": "2024-03-20",
-    "source": "Marvel Database, \"Resurrection of Magneto Vol 1 3\" (rev 11326331, fetched 2026-12-17): cover May 2024; Marvel Database, \"Resurrection of Magneto Vol 1 3\" (rev 11326331, fetched 2026-12-17): release date March 20, 2024; Grand Comics Database, \"Resurrection of Magneto (2024 series) #3\" (https://www.comics.org/issue/2617362/, fetched 2026-12-18): on sale 2024-03-20; on sale 2024-03-20: both sources agree"
+    "source": "Marvel Database, \"Resurrection of Magneto Vol 1 3\" (rev 11326331, fetched 2026-12-18): cover May 2024; Marvel Database, \"Resurrection of Magneto Vol 1 3\" (rev 11326331, fetched 2026-12-18): release date March 20, 2024; Grand Comics Database, \"Resurrection of Magneto (2024 series) #3\" (https://www.comics.org/issue/2617362/, fetched 2026-12-18): on sale 2024-03-20; on sale 2024-03-20: both sources agree"
    },
    "order": 22,
    "role": "tie-in",
    "relevant": [
     "x-men"
    ],
+   "seq": 604,
    "credits": {
     "writers": [
      "Al Ewing"
@@ -566,13 +578,14 @@
    "date": {
     "cover": "2024-06",
     "onsale": "2024-03-27",
-    "source": "Marvel Database, \"Cable Vol 5 3\" (rev 11308193, fetched 2026-12-17): cover June 2024; Marvel Database, \"Cable Vol 5 3\" (rev 11308193, fetched 2026-12-17): release date March 27, 2024; Grand Comics Database, \"Cable (2024 series) #3\" (https://www.comics.org/issue/2619584/, fetched 2026-12-17): on sale 2024-03-27; on sale 2024-03-27: both sources agree"
+    "source": "Marvel Database, \"Cable Vol 5 3\" (rev 11308193, fetched 2026-12-18): cover June 2024; Marvel Database, \"Cable Vol 5 3\" (rev 11308193, fetched 2026-12-18): release date March 27, 2024; Grand Comics Database, \"Cable (2024 series) #3\" (https://www.comics.org/issue/2619584/, fetched 2026-12-17): on sale 2024-03-27; on sale 2024-03-27: both sources agree"
    },
    "order": 23,
    "role": "tie-in",
    "relevant": [
     "x-men"
    ],
+   "seq": 1,
    "credits": {
     "writers": [
      "Fabian Nicieza"
@@ -617,11 +630,12 @@
    "date": {
     "cover": "2024-06",
     "onsale": "2024-04-03",
-    "source": "Marvel Database, \"Avengers Vol 9 12\" (rev 11306784, fetched 2026-12-17): cover June 2024; Marvel Database, \"Avengers Vol 9 12\" (rev 11306784, fetched 2026-12-17): release date April 3, 2024; Grand Comics Database, \"Avengers (2023 series) #12 (778)\" (https://www.comics.org/issue/2620994/, fetched 2026-12-17): on sale 2024-04-03; on sale 2024-04-03: both sources agree"
+    "source": "Marvel Database, \"Avengers Vol 9 12\" (rev 11306784, fetched 2026-12-18): cover June 2024; Marvel Database, \"Avengers Vol 9 12\" (rev 11306784, fetched 2026-12-18): release date April 3, 2024; Grand Comics Database, \"Avengers (2023 series) #12 (778)\" (https://www.comics.org/issue/2620994/, fetched 2026-12-17): on sale 2024-04-03; on sale 2024-04-03: both sources agree"
    },
    "order": 25,
    "role": "tie-in",
    "relevant": [],
+   "seq": 301,
    "credits": {
     "writers": [
      "Jed MacKay"
@@ -640,11 +654,12 @@
    "date": {
     "cover": "2024-06",
     "onsale": "2024-04-10",
-    "source": "Marvel Database, \"Invincible Iron Man Vol 5 17\" (rev 11318304, fetched 2026-12-17): cover June 2024; Marvel Database, \"Invincible Iron Man Vol 5 17\" (rev 11318304, fetched 2026-12-17): release date April 10, 2024; Grand Comics Database, \"Invincible Iron Man (2023 series) #17 (667)\" (https://www.comics.org/issue/2622323/, fetched 2026-12-18): on sale 2024-04-10; on sale 2024-04-10: both sources agree"
+    "source": "Marvel Database, \"Invincible Iron Man Vol 5 17\" (rev 11318304, fetched 2026-12-18): cover June 2024; Marvel Database, \"Invincible Iron Man Vol 5 17\" (rev 11318304, fetched 2026-12-18): release date April 10, 2024; Grand Comics Database, \"Invincible Iron Man (2023 series) #17 (667)\" (https://www.comics.org/issue/2622323/, fetched 2026-12-18): on sale 2024-04-10; on sale 2024-04-10: both sources agree"
    },
    "order": 26,
    "role": "tie-in",
    "relevant": [],
+   "seq": 302,
    "credits": {
     "writers": [
      "Gerry Duggan"
@@ -663,13 +678,14 @@
    "date": {
     "cover": "2024-06",
     "onsale": "2024-04-10",
-    "source": "Marvel Database, \"Ms. Marvel: Mutant Menace Vol 1 2\" (rev 11323358, fetched 2026-12-17): cover June 2024; Marvel Database, \"Ms. Marvel: Mutant Menace Vol 1 2\" (rev 11323358, fetched 2026-12-17): release date April 10, 2024; Grand Comics Database, \"Ms. Marvel: Mutant Menace (2024 series) #2\" (https://www.comics.org/issue/2622324/, fetched 2026-12-18): on sale 2024-04-10; on sale 2024-04-10: both sources agree"
+    "source": "Marvel Database, \"Ms. Marvel: Mutant Menace Vol 1 2\" (rev 11323358, fetched 2026-12-18): cover June 2024; Marvel Database, \"Ms. Marvel: Mutant Menace Vol 1 2\" (rev 11323358, fetched 2026-12-18): release date April 10, 2024; Grand Comics Database, \"Ms. Marvel: Mutant Menace (2024 series) #2\" (https://www.comics.org/issue/2622324/, fetched 2026-12-18): on sale 2024-04-10; on sale 2024-04-10: both sources agree"
    },
    "order": 27,
    "role": "tie-in",
    "relevant": [
     "x-men"
    ],
+   "seq": 303,
    "credits": {
     "writers": [
      "Iman Vellani",
@@ -689,13 +705,14 @@
    "date": {
     "cover": "2024-06",
     "onsale": "2024-04-10",
-    "source": "Marvel Database, \"Resurrection of Magneto Vol 1 4\" (rev 11326332, fetched 2026-12-17): cover June 2024; Marvel Database, \"Resurrection of Magneto Vol 1 4\" (rev 11326332, fetched 2026-12-17): release date April 10, 2024; Grand Comics Database, \"Resurrection of Magneto (2024 series) #4\" (https://www.comics.org/issue/2622325/, fetched 2026-12-18): on sale 2024-04-10; on sale 2024-04-10: both sources agree"
+    "source": "Marvel Database, \"Resurrection of Magneto Vol 1 4\" (rev 11326332, fetched 2026-12-18): cover June 2024; Marvel Database, \"Resurrection of Magneto Vol 1 4\" (rev 11326332, fetched 2026-12-18): release date April 10, 2024; Grand Comics Database, \"Resurrection of Magneto (2024 series) #4\" (https://www.comics.org/issue/2622325/, fetched 2026-12-18): on sale 2024-04-10; on sale 2024-04-10: both sources agree"
    },
    "order": 28,
    "role": "tie-in",
    "relevant": [
     "x-men"
    ],
+   "seq": 304,
    "credits": {
     "writers": [
      "Al Ewing"
@@ -740,13 +757,14 @@
    "date": {
     "cover": "2024-06",
     "onsale": "2024-04-17",
-    "source": "Marvel Database, \"Dead X-Men Vol 1 4\" (rev 11311429, fetched 2026-12-17): cover June 2024; Marvel Database, \"Dead X-Men Vol 1 4\" (rev 11311429, fetched 2026-12-17): release date April 17, 2024; Grand Comics Database, \"Dead X-Men (2024 series) #4\" (https://www.comics.org/issue/2625259/, fetched 2026-12-17): on sale 2024-04-17; on sale 2024-04-17: both sources agree"
+    "source": "Marvel Database, \"Dead X-Men Vol 1 4\" (rev 11311429, fetched 2026-12-18): cover June 2024; Marvel Database, \"Dead X-Men Vol 1 4\" (rev 11311429, fetched 2026-12-18): release date April 17, 2024; Grand Comics Database, \"Dead X-Men (2024 series) #4\" (https://www.comics.org/issue/2625259/, fetched 2026-12-17): on sale 2024-04-17; on sale 2024-04-17: both sources agree"
    },
    "order": 30,
    "role": "tie-in",
    "relevant": [
     "x-men"
    ],
+   "seq": 401,
    "credits": {
     "writers": [
      "Steve Foxe"
@@ -817,11 +835,12 @@
    "date": {
     "cover": "2024-06",
     "onsale": "2024-04-24",
-    "source": "Marvel Database, \"Avengers Vol 9 13\" (rev 11306785, fetched 2026-12-17): cover June 2024; Marvel Database, \"Avengers Vol 9 13\" (rev 11306785, fetched 2026-12-17): release date April 24, 2024; Grand Comics Database, \"Avengers (2023 series) #13 (779)\" (https://www.comics.org/issue/2626420/, fetched 2026-12-17): on sale 2024-04-24; on sale 2024-04-24: both sources agree"
+    "source": "Marvel Database, \"Avengers Vol 9 13\" (rev 11306785, fetched 2026-12-18): cover June 2024; Marvel Database, \"Avengers Vol 9 13\" (rev 11306785, fetched 2026-12-18): release date April 24, 2024; Grand Comics Database, \"Avengers (2023 series) #13 (779)\" (https://www.comics.org/issue/2626420/, fetched 2026-12-17): on sale 2024-04-24; on sale 2024-04-24: both sources agree"
    },
    "order": 33,
    "role": "tie-in",
    "relevant": [],
+   "seq": 601,
    "credits": {
     "writers": [
      "Jed MacKay"
@@ -865,13 +884,14 @@
    "date": {
     "cover": "2024-07",
     "onsale": "2024-05-01",
-    "source": "Marvel Database, \"Cable Vol 5 4\" (rev 11308194, fetched 2026-12-17): cover July 2024; Marvel Database, \"Cable Vol 5 4\" (rev 11308194, fetched 2026-12-17): release date May 1, 2024; Grand Comics Database, \"Cable (2024 series) #4\" (https://www.comics.org/issue/2627389/, fetched 2026-12-17): on sale 2024-05-01; on sale 2024-05-01: both sources agree"
+    "source": "Marvel Database, \"Cable Vol 5 4\" (rev 11308194, fetched 2026-12-18): cover July 2024; Marvel Database, \"Cable Vol 5 4\" (rev 11308194, fetched 2026-12-18): release date May 1, 2024; Grand Comics Database, \"Cable (2024 series) #4\" (https://www.comics.org/issue/2627389/, fetched 2026-12-17): on sale 2024-05-01; on sale 2024-05-01: both sources agree"
    },
    "order": 35,
    "role": "tie-in",
    "relevant": [
     "x-men"
    ],
+   "seq": 101,
    "credits": {
     "writers": [
      "Fabian Nicieza"
@@ -891,11 +911,12 @@
    "date": {
     "cover": "2024-07",
     "onsale": "2024-05-01",
-    "source": "Marvel Database, \"Invincible Iron Man Vol 5 18\" (rev 11318305, fetched 2026-12-17): cover July 2024; Marvel Database, \"Invincible Iron Man Vol 5 18\" (rev 11318305, fetched 2026-12-17): release date May 1, 2024; Grand Comics Database, \"Invincible Iron Man (2023 series) #18 (668)\" (https://www.comics.org/issue/2627400/, fetched 2026-12-18): on sale 2024-05-01; on sale 2024-05-01: both sources agree"
+    "source": "Marvel Database, \"Invincible Iron Man Vol 5 18\" (rev 11318305, fetched 2026-12-18): cover July 2024; Marvel Database, \"Invincible Iron Man Vol 5 18\" (rev 11318305, fetched 2026-12-18): release date May 1, 2024; Grand Comics Database, \"Invincible Iron Man (2023 series) #18 (668)\" (https://www.comics.org/issue/2627400/, fetched 2026-12-18): on sale 2024-05-01; on sale 2024-05-01: both sources agree"
    },
    "order": 36,
    "role": "tie-in",
    "relevant": [],
+   "seq": 102,
    "credits": {
     "writers": [
      "Gerry Duggan"
@@ -964,13 +985,14 @@
    "date": {
     "cover": "2024-07",
     "onsale": "2024-05-15",
-    "source": "Marvel Database, \"Ms. Marvel: Mutant Menace Vol 1 3\" (rev 11323359, fetched 2026-12-17): cover July 2024; Marvel Database, \"Ms. Marvel: Mutant Menace Vol 1 3\" (rev 11323359, fetched 2026-12-17): release date May 15, 2024; Grand Comics Database, \"Ms. Marvel: Mutant Menace (2024 series) #3\" (https://www.comics.org/issue/2631559/, fetched 2026-12-18): on sale 2024-05-15; on sale 2024-05-15: both sources agree"
+    "source": "Marvel Database, \"Ms. Marvel: Mutant Menace Vol 1 3\" (rev 11323359, fetched 2026-12-18): cover July 2024; Marvel Database, \"Ms. Marvel: Mutant Menace Vol 1 3\" (rev 11323359, fetched 2026-12-18): release date May 15, 2024; Grand Comics Database, \"Ms. Marvel: Mutant Menace (2024 series) #3\" (https://www.comics.org/issue/2631559/, fetched 2026-12-18): on sale 2024-05-15; on sale 2024-05-15: both sources agree"
    },
    "order": 39,
    "role": "tie-in",
    "relevant": [
     "x-men"
    ],
+   "seq": 401,
    "credits": {
     "writers": [
      "Iman Vellani",
@@ -1084,13 +1106,14 @@
    "date": {
     "cover": "2024-08",
     "onsale": "2024-06-05",
-    "source": "Marvel Database, \"Ms. Marvel: Mutant Menace Vol 1 4\" (rev 11323360, fetched 2026-12-17): cover August 2024; Marvel Database, \"Ms. Marvel: Mutant Menace Vol 1 4\" (rev 11323360, fetched 2026-12-17): release date June 5, 2024; Grand Comics Database, \"Ms. Marvel: Mutant Menace (2024 series) #4\" (https://www.comics.org/issue/2635840/, fetched 2026-12-18): on sale 2024-06-05; on sale 2024-06-05: both sources agree"
+    "source": "Marvel Database, \"Ms. Marvel: Mutant Menace Vol 1 4\" (rev 11323360, fetched 2026-12-18): cover August 2024; Marvel Database, \"Ms. Marvel: Mutant Menace Vol 1 4\" (rev 11323360, fetched 2026-12-18): release date June 5, 2024; Grand Comics Database, \"Ms. Marvel: Mutant Menace (2024 series) #4\" (https://www.comics.org/issue/2635840/, fetched 2026-12-18): on sale 2024-06-05; on sale 2024-06-05: both sources agree"
    },
    "order": 43,
    "role": "tie-in",
    "relevant": [
     "x-men"
    ],
+   "seq": 101,
    "credits": {
     "writers": [
      "Iman Vellani",

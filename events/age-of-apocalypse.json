@@ -12,13 +12,14 @@
    "date": {
     "cover": "1994-01",
     "onsale": "1994-01-01",
-    "source": "Marvel Database, \"X-Men Ashcan Vol 1 1\" (rev 9291771, fetched 2026-12-17): cover January 1994; Marvel Database, \"X-Men Ashcan Vol 1 1\" (rev 9291771, fetched 2026-12-17): release date January 1, 1994; on sale 1994-01-01: one source (Marvel Database)"
+    "source": "Marvel Database, \"X-Men Ashcan Vol 1 1\" (rev 9291771, fetched 2026-12-18): cover January 1994; Marvel Database, \"X-Men Ashcan Vol 1 1\" (rev 9291771, fetched 2026-12-18): release date January 1, 1994; on sale 1994-01-01: one source (Marvel Database)"
    },
    "order": 1,
    "role": "tie-in",
    "relevant": [
     "x-men"
    ],
+   "seq": 201,
    "credits": {
     "writers": [
      "| Penciler1_1         = Jim Lee"
@@ -271,13 +272,14 @@
    "date": {
     "cover": "1995-03",
     "onsale": "1995-01-24",
-    "source": "Marvel Database, \"X-Men Chronicles Vol 1 1\" (rev 11338142, fetched 2026-12-17): cover March 1995; Marvel Database, \"X-Men Chronicles Vol 1 1\" (rev 11338142, fetched 2026-12-17): release date January 24, 1995; Grand Comics Database, \"X-Men Chronicles (1995 series) #1\" (https://www.comics.org/issue/247660/, fetched 2026-12-18): on sale 1995-01-24; on sale 1995-01-24: both sources agree"
+    "source": "Marvel Database, \"X-Men Chronicles Vol 1 1\" (rev 11338142, fetched 2026-12-18): cover March 1995; Marvel Database, \"X-Men Chronicles Vol 1 1\" (rev 11338142, fetched 2026-12-18): release date January 24, 1995; Grand Comics Database, \"X-Men Chronicles (1995 series) #1\" (https://www.comics.org/issue/247660/, fetched 2026-12-18): on sale 1995-01-24; on sale 1995-01-24: both sources agree"
    },
    "order": 11,
    "role": "tie-in",
    "relevant": [
     "x-men"
    ],
+   "seq": 801,
    "credits": {
     "writers": [
      "Howard Mackie"
@@ -499,13 +501,14 @@
    "date": {
     "cover": "1995-04",
     "onsale": "1995-02-07",
-    "source": "Marvel Database, \"Age of Apocalypse: The Chosen Vol 1 1\" (rev 11302730, fetched 2026-12-17): cover April 1995; Marvel Database, \"Age of Apocalypse: The Chosen Vol 1 1\" (rev 11302730, fetched 2026-12-17): release date February 7, 1995; on sale 1995-02-07: one source (Marvel Database)"
+    "source": "Marvel Database, \"Age of Apocalypse: The Chosen Vol 1 1\" (rev 11302730, fetched 2026-12-18): cover April 1995; Marvel Database, \"Age of Apocalypse: The Chosen Vol 1 1\" (rev 11302730, fetched 2026-12-18): release date February 7, 1995; on sale 1995-02-07: one source (Marvel Database)"
    },
    "order": 20,
    "role": "tie-in",
    "relevant": [
     "x-men"
    ],
+   "seq": 801,
    "credits": {
     "writers": [
      "Howard Mackie"
@@ -731,13 +734,14 @@
    "date": {
     "cover": "1995-05",
     "onsale": "1995-03-21",
-    "source": "Marvel Database, \"X-Universe Vol 1 1\" (rev 11339659, fetched 2026-12-17): cover May 1995; Marvel Database, \"X-Universe Vol 1 1\" (rev 11339659, fetched 2026-12-17): release date March 21, 1995; Grand Comics Database, \"X-Universe (1995 series) #1\" (https://www.comics.org/issue/57058/, fetched 2026-12-18): on sale 1995-03-21; on sale 1995-03-21: both sources agree"
+    "source": "Marvel Database, \"X-Universe Vol 1 1\" (rev 11339659, fetched 2026-12-18): cover May 1995; Marvel Database, \"X-Universe Vol 1 1\" (rev 11339659, fetched 2026-12-18): release date March 21, 1995; Grand Comics Database, \"X-Universe (1995 series) #1\" (https://www.comics.org/issue/57058/, fetched 2026-12-18): on sale 1995-03-21; on sale 1995-03-21: both sources agree"
    },
    "order": 29,
    "role": "tie-in",
    "relevant": [
     "x-men"
    ],
+   "seq": 801,
    "credits": {
     "writers": [
      "Scott Lobdell",
@@ -958,13 +962,14 @@
    "date": {
     "cover": "1995-06",
     "onsale": "1995-04-18",
-    "source": "Marvel Database, \"X-Universe Vol 1 2\" (rev 11339660, fetched 2026-12-17): cover June 1995; Marvel Database, \"X-Universe Vol 1 2\" (rev 11339660, fetched 2026-12-17): release date April 18, 1995; Grand Comics Database, \"X-Universe (1995 series) #2\" (https://www.comics.org/issue/57204/, fetched 2026-12-18): on sale 1995-04-18; on sale 1995-04-18: both sources agree"
+    "source": "Marvel Database, \"X-Universe Vol 1 2\" (rev 11339660, fetched 2026-12-18): cover June 1995; Marvel Database, \"X-Universe Vol 1 2\" (rev 11339660, fetched 2026-12-18): release date April 18, 1995; Grand Comics Database, \"X-Universe (1995 series) #2\" (https://www.comics.org/issue/57204/, fetched 2026-12-18): on sale 1995-04-18; on sale 1995-04-18: both sources agree"
    },
    "order": 38,
    "role": "tie-in",
    "relevant": [
     "x-men"
    ],
+   "seq": 801,
    "credits": {
     "writers": [
      "Scott Lobdell",
@@ -1011,13 +1016,14 @@
    "date": {
     "cover": "1995-06",
     "onsale": "1995-04-25",
-    "source": "Marvel Database, \"X-Men Chronicles Vol 1 2\" (rev 11338143, fetched 2026-12-17): cover June 1995; Marvel Database, \"X-Men Chronicles Vol 1 2\" (rev 11338143, fetched 2026-12-17): release date April 25, 1995; on sale 1995-04-25: one source (Marvel Database)"
+    "source": "Marvel Database, \"X-Men Chronicles Vol 1 2\" (rev 11338143, fetched 2026-12-18): cover June 1995; Marvel Database, \"X-Men Chronicles Vol 1 2\" (rev 11338143, fetched 2026-12-18): release date April 25, 1995; on sale 1995-04-25: one source (Marvel Database)"
    },
    "order": 40,
    "role": "tie-in",
    "relevant": [
     "x-men"
    ],
+   "seq": 901,
    "credits": {
     "writers": [
      "Howard Mackie"
@@ -1036,13 +1042,14 @@
    "date": {
     "cover": "1996-12",
     "onsale": "1996-12-18",
-    "source": "Marvel Database, \"Tales from the Age of Apocalypse Vol 1 1\" (rev 11331210, fetched 2026-12-17): cover December 1996; Marvel Database, \"Tales from the Age of Apocalypse Vol 1 1\" (rev 11331210, fetched 2026-12-17): release date December 18, 1996; on sale 1996-12-18: one source (Marvel Database)"
+    "source": "Marvel Database, \"Tales from the Age of Apocalypse Vol 1 1\" (rev 11331210, fetched 2026-12-18): cover December 1996; Marvel Database, \"Tales from the Age of Apocalypse Vol 1 1\" (rev 11331210, fetched 2026-12-18): release date December 18, 1996; on sale 1996-12-18: one source (Marvel Database)"
    },
    "order": 41,
    "role": "tie-in",
    "relevant": [
     "x-men"
    ],
+   "seq": 1,
    "credits": {
     "writers": [
      "Scott Lobdell",
@@ -1062,13 +1069,14 @@
    "date": {
     "cover": "1997-12",
     "onsale": "1997-12-10",
-    "source": "Marvel Database, \"Tales from the Age of Apocalypse: Sinister Bloodlines Vol 1 1\" (rev 11331211, fetched 2026-12-17): cover December 1997; Marvel Database, \"Tales from the Age of Apocalypse: Sinister Bloodlines Vol 1 1\" (rev 11331211, fetched 2026-12-17): release date January 7, 1998; Grand Comics Database, \"Tales from the Age of Apocalypse: Sinister Bloodlines (1998 series) #[nn]\" (https://www.comics.org/issue/61097/, fetched 2026-12-18): on sale 1997-12-10; on sale 1997-12-10: the sources disagree; a tie goes to GCD"
+    "source": "Marvel Database, \"Tales from the Age of Apocalypse: Sinister Bloodlines Vol 1 1\" (rev 11331211, fetched 2026-12-18): cover December 1997; Marvel Database, \"Tales from the Age of Apocalypse: Sinister Bloodlines Vol 1 1\" (rev 11331211, fetched 2026-12-18): release date January 7, 1998; Grand Comics Database, \"Tales from the Age of Apocalypse: Sinister Bloodlines (1998 series) #[nn]\" (https://www.comics.org/issue/61097/, fetched 2026-12-18): on sale 1997-12-10; on sale 1997-12-10: the sources disagree; a tie goes to GCD"
    },
    "order": 42,
    "role": "tie-in",
    "relevant": [
     "x-men"
    ],
+   "seq": 1,
    "credits": {
     "writers": [
      "John Francis Moore",

@@ -29,7 +29,7 @@
     "key": "AOR||X-Men: Age of Revelation Overture #1",
     "arc": "AOR||Overture"
    },
-   "seq": 20
+   "seq": 200
   },
   {
    "issueId": "x-men-book-of-revelation-2025-1",
@@ -58,7 +58,7 @@
     "key": "AOR||X-Men: Book of Revelation #1",
     "arc": "AOR||Book of Revelation"
    },
-   "seq": 120
+   "seq": 1200
   },
   {
    "issueId": "amazing-x-men-2025-1",
@@ -86,7 +86,7 @@
     "key": "AOR||Amazing X-Men (2025) #1",
     "arc": "AOR||Amazing X-Men v3"
    },
-   "seq": 30
+   "seq": 300
   },
   {
    "issueId": "unbreakable-x-men-2025-1",
@@ -113,7 +113,7 @@
     "key": "AOR||Unbreakable X-Men #1",
     "arc": "AOR||Unbreakable X-Men"
    },
-   "seq": 80
+   "seq": 800
   },
   {
    "issueId": "binary-2025-1",
@@ -140,7 +140,7 @@
     "key": "AOR||Binary (2025) #1",
     "arc": "AOR||Binary"
    },
-   "seq": 40
+   "seq": 400
   },
   {
    "issueId": "laura-kinney-sabretooth-2025-1",
@@ -167,7 +167,7 @@
     "key": "AOR||Laura Kinney: Sabretooth #1",
     "arc": "AOR||Laura Kinney: Sabretooth"
    },
-   "seq": 50
+   "seq": 500
   },
   {
    "issueId": "iron-and-frost-2025-1",
@@ -194,7 +194,7 @@
     "key": "AOR||Iron and Frost #1",
     "arc": "AOR||Iron and Frost"
    },
-   "seq": 90
+   "seq": 900
   },
   {
    "issueId": "cloak-or-dagger-2025-1",
@@ -221,7 +221,7 @@
     "key": "AOR||Cloak or Dagger #1",
     "arc": "AOR||Cloak or Dagger"
    },
-   "seq": 160
+   "seq": 1600
   },
   {
    "issueId": "longshots-2025-1",
@@ -249,7 +249,7 @@
     "key": "AOR||Longshots #1",
     "arc": "AOR||Longshots"
    },
-   "seq": 60
+   "seq": 600
   },
   {
    "issueId": "radioactive-spider-man-2025-1",
@@ -276,7 +276,7 @@
     "key": "AOR||Radioactive Spider-Man #1",
     "arc": "AOR||Radioactive Spider-Man"
    },
-   "seq": 130
+   "seq": 1300
   },
   {
    "issueId": "rogue-storm-2025-1",
@@ -303,7 +303,7 @@
     "key": "AOR||Rogue Storm #1",
     "arc": "AOR||Rogue Storm"
    },
-   "seq": 100
+   "seq": 1000
   },
   {
    "issueId": "expatriate-x-men-2025-1",
@@ -330,7 +330,7 @@
     "key": "AOR||Expatriate X-Men #1",
     "arc": "AOR||Expatriate X-Men"
    },
-   "seq": 170
+   "seq": 1700
   },
   {
    "issueId": "last-wolverine-2025-1",
@@ -357,7 +357,7 @@
     "key": "AOR||The Last Wolverine #1",
     "arc": "AOR||The Last Wolverine"
    },
-   "seq": 140
+   "seq": 1400
   },
   {
    "issueId": "undeadpool-2025-1",
@@ -384,7 +384,7 @@
     "key": "AOR||Undeadpool #1",
     "arc": "AOR||Undeadpool"
    },
-   "seq": 180
+   "seq": 1800
   },
   {
    "issueId": "x-vengers-2025-1",
@@ -411,7 +411,7 @@
     "key": "AOR||X-Vengers #1",
     "arc": "AOR||X-Vengers"
    },
-   "seq": 190
+   "seq": 1900
   },
   {
    "issueId": "sinisters-six-2025-1",
@@ -438,7 +438,7 @@
     "key": "AOR||Sinister's Six #1",
     "arc": "AOR||Sinister's Six"
    },
-   "seq": 110
+   "seq": 1100
   },
   {
    "issueId": "omega-kids-2025-1",
@@ -465,7 +465,7 @@
     "key": "AOR||Omega Kids #1",
     "arc": "AOR||Omega Kids"
    },
-   "seq": 150
+   "seq": 1500
   },
   {
    "issueId": "x-men-2024-20",
@@ -492,7 +492,7 @@
     "key": "AOR||X-Men (2024) #20",
     "arc": "AOR||X-Men v7"
    },
-   "seq": 120
+   "seq": 1200
   },
   {
    "issueId": "x-men-book-of-revelation-2025-2",
@@ -519,7 +519,7 @@
     "key": "AOR||X-Men: Book of Revelation #2",
     "arc": "AOR||Book of Revelation"
    },
-   "seq": 80
+   "seq": 800
   },
   {
    "issueId": "amazing-x-men-2025-2",
@@ -546,7 +546,7 @@
     "key": "AOR||Amazing X-Men (2025) #2",
     "arc": "AOR||Amazing X-Men v3"
    },
-   "seq": 10
+   "seq": 100
   },
   {
    "issueId": "unbreakable-x-men-2025-2",
@@ -579,7 +579,7 @@
     "key": "AOR||Unbreakable X-Men #2",
     "arc": "AOR||Unbreakable X-Men"
    },
-   "seq": 90
+   "seq": 900
   },
   {
    "issueId": "binary-2025-2",
@@ -606,7 +606,7 @@
     "key": "AOR||Binary (2025) #2",
     "arc": "AOR||Binary"
    },
-   "seq": 20
+   "seq": 200
   },
   {
    "issueId": "laura-kinney-sabretooth-2025-2",
@@ -633,7 +633,7 @@
     "key": "AOR||Laura Kinney: Sabretooth #2",
     "arc": "AOR||Laura Kinney: Sabretooth"
    },
-   "seq": 30
+   "seq": 300
   },
   {
    "issueId": "iron-and-frost-2025-2",
@@ -660,7 +660,7 @@
     "key": "AOR||Iron and Frost #2",
     "arc": "AOR||Iron and Frost"
    },
-   "seq": 50
+   "seq": 500
   },
   {
    "issueId": "cloak-or-dagger-2025-2",
@@ -687,7 +687,7 @@
     "key": "AOR||Cloak or Dagger #2",
     "arc": "AOR||Cloak or Dagger"
    },
-   "seq": 130
+   "seq": 1300
   },
   {
    "issueId": "longshots-2025-2",
@@ -715,7 +715,7 @@
     "key": "AOR||Longshots #2",
     "arc": "AOR||Longshots"
    },
-   "seq": 40
+   "seq": 400
   },
   {
    "issueId": "radioactive-spider-man-2025-2",
@@ -742,7 +742,7 @@
     "key": "AOR||Radioactive Spider-Man #2",
     "arc": "AOR||Radioactive Spider-Man"
    },
-   "seq": 100
+   "seq": 1000
   },
   {
    "issueId": "rogue-storm-2025-2",
@@ -769,7 +769,7 @@
     "key": "AOR||Rogue Storm #2",
     "arc": "AOR||Rogue Storm"
    },
-   "seq": 60
+   "seq": 600
   },
   {
    "issueId": "expatriate-x-men-2025-2",
@@ -796,7 +796,7 @@
     "key": "AOR||Expatriate X-Men #2",
     "arc": "AOR||Expatriate X-Men"
    },
-   "seq": 140
+   "seq": 1400
   },
   {
    "issueId": "last-wolverine-2025-2",
@@ -823,7 +823,7 @@
     "key": "AOR||The Last Wolverine #2",
     "arc": "AOR||The Last Wolverine"
    },
-   "seq": 110
+   "seq": 1100
   },
   {
    "issueId": "undeadpool-2025-2",
@@ -850,7 +850,7 @@
     "key": "AOR||Undeadpool #2",
     "arc": "AOR||Undeadpool"
    },
-   "seq": 150
+   "seq": 1500
   },
   {
    "issueId": "x-vengers-2025-2",
@@ -877,7 +877,7 @@
     "key": "AOR||X-Vengers #2",
     "arc": "AOR||X-Vengers"
    },
-   "seq": 160
+   "seq": 1600
   },
   {
    "issueId": "sinisters-six-2025-2",
@@ -904,7 +904,7 @@
     "key": "AOR||Sinister's Six #2",
     "arc": "AOR||Sinister's Six"
    },
-   "seq": 70
+   "seq": 700
   },
   {
    "issueId": "omega-kids-2025-2",
@@ -931,7 +931,7 @@
     "key": "AOR||Omega Kids #2",
     "arc": "AOR||Omega Kids"
    },
-   "seq": 120
+   "seq": 1200
   },
   {
    "issueId": "world-of-revelation-2025-1",
@@ -962,7 +962,7 @@
     "key": "AOR||World of Revelation #1 (anthology)",
     "arc": "AOR||World of Revelation"
    },
-   "seq": 70
+   "seq": 700
   },
   {
    "issueId": "x-men-2024-21",
@@ -989,7 +989,7 @@
     "key": "AOR||X-Men (2024) #21",
     "arc": "AOR||X-Men v7"
    },
-   "seq": 130
+   "seq": 1300
   },
   {
    "issueId": "x-men-book-of-revelation-2025-3",
@@ -1016,7 +1016,7 @@
     "key": "AOR||X-Men: Book of Revelation #3",
     "arc": "AOR||Book of Revelation"
    },
-   "seq": 80
+   "seq": 800
   },
   {
    "issueId": "amazing-x-men-2025-3",
@@ -1043,7 +1043,7 @@
     "key": "AOR||Amazing X-Men (2025) #3",
     "arc": "AOR||Amazing X-Men v3"
    },
-   "seq": 10
+   "seq": 100
   },
   {
    "issueId": "unbreakable-x-men-2025-3",
@@ -1074,7 +1074,7 @@
     "key": "AOR||Unbreakable X-Men #3",
     "arc": "AOR||Unbreakable X-Men"
    },
-   "seq": 40
+   "seq": 400
   },
   {
    "issueId": "binary-2025-3",
@@ -1101,7 +1101,7 @@
     "key": "AOR||Binary (2025) #3",
     "arc": "AOR||Binary"
    },
-   "seq": 20
+   "seq": 200
   },
   {
    "issueId": "laura-kinney-sabretooth-2025-3",
@@ -1128,7 +1128,7 @@
     "key": "AOR||Laura Kinney: Sabretooth #3",
     "arc": "AOR||Laura Kinney: Sabretooth"
    },
-   "seq": 30
+   "seq": 300
   },
   {
    "issueId": "iron-and-frost-2025-3",
@@ -1155,7 +1155,7 @@
     "key": "AOR||Iron and Frost #3",
     "arc": "AOR||Iron and Frost"
    },
-   "seq": 50
+   "seq": 500
   },
   {
    "issueId": "cloak-or-dagger-2025-3",
@@ -1183,7 +1183,7 @@
     "key": "AOR||Cloak or Dagger #3",
     "arc": "AOR||Cloak or Dagger"
    },
-   "seq": 130
+   "seq": 1300
   },
   {
    "issueId": "longshots-2025-3",
@@ -1211,7 +1211,7 @@
     "key": "AOR||Longshots #3",
     "arc": "AOR||Longshots"
    },
-   "seq": 60
+   "seq": 600
   },
   {
    "issueId": "radioactive-spider-man-2025-3",
@@ -1238,7 +1238,7 @@
     "key": "AOR||Radioactive Spider-Man #3",
     "arc": "AOR||Radioactive Spider-Man"
    },
-   "seq": 90
+   "seq": 900
   },
   {
    "issueId": "rogue-storm-2025-3",
@@ -1265,7 +1265,7 @@
     "key": "AOR||Rogue Storm #3",
     "arc": "AOR||Rogue Storm"
    },
-   "seq": 100
+   "seq": 1000
   },
   {
    "issueId": "expatriate-x-men-2025-3",
@@ -1292,7 +1292,7 @@
     "key": "AOR||Expatriate X-Men #3",
     "arc": "AOR||Expatriate X-Men"
    },
-   "seq": 140
+   "seq": 1400
   },
   {
    "issueId": "last-wolverine-2025-3",
@@ -1319,7 +1319,7 @@
     "key": "AOR||The Last Wolverine #3",
     "arc": "AOR||The Last Wolverine"
    },
-   "seq": 110
+   "seq": 1100
   },
   {
    "issueId": "undeadpool-2025-3",
@@ -1346,7 +1346,7 @@
     "key": "AOR||Undeadpool #3",
     "arc": "AOR||Undeadpool"
    },
-   "seq": 150
+   "seq": 1500
   },
   {
    "issueId": "x-vengers-2025-3",
@@ -1373,7 +1373,7 @@
     "key": "AOR||X-Vengers #3",
     "arc": "AOR||X-Vengers"
    },
-   "seq": 160
+   "seq": 1600
   },
   {
    "issueId": "sinisters-six-2025-3",
@@ -1400,7 +1400,7 @@
     "key": "AOR||Sinister's Six #3",
     "arc": "AOR||Sinister's Six"
    },
-   "seq": 70
+   "seq": 700
   },
   {
    "issueId": "omega-kids-2025-3",
@@ -1427,7 +1427,7 @@
     "key": "AOR||Omega Kids #3",
     "arc": "AOR||Omega Kids"
    },
-   "seq": 120
+   "seq": 1200
   },
   {
    "issueId": "x-men-2024-22",
@@ -1455,7 +1455,7 @@
     "key": "AOR||X-Men (2024) #22",
     "arc": "AOR||X-Men v7"
    },
-   "seq": 110
+   "seq": 1100
   },
   {
    "issueId": "x-men-age-of-revelation-finale-2026-1",
@@ -1485,7 +1485,7 @@
     "key": "AOR||X-Men: Age of Revelation Finale #1",
     "arc": "AOR||Finale"
    },
-   "seq": 170
+   "seq": 1700
   }
  ]
 }

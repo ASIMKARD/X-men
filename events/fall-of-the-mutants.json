@@ -129,6 +129,30 @@
    }
   },
   {
+   "issueId": "incredible-hulk-1968-340",
+   "series": "Incredible Hulk",
+   "vol": "1968",
+   "num": "340",
+   "title": "Incredible Hulk (1968) #340",
+   "date": {
+    "cover": "1988-02",
+    "onsale": "1987-10-20",
+    "source": "Marvel Database, \"Incredible Hulk Vol 1 340\" (rev 11317471, fetched 2026-12-18): cover February 1988; Marvel Database, \"Incredible Hulk Vol 1 340\" (rev 11317471, fetched 2026-12-18): release date October 20, 1987; on sale 1987-10-20: one source (Marvel Database)"
+   },
+   "order": 6,
+   "role": "tie-in",
+   "relevant": [],
+   "seq": 201,
+   "credits": {
+    "writers": [
+     "Peter David"
+    ],
+    "artists": [
+     "Todd McFarlane"
+    ]
+   }
+  },
+  {
    "issueId": "x-factor-1986-25",
    "series": "X-Factor",
    "vol": "1986",
@@ -139,7 +163,7 @@
     "onsale": "1987-10-27",
     "source": "Marvel Database, \"X-Factor Vol 1 25\" (rev 11337436, fetched 2026-12-16): cover February 1988; Marvel Database, \"X-Factor Vol 1 25\" (rev 11337436, fetched 2026-12-16): release date October 26, 1987; Grand Comics Database, \"X-Factor (1986 series) #25\" (https://www.comics.org/issue/44115/, fetched 2026-12-17): on sale 1987-10-27; on sale 1987-10-27: the sources disagree; a tie goes to GCD"
    },
-   "order": 6,
+   "order": 7,
    "role": "core",
    "relevant": [
     "x-men"
@@ -162,11 +186,12 @@
    "date": {
     "cover": "1988-02",
     "onsale": "1987-10-27",
-    "source": "Marvel Database, \"Power Pack Vol 1 35\" (rev 11325540, fetched 2026-12-17): cover February 1988; Marvel Database, \"Power Pack Vol 1 35\" (rev 11325540, fetched 2026-12-17): release date October 27, 1987; on sale 1987-10-27: one source (Marvel Database)"
+    "source": "Marvel Database, \"Power Pack Vol 1 35\" (rev 11325540, fetched 2026-12-18): cover February 1988; Marvel Database, \"Power Pack Vol 1 35\" (rev 11325540, fetched 2026-12-18): release date October 27, 1987; on sale 1987-10-27: one source (Marvel Database)"
    },
-   "order": 7,
+   "order": 8,
    "role": "tie-in",
    "relevant": [],
+   "seq": 301,
    "credits": {
     "writers": [
      "Louise Simonson"
@@ -187,7 +212,7 @@
     "onsale": "1987-11-03",
     "source": "Marvel Database, \"New Mutants Vol 1 61\" (rev 11324012, fetched 2026-12-16): cover March 1988; Marvel Database, \"New Mutants Vol 1 61\" (rev 11324012, fetched 2026-12-16): release date November 3, 1987; on sale 1987-11-03: one source (Marvel Database)"
    },
-   "order": 8,
+   "order": 9,
    "role": "core",
    "relevant": [
     "x-men"
@@ -210,11 +235,12 @@
    "date": {
     "cover": "1988-03",
     "onsale": "1987-11-03",
-    "source": "Marvel Database, \"Daredevil Vol 1 252\" (rev 11310412, fetched 2026-12-17): cover March 1988; Marvel Database, \"Daredevil Vol 1 252\" (rev 11310412, fetched 2026-12-17): release date November 3, 1987; on sale 1987-11-03: one source (Marvel Database)"
+    "source": "Marvel Database, \"Daredevil Vol 1 252\" (rev 11310412, fetched 2026-12-18): cover March 1988; Marvel Database, \"Daredevil Vol 1 252\" (rev 11310412, fetched 2026-12-18): release date November 3, 1987; on sale 1987-11-03: one source (Marvel Database)"
    },
-   "order": 9,
+   "order": 10,
    "role": "tie-in",
    "relevant": [],
+   "seq": 101,
    "credits": {
     "writers": [
      "Ann Nocenti"
@@ -235,7 +261,7 @@
     "onsale": "1987-11-17",
     "source": "Marvel Database, \"Uncanny X-Men Vol 1 227\" (rev 11334250, fetched 2026-12-16): cover March 1988; Marvel Database, \"Uncanny X-Men Vol 1 227\" (rev 11334250, fetched 2026-12-16): release date November 17, 1987; on sale 1987-11-17: one source (Marvel Database)"
    },
-   "order": 10,
+   "order": 11,
    "role": "core",
    "relevant": [
     "x-men"
@@ -260,7 +286,7 @@
     "onsale": "1987-11-24",
     "source": "Marvel Database, \"X-Factor Vol 1 26\" (rev 11337437, fetched 2026-12-16): cover March 1988; Marvel Database, \"X-Factor Vol 1 26\" (rev 11337437, fetched 2026-12-16): release date November 24, 1987; Grand Comics Database, \"X-Factor (1986 series) #26\" (https://www.comics.org/issue/44235/, fetched 2026-12-17): on sale 1987-11-24; on sale 1987-11-24: both sources agree"
    },
-   "order": 11,
+   "order": 12,
    "role": "core",
    "relevant": [
     "x-men"
@@ -283,11 +309,12 @@
    "date": {
     "cover": "1988-03",
     "onsale": "1987-11-24",
-    "source": "Marvel Database, \"Fantastic Four Vol 1 312\" (rev 11314151, fetched 2026-12-17): cover March 1988; Marvel Database, \"Fantastic Four Vol 1 312\" (rev 11314151, fetched 2026-12-17): release date November 24, 1987; on sale 1987-11-24: one source (Marvel Database)"
+    "source": "Marvel Database, \"Fantastic Four Vol 1 312\" (rev 11314151, fetched 2026-12-18): cover March 1988; Marvel Database, \"Fantastic Four Vol 1 312\" (rev 11314151, fetched 2026-12-18): release date November 24, 1987; on sale 1987-11-24: one source (Marvel Database)"
    },
-   "order": 12,
+   "order": 13,
    "role": "tie-in",
    "relevant": [],
+   "seq": 301,
    "credits": {
     "writers": [
      "Steve Englehart"
@@ -306,11 +333,12 @@
    "date": {
     "cover": "1988-03",
     "onsale": "1988-01",
-    "source": "Marvel Database, \"Captain America Vol 1 339\" (rev 11355892, fetched 2026-12-17): cover March 1988; Marvel Database, \"Captain America Vol 1 339\" (rev 11355892, fetched 2026-12-17): release date November 10, 1987; Grand Comics Database, \"Captain America (1968 series) #339\" (https://www.comics.org/issue/44215/, fetched 2026-12-18): on sale 1988-01; on sale 1988-01: the sources disagree; a tie goes to GCD"
+    "source": "Marvel Database, \"Captain America Vol 1 339\" (rev 11355892, fetched 2026-12-18): cover March 1988; Marvel Database, \"Captain America Vol 1 339\" (rev 11355892, fetched 2026-12-18): release date November 10, 1987; Grand Comics Database, \"Captain America (1968 series) #339\" (https://www.comics.org/issue/44215/, fetched 2026-12-18): on sale 1988-01; on sale 1988-01: the sources disagree; a tie goes to GCD"
    },
-   "order": 13,
+   "order": 14,
    "role": "tie-in",
    "relevant": [],
+   "seq": 302,
    "credits": {
     "writers": [
      "Mark Gruenwald"

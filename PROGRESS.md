@@ -5,20 +5,30 @@ approved plan and John's answers are Research-Repo `sessions/2026-12-16-x-men-1/
 `claude/x-men-code-1`). Session: X-Men Code #1 (16 Dec on), its log in Master-Repo `log/x-men-code-1.md`.
 
 - **The rollback:** the tag `v1` on `663fe46`, the app before v3 (checked 16 Dec: `v1` = `main` = `663fe46`).
-- **The template:** copied from template branch `claude/x-men-code-1-tx1-tx2` at `f4d314b`. That is template `main`
-  `6663787` plus T-X1 and T-X2 (`850742f`), T-X6 (`1aceb15`), T-X7 (`88bc428`, CI's limit 90 minutes) and T-X8
-  (`f4d314b`, an event's own rows follow its relevance, and ALT events; John, 17 Dec), all in
-  template PR ASIMKARD/Pull-List-template#25, waiting for John's merge. Once John merges it, the merged commit is
-  copied in and recorded here.
+- **The template:** template `main` at `e226290`, plus T-X10.
+  - **`e226290`:** John merged template PR ASIMKARD/Pull-List-template#25 at 12:51 UTC on 18 Dec. It holds T-X1 and
+    T-X2 (`850742f`), T-X6 (`1aceb15`), T-X7 (`88bc428`, CI's limit 90 minutes), T-X8 (`f4d314b`, an event's own rows
+    follow its relevance, and ALT events) and T-X9 (`a7f1337`, a row's own Complete only, and a row with two old
+    keys). Its files are byte for byte the ones copied here.
+  - **T-X10** (`fa6a12d`, the verify gate: one or two issues can't interleave; John, 18 Dec) is in template PR
+    ASIMKARD/Pull-List-template#26, waiting for John's merge. It touches only `tools/verify_gate.py`, `23-verify-gate`
+    and `BUILD-NOTES.md`. Once John merges it, the merged commit is copied in and recorded here.
 
-## Where it stands (18 Dec): stage 1 built, events in, its checks done; John's answers next
+## Where it stands (18 Dec): stage 1 built with John's 18 Dec answers; every gate passed
+
+**Step 11 (this commit):** John's 18 Dec answers are built in, with T-X9 and T-X10 from the template. Every gate passes
+on the new data, and the report, the cross-check, the phone page and the upgrade proof are run again (below, "Step
+11"). Stage 1 has no open questions. What's left is John's check on the phone page, then the pull request that takes
+stage 1 to `main`, when he asks for it.
+
+The steps before it:
 
 Stage 0 is complete: the branch `claude/x-men-code-1` holds the template, X-Men's own files and the rows, and its CI
 passed every step at `bfff4ba` (35 minutes, under T-X7's 90-minute limit). Stage 1 is built:
 - the bundles (`aa3cb9b`);
 - every row's dates from the complete GCD fetch, with T-X8 copied in (`6adb389`);
 - the volumes GCD's search missed, placed by hand (`c209ee3`);
-- the 43 events, with the chapters X-Men lacked (this commit).
+- the 43 events, with the chapters X-Men lacked (`5295095`).
 
 The stage's checks are done (Research-Repo, below): the change report, the CBRO cross-check, the extras list, the phone
 page and the upgrade proof from `v1`. What's left are John's answers to their questions. Nothing goes live: the work
@@ -97,7 +107,7 @@ reaches `main` only through a pull request John merges.
       became New X-Men with #114. GCD's "X-Men 2001" has the cover title "New X-Men Annual 2001", on sale 2001-08-15.
 - **T-X8 is copied in** (template `f4d314b`; John, 17 Dec: "Approve, add to PR #25"): `tools/build.py`, the dataset
   schema, `50-events`, `9d-story-filters`, `BUILD-NOTES.md` and `events/README.md`.
-- **The events (step 9, this commit; Research-Repo `scripts/events.py`, `events-draft.json`, `scripts/build_stage1.py`):**
+- **The events (step 9, `5295095`; Research-Repo `scripts/events.py`, `events-draft.json`, `scripts/build_stage1.py`):**
   - **43 event files in `events/`**, and `dataset.json` `events` gives each one's era and arc. Age of Apocalypse and
     Secret Wars (2015) say `"alt": true` (T-X8).
   - **The chapters** come from Marvel Database: the issues whose page names the event, the event page's Part and
@@ -137,7 +147,7 @@ reaches `main` only through a pull request John merges.
   - **The upgrade proof from `v1`** (`proofs/upgrade-v1.txt`): 53 checks, 0 failed, in real Chromium with Pages'
     headers. v1's worker shows v1 once more after the deploy (cache-first); v3's takes over in 2.8 s, and the next open
     is v2 with every mark, the bundle, the bookmark, the review and the dark theme (Night). v1's keys are untouched.
-- **The gates on this data** (this commit):
+- **The gates on that data** (`5295095`):
   - `build.py --check` fresh: v2, build `a46f89f865c0` (4,264 rows, 12 eras, 43 events).
   - The verify gate: 4,264 rows, 0 failures. 6 warnings: the five old era colours under 4.5:1, kept as John chose, and
     credits at 99.2%. The 33 issues without a writer are X-Men #67–93 and the two King-Size Specials (the 1970–75
@@ -147,6 +157,58 @@ reaches `main` only through a pull request John merges.
   - CI on `aa3cb9b` (the bundles): every step passed (run 50043105210, 58 minutes, under the 90-minute limit).
   - CI on `6adb389` (the dates, T-X8): every step passed (run 50058072530, 46 minutes).
   - CI on `c209ee3` (every row on GCD): every step passed (run 50073808269, 41 minutes).
+- **Step 11: John's 18 Dec answers, built in (this commit; Research-Repo `scripts/bundles.py`, `events.py`,
+  `build_stage1.py`).**
+  - **Stories set earlier** ("Story order should always put them at story time and publication order to put them at
+    cover time or publication time"):
+    - Death of X #1–4 read before Extraordinary X-Men #1 (T6 `place`, citing CBRO's X-Men page);
+    - Civil War: House of M #1–5, House of M: Masters of Evil #1–4 and House of M: Avengers #1–5 read after House of
+      M #2, in the event's order;
+    - Avengers: X-Sanction #1–4, Marvel NOW! Point One #1 and Avengers (2010) #24.1 read before Avengers vs. X-Men
+      #0. CBRO reads Point One first; the template reads an event's first lacking chapter (X-Sanction #1) at its own
+      date and each later one after its chapter before (T8), so Point One reads after X-Sanction #4.
+    - Publication order keeps every one of them at its cover month.
+  - **The Twelve** ("Build in all 27"): Uncanny X-Men #368–375 and #378, X-Men (1991) #88–95 and #98, Astonishing
+    X-Men (1999) #1–3, Gambit (1999) #8–9, X-Men Unlimited #25–26, Bishop: The Last X-Man #1 and Hulk (1999) #8 are the
+    v1 bundle row's members, each with its own dates and credits, and each carries the bundle's old key. Hulk #8 is
+    Complete only.
+  - **The 39 tie-ins from other lines** ("All 39, Complete only"): 22 are chapters of X-Men's events (Daredevil #238,
+    Incredible Hulk #340, Giant-Size Ms. Marvel #1, A-Babies vs. X-Babies #1, Mary Jane & Black Cat #3–5 and the House
+    of M and AvX issues above). The other 17 are in no X-Men event, so they are X-Men's own rows saying
+    `"complete": {"source": …}` (T-X9; John: "Template change T-X9"): Avengers Academy #22 in Utopia, and 16 in
+    Krakoa, each in the era of X-Men's rows of its cover month, citing CBRO's page. They are typed EVENT and optional,
+    as v1 typed other heroes' crossover issues.
+  - **X-Men (1991) Annual 2001** ("Carry to New X-Men Annual"): left out; New X-Men (2001) Annual 2001 carries both
+    old keys (T-X9), so a mark on either lands on it. Its old arc, "X-Men (1991) annuals", is dropped. That arc's old
+    key maps to nothing, so a review saved on it stays in the backup file and shows on no arc.
+  - **Thor #383** ("Leave it out, with a note"): left out, with the reason.
+  - **Comic Book Herald** ("CBRO alone this stage"): not checked; tried again at stage 2 with the same user agent.
+  - **A chapter X-Men lacks now carries a `seq`:** the place it reads. The event's first one reads at its on-sale
+    date among its cover month's rows in the stated era, as X-Men's own rows read (Q21). Each later one reads just
+    after its chapter before when both share a month, else first or last in its own month. The verify gate now reads
+    each chapter where the app shows it. That fixed one real finding (Invincible Iron Man (2023) #10 after #11), and
+    five false ones appeared: a lone issue of another line counted as "blocked". T-X10 lists those as warnings (John:
+    "Approve, add to PR #25"). Own rows' `seq` is now spaced 100 (a gap note +50), so chapters fit between. 13 of
+    X-Men's events start with a chapter X-Men lacks; each now reads by its on-sale date in its month, not first in
+    it. 12 rows read in a new place, each inside its own cover month and era.
+  - **Totals:** 4,330 rows (4,228 issues and 102 gap notes): 3,383 from v1's rows, 292 bundle members, 536 chapters
+    v1 lacked, the 17 tie-ins. Essential shows 3,861 issues and Complete 4,228 (367 Complete only). 44 flashbacks
+    placed. 3,395 old keys and 296 old arc keys carry over.
+  - **6 rows are left out,** each with its reason: New Mutants Summer Special #1 and Iron Man: House of M #2 (no cover
+    month), Phoenix #16 and #17 (no Marvel Database page), X-Men (1991) Annual 2001 (carried) and Thor #383.
+  - **The checks again** (Research-Repo):
+    - **The change report:** 1,761 of v1's rows move: 1,134 for the cover month, 488 within the month, 135 into ALT, 4
+      flashbacks.
+    - **The cross-check:** every difference has its rule; nothing is open. The 16 issues CBRO reads months early are
+      its reading of a series ahead, the 2020 pause, and Point One (above).
+    - **The phone page:** "X-Men stage 1 order", updated.
+    - **The upgrade proof from `v1`:** 53 checks, 0 failed.
+  - **The gates on this data:**
+    - `build.py --check` fresh: v2, build `153c03610394` (4,330 rows, 12 eras, 43 events).
+    - The verify gate: 4,330 rows, 0 failures. 11 warnings: the five old era colours and credits at 99.2%, as before,
+      and the five lone issues (T-X10).
+    - Harness: 2,210 assertions, 0 failed, 44 suites (+39: T-X9's 34 and T-X10's 5).
+    - Layout suite (Chromium): 752 checks, 0 failed, 15 suites.
 - **John's decisions:**
   - 16 Dec: T-X6 "Approve, add to PR #25"; era colours "Old colours exactly"; T-X7, CI's time limit, "90 minutes".
   - 17 Dec: the GCD fetch "Resume in 2-hour runs"; Endangered Species "Also add the 9 hosts now"; the open-ended
@@ -156,25 +218,24 @@ reaches `main` only through a pull request John merges.
     series and a crossover's numbered parts, so Guardians of the Galaxy #11–13 stay in the Trial of Jean Grey; other
     heroes' tie-ins Complete only).
   - 18 Dec: the borderline volumes "Marvel Database's 5, X-characters' books, Deadpool and team-ups"; Dark Web's
-    Amazing Spider-Man #15–18 "Essential, as parts"; Uncanny Avengers (2023) "Complete only".
+    Amazing Spider-Man #15–18 "Essential, as parts"; Uncanny Avengers (2023) "Complete only"; stories set earlier
+    "Story order should always put them at story time and publication order to put them at cover time or publication
+    time"; the Twelve "Build in all 27"; Comic Book Herald "CBRO alone this stage"; X-Men (1991) Annual 2001 "Carry to
+    New X-Men Annual"; the tie-ins "All 39, Complete only"; Thor #383 "Leave it out, with a note"; the 17 tie-ins in no
+    event "Template change T-X9"; T-X9 and T-X10 "Approve, add to PR #25".
 
 ## Where the next step begins
 
-**Stage 1, John's answers.** Nothing is half-made: the data, the events and the stage's checks are complete and
-committed. The questions go to John as forms, with the phone page:
-1. **Stories set earlier** (the cross-check): Death of X #1–4 and House of M: Avengers #1–5. Should they read at their
-   story time, citing CBRO (T6 `place`), or by their cover month (Q20, as now)?
-2. **The Twelve's preludes** (his answer of 17 Dec, "Decide at the cross-check"). CBRO lists 27 issues the v1 bundle
-   row stood for, so the question is whether to build them in as that row's members.
-3. **Comic Book Herald** answers automated requests with 403. How should the check against it go ahead?
-4. **X-Men (1991) Annual 2001's marks:** carry them to New X-Men (2001) Annual 2001, or let them go? Its empty arc
-   goes either way.
-5. **The extras** (`extras-stage1.md`): the 40 tie-ins from other lines, and Thor #383.
+**Stage 1 is complete on the branch.** Nothing is half-made, and no question is open.
+1. **John's check** on the phone page ("X-Men stage 1 order").
+2. **T-X10:** John merges template PR ASIMKARD/Pull-List-template#26. Then the merged commit's three files are
+   compared with X-Men's (they are the same bytes) and recorded here.
+3. **The event files** go to the template's `events/` by a pull request, the same bytes with their hashes checked,
+   once John approves that exact change.
+4. **The stage 1 pull request** to `main`, when John asks for it. After the merge, every live file is checked by
+   hash, and the version tag.
 
-Then:
-- **The first file:** Research-Repo `scripts/build_stage1.py`, for any answer that changes the rows (a `place` for each
-  story-time issue, the preludes as members), then the build and every gate here.
-- **The first test:** `node test/run.js` and the verify gate on the new data.
-- **After that:** the event files go to the template's `events/` by a pull request, the same bytes with their hashes
-  checked, once John approves that exact change. Then the pull request that takes stage 1 to `main`, when John asks
-  for it, with the after-merge check by hash.
+Then stage 2 (ROADMAP Phase 2 §5): the era-by-era expansion, the census redone, the extras and appearance data.
+- **The first file:** Research-Repo `sessions/2026-12-16-x-men-1/cbro-lists.json` (the stage 2 census:
+  `crosscheck-stage1.md`, "CBRO's issues X-Men doesn't carry yet").
+- **The first test:** `node test/run.js` and the verify gate after each era's rows go in.

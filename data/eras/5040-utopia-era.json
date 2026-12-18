@@ -27,7 +27,7 @@
     "key": "UTO||Wolverine: Origins #20",
     "arc": "UTO||Wolverine: Origins"
    },
-   "seq": 60
+   "seq": 600
   },
   {
    "issueId": "cable-and-deadpool-2004-48",
@@ -54,7 +54,7 @@
     "key": "UTO||Cable and Deadpool #48",
     "arc": "UTO||Cable and Deadpool"
    },
-   "seq": 70
+   "seq": 700
   },
   {
    "issueId": "wolverine-origins-2006-21",
@@ -81,7 +81,7 @@
     "key": "UTO||Wolverine: Origins #21",
     "arc": "UTO||Wolverine: Origins"
    },
-   "seq": 60
+   "seq": 600
   },
   {
    "issueId": "astonishing-x-men-2004-24",
@@ -109,7 +109,7 @@
     "key": "UTO||Astonishing X-Men #24",
     "arc": "UTO||Astonishing: Unstoppable"
    },
-   "seq": 80
+   "seq": 800
   },
   {
    "issueId": "cable-and-deadpool-2004-49",
@@ -137,7 +137,7 @@
     "key": "UTO||Cable and Deadpool #49",
     "arc": "UTO||Cable and Deadpool"
    },
-   "seq": 70
+   "seq": 700
   },
   {
    "issueId": "wolverine-2003-61",
@@ -164,7 +164,7 @@
     "key": "UTO||Wolverine (2003) #61",
     "arc": "UTO||Wolverine (2003): Get Mystique / Loeb"
    },
-   "seq": 50
+   "seq": 500
   },
   {
    "issueId": "x-force-2008-1",
@@ -194,7 +194,7 @@
     "key": "UTO||X-Force (2008) #1",
     "arc": "UTO||X-Force: Angels and Demons"
    },
-   "seq": 20
+   "seq": 200
   },
   {
    "issueId": "wolverine-origins-2006-22",
@@ -221,7 +221,7 @@
     "key": "UTO||Wolverine: Origins #22",
     "arc": "UTO||Wolverine: Origins"
    },
-   "seq": 40
+   "seq": 400
   },
   {
    "issueId": "cable-and-deadpool-2004-50",
@@ -249,7 +249,7 @@
     "key": "UTO||Cable and Deadpool #50",
     "arc": "UTO||Cable and Deadpool"
    },
-   "seq": 50
+   "seq": 500
   },
   {
    "issueId": "wolverine-2003-62",
@@ -276,7 +276,7 @@
     "key": "UTO||Wolverine (2003) #62",
     "arc": "UTO||Wolverine (2003): Get Mystique / Loeb"
    },
-   "seq": 30
+   "seq": 300
   },
   {
    "issueId": "x-men-legacy-2008-208",
@@ -305,7 +305,7 @@
     "key": "UTO||X-Men Legacy #208",
     "arc": "UTO||X-Men Legacy: Carey run"
    },
-   "seq": 60
+   "seq": 600
   },
   {
    "issueId": "uncanny-x-men-1981-495",
@@ -333,7 +333,7 @@
     "key": "UTO||Uncanny X-Men #495",
     "arc": "UTO||San Francisco era"
    },
-   "seq": 10
+   "seq": 100
   },
   {
    "issueId": "x-factor-the-quick-and-the-dead-2008-1",
@@ -360,7 +360,7 @@
     "key": "UTO||X-Factor (2005) The Quick and the Dead one-shot",
     "arc": "UTO||X-Factor (2005) annuals"
    },
-   "seq": 10
+   "seq": 100
   },
   {
    "issueId": "cable-2008-1",
@@ -388,7 +388,7 @@
     "key": "UTO||Cable (2008) #1",
     "arc": "UTO||Cable: raising Hope"
    },
-   "seq": 10
+   "seq": 100
   },
   {
    "issueId": "x-force-2008-2",
@@ -416,7 +416,7 @@
     "key": "UTO||X-Force (2008) #2",
     "arc": "UTO||X-Force: Angels and Demons"
    },
-   "seq": 20
+   "seq": 200
   },
   {
    "issueId": "wolverine-origins-2006-23",
@@ -443,7 +443,7 @@
     "key": "UTO||Wolverine: Origins #23",
     "arc": "UTO||Wolverine: Origins"
    },
-   "seq": 50
+   "seq": 500
   },
   {
    "issueId": "wolverine-2003-63",
@@ -470,7 +470,7 @@
     "key": "UTO||Wolverine (2003) #63",
     "arc": "UTO||Wolverine (2003): Get Mystique / Loeb"
    },
-   "seq": 40
+   "seq": 400
   },
   {
    "issueId": "x-men-legacy-2008-209",
@@ -498,7 +498,7 @@
     "key": "UTO||X-Men Legacy #209",
     "arc": "UTO||X-Men Legacy: Carey run"
    },
-   "seq": 60
+   "seq": 600
   },
   {
    "issueId": "uncanny-x-men-1981-496",
@@ -525,7 +525,7 @@
     "key": "UTO||Uncanny X-Men #496",
     "arc": "UTO||San Francisco era"
    },
-   "seq": 30
+   "seq": 300
   },
   {
    "issueId": "giant-size-astonishing-x-men-2008-1",
@@ -554,7 +554,7 @@
     "key": "UTO||Giant-Size Astonishing X-Men #1",
     "arc": "UTO||Astonishing: Unstoppable"
    },
-   "seq": 60
+   "seq": 600
   },
   {
    "issueId": "cable-2008-2",
@@ -581,7 +581,7 @@
     "key": "UTO||Cable (2008) #2",
     "arc": "UTO||Cable: raising Hope"
    },
-   "seq": 10
+   "seq": 100
   },
   {
    "issueId": "x-force-2008-3",
@@ -609,7 +609,7 @@
     "key": "UTO||X-Force (2008) #3",
     "arc": "UTO||X-Force: Angels and Demons"
    },
-   "seq": 40
+   "seq": 400
   },
   {
    "issueId": "wolverine-origins-2006-24",
@@ -636,7 +636,7 @@
     "key": "UTO||Wolverine: Origins #24",
     "arc": "UTO||Wolverine: Origins"
    },
-   "seq": 30
+   "seq": 300
   },
   {
    "issueId": "wolverine-2003-64",
@@ -663,7 +663,7 @@
     "key": "UTO||Wolverine (2003) #64",
     "arc": "UTO||Wolverine (2003): Get Mystique / Loeb"
    },
-   "seq": 20
+   "seq": 200
   },
   {
    "issueId": "x-men-legacy-2008-210",
@@ -691,7 +691,7 @@
     "key": "UTO||X-Men Legacy #210",
     "arc": "UTO||X-Men Legacy: Carey run"
    },
-   "seq": 60
+   "seq": 600
   },
   {
    "issueId": "uncanny-x-men-1981-497",
@@ -718,7 +718,7 @@
     "key": "UTO||Uncanny X-Men #497",
     "arc": "UTO||San Francisco era"
    },
-   "seq": 50
+   "seq": 500
   },
   {
    "issueId": "x-force-special-aint-no-dog-2008-1",
@@ -748,7 +748,7 @@
     "arc": "UTO||X-Force: Angels and Demons"
    },
    "mo": "O",
-   "seq": 20
+   "seq": 200
   },
   {
    "issueId": "cable-2008-3",
@@ -775,7 +775,7 @@
     "key": "UTO||Cable (2008) #3",
     "arc": "UTO||Cable: raising Hope"
    },
-   "seq": 20
+   "seq": 200
   },
   {
    "issueId": "wolverine-origins-2006-25",
@@ -802,7 +802,7 @@
     "key": "UTO||Wolverine: Origins #25",
     "arc": "UTO||Wolverine: Origins"
    },
-   "seq": 50
+   "seq": 500
   },
   {
    "issueId": "wolverine-2003-65",
@@ -829,7 +829,7 @@
     "key": "UTO||Wolverine (2003) #65",
     "arc": "UTO||Wolverine (2003): Get Mystique / Loeb"
    },
-   "seq": 30
+   "seq": 300
   },
   {
    "issueId": "x-men-legacy-2008-211",
@@ -857,7 +857,7 @@
     "key": "UTO||X-Men Legacy #211",
     "arc": "UTO||X-Men Legacy: Carey run"
    },
-   "seq": 40
+   "seq": 400
   },
   {
    "issueId": "x-men-legacy-2008-212",
@@ -885,7 +885,7 @@
     "key": "UTO||X-Men Legacy #212",
     "arc": "UTO||X-Men Legacy: Carey run"
    },
-   "seq": 70
+   "seq": 700
   },
   {
    "issueId": "uncanny-x-men-1981-498",
@@ -912,7 +912,7 @@
     "key": "UTO||Uncanny X-Men #498",
     "arc": "UTO||San Francisco era"
    },
-   "seq": 80
+   "seq": 800
   },
   {
    "issueId": "cable-2008-4",
@@ -939,7 +939,7 @@
     "key": "UTO||Cable (2008) #4",
     "arc": "UTO||Cable: raising Hope"
    },
-   "seq": 10
+   "seq": 100
   },
   {
    "issueId": "x-force-2008-4",
@@ -967,7 +967,7 @@
     "key": "UTO||X-Force (2008) #4",
     "arc": "UTO||X-Force: Angels and Demons"
    },
-   "seq": 90
+   "seq": 900
   },
   {
    "issueId": "wolverine-origins-2006-26",
@@ -994,7 +994,7 @@
     "key": "UTO||Wolverine: Origins #26",
     "arc": "UTO||Wolverine: Origins"
    },
-   "seq": 40
+   "seq": 400
   },
   {
    "issueId": "wolverine-2003-66",
@@ -1022,7 +1022,7 @@
     "key": "UTO||Wolverine (2003) #66",
     "arc": "UTO||Old Man Logan"
    },
-   "seq": 30
+   "seq": 300
   },
   {
    "issueId": "x-men-legacy-2008-213",
@@ -1049,7 +1049,7 @@
     "key": "UTO||X-Men Legacy #213",
     "arc": "UTO||X-Men Legacy: Carey run"
    },
-   "seq": 50
+   "seq": 500
   },
   {
    "issueId": "uncanny-x-men-1981-499",
@@ -1077,7 +1077,7 @@
     "key": "UTO||Uncanny X-Men #499",
     "arc": "UTO||San Francisco era"
    },
-   "seq": 60
+   "seq": 600
   },
   {
    "issueId": "wolverine-2003-annual-2",
@@ -1104,7 +1104,7 @@
     "key": "UTO||Wolverine Annual (2008) #2",
     "arc": "UTO||Wolverine (2003): Guggenheim and Aaron"
    },
-   "seq": 40
+   "seq": 400
   },
   {
    "issueId": "cable-2008-5",
@@ -1131,7 +1131,7 @@
     "key": "UTO||Cable (2008) #5",
     "arc": "UTO||Cable: raising Hope"
    },
-   "seq": 10
+   "seq": 100
   },
   {
    "issueId": "x-force-2008-5",
@@ -1159,7 +1159,7 @@
     "key": "UTO||X-Force (2008) #5",
     "arc": "UTO||X-Force: Angels and Demons"
    },
-   "seq": 20
+   "seq": 200
   },
   {
    "issueId": "wolverine-origins-2006-27",
@@ -1186,7 +1186,7 @@
     "key": "UTO||Wolverine: Origins #27",
     "arc": "UTO||Wolverine: Origins"
    },
-   "seq": 60
+   "seq": 600
   },
   {
    "issueId": "wolverine-2003-67",
@@ -1213,7 +1213,7 @@
     "key": "UTO||Wolverine (2003) #67",
     "arc": "UTO||Old Man Logan"
    },
-   "seq": 50
+   "seq": 500
   },
   {
    "issueId": "x-men-legacy-2008-214",
@@ -1241,7 +1241,7 @@
     "key": "UTO||X-Men Legacy #214",
     "arc": "UTO||X-Men Legacy: Carey run"
    },
-   "seq": 30
+   "seq": 300
   },
   {
    "issueId": "uncanny-x-men-1981-500",
@@ -1270,7 +1270,7 @@
     "key": "UTO||Uncanny X-Men #500",
     "arc": "UTO||San Francisco era"
    },
-   "seq": 40
+   "seq": 400
   },
   {
    "issueId": "cable-2008-6",
@@ -1297,7 +1297,7 @@
     "key": "UTO||Cable (2008) #6",
     "arc": "UTO||Cable: raising Hope"
    },
-   "seq": 10
+   "seq": 100
   },
   {
    "issueId": "x-force-2008-6",
@@ -1325,7 +1325,7 @@
     "key": "UTO||X-Force (2008) #6",
     "arc": "UTO||X-Force: Angels and Demons"
    },
-   "seq": 30
+   "seq": 300
   },
   {
    "issueId": "wolverine-origins-2006-28",
@@ -1352,7 +1352,7 @@
     "key": "UTO||Wolverine: Origins #28",
     "arc": "UTO||Wolverine: Origins"
    },
-   "seq": 50
+   "seq": 500
   },
   {
    "issueId": "wolverine-2003-68",
@@ -1379,7 +1379,7 @@
     "key": "UTO||Wolverine (2003) #68",
     "arc": "UTO||Old Man Logan"
    },
-   "seq": 40
+   "seq": 400
   },
   {
    "issueId": "x-men-legacy-2008-215",
@@ -1407,7 +1407,7 @@
     "key": "UTO||X-Men Legacy #215",
     "arc": "UTO||X-Men Legacy: Carey run"
    },
-   "seq": 50
+   "seq": 500
   },
   {
    "issueId": "uncanny-x-men-1981-501",
@@ -1435,7 +1435,7 @@
     "key": "UTO||Uncanny X-Men #501",
     "arc": "UTO||San Francisco era"
    },
-   "seq": 20
+   "seq": 200
   },
   {
    "issueId": "wolverine-old-man-logan-giant-size-2009-1",
@@ -1463,7 +1463,7 @@
     "key": "UTO||Giant-Size Old Man Logan #1",
     "arc": "UTO||Old Man Logan"
    },
-   "seq": 40
+   "seq": 400
   },
   {
    "issueId": "deadpool-2008-1",
@@ -1491,7 +1491,7 @@
     "key": "UTO||Deadpool (2008) #1",
     "arc": "UTO||Deadpool (2008): Daniel Way"
    },
-   "seq": 10
+   "seq": 100
   },
   {
    "issueId": "x-force-2008-7",
@@ -1519,7 +1519,7 @@
     "key": "UTO||X-Force (2008) #7",
     "arc": "UTO||X-Force: Not Forgotten"
    },
-   "seq": 60
+   "seq": 600
   },
   {
    "issueId": "wolverine-origins-2006-29",
@@ -1546,7 +1546,7 @@
     "key": "UTO||Wolverine: Origins #29",
     "arc": "UTO||Wolverine: Origins"
    },
-   "seq": 50
+   "seq": 500
   },
   {
    "issueId": "wolverine-origins-2006-30",
@@ -1573,7 +1573,7 @@
     "key": "UTO||Wolverine: Origins #30",
     "arc": "UTO||Wolverine: Origins"
    },
-   "seq": 50
+   "seq": 500
   },
   {
    "issueId": "x-men-legacy-2008-216",
@@ -1600,7 +1600,7 @@
     "key": "UTO||X-Men Legacy #216",
     "arc": "UTO||X-Men Legacy: Carey run"
    },
-   "seq": 70
+   "seq": 700
   },
   {
    "issueId": "uncanny-x-men-1981-502",
@@ -1628,7 +1628,7 @@
     "key": "UTO||Uncanny X-Men #502",
     "arc": "UTO||San Francisco era"
    },
-   "seq": 30
+   "seq": 300
   },
   {
    "issueId": "king-size-cable-spectacular-2008-1",
@@ -1655,7 +1655,7 @@
     "key": "UTO||Cable (2008) King-Size Spectacular #1",
     "arc": "UTO||Cable: raising Hope"
    },
-   "seq": 20
+   "seq": 200
   },
   {
    "issueId": "deadpool-2008-2",
@@ -1682,7 +1682,7 @@
     "key": "UTO||Deadpool (2008) #2",
     "arc": "UTO||Deadpool (2008): Daniel Way"
    },
-   "seq": 80
+   "seq": 800
   },
   {
    "issueId": "cable-2008-7",
@@ -1709,7 +1709,7 @@
     "key": "UTO||Cable (2008) #7",
     "arc": "UTO||Cable: raising Hope"
    },
-   "seq": 10
+   "seq": 100
   },
   {
    "issueId": "x-force-2008-8",
@@ -1737,7 +1737,7 @@
     "key": "UTO||X-Force (2008) #8",
     "arc": "UTO||X-Force: Not Forgotten"
    },
-   "seq": 60
+   "seq": 600
   },
   {
    "issueId": "wolverine-origins-2006-31",
@@ -1764,7 +1764,7 @@
     "key": "UTO||Wolverine: Origins #31",
     "arc": "UTO||Wolverine: Origins"
    },
-   "seq": 40
+   "seq": 400
   },
   {
    "issueId": "wolverine-2003-69",
@@ -1791,7 +1791,7 @@
     "key": "UTO||Wolverine (2003) #69",
     "arc": "UTO||Old Man Logan"
    },
-   "seq": 20
+   "seq": 200
   },
   {
    "issueId": "x-men-legacy-2008-217",
@@ -1818,7 +1818,7 @@
     "key": "UTO||X-Men Legacy #217",
     "arc": "UTO||X-Men Legacy: Carey run"
    },
-   "seq": 40
+   "seq": 400
   },
   {
    "issueId": "uncanny-x-men-1981-503",
@@ -1846,7 +1846,7 @@
     "key": "UTO||Uncanny X-Men #503",
     "arc": "UTO||San Francisco era"
    },
-   "seq": 30
+   "seq": 300
   },
   {
    "issueId": "deadpool-2008-3",
@@ -1873,7 +1873,7 @@
     "key": "UTO||Deadpool (2008) #3",
     "arc": "UTO||Deadpool (2008): Daniel Way"
    },
-   "seq": 20
+   "seq": 200
   },
   {
    "issueId": "cable-2008-8",
@@ -1900,7 +1900,7 @@
     "key": "UTO||Cable (2008) #8",
     "arc": "UTO||Cable: raising Hope"
    },
-   "seq": 10
+   "seq": 100
   },
   {
    "issueId": "x-force-2008-9",
@@ -1928,7 +1928,7 @@
     "key": "UTO||X-Force (2008) #9",
     "arc": "UTO||X-Force: Not Forgotten"
    },
-   "seq": 60
+   "seq": 600
   },
   {
    "issueId": "wolverine-origins-2006-32",
@@ -1955,7 +1955,7 @@
     "key": "UTO||Wolverine: Origins #32",
     "arc": "UTO||Wolverine: Origins"
    },
-   "seq": 30
+   "seq": 300
   },
   {
    "issueId": "wolverine-2003-70",
@@ -1982,7 +1982,7 @@
     "key": "UTO||Wolverine (2003) #70",
     "arc": "UTO||Old Man Logan"
    },
-   "seq": 50
+   "seq": 500
   },
   {
    "issueId": "x-men-legacy-2008-218",
@@ -2009,7 +2009,7 @@
     "key": "UTO||X-Men Legacy #218",
     "arc": "UTO||X-Men Legacy: Carey run"
    },
-   "seq": 30
+   "seq": 300
   },
   {
    "issueId": "deadpool-2008-4",
@@ -2037,7 +2037,7 @@
     "key": "UTO||Deadpool (2008) #4",
     "arc": "UTO||Deadpool (2008): Daniel Way"
    },
-   "seq": 40
+   "seq": 400
   },
   {
    "issueId": "cable-2008-9",
@@ -2064,7 +2064,7 @@
     "key": "UTO||Cable (2008) #9",
     "arc": "UTO||Cable: raising Hope"
    },
-   "seq": 10
+   "seq": 100
   },
   {
    "issueId": "wolverine-origins-2006-33",
@@ -2091,7 +2091,7 @@
     "key": "UTO||Wolverine: Origins #33",
     "arc": "UTO||Wolverine: Origins"
    },
-   "seq": 40
+   "seq": 400
   },
   {
    "issueId": "wolverine-2003-71",
@@ -2118,7 +2118,7 @@
     "key": "UTO||Wolverine (2003) #71",
     "arc": "UTO||Old Man Logan"
    },
-   "seq": 30
+   "seq": 300
   },
   {
    "issueId": "x-men-legacy-2008-219",
@@ -2145,7 +2145,7 @@
     "key": "UTO||X-Men Legacy #219",
     "arc": "UTO||X-Men Legacy: Carey run"
    },
-   "seq": 20
+   "seq": 200
   },
   {
    "issueId": "x-men-legacy-2008-220",
@@ -2172,7 +2172,7 @@
     "key": "UTO||X-Men Legacy #220",
     "arc": "UTO||X-Men Legacy: Carey run"
    },
-   "seq": 40
+   "seq": 400
   },
   {
    "issueId": "deadpool-2008-5",
@@ -2199,7 +2199,7 @@
     "key": "UTO||Deadpool (2008) #5",
     "arc": "UTO||Deadpool (2008): Daniel Way"
    },
-   "seq": 30
+   "seq": 300
   },
   {
    "issueId": "deadpool-2008-6",
@@ -2226,7 +2226,7 @@
     "key": "UTO||Deadpool (2008) #6",
     "arc": "UTO||Deadpool (2008): Daniel Way"
    },
-   "seq": 20
+   "seq": 200
   },
   {
    "issueId": "cable-2008-10",
@@ -2253,7 +2253,7 @@
     "key": "UTO||Cable (2008) #10",
     "arc": "UTO||Cable: raising Hope"
    },
-   "seq": 10
+   "seq": 100
   },
   {
    "issueId": "x-force-2008-10",
@@ -2281,7 +2281,7 @@
     "key": "UTO||X-Force (2008) #10",
     "arc": "UTO||X-Force: Not Forgotten"
    },
-   "seq": 60
+   "seq": 600
   },
   {
    "issueId": "wolverine-origins-2006-34",
@@ -2308,7 +2308,7 @@
     "key": "UTO||Wolverine: Origins #34",
     "arc": "UTO||Wolverine: Origins"
    },
-   "seq": 40
+   "seq": 400
   },
   {
    "issueId": "x-men-legacy-2008-221",
@@ -2335,7 +2335,7 @@
     "key": "UTO||X-Men Legacy #221",
     "arc": "UTO||X-Men Legacy: Carey run"
    },
-   "seq": 30
+   "seq": 300
   },
   {
    "issueId": "deadpool-2008-7",
@@ -2362,7 +2362,7 @@
     "key": "UTO||Deadpool (2008) #7",
     "arc": "UTO||Deadpool (2008): Daniel Way"
    },
-   "seq": 10
+   "seq": 100
   },
   {
    "issueId": "cable-2008-11",
@@ -2389,7 +2389,7 @@
     "key": "UTO||Cable (2008) #11",
     "arc": "UTO||Cable: raising Hope"
    },
-   "seq": 20
+   "seq": 200
   },
   {
    "issueId": "x-force-2008-11",
@@ -2418,7 +2418,7 @@
     "key": "UTO||X-Force (2008) #11",
     "arc": "UTO||X-Force: Not Forgotten"
    },
-   "seq": 50
+   "seq": 500
   },
   {
    "issueId": "wolverine-origins-2006-35",
@@ -2445,7 +2445,7 @@
     "key": "UTO||Wolverine: Origins #35",
     "arc": "UTO||Wolverine: Origins"
    },
-   "seq": 50
+   "seq": 500
   },
   {
    "issueId": "wolverine-2003-72",
@@ -2473,7 +2473,7 @@
     "key": "UTO||Wolverine (2003) #72",
     "arc": "UTO||Old Man Logan"
    },
-   "seq": 70
+   "seq": 700
   },
   {
    "issueId": "x-men-legacy-2008-222",
@@ -2500,7 +2500,7 @@
     "key": "UTO||X-Men Legacy #222",
     "arc": "UTO||X-Men Legacy: Carey run"
    },
-   "seq": 50
+   "seq": 500
   },
   {
    "issueId": "x-force-cable-messiah-war-2009",
@@ -2529,7 +2529,7 @@
     "key": "UTO||X-Force/Cable: Messiah War #1 (one-shot)",
     "arc": "UTO||Messiah War"
    },
-   "seq": 70
+   "seq": 700
   },
   {
    "issueId": "cable-2008-13",
@@ -2556,7 +2556,7 @@
     "key": "UTO||Cable (2008) #13",
     "arc": "UTO||Messiah War"
    },
-   "seq": 10
+   "seq": 100
   },
   {
    "id": "gap-cable-2008-14-gap-note",
@@ -2570,7 +2570,7 @@
    "date": {
     "cover": "2009-06"
    },
-   "seq": 15
+   "seq": 150
   },
   {
    "issueId": "x-force-2008-14",
@@ -2598,7 +2598,7 @@
     "key": "UTO||X-Force (2008) #14",
     "arc": "UTO||Messiah War"
    },
-   "seq": 60
+   "seq": 600
   },
   {
    "id": "gap-x-force-2008-15-gap-note",
@@ -2612,7 +2612,7 @@
    "date": {
     "cover": "2009-06"
    },
-   "seq": 65
+   "seq": 650
   },
   {
    "issueId": "cable-2008-14",
@@ -2639,7 +2639,7 @@
     "key": "UTO||Cable (2008) #14",
     "arc": "UTO||Messiah War"
    },
-   "seq": 10
+   "seq": 100
   },
   {
    "id": "gap-cable-2008-15-gap-note",
@@ -2653,7 +2653,7 @@
    "date": {
     "cover": "2009-07"
    },
-   "seq": 15
+   "seq": 150
   },
   {
    "issueId": "x-force-2008-15",
@@ -2681,7 +2681,7 @@
     "key": "UTO||X-Force (2008) #15",
     "arc": "UTO||Messiah War"
    },
-   "seq": 50
+   "seq": 500
   },
   {
    "id": "gap-x-force-2008-16-gap-note",
@@ -2695,7 +2695,7 @@
    "date": {
     "cover": "2009-07"
    },
-   "seq": 55
+   "seq": 550
   },
   {
    "issueId": "cable-2008-15",
@@ -2722,7 +2722,7 @@
     "key": "UTO||Cable (2008) #15",
     "arc": "UTO||Messiah War"
    },
-   "seq": 30
+   "seq": 300
   },
   {
    "issueId": "x-force-2008-16",
@@ -2752,7 +2752,7 @@
     "key": "UTO||X-Force (2008) #16",
     "arc": "UTO||Messiah War"
    },
-   "seq": 60
+   "seq": 600
   },
   {
    "issueId": "deadpool-2008-8",
@@ -2779,7 +2779,7 @@
     "key": "UTO||Deadpool (2008) #8",
     "arc": "UTO||Deadpool (2008): Daniel Way"
    },
-   "seq": 10
+   "seq": 100
   },
   {
    "issueId": "cable-2008-12",
@@ -2807,7 +2807,7 @@
     "key": "UTO||Cable (2008) #12",
     "arc": "UTO||Cable: raising Hope"
    },
-   "seq": 20
+   "seq": 200
   },
   {
    "id": "gap-cable-2008-13-gap-note",
@@ -2821,7 +2821,7 @@
    "date": {
     "cover": "2009-05"
    },
-   "seq": 25
+   "seq": 250
   },
   {
    "issueId": "x-force-2008-12",
@@ -2849,7 +2849,7 @@
     "key": "UTO||X-Force (2008) #12",
     "arc": "UTO||X-Force: Not Forgotten"
    },
-   "seq": 50
+   "seq": 500
   },
   {
    "issueId": "wolverine-origins-2006-36",
@@ -2876,7 +2876,7 @@
     "key": "UTO||Wolverine: Origins #36",
     "arc": "UTO||Wolverine: Origins"
    },
-   "seq": 60
+   "seq": 600
   },
   {
    "issueId": "wolverine-2003-73",
@@ -2905,7 +2905,7 @@
     "key": "UTO||Wolverine (2003) #73",
     "arc": "UTO||Wolverine (2003): finale"
    },
-   "seq": 30
+   "seq": 300
   },
   {
    "issueId": "x-men-legacy-2008-223",
@@ -2932,7 +2932,7 @@
     "key": "UTO||X-Men Legacy #223",
     "arc": "UTO||X-Men Legacy: Carey run"
    },
-   "seq": 40
+   "seq": 400
   },
   {
    "issueId": "wolverine-weapon-x-2009-1",
@@ -2960,7 +2960,7 @@
     "key": "UTO||Wolverine: Weapon X #1",
     "arc": "UTO||Wolverine: Weapon X"
    },
-   "seq": 30
+   "seq": 300
   },
   {
    "issueId": "deadpool-2008-9",
@@ -2987,7 +2987,7 @@
     "key": "UTO||Deadpool (2008) #9",
     "arc": "UTO||Deadpool (2008): Daniel Way"
    },
-   "seq": 20
+   "seq": 200
   },
   {
    "issueId": "x-force-2008-13",
@@ -3015,7 +3015,7 @@
     "key": "UTO||X-Force (2008) #13",
     "arc": "UTO||X-Force: Not Forgotten"
    },
-   "seq": 60
+   "seq": 600
   },
   {
    "id": "gap-x-force-2008-14-gap-note",
@@ -3029,7 +3029,7 @@
    "date": {
     "cover": "2009-05"
    },
-   "seq": 65
+   "seq": 650
   },
   {
    "issueId": "wolverine-origins-2006-37",
@@ -3056,7 +3056,7 @@
     "key": "UTO||Wolverine: Origins #37",
     "arc": "UTO||Wolverine: Origins"
    },
-   "seq": 40
+   "seq": 400
   },
   {
    "issueId": "wolverine-origins-2006-38",
@@ -3083,7 +3083,7 @@
     "key": "UTO||Wolverine: Origins #38",
     "arc": "UTO||Wolverine: Origins"
    },
-   "seq": 50
+   "seq": 500
   },
   {
    "issueId": "wolverine-2003-74",
@@ -3112,7 +3112,7 @@
     "key": "UTO||Wolverine (2003) #74",
     "arc": "UTO||Wolverine (2003): finale"
    },
-   "seq": 10
+   "seq": 100
   },
   {
    "issueId": "x-men-legacy-2008-224",
@@ -3139,7 +3139,7 @@
     "key": "UTO||X-Men Legacy #224",
     "arc": "UTO||X-Men Legacy: Carey run"
    },
-   "seq": 70
+   "seq": 700
   },
   {
    "issueId": "wolverine-weapon-x-2009-2",
@@ -3166,7 +3166,7 @@
     "key": "UTO||Wolverine: Weapon X #2",
     "arc": "UTO||Wolverine: Weapon X"
    },
-   "seq": 40
+   "seq": 400
   },
   {
    "issueId": "deadpool-2008-10",
@@ -3193,7 +3193,7 @@
     "key": "UTO||Deadpool (2008) #10",
     "arc": "UTO||Deadpool (2008): Daniel Way"
    },
-   "seq": 20
+   "seq": 200
   },
   {
    "issueId": "wolverine-origins-2006-39",
@@ -3220,7 +3220,7 @@
     "key": "UTO||Wolverine: Origins #39",
     "arc": "UTO||Wolverine: Origins"
    },
-   "seq": 60
+   "seq": 600
   },
   {
    "issueId": "x-men-legacy-2008-225",
@@ -3247,7 +3247,7 @@
     "key": "UTO||X-Men Legacy #225",
     "arc": "UTO||X-Men Legacy: Carey run"
    },
-   "seq": 50
+   "seq": 500
   },
   {
    "issueId": "wolverine-weapon-x-2009-3",
@@ -3274,7 +3274,7 @@
     "key": "UTO||Wolverine: Weapon X #3",
     "arc": "UTO||Wolverine: Weapon X"
    },
-   "seq": 70
+   "seq": 700
   },
   {
    "issueId": "deadpool-2008-11",
@@ -3301,7 +3301,7 @@
     "key": "UTO||Deadpool (2008) #11",
     "arc": "UTO||Deadpool (2008): Daniel Way"
    },
-   "seq": 20
+   "seq": 200
   },
   {
    "issueId": "wolverine-origins-2006-40",
@@ -3328,7 +3328,7 @@
     "key": "UTO||Wolverine: Origins #40",
     "arc": "UTO||Wolverine: Origins"
    },
-   "seq": 50
+   "seq": 500
   },
   {
    "issueId": "x-men-legacy-2008-226",
@@ -3355,7 +3355,7 @@
     "key": "UTO||X-Men Legacy #226",
     "arc": "UTO||X-Men Legacy: Carey run"
    },
-   "seq": 30
+   "seq": 300
   },
   {
    "issueId": "x-men-legacy-2008-227",
@@ -3382,7 +3382,7 @@
     "key": "UTO||X-Men Legacy #227",
     "arc": "UTO||X-Men Legacy: Carey run"
    },
-   "seq": 40
+   "seq": 400
   },
   {
    "issueId": "dark-avengers-uncanny-x-men-utopia-2009-1",
@@ -3414,7 +3414,7 @@
     "key": "UTO||Dark Avengers/Uncanny X-Men: Utopia #1",
     "arc": "UTO||Utopia"
    },
-   "seq": 80
+   "seq": 800
   },
   {
    "issueId": "uncanny-x-men-1981-513",
@@ -3441,7 +3441,7 @@
     "key": "UTO||Uncanny X-Men #513",
     "arc": "UTO||Utopia"
    },
-   "seq": 10
+   "seq": 100
   },
   {
    "issueId": "uncanny-x-men-1981-514",
@@ -3468,7 +3468,7 @@
     "key": "UTO||Uncanny X-Men #514",
     "arc": "UTO||Utopia"
    },
-   "seq": 10
+   "seq": 100
   },
   {
    "issueId": "dark-avengers-uncanny-x-men-exodus-2009-1",
@@ -3497,7 +3497,7 @@
     "key": "UTO||Dark Avengers/Uncanny X-Men: Exodus #1",
     "arc": "UTO||Utopia"
    },
-   "seq": 30
+   "seq": 300
   },
   {
    "issueId": "wolverine-weapon-x-2009-4",
@@ -3524,7 +3524,7 @@
     "key": "UTO||Wolverine: Weapon X #4",
     "arc": "UTO||Wolverine: Weapon X"
    },
-   "seq": 50
+   "seq": 500
   },
   {
    "issueId": "deadpool-2008-12",
@@ -3551,7 +3551,7 @@
     "key": "UTO||Deadpool (2008) #12",
     "arc": "UTO||Deadpool (2008): Daniel Way"
    },
-   "seq": 40
+   "seq": 400
   },
   {
    "issueId": "deadpool-2008-13",
@@ -3578,7 +3578,7 @@
     "key": "UTO||Deadpool (2008) #13",
     "arc": "UTO||Deadpool (2008): Daniel Way"
    },
-   "seq": 20
+   "seq": 200
   },
   {
    "issueId": "cable-2008-16",
@@ -3605,7 +3605,7 @@
     "key": "UTO||Cable (2008) #16",
     "arc": "UTO||Cable: raising Hope"
    },
-   "seq": 20
+   "seq": 200
   },
   {
    "issueId": "x-force-2008-17",
@@ -3633,7 +3633,7 @@
     "key": "UTO||X-Force (2008) #17",
     "arc": "UTO||X-Force: Not Forgotten"
    },
-   "seq": 60
+   "seq": 600
   },
   {
    "issueId": "wolverine-origins-2006-41",
@@ -3660,7 +3660,7 @@
     "key": "UTO||Wolverine: Origins #41",
     "arc": "UTO||Wolverine: Origins"
    },
-   "seq": 40
+   "seq": 400
   },
   {
    "issueId": "x-men-legacy-2008-228",
@@ -3687,7 +3687,7 @@
     "key": "UTO||X-Men Legacy #228",
     "arc": "UTO||X-Men Legacy: Carey run"
    },
-   "seq": 50
+   "seq": 500
   },
   {
    "issueId": "wolverine-weapon-x-2009-5",
@@ -3714,7 +3714,7 @@
     "key": "UTO||Wolverine: Weapon X #5",
     "arc": "UTO||Wolverine: Weapon X"
    },
-   "seq": 60
+   "seq": 600
   },
   {
    "issueId": "deadpool-2008-14",
@@ -3741,7 +3741,7 @@
     "key": "UTO||Deadpool (2008) #14",
     "arc": "UTO||Deadpool (2008): Daniel Way"
    },
-   "seq": 70
+   "seq": 700
   },
   {
    "issueId": "cable-2008-17",
@@ -3768,7 +3768,7 @@
     "key": "UTO||Cable (2008) #17",
     "arc": "UTO||Cable: raising Hope"
    },
-   "seq": 30
+   "seq": 300
   },
   {
    "issueId": "x-force-2008-18",
@@ -3796,7 +3796,7 @@
     "key": "UTO||X-Force (2008) #18",
     "arc": "UTO||X-Force: Not Forgotten"
    },
-   "seq": 80
+   "seq": 800
   },
   {
    "issueId": "wolverine-origins-2006-42",
@@ -3823,7 +3823,7 @@
     "key": "UTO||Wolverine: Origins #42",
     "arc": "UTO||Wolverine: Origins"
    },
-   "seq": 40
+   "seq": 400
   },
   {
    "issueId": "x-men-legacy-2008-229",
@@ -3850,7 +3850,7 @@
     "key": "UTO||X-Men Legacy #229",
     "arc": "UTO||X-Men Legacy: Carey run"
    },
-   "seq": 50
+   "seq": 500
   },
   {
    "issueId": "wolverine-weapon-x-2009-6",
@@ -3877,7 +3877,7 @@
     "key": "UTO||Wolverine: Weapon X #6",
     "arc": "UTO||Wolverine: Weapon X"
    },
-   "seq": 60
+   "seq": 600
   },
   {
    "issueId": "deadpool-2008-15",
@@ -3904,7 +3904,7 @@
     "key": "UTO||Deadpool (2008) #15",
     "arc": "UTO||Deadpool (2008): Daniel Way"
    },
-   "seq": 10
+   "seq": 100
   },
   {
    "issueId": "cable-2008-18",
@@ -3931,7 +3931,7 @@
     "key": "UTO||Cable (2008) #18",
     "arc": "UTO||Cable: raising Hope"
    },
-   "seq": 20
+   "seq": 200
   },
   {
    "issueId": "x-force-2008-19",
@@ -3959,7 +3959,7 @@
     "key": "UTO||X-Force (2008) #19",
     "arc": "UTO||X-Force: Not Forgotten"
    },
-   "seq": 70
+   "seq": 700
   },
   {
    "issueId": "wolverine-origins-2006-43",
@@ -3986,7 +3986,7 @@
     "key": "UTO||Wolverine: Origins #43",
     "arc": "UTO||Wolverine: Origins"
    },
-   "seq": 50
+   "seq": 500
   },
   {
    "issueId": "x-men-legacy-2008-230",
@@ -4016,7 +4016,7 @@
     "key": "UTO||X-Men Legacy #230",
     "arc": "UTO||X-Men Legacy: Carey run"
    },
-   "seq": 30
+   "seq": 300
   },
   {
    "id": "gap-x-men-legacy-231-gap-note",
@@ -4030,7 +4030,7 @@
    "date": {
     "cover": "2010-02"
    },
-   "seq": 35
+   "seq": 350
   },
   {
    "issueId": "x-necrosha-2009-1",
@@ -4063,7 +4063,7 @@
     "key": "UTO||X-Necrosha #1",
     "arc": "UTO||Necrosha"
    },
-   "seq": 70
+   "seq": 700
   },
   {
    "issueId": "x-force-2008-21",
@@ -4091,7 +4091,7 @@
     "key": "UTO||X-Force (2008) #21",
     "arc": "UTO||Necrosha"
    },
-   "seq": 10
+   "seq": 100
   },
   {
    "issueId": "x-men-legacy-2008-231",
@@ -4118,7 +4118,7 @@
     "key": "UTO||X-Men Legacy #231",
     "arc": "UTO||Necrosha"
    },
-   "seq": 60
+   "seq": 600
   },
   {
    "id": "gap-x-men-legacy-232-gap-note",
@@ -4132,7 +4132,7 @@
    "date": {
     "cover": "2010-02"
    },
-   "seq": 65
+   "seq": 650
   },
   {
    "issueId": "new-mutants-2009-6",
@@ -4159,7 +4159,7 @@
     "key": "UTO||New Mutants (2009) #6",
     "arc": "UTO||Necrosha"
    },
-   "seq": 80
+   "seq": 800
   },
   {
    "issueId": "x-force-2008-22",
@@ -4189,7 +4189,7 @@
     "key": "UTO||X-Force (2008) #22",
     "arc": "UTO||Necrosha"
    },
-   "seq": 70
+   "seq": 700
   },
   {
    "issueId": "x-men-legacy-2008-232",
@@ -4216,7 +4216,7 @@
     "key": "UTO||X-Men Legacy #232",
     "arc": "UTO||Necrosha"
    },
-   "seq": 30
+   "seq": 300
   },
   {
    "id": "gap-x-men-legacy-233-gap-note",
@@ -4230,7 +4230,7 @@
    "date": {
     "cover": "2010-03"
    },
-   "seq": 35
+   "seq": 350
   },
   {
    "issueId": "new-mutants-2009-7",
@@ -4257,7 +4257,7 @@
     "key": "UTO||New Mutants (2009) #7",
     "arc": "UTO||Necrosha"
    },
-   "seq": 70
+   "seq": 700
   },
   {
    "issueId": "x-force-2008-23",
@@ -4285,7 +4285,7 @@
     "key": "UTO||X-Force (2008) #23",
     "arc": "UTO||Necrosha"
    },
-   "seq": 40
+   "seq": 400
   },
   {
    "issueId": "x-men-legacy-2008-233",
@@ -4312,7 +4312,7 @@
     "key": "UTO||X-Men Legacy #233",
     "arc": "UTO||Necrosha"
    },
-   "seq": 40
+   "seq": 400
   },
   {
    "issueId": "new-mutants-2009-8",
@@ -4339,7 +4339,7 @@
     "key": "UTO||New Mutants (2009) #8",
     "arc": "UTO||Necrosha"
    },
-   "seq": 80
+   "seq": 800
   },
   {
    "issueId": "x-force-2008-24",
@@ -4367,7 +4367,7 @@
     "key": "UTO||X-Force (2008) #24",
     "arc": "UTO||Necrosha"
    },
-   "seq": 50
+   "seq": 500
   },
   {
    "issueId": "x-force-2008-25",
@@ -4395,7 +4395,7 @@
     "key": "UTO||X-Force (2008) #25",
     "arc": "UTO||Necrosha"
    },
-   "seq": 60
+   "seq": 600
   },
   {
    "issueId": "wolverine-weapon-x-2009-7",
@@ -4422,7 +4422,7 @@
     "key": "UTO||Wolverine: Weapon X #7",
     "arc": "UTO||Wolverine: Weapon X"
    },
-   "seq": 60
+   "seq": 600
   },
   {
    "issueId": "deadpool-2008-16",
@@ -4449,7 +4449,7 @@
     "key": "UTO||Deadpool (2008) #16",
     "arc": "UTO||Deadpool (2008): Daniel Way"
    },
-   "seq": 10
+   "seq": 100
   },
   {
    "issueId": "cable-2008-19",
@@ -4476,7 +4476,7 @@
     "key": "UTO||Cable (2008) #19",
     "arc": "UTO||Cable: raising Hope"
    },
-   "seq": 20
+   "seq": 200
   },
   {
    "issueId": "x-force-2008-20",
@@ -4504,7 +4504,7 @@
     "key": "UTO||X-Force (2008) #20",
     "arc": "UTO||X-Force: Not Forgotten"
    },
-   "seq": 90
+   "seq": 900
   },
   {
    "issueId": "wolverine-origins-2006-44",
@@ -4531,7 +4531,7 @@
     "key": "UTO||Wolverine: Origins #44",
     "arc": "UTO||Wolverine: Origins"
    },
-   "seq": 50
+   "seq": 500
   },
   {
    "issueId": "deadpool-2008-900",
@@ -4574,7 +4574,7 @@
    "flags": [
     "SPECIAL_NUMBERING"
    ],
-   "seq": 30
+   "seq": 300
   },
   {
    "issueId": "wolverine-weapon-x-2009-8",
@@ -4601,7 +4601,7 @@
     "key": "UTO||Wolverine: Weapon X #8",
     "arc": "UTO||Wolverine: Weapon X"
    },
-   "seq": 90
+   "seq": 900
   },
   {
    "issueId": "deadpool-2008-17",
@@ -4628,7 +4628,7 @@
     "key": "UTO||Deadpool (2008) #17",
     "arc": "UTO||Deadpool (2008): Daniel Way"
    },
-   "seq": 20
+   "seq": 200
   },
   {
    "issueId": "cable-2008-20",
@@ -4655,7 +4655,7 @@
     "key": "UTO||Cable (2008) #20",
     "arc": "UTO||Cable: raising Hope"
    },
-   "seq": 30
+   "seq": 300
   },
   {
    "issueId": "wolverine-origins-2006-45",
@@ -4682,7 +4682,7 @@
     "key": "UTO||Wolverine: Origins #45",
     "arc": "UTO||Wolverine: Origins"
    },
-   "seq": 30
+   "seq": 300
   },
   {
    "issueId": "wolverine-origins-2006-46",
@@ -4709,7 +4709,7 @@
     "key": "UTO||Wolverine: Origins #46",
     "arc": "UTO||Wolverine: Origins"
    },
-   "seq": 70
+   "seq": 700
   },
   {
    "issueId": "wolverine-weapon-x-2009-9",
@@ -4736,7 +4736,7 @@
     "key": "UTO||Wolverine: Weapon X #9",
     "arc": "UTO||Wolverine: Weapon X"
    },
-   "seq": 20
+   "seq": 200
   },
   {
    "issueId": "deadpool-2008-18",
@@ -4763,7 +4763,7 @@
     "key": "UTO||Deadpool (2008) #18",
     "arc": "UTO||Deadpool (2008): Daniel Way"
    },
-   "seq": 20
+   "seq": 200
   },
   {
    "issueId": "cable-2008-21",
@@ -4792,7 +4792,7 @@
     "key": "UTO||Cable (2008) #21",
     "arc": "UTO||Cable: raising Hope"
    },
-   "seq": 40
+   "seq": 400
   },
   {
    "issueId": "wolverine-origins-2006-47",
@@ -4819,7 +4819,7 @@
     "key": "UTO||Wolverine: Origins #47",
     "arc": "UTO||Wolverine: Origins"
    },
-   "seq": 60
+   "seq": 600
   },
   {
    "issueId": "wolverine-weapon-x-2009-10",
@@ -4846,7 +4846,7 @@
     "key": "UTO||Wolverine: Weapon X #10",
     "arc": "UTO||Wolverine: Weapon X"
    },
-   "seq": 10
+   "seq": 100
   },
   {
    "issueId": "deadpool-2008-19",
@@ -4873,7 +4873,7 @@
     "key": "UTO||Deadpool (2008) #19",
     "arc": "UTO||Deadpool (2008): Daniel Way"
    },
-   "seq": 30
+   "seq": 300
   },
   {
    "issueId": "cable-2008-22",
@@ -4900,7 +4900,7 @@
     "key": "UTO||Cable (2008) #22",
     "arc": "UTO||Cable: raising Hope"
    },
-   "seq": 10
+   "seq": 100
   },
   {
    "issueId": "wolverine-origins-2006-48",
@@ -4927,7 +4927,7 @@
     "key": "UTO||Wolverine: Origins #48",
     "arc": "UTO||Wolverine: Origins"
    },
-   "seq": 60
+   "seq": 600
   },
   {
    "issueId": "x-men-legacy-2008-234",
@@ -4954,7 +4954,7 @@
     "key": "UTO||X-Men Legacy #234",
     "arc": "UTO||X-Men Legacy: Carey run"
    },
-   "seq": 40
+   "seq": 400
   },
   {
    "id": "gap-x-men-legacy-235-gap-note",
@@ -4968,7 +4968,7 @@
    "date": {
     "cover": "2010-05"
    },
-   "seq": 45
+   "seq": 450
   },
   {
    "issueId": "x-men-second-coming-2010-1",
@@ -4997,7 +4997,7 @@
     "key": "UTO||X-Men: Second Coming #1",
     "arc": "UTO||Second Coming"
    },
-   "seq": 80
+   "seq": 800
   },
   {
    "issueId": "uncanny-x-men-1981-523",
@@ -5024,7 +5024,7 @@
     "key": "UTO||Uncanny X-Men #523",
     "arc": "UTO||Second Coming"
    },
-   "seq": 10
+   "seq": 100
   },
   {
    "issueId": "new-mutants-2009-12",
@@ -5051,7 +5051,7 @@
     "key": "UTO||New Mutants (2009) #12",
     "arc": "UTO||Second Coming"
    },
-   "seq": 40
+   "seq": 400
   },
   {
    "issueId": "x-men-legacy-2008-235",
@@ -5078,7 +5078,7 @@
     "key": "UTO||X-Men Legacy #235",
     "arc": "UTO||Second Coming"
    },
-   "seq": 50
+   "seq": 500
   },
   {
    "id": "gap-x-men-legacy-236-gap-note",
@@ -5092,7 +5092,7 @@
    "date": {
     "cover": "2010-06"
    },
-   "seq": 55
+   "seq": 550
   },
   {
    "issueId": "x-force-2008-26",
@@ -5122,7 +5122,7 @@
     "key": "UTO||X-Force (2008) #26",
     "arc": "UTO||Second Coming"
    },
-   "seq": 70
+   "seq": 700
   },
   {
    "issueId": "uncanny-x-men-1981-524",
@@ -5149,7 +5149,7 @@
     "key": "UTO||Uncanny X-Men #524",
     "arc": "UTO||Second Coming"
    },
-   "seq": 10
+   "seq": 100
   },
   {
    "issueId": "new-mutants-2009-13",
@@ -5177,7 +5177,7 @@
     "key": "UTO||New Mutants (2009) #13",
     "arc": "UTO||Second Coming"
    },
-   "seq": 20
+   "seq": 200
   },
   {
    "issueId": "x-men-legacy-2008-236",
@@ -5204,7 +5204,7 @@
     "key": "UTO||X-Men Legacy #236",
     "arc": "UTO||Second Coming"
    },
-   "seq": 40
+   "seq": 400
   },
   {
    "id": "gap-x-men-legacy-237-gap-note",
@@ -5218,7 +5218,7 @@
    "date": {
     "cover": "2010-07"
    },
-   "seq": 45
+   "seq": 450
   },
   {
    "issueId": "x-force-2008-27",
@@ -5246,7 +5246,7 @@
     "key": "UTO||X-Force (2008) #27",
     "arc": "UTO||Second Coming"
    },
-   "seq": 70
+   "seq": 700
   },
   {
    "issueId": "uncanny-x-men-1981-525",
@@ -5273,7 +5273,7 @@
     "key": "UTO||Uncanny X-Men #525",
     "arc": "UTO||Second Coming"
    },
-   "seq": 10
+   "seq": 100
   },
   {
    "issueId": "new-mutants-2009-14",
@@ -5302,7 +5302,7 @@
     "key": "UTO||New Mutants (2009) #14",
     "arc": "UTO||Second Coming"
    },
-   "seq": 20
+   "seq": 200
   },
   {
    "issueId": "x-men-legacy-2008-237",
@@ -5329,7 +5329,7 @@
     "key": "UTO||X-Men Legacy #237",
     "arc": "UTO||Second Coming"
    },
-   "seq": 40
+   "seq": 400
   },
   {
    "issueId": "x-force-2008-28",
@@ -5359,7 +5359,7 @@
     "key": "UTO||X-Force (2008) #28",
     "arc": "UTO||Second Coming"
    },
-   "seq": 10
+   "seq": 100
   },
   {
    "issueId": "x-men-second-coming-2010-2",
@@ -5395,7 +5395,7 @@
     "key": "UTO||X-Men: Second Coming #2",
     "arc": "UTO||Second Coming"
    },
-   "seq": 20
+   "seq": 200
   },
   {
    "issueId": "wolverine-weapon-x-2009-11",
@@ -5422,7 +5422,7 @@
     "key": "UTO||Wolverine: Weapon X #11",
     "arc": "UTO||Wolverine: Weapon X"
    },
-   "seq": 10
+   "seq": 100
   },
   {
    "issueId": "deadpool-2008-20",
@@ -5449,7 +5449,7 @@
     "key": "UTO||Deadpool (2008) #20",
     "arc": "UTO||Deadpool (2008): Daniel Way"
    },
-   "seq": 60
+   "seq": 600
   },
   {
    "issueId": "cable-2008-23",
@@ -5476,7 +5476,7 @@
     "key": "UTO||Cable (2008) #23",
     "arc": "UTO||Cable: raising Hope"
    },
-   "seq": 20
+   "seq": 200
   },
   {
    "issueId": "wolverine-origins-2006-49",
@@ -5503,7 +5503,7 @@
     "key": "UTO||Wolverine: Origins #49",
     "arc": "UTO||Wolverine: Origins"
    },
-   "seq": 50
+   "seq": 500
   },
   {
    "issueId": "wolverine-weapon-x-2009-12",
@@ -5532,7 +5532,7 @@
     "key": "UTO||Wolverine: Weapon X #12",
     "arc": "UTO||Wolverine: Weapon X"
    },
-   "seq": 20
+   "seq": 200
   },
   {
    "issueId": "deadpool-2008-21",
@@ -5559,7 +5559,7 @@
     "key": "UTO||Deadpool (2008) #21",
     "arc": "UTO||Deadpool (2008): Daniel Way"
    },
-   "seq": 50
+   "seq": 500
   },
   {
    "issueId": "deadpool-2008-22",
@@ -5586,7 +5586,7 @@
     "key": "UTO||Deadpool (2008) #22",
     "arc": "UTO||Deadpool (2008): Daniel Way"
    },
-   "seq": 80
+   "seq": 800
   },
   {
    "issueId": "cable-2008-24",
@@ -5615,7 +5615,7 @@
     "key": "UTO||Cable (2008) #24",
     "arc": "UTO||Cable: raising Hope"
    },
-   "seq": 20
+   "seq": 200
   },
   {
    "issueId": "wolverine-origins-2006-50",
@@ -5644,7 +5644,7 @@
     "key": "UTO||Wolverine: Origins #50",
     "arc": "UTO||Wolverine: Origins"
    },
-   "seq": 40
+   "seq": 400
   },
   {
    "issueId": "wolverine-weapon-x-2009-13",
@@ -5671,7 +5671,7 @@
     "key": "UTO||Wolverine: Weapon X #13",
     "arc": "UTO||Wolverine: Weapon X"
    },
-   "seq": 80
+   "seq": 800
   },
   {
    "issueId": "deadpool-2008-23",
@@ -5698,7 +5698,7 @@
     "key": "UTO||Deadpool (2008) #23",
     "arc": "UTO||Deadpool (2008): Daniel Way"
    },
-   "seq": 50
+   "seq": 500
   },
   {
    "issueId": "cable-2008-25",
@@ -5725,7 +5725,7 @@
     "key": "UTO||Cable (2008) #25",
     "arc": "UTO||Cable: raising Hope"
    },
-   "seq": 30
+   "seq": 300
   },
   {
    "issueId": "deadpool-2008-1000",
@@ -5776,7 +5776,7 @@
    "flags": [
     "SPECIAL_NUMBERING"
    ],
-   "seq": 10
+   "seq": 100
   },
   {
    "issueId": "x-force-2008-annual-1",
@@ -5806,7 +5806,7 @@
     "key": "UTO||X-Force (2008) Annual #1",
     "arc": "UTO||X-Force: Not Forgotten"
    },
-   "seq": 10
+   "seq": 100
   },
   {
    "issueId": "wolverine-weapon-x-2009-14",
@@ -5833,7 +5833,7 @@
     "key": "UTO||Wolverine: Weapon X #14",
     "arc": "UTO||Wolverine: Weapon X"
    },
-   "seq": 60
+   "seq": 600
   },
   {
    "issueId": "deadpool-2008-24",
@@ -5860,7 +5860,7 @@
     "key": "UTO||Deadpool (2008) #24",
     "arc": "UTO||Deadpool (2008): Daniel Way"
    },
-   "seq": 30
+   "seq": 300
   },
   {
    "issueId": "x-men-legacy-2008-238",
@@ -5887,7 +5887,7 @@
     "key": "UTO||X-Men Legacy #238",
     "arc": "UTO||X-Men Legacy: Carey run"
    },
-   "seq": 50
+   "seq": 500
   },
   {
    "issueId": "wolverine-weapon-x-2009-15",
@@ -5914,7 +5914,7 @@
     "key": "UTO||Wolverine: Weapon X #15",
     "arc": "UTO||Wolverine: Weapon X"
    },
-   "seq": 60
+   "seq": 600
   },
   {
    "issueId": "deadpool-2008-25",
@@ -5943,7 +5943,7 @@
     "key": "UTO||Deadpool (2008) #25",
     "arc": "UTO||Deadpool (2008): Daniel Way"
    },
-   "seq": 30
+   "seq": 300
   },
   {
    "issueId": "x-men-legacy-2008-239",
@@ -5970,7 +5970,7 @@
     "key": "UTO||X-Men Legacy #239",
     "arc": "UTO||X-Men Legacy: Carey run"
    },
-   "seq": 40
+   "seq": 400
   },
   {
    "issueId": "wolverine-weapon-x-2009-16",
@@ -5997,7 +5997,7 @@
     "key": "UTO||Wolverine: Weapon X #16",
     "arc": "UTO||Wolverine: Weapon X"
    },
-   "seq": 20
+   "seq": 200
   },
   {
    "issueId": "deadpool-2008-26",
@@ -6024,7 +6024,7 @@
     "key": "UTO||Deadpool (2008) #26",
     "arc": "UTO||Deadpool (2008): Daniel Way"
    },
-   "seq": 30
+   "seq": 300
   },
   {
    "issueId": "x-men-legacy-2008-240",
@@ -6051,7 +6051,7 @@
     "key": "UTO||X-Men Legacy #240",
     "arc": "UTO||X-Men Legacy: Carey run"
    },
-   "seq": 30
+   "seq": 300
   },
   {
    "issueId": "deadpool-2008-27",
@@ -6078,7 +6078,7 @@
     "key": "UTO||Deadpool (2008) #27",
     "arc": "UTO||Deadpool (2008): Daniel Way"
    },
-   "seq": 20
+   "seq": 200
   },
   {
    "issueId": "x-men-legacy-2008-241",
@@ -6106,7 +6106,7 @@
     "key": "UTO||X-Men Legacy #241",
     "arc": "UTO||X-Men Legacy: Carey run"
    },
-   "seq": 40
+   "seq": 400
   },
   {
    "issueId": "wolverine-2010-1",
@@ -6135,7 +6135,7 @@
     "key": "UTO||Wolverine (2010) #1",
     "arc": "UTO||Wolverine (2010): Jason Aaron"
    },
-   "seq": 10
+   "seq": 100
   },
   {
    "issueId": "deadpool-2008-28",
@@ -6162,7 +6162,7 @@
     "key": "UTO||Deadpool (2008) #28",
     "arc": "UTO||Deadpool (2008): Daniel Way"
    },
-   "seq": 30
+   "seq": 300
   },
   {
    "issueId": "deadpool-2008-29",
@@ -6189,7 +6189,7 @@
     "key": "UTO||Deadpool (2008) #29",
     "arc": "UTO||Deadpool (2008): Daniel Way"
    },
-   "seq": 30
+   "seq": 300
   },
   {
    "issueId": "x-men-legacy-2008-242",
@@ -6216,7 +6216,7 @@
     "key": "UTO||X-Men Legacy #242",
     "arc": "UTO||X-Men Legacy: Carey run"
    },
-   "seq": 40
+   "seq": 400
   },
   {
    "issueId": "uncanny-x-force-2010-1",
@@ -6243,7 +6243,7 @@
     "key": "UTO||Uncanny X-Force #1",
     "arc": "UTO||UXF: The Apocalypse Solution"
    },
-   "seq": 10
+   "seq": 100
   },
   {
    "issueId": "wolverine-2010-2",
@@ -6271,7 +6271,7 @@
     "key": "UTO||Wolverine (2010) #2",
     "arc": "UTO||Wolverine (2010): Jason Aaron"
    },
-   "seq": 20
+   "seq": 200
   },
   {
    "issueId": "deadpool-2008-30",
@@ -6298,7 +6298,7 @@
     "key": "UTO||Deadpool (2008) #30",
     "arc": "UTO||Deadpool (2008): Daniel Way"
    },
-   "seq": 40
+   "seq": 400
   },
   {
    "issueId": "x-men-legacy-2008-243",
@@ -6325,7 +6325,7 @@
     "key": "UTO||X-Men Legacy #243",
     "arc": "UTO||X-Men Legacy: Carey run"
    },
-   "seq": 50
+   "seq": 500
   },
   {
    "issueId": "generation-hope-2011-1",
@@ -6356,7 +6356,7 @@
     "key": "UTO||Generation Hope #1",
     "arc": "UTO||Generation Hope"
    },
-   "seq": 10
+   "seq": 100
   },
   {
    "issueId": "uncanny-x-force-2010-2",
@@ -6383,7 +6383,7 @@
     "key": "UTO||Uncanny X-Force #2",
     "arc": "UTO||UXF: The Apocalypse Solution"
    },
-   "seq": 50
+   "seq": 500
   },
   {
    "issueId": "wolverine-2010-3",
@@ -6411,7 +6411,7 @@
     "key": "UTO||Wolverine (2010) #3",
     "arc": "UTO||Wolverine (2010): Jason Aaron"
    },
-   "seq": 20
+   "seq": 200
   },
   {
    "issueId": "deadpool-2008-31",
@@ -6438,7 +6438,7 @@
     "key": "UTO||Deadpool (2008) #31",
     "arc": "UTO||Deadpool (2008): Daniel Way"
    },
-   "seq": 20
+   "seq": 200
   },
   {
    "issueId": "x-men-legacy-2008-244",
@@ -6465,7 +6465,7 @@
     "key": "UTO||X-Men Legacy #244",
     "arc": "UTO||X-Men Legacy: Carey run"
    },
-   "seq": 30
+   "seq": 300
   },
   {
    "issueId": "generation-hope-2011-2",
@@ -6495,7 +6495,7 @@
     "key": "UTO||Generation Hope #2",
     "arc": "UTO||Generation Hope"
    },
-   "seq": 10
+   "seq": 100
   },
   {
    "issueId": "uncanny-x-force-2010-3",
@@ -6522,7 +6522,7 @@
     "key": "UTO||Uncanny X-Force #3",
     "arc": "UTO||UXF: The Apocalypse Solution"
    },
-   "seq": 20
+   "seq": 200
   },
   {
    "issueId": "wolverine-2010-4",
@@ -6550,7 +6550,7 @@
     "key": "UTO||Wolverine (2010) #4",
     "arc": "UTO||Wolverine (2010): Jason Aaron"
    },
-   "seq": 30
+   "seq": 300
   },
   {
    "issueId": "deadpool-2008-32",
@@ -6577,7 +6577,7 @@
     "key": "UTO||Deadpool (2008) #32",
     "arc": "UTO||Deadpool (2008): Daniel Way"
    },
-   "seq": 50
+   "seq": 500
   },
   {
    "issueId": "x-men-legacy-2008-245",
@@ -6604,7 +6604,7 @@
     "key": "UTO||X-Men Legacy #245",
     "arc": "UTO||X-Men Legacy: Carey run"
    },
-   "seq": 50
+   "seq": 500
   },
   {
    "issueId": "deadpool-2008-33-1",
@@ -6635,7 +6635,7 @@
    "flags": [
     "SPECIAL_NUMBERING"
    ],
-   "seq": 10
+   "seq": 100
   },
   {
    "issueId": "generation-hope-2011-3",
@@ -6665,7 +6665,7 @@
     "key": "UTO||Generation Hope #3",
     "arc": "UTO||Generation Hope"
    },
-   "seq": 10
+   "seq": 100
   },
   {
    "issueId": "uncanny-x-force-2010-4",
@@ -6694,7 +6694,7 @@
     "key": "UTO||Uncanny X-Force #4",
     "arc": "UTO||UXF: The Apocalypse Solution"
    },
-   "seq": 60
+   "seq": 600
   },
   {
    "issueId": "wolverine-2010-5",
@@ -6723,7 +6723,7 @@
     "key": "UTO||Wolverine (2010) #5",
     "arc": "UTO||Wolverine (2010): Jason Aaron"
    },
-   "seq": 40
+   "seq": 400
   },
   {
    "issueId": "deadpool-2008-33",
@@ -6751,7 +6751,7 @@
     "key": "UTO||Deadpool (2008) #33",
     "arc": "UTO||Deadpool (2008): Daniel Way"
    },
-   "seq": 60
+   "seq": 600
   },
   {
    "issueId": "x-men-legacy-2008-246",
@@ -6778,7 +6778,7 @@
     "key": "UTO||X-Men Legacy #246",
     "arc": "UTO||X-Men Legacy: Carey run"
    },
-   "seq": 20
+   "seq": 200
   },
   {
    "issueId": "generation-hope-2011-4",
@@ -6809,7 +6809,7 @@
     "key": "UTO||Generation Hope #4",
     "arc": "UTO||Generation Hope"
    },
-   "seq": 10
+   "seq": 100
   },
   {
    "issueId": "uncanny-x-force-2010-5",
@@ -6836,7 +6836,7 @@
     "key": "UTO||Uncanny X-Force #5",
     "arc": "UTO||UXF: Deathlok Nation and The World"
    },
-   "seq": 20
+   "seq": 200
   },
   {
    "issueId": "wolverine-2010-6",
@@ -6863,7 +6863,7 @@
     "key": "UTO||Wolverine (2010) #6",
     "arc": "UTO||Wolverine (2010): Jason Aaron"
    },
-   "seq": 30
+   "seq": 300
   },
   {
    "issueId": "deadpool-2008-34",
@@ -6890,7 +6890,7 @@
     "key": "UTO||Deadpool (2008) #34",
     "arc": "UTO||Deadpool (2008): Daniel Way"
    },
-   "seq": 40
+   "seq": 400
   },
   {
    "issueId": "x-men-legacy-2008-247",
@@ -6917,7 +6917,7 @@
     "key": "UTO||X-Men Legacy #247",
     "arc": "UTO||X-Men Legacy: Carey run"
    },
-   "seq": 10
+   "seq": 100
   },
   {
    "issueId": "generation-hope-2011-5",
@@ -6947,7 +6947,7 @@
     "key": "UTO||Generation Hope #5",
     "arc": "UTO||Generation Hope"
    },
-   "seq": 30
+   "seq": 300
   },
   {
    "issueId": "uncanny-x-force-2010-6",
@@ -6974,7 +6974,7 @@
     "key": "UTO||Uncanny X-Force #6",
     "arc": "UTO||UXF: Deathlok Nation and The World"
    },
-   "seq": 50
+   "seq": 500
   },
   {
    "issueId": "uncanny-x-force-2010-7",
@@ -7002,7 +7002,7 @@
     "key": "UTO||Uncanny X-Force #7",
     "arc": "UTO||UXF: Deathlok Nation and The World"
    },
-   "seq": 20
+   "seq": 200
   },
   {
    "issueId": "wolverine-2010-7",
@@ -7029,7 +7029,7 @@
     "key": "UTO||Wolverine (2010) #7",
     "arc": "UTO||Wolverine (2010): Jason Aaron"
    },
-   "seq": 60
+   "seq": 600
   },
   {
    "issueId": "deadpool-2008-35",
@@ -7056,7 +7056,7 @@
     "key": "UTO||Deadpool (2008) #35",
     "arc": "UTO||Deadpool (2008): Daniel Way"
    },
-   "seq": 30
+   "seq": 300
   },
   {
    "issueId": "x-men-legacy-2008-248",
@@ -7083,7 +7083,7 @@
     "key": "UTO||X-Men Legacy #248",
     "arc": "UTO||X-Men Legacy: Carey run"
    },
-   "seq": 20
+   "seq": 200
   },
   {
    "issueId": "generation-hope-2011-6",
@@ -7113,7 +7113,7 @@
     "key": "UTO||Generation Hope #6",
     "arc": "UTO||Generation Hope"
    },
-   "seq": 40
+   "seq": 400
   },
   {
    "issueId": "uncanny-x-force-2010-8",
@@ -7140,7 +7140,7 @@
     "key": "UTO||Uncanny X-Force #8",
     "arc": "UTO||UXF: Deathlok Nation and The World"
    },
-   "seq": 50
+   "seq": 500
   },
   {
    "issueId": "wolverine-2010-8",
@@ -7167,7 +7167,7 @@
     "key": "UTO||Wolverine (2010) #8",
     "arc": "UTO||Wolverine (2010): Jason Aaron"
    },
-   "seq": 60
+   "seq": 600
   },
   {
    "issueId": "uncanny-x-force-2010-9",
@@ -7194,7 +7194,7 @@
     "key": "UTO||Uncanny X-Force #9",
     "arc": "UTO||UXF: Deathlok Nation and The World"
    },
-   "seq": 10
+   "seq": 100
   },
   {
    "issueId": "deadpool-2008-36",
@@ -7221,7 +7221,7 @@
     "key": "UTO||Deadpool (2008) #36",
     "arc": "UTO||Deadpool (2008): Daniel Way"
    },
-   "seq": 70
+   "seq": 700
   },
   {
    "issueId": "x-men-legacy-2008-249",
@@ -7248,7 +7248,7 @@
     "key": "UTO||X-Men Legacy #249",
     "arc": "UTO||X-Men Legacy: Carey run"
    },
-   "seq": 50
+   "seq": 500
   },
   {
    "issueId": "x-men-schism-2011-1",
@@ -7275,7 +7275,7 @@
     "key": "UTO||X-Men: Schism #1",
     "arc": "UTO||Schism"
    },
-   "seq": 10
+   "seq": 100
   },
   {
    "issueId": "generation-hope-2011-7",
@@ -7305,7 +7305,7 @@
     "key": "UTO||Generation Hope #7",
     "arc": "UTO||Generation Hope"
    },
-   "seq": 30
+   "seq": 300
   },
   {
    "issueId": "wolverine-2010-9",
@@ -7332,7 +7332,7 @@
     "key": "UTO||Wolverine (2010) #9",
     "arc": "UTO||Wolverine (2010): Jason Aaron"
    },
-   "seq": 60
+   "seq": 600
   },
   {
    "issueId": "uncanny-x-force-2010-10",
@@ -7360,7 +7360,7 @@
     "key": "UTO||Uncanny X-Force #10",
     "arc": "UTO||UXF: Deathlok Nation and The World"
    },
-   "seq": 40
+   "seq": 400
   },
   {
    "issueId": "deadpool-2008-37",
@@ -7387,7 +7387,7 @@
     "key": "UTO||Deadpool (2008) #37",
     "arc": "UTO||Deadpool (2008): Daniel Way"
    },
-   "seq": 70
+   "seq": 700
   },
   {
    "issueId": "deadpool-2008-38",
@@ -7414,7 +7414,7 @@
     "key": "UTO||Deadpool (2008) #38",
     "arc": "UTO||Deadpool (2008): Daniel Way"
    },
-   "seq": 20
+   "seq": 200
   },
   {
    "issueId": "x-men-legacy-2008-250",
@@ -7443,7 +7443,7 @@
     "key": "UTO||X-Men Legacy #250",
     "arc": "UTO||X-Men Legacy: Carey run"
    },
-   "seq": 30
+   "seq": 300
   },
   {
    "issueId": "x-men-schism-2011-2",
@@ -7470,7 +7470,7 @@
     "key": "UTO||X-Men: Schism #2",
     "arc": "UTO||Schism"
    },
-   "seq": 50
+   "seq": 500
   },
   {
    "issueId": "generation-hope-2011-8",
@@ -7500,7 +7500,7 @@
     "key": "UTO||Generation Hope #8",
     "arc": "UTO||Generation Hope"
    },
-   "seq": 50
+   "seq": 500
   },
   {
    "issueId": "wolverine-2010-10",
@@ -7527,7 +7527,7 @@
     "key": "UTO||Wolverine (2010) #10",
     "arc": "UTO||Wolverine (2010): Jason Aaron"
    },
-   "seq": 40
+   "seq": 400
   },
   {
    "issueId": "uncanny-x-force-2010-11",
@@ -7555,7 +7555,7 @@
     "key": "UTO||Uncanny X-Force #11",
     "arc": "UTO||The Dark Angel Saga"
    },
-   "seq": 10
+   "seq": 100
   },
   {
    "issueId": "uncanny-x-force-2010-12",
@@ -7582,7 +7582,7 @@
     "key": "UTO||Uncanny X-Force #12",
     "arc": "UTO||The Dark Angel Saga"
    },
-   "seq": 60
+   "seq": 600
   },
   {
    "issueId": "deadpool-2008-39",
@@ -7609,7 +7609,7 @@
     "key": "UTO||Deadpool (2008) #39",
     "arc": "UTO||Deadpool (2008): Daniel Way"
    },
-   "seq": 60
+   "seq": 600
   },
   {
    "issueId": "x-men-legacy-2008-251",
@@ -7636,7 +7636,7 @@
     "key": "UTO||X-Men Legacy #251",
     "arc": "UTO||X-Men Legacy: Carey run"
    },
-   "seq": 70
+   "seq": 700
   },
   {
    "issueId": "x-men-schism-2011-3",
@@ -7663,7 +7663,7 @@
     "key": "UTO||X-Men: Schism #3",
     "arc": "UTO||Schism"
    },
-   "seq": 40
+   "seq": 400
   },
   {
    "issueId": "generation-hope-2011-9",
@@ -7693,7 +7693,7 @@
     "key": "UTO||Generation Hope #9",
     "arc": "UTO||Generation Hope"
    },
-   "seq": 40
+   "seq": 400
   },
   {
    "issueId": "generation-hope-2011-10",
@@ -7723,7 +7723,7 @@
     "key": "UTO||Generation Hope #10",
     "arc": "UTO||Generation Hope"
    },
-   "seq": 50
+   "seq": 500
   },
   {
    "issueId": "wolverine-2010-11",
@@ -7750,7 +7750,7 @@
     "key": "UTO||Wolverine (2010) #11",
     "arc": "UTO||Wolverine (2010): Jason Aaron"
    },
-   "seq": 80
+   "seq": 800
   },
   {
    "issueId": "uncanny-x-force-2010-13",
@@ -7778,7 +7778,7 @@
     "key": "UTO||Uncanny X-Force #13",
     "arc": "UTO||The Dark Angel Saga"
    },
-   "seq": 60
+   "seq": 600
   },
   {
    "issueId": "deadpool-2008-40",
@@ -7805,7 +7805,7 @@
     "key": "UTO||Deadpool (2008) #40",
     "arc": "UTO||Deadpool (2008): Daniel Way"
    },
-   "seq": 20
+   "seq": 200
   },
   {
    "issueId": "x-men-legacy-2008-252",
@@ -7832,7 +7832,7 @@
     "key": "UTO||X-Men Legacy #252",
     "arc": "UTO||X-Men Legacy: Carey run"
    },
-   "seq": 70
+   "seq": 700
   },
   {
    "issueId": "x-men-schism-2011-4",
@@ -7859,7 +7859,7 @@
     "key": "UTO||X-Men: Schism #4",
     "arc": "UTO||Schism"
    },
-   "seq": 50
+   "seq": 500
   },
   {
    "issueId": "generation-hope-2011-11",
@@ -7889,7 +7889,7 @@
     "key": "UTO||Generation Hope #11",
     "arc": "UTO||Generation Hope"
    },
-   "seq": 60
+   "seq": 600
   },
   {
    "issueId": "wolverine-2010-12",
@@ -7916,7 +7916,7 @@
     "key": "UTO||Wolverine (2010) #12",
     "arc": "UTO||Wolverine (2010): Jason Aaron"
    },
-   "seq": 30
+   "seq": 300
   },
   {
    "issueId": "uncanny-x-force-2010-14",
@@ -7943,7 +7943,7 @@
     "key": "UTO||Uncanny X-Force #14",
     "arc": "UTO||The Dark Angel Saga"
    },
-   "seq": 100
+   "seq": 1000
   },
   {
    "issueId": "uncanny-x-force-2010-15",
@@ -7970,7 +7970,7 @@
     "key": "UTO||Uncanny X-Force #15",
     "arc": "UTO||The Dark Angel Saga"
    },
-   "seq": 20
+   "seq": 200
   },
   {
    "issueId": "deadpool-2008-41",
@@ -7997,7 +7997,7 @@
     "key": "UTO||Deadpool (2008) #41",
     "arc": "UTO||Deadpool (2008): Daniel Way"
    },
-   "seq": 20
+   "seq": 200
   },
   {
    "issueId": "x-men-legacy-2008-253",
@@ -8024,7 +8024,7 @@
     "key": "UTO||X-Men Legacy #253",
     "arc": "UTO||X-Men Legacy: Carey run"
    },
-   "seq": 30
+   "seq": 300
   },
   {
    "issueId": "x-men-schism-2011-5",
@@ -8053,7 +8053,7 @@
     "key": "UTO||X-Men: Schism #5",
     "arc": "UTO||Schism"
    },
-   "seq": 10
+   "seq": 100
   },
   {
    "issueId": "generation-hope-2011-12",
@@ -8083,7 +8083,7 @@
     "key": "UTO||Generation Hope #12",
     "arc": "UTO||Generation Hope"
    },
-   "seq": 30
+   "seq": 300
   },
   {
    "issueId": "wolverine-2010-13",
@@ -8110,7 +8110,7 @@
     "key": "UTO||Wolverine (2010) #13",
     "arc": "UTO||Wolverine (2010): Jason Aaron"
    },
-   "seq": 10
+   "seq": 100
   },
   {
    "issueId": "uncanny-x-force-2010-16",
@@ -8137,7 +8137,7 @@
     "key": "UTO||Uncanny X-Force #16",
     "arc": "UTO||The Dark Angel Saga"
    },
-   "seq": 40
+   "seq": 400
   },
   {
    "issueId": "uncanny-x-force-2010-17",
@@ -8164,7 +8164,7 @@
     "key": "UTO||Uncanny X-Force #17",
     "arc": "UTO||The Dark Angel Saga"
    },
-   "seq": 20
+   "seq": 200
   },
   {
    "issueId": "deadpool-2008-42",
@@ -8191,7 +8191,7 @@
     "key": "UTO||Deadpool (2008) #42",
     "arc": "UTO||Deadpool (2008): Daniel Way"
    },
-   "seq": 70
+   "seq": 700
   },
   {
    "issueId": "x-men-legacy-2008-254",
@@ -8218,7 +8218,7 @@
     "key": "UTO||X-Men Legacy #254",
     "arc": "UTO||X-Men Legacy: Carey run"
    },
-   "seq": 80
+   "seq": 800
   },
   {
    "issueId": "x-men-regenesis-2011-1",
@@ -8247,7 +8247,7 @@
     "key": "UTO||X-Men: Regenesis #1",
     "arc": "UTO||Schism"
    },
-   "seq": 50
+   "seq": 500
   },
   {
    "issueId": "wolverine-and-the-x-men-2011-1",
@@ -8275,7 +8275,7 @@
     "key": "UTO||Wolverine and the X-Men #1",
     "arc": "UTO||Wolverine and the X-Men"
    },
-   "seq": 80
+   "seq": 800
   },
   {
    "issueId": "generation-hope-2011-13",
@@ -8305,7 +8305,7 @@
     "key": "UTO||Generation Hope #13",
     "arc": "UTO||Generation Hope"
    },
-   "seq": 50
+   "seq": 500
   },
   {
    "issueId": "wolverine-2010-14",
@@ -8332,7 +8332,7 @@
     "key": "UTO||Wolverine (2010) #14",
     "arc": "UTO||Wolverine (2010): Jason Aaron"
    },
-   "seq": 90
+   "seq": 900
   },
   {
    "issueId": "uncanny-x-force-2010-18",
@@ -8362,7 +8362,7 @@
     "key": "UTO||Uncanny X-Force #18",
     "arc": "UTO||The Dark Angel Saga"
    },
-   "seq": 20
+   "seq": 200
   },
   {
    "issueId": "deadpool-2008-43",
@@ -8389,7 +8389,7 @@
     "key": "UTO||Deadpool (2008) #43",
     "arc": "UTO||Deadpool (2008): Daniel Way"
    },
-   "seq": 30
+   "seq": 300
   },
   {
    "issueId": "x-men-legacy-2008-255",
@@ -8416,7 +8416,7 @@
     "key": "UTO||X-Men Legacy #255",
     "arc": "UTO||X-Men Legacy: Carey run"
    },
-   "seq": 40
+   "seq": 400
   },
   {
    "issueId": "uncanny-x-men-2012-1",
@@ -8444,7 +8444,7 @@
     "key": "UTO||Uncanny X-Men (2011) #1",
     "arc": "UTO||Uncanny v2: Gillen"
    },
-   "seq": 10
+   "seq": 100
   },
   {
    "issueId": "uncanny-x-men-2012-2",
@@ -8473,7 +8473,7 @@
     "key": "UTO||Uncanny X-Men (2011) #2",
     "arc": "UTO||Uncanny v2: Gillen"
    },
-   "seq": 80
+   "seq": 900
   },
   {
    "issueId": "wolverine-and-the-x-men-2011-2",
@@ -8500,7 +8500,7 @@
     "key": "UTO||Wolverine and the X-Men #2",
     "arc": "UTO||Wolverine and the X-Men"
    },
-   "seq": 70
+   "seq": 800
   },
   {
    "issueId": "wolverine-and-the-x-men-2011-3",
@@ -8529,7 +8529,7 @@
     "key": "UTO||Wolverine and the X-Men #3",
     "arc": "UTO||Wolverine and the X-Men"
    },
-   "seq": 30
+   "seq": 300
   },
   {
    "issueId": "generation-hope-2011-14",
@@ -8559,7 +8559,7 @@
     "key": "UTO||Generation Hope #14",
     "arc": "UTO||Generation Hope"
    },
-   "seq": 40
+   "seq": 400
   },
   {
    "issueId": "wolverine-2010-15",
@@ -8586,7 +8586,7 @@
     "key": "UTO||Wolverine (2010) #15",
     "arc": "UTO||Wolverine (2010): Jason Aaron"
    },
-   "seq": 10
+   "seq": 100
   },
   {
    "issueId": "uncanny-x-force-2010-19",
@@ -8613,7 +8613,7 @@
     "key": "UTO||Uncanny X-Force #19",
     "arc": "UTO||UXF: Final Execution"
    },
-   "seq": 50
+   "seq": 500
   },
   {
    "issueId": "deadpool-2008-44",
@@ -8640,7 +8640,7 @@
     "key": "UTO||Deadpool (2008) #44",
     "arc": "UTO||Deadpool (2008): Daniel Way"
    },
-   "seq": 20
+   "seq": 200
   },
   {
    "issueId": "deadpool-2008-45",
@@ -8667,7 +8667,7 @@
     "key": "UTO||Deadpool (2008) #45",
     "arc": "UTO||Deadpool (2008): Daniel Way"
    },
-   "seq": 90
+   "seq": 900
   },
   {
    "issueId": "x-men-legacy-2008-256",
@@ -8694,7 +8694,7 @@
     "key": "UTO||X-Men Legacy #256",
     "arc": "UTO||X-Men Legacy: Carey run"
    },
-   "seq": 70
+   "seq": 700
   },
   {
    "issueId": "uncanny-x-force-2010-19-1",
@@ -8725,7 +8725,7 @@
    "flags": [
     "SPECIAL_NUMBERING"
    ],
-   "seq": 10
+   "seq": 100
   },
   {
    "issueId": "wolverine-2010-5-1",
@@ -8756,7 +8756,7 @@
    "flags": [
     "SPECIAL_NUMBERING"
    ],
-   "seq": 40
+   "seq": 400
   },
   {
    "issueId": "uncanny-x-men-2012-3",
@@ -8785,7 +8785,7 @@
     "key": "UTO||Uncanny X-Men (2011) #3",
     "arc": "UTO||Uncanny v2: Gillen"
    },
-   "seq": 70
+   "seq": 700
   },
   {
    "issueId": "uncanny-x-men-2012-4",
@@ -8812,7 +8812,7 @@
     "key": "UTO||Uncanny X-Men (2011) #4",
     "arc": "UTO||Uncanny v2: Gillen"
    },
-   "seq": 20
+   "seq": 200
   },
   {
    "issueId": "wolverine-and-the-x-men-2011-4",
@@ -8840,7 +8840,7 @@
     "key": "UTO||Wolverine and the X-Men #4",
     "arc": "UTO||Wolverine and the X-Men"
    },
-   "seq": 30
+   "seq": 300
   },
   {
    "issueId": "generation-hope-2011-15",
@@ -8870,7 +8870,7 @@
     "key": "UTO||Generation Hope #15",
     "arc": "UTO||Generation Hope"
    },
-   "seq": 50
+   "seq": 500
   },
   {
    "issueId": "wolverine-2010-16",
@@ -8897,7 +8897,7 @@
     "key": "UTO||Wolverine (2010) #16",
     "arc": "UTO||Wolverine (2010): Jason Aaron"
    },
-   "seq": 80
+   "seq": 800
   },
   {
    "issueId": "uncanny-x-force-2010-20",
@@ -8924,7 +8924,7 @@
     "key": "UTO||Uncanny X-Force #20",
     "arc": "UTO||UXF: Final Execution"
    },
-   "seq": 60
+   "seq": 600
   },
   {
    "issueId": "uncanny-x-force-2010-21",
@@ -8951,7 +8951,7 @@
     "key": "UTO||Uncanny X-Force #21",
     "arc": "UTO||UXF: Final Execution"
    },
-   "seq": 10
+   "seq": 100
   },
   {
    "issueId": "deadpool-2008-46",
@@ -8980,7 +8980,7 @@
     "key": "UTO||Deadpool (2008) #46",
     "arc": "UTO||Deadpool (2008): Daniel Way"
    },
-   "seq": 60
+   "seq": 600
   },
   {
    "issueId": "x-men-legacy-2008-257",
@@ -9007,7 +9007,7 @@
     "key": "UTO||X-Men Legacy #257",
     "arc": "UTO||X-Men Legacy: Carey run"
    },
-   "seq": 60
+   "seq": 600
   },
   {
    "issueId": "uncanny-x-men-2012-5",
@@ -9034,7 +9034,7 @@
     "key": "UTO||Uncanny X-Men (2011) #5",
     "arc": "UTO||Uncanny v2: Gillen"
    },
-   "seq": 70
+   "seq": 700
   },
   {
    "issueId": "wolverine-and-the-x-men-2011-5",
@@ -9061,7 +9061,7 @@
     "key": "UTO||Wolverine and the X-Men #5",
     "arc": "UTO||Wolverine and the X-Men"
    },
-   "seq": 30
+   "seq": 300
   },
   {
    "issueId": "uncanny-x-men-2012-6",
@@ -9088,7 +9088,7 @@
     "key": "UTO||Uncanny X-Men (2011) #6",
     "arc": "UTO||Uncanny v2: Gillen"
    },
-   "seq": 20
+   "seq": 200
   },
   {
    "issueId": "wolverine-and-the-x-men-2011-6",
@@ -9115,7 +9115,7 @@
     "key": "UTO||Wolverine and the X-Men #6",
     "arc": "UTO||Wolverine and the X-Men"
    },
-   "seq": 80
+   "seq": 800
   },
   {
    "issueId": "generation-hope-2011-16",
@@ -9145,7 +9145,7 @@
     "key": "UTO||Generation Hope #16",
     "arc": "UTO||Generation Hope"
    },
-   "seq": 50
+   "seq": 500
   },
   {
    "issueId": "wolverine-2010-17",
@@ -9172,7 +9172,7 @@
     "key": "UTO||Wolverine (2010) #17",
     "arc": "UTO||Wolverine (2010): Jason Aaron"
    },
-   "seq": 70
+   "seq": 700
   },
   {
    "issueId": "uncanny-x-force-2010-22",
@@ -9199,7 +9199,7 @@
     "key": "UTO||Uncanny X-Force #22",
     "arc": "UTO||UXF: Final Execution"
    },
-   "seq": 90
+   "seq": 900
   },
   {
    "issueId": "deadpool-2008-47",
@@ -9226,7 +9226,7 @@
     "key": "UTO||Deadpool (2008) #47",
     "arc": "UTO||Deadpool (2008): Daniel Way"
    },
-   "seq": 10
+   "seq": 100
   },
   {
    "issueId": "x-men-legacy-2008-258",
@@ -9253,7 +9253,7 @@
     "key": "UTO||X-Men Legacy #258",
     "arc": "UTO||X-Men Legacy: Carey run"
    },
-   "seq": 30
+   "seq": 300
   },
   {
    "issueId": "avengers-vs-x-men-2012-0",
@@ -9284,7 +9284,7 @@
    "flags": [
     "SPECIAL_NUMBERING"
    ],
-   "seq": 80
+   "seq": 800
   },
   {
    "issueId": "avengers-vs-x-men-2012-1",
@@ -9315,7 +9315,7 @@
     "key": "UTO||Avengers vs. X-Men #1",
     "arc": "UTO||Avengers vs X-Men"
    },
-   "seq": 10
+   "seq": 100
   },
   {
    "issueId": "uncanny-x-men-2012-7",
@@ -9342,7 +9342,7 @@
     "key": "UTO||Uncanny X-Men (2011) #7",
     "arc": "UTO||Uncanny v2: Gillen"
    },
-   "seq": 60
+   "seq": 600
   },
   {
    "issueId": "wolverine-and-the-x-men-2011-7",
@@ -9369,7 +9369,7 @@
     "key": "UTO||Wolverine and the X-Men #7",
     "arc": "UTO||Wolverine and the X-Men"
    },
-   "seq": 30
+   "seq": 300
   },
   {
    "issueId": "uncanny-x-men-2012-8",
@@ -9396,7 +9396,7 @@
     "key": "UTO||Uncanny X-Men (2011) #8",
     "arc": "UTO||Uncanny v2: Gillen"
    },
-   "seq": 10
+   "seq": 100
   },
   {
    "issueId": "generation-hope-2011-17",
@@ -9426,7 +9426,7 @@
     "key": "UTO||Generation Hope #17",
     "arc": "UTO||Generation Hope"
    },
-   "seq": 40
+   "seq": 400
   },
   {
    "issueId": "wolverine-2010-18",
@@ -9453,7 +9453,7 @@
     "key": "UTO||Wolverine (2010) #18",
     "arc": "UTO||Wolverine (2010): Jason Aaron"
    },
-   "seq": 40
+   "seq": 400
   },
   {
    "issueId": "uncanny-x-force-2010-23",
@@ -9480,7 +9480,7 @@
     "key": "UTO||Uncanny X-Force #23",
     "arc": "UTO||UXF: Final Execution"
    },
-   "seq": 90
+   "seq": 900
   },
   {
    "issueId": "uncanny-x-force-2010-24",
@@ -9507,7 +9507,7 @@
     "key": "UTO||Uncanny X-Force #24",
     "arc": "UTO||UXF: Final Execution"
    },
-   "seq": 50
+   "seq": 500
   },
   {
    "issueId": "deadpool-2008-48",
@@ -9534,7 +9534,7 @@
     "key": "UTO||Deadpool (2008) #48",
     "arc": "UTO||Deadpool (2008): Daniel Way"
    },
-   "seq": 80
+   "seq": 800
   },
   {
    "issueId": "x-men-legacy-2008-259",
@@ -9561,7 +9561,7 @@
     "key": "UTO||X-Men Legacy #259",
     "arc": "UTO||X-Men Legacy: Carey run"
    },
-   "seq": 90
+   "seq": 1000
   },
   {
    "issueId": "avengers-vs-x-men-2012-2",
@@ -9588,7 +9588,7 @@
     "key": "UTO||Avengers vs. X-Men #2",
     "arc": "UTO||Avengers vs X-Men"
    },
-   "seq": 60
+   "seq": 600
   },
   {
    "issueId": "avengers-vs-x-men-2012-3",
@@ -9615,7 +9615,7 @@
     "key": "UTO||Avengers vs. X-Men #3",
     "arc": "UTO||Avengers vs X-Men"
    },
-   "seq": 10
+   "seq": 100
   },
   {
    "issueId": "deadpool-2008-49-1",
@@ -9646,7 +9646,7 @@
    "flags": [
     "SPECIAL_NUMBERING"
    ],
-   "seq": 80
+   "seq": 800
   },
   {
    "issueId": "wolverine-and-the-x-men-2011-8",
@@ -9673,7 +9673,7 @@
     "key": "UTO||Wolverine and the X-Men #8",
     "arc": "UTO||Wolverine and the X-Men"
    },
-   "seq": 20
+   "seq": 200
   },
   {
    "issueId": "uncanny-x-men-2012-9",
@@ -9700,7 +9700,7 @@
     "key": "UTO||Uncanny X-Men (2011) #9",
     "arc": "UTO||Uncanny v2: Gillen"
    },
-   "seq": 50
+   "seq": 500
   },
   {
    "issueId": "wolverine-and-the-x-men-2011-9",
@@ -9727,7 +9727,7 @@
     "key": "UTO||Wolverine and the X-Men #9",
     "arc": "UTO||Wolverine and the X-Men"
    },
-   "seq": 70
+   "seq": 700
   },
   {
    "issueId": "uncanny-x-men-2012-10",
@@ -9755,7 +9755,7 @@
     "key": "UTO||Uncanny X-Men (2011) #10",
     "arc": "UTO||Uncanny v2: Gillen"
    },
-   "seq": 30
+   "seq": 300
   },
   {
    "issueId": "wolverine-2010-19",
@@ -9782,7 +9782,7 @@
     "key": "UTO||Wolverine (2010) #19",
     "arc": "UTO||Wolverine (2010): Jason Aaron"
    },
-   "seq": 100
+   "seq": 1100
   },
   {
    "issueId": "uncanny-x-force-2010-25",
@@ -9809,7 +9809,7 @@
     "key": "UTO||Uncanny X-Force #25",
     "arc": "UTO||UXF: Final Execution"
    },
-   "seq": 20
+   "seq": 200
   },
   {
    "issueId": "deadpool-2008-49",
@@ -9836,7 +9836,7 @@
     "key": "UTO||Deadpool (2008) #49",
     "arc": "UTO||Deadpool (2008): Daniel Way"
    },
-   "seq": 90
+   "seq": 900
   },
   {
    "issueId": "deadpool-2008-50",
@@ -9863,7 +9863,7 @@
     "key": "UTO||Deadpool (2008) #50",
     "arc": "UTO||Deadpool (2008): Daniel Way"
    },
-   "seq": 40
+   "seq": 400
   },
   {
    "issueId": "x-men-legacy-2008-260",
@@ -9890,7 +9890,7 @@
     "key": "UTO||X-Men Legacy #260",
     "arc": "UTO||X-Men Legacy: Carey run"
    },
-   "seq": 90
+   "seq": 900
   },
   {
    "issueId": "avengers-vs-x-men-2012-4",
@@ -9917,7 +9917,7 @@
     "key": "UTO||Avengers vs. X-Men #4",
     "arc": "UTO||Avengers vs X-Men"
    },
-   "seq": 50
+   "seq": 500
   },
   {
    "issueId": "avengers-vs-x-men-2012-5",
@@ -9944,7 +9944,7 @@
     "key": "UTO||Avengers vs. X-Men #5",
     "arc": "UTO||Avengers vs X-Men"
    },
-   "seq": 10
+   "seq": 100
   },
   {
    "issueId": "wolverine-and-the-x-men-2011-10",
@@ -9971,7 +9971,7 @@
     "key": "UTO||Wolverine and the X-Men #10",
     "arc": "UTO||Wolverine and the X-Men"
    },
-   "seq": 30
+   "seq": 300
   },
   {
    "issueId": "uncanny-x-men-2012-11",
@@ -9998,7 +9998,7 @@
     "key": "UTO||Uncanny X-Men (2011) #11",
     "arc": "UTO||Uncanny v2: Gillen"
    },
-   "seq": 80
+   "seq": 800
   },
   {
    "issueId": "wolverine-and-the-x-men-2011-11",
@@ -10025,7 +10025,7 @@
     "key": "UTO||Wolverine and the X-Men #11",
     "arc": "UTO||Wolverine and the X-Men"
    },
-   "seq": 80
+   "seq": 800
   },
   {
    "issueId": "uncanny-x-men-2012-12",
@@ -10052,7 +10052,7 @@
     "key": "UTO||Uncanny X-Men (2011) #12",
     "arc": "UTO||Uncanny v2: Gillen"
    },
-   "seq": 60
+   "seq": 600
   },
   {
    "issueId": "wolverine-2010-20",
@@ -10079,7 +10079,7 @@
     "key": "UTO||Wolverine (2010) #20",
     "arc": "UTO||Wolverine (2010): Jason Aaron"
    },
-   "seq": 60
+   "seq": 600
   },
   {
    "issueId": "uncanny-x-force-2010-26",
@@ -10106,7 +10106,7 @@
     "key": "UTO||Uncanny X-Force #26",
     "arc": "UTO||UXF: Final Execution"
    },
-   "seq": 30
+   "seq": 300
   },
   {
    "issueId": "deadpool-2008-51",
@@ -10133,7 +10133,7 @@
     "key": "UTO||Deadpool (2008) #51",
     "arc": "UTO||Deadpool (2008): Daniel Way"
    },
-   "seq": 100
+   "seq": 1000
   },
   {
    "issueId": "avengers-vs-x-men-2012-6",
@@ -10161,7 +10161,7 @@
     "key": "UTO||Avengers vs. X-Men #6",
     "arc": "UTO||Avengers vs X-Men"
    },
-   "seq": 50
+   "seq": 500
   },
   {
    "issueId": "avengers-vs-x-men-2012-7",
@@ -10188,7 +10188,7 @@
     "key": "UTO||Avengers vs. X-Men #7",
     "arc": "UTO||Avengers vs X-Men"
    },
-   "seq": 10
+   "seq": 100
   },
   {
    "issueId": "wolverine-and-the-x-men-2011-12",
@@ -10215,7 +10215,7 @@
     "key": "UTO||Wolverine and the X-Men #12",
     "arc": "UTO||Wolverine and the X-Men"
    },
-   "seq": 70
+   "seq": 700
   },
   {
    "issueId": "uncanny-x-men-2012-13",
@@ -10242,7 +10242,7 @@
     "key": "UTO||Uncanny X-Men (2011) #13",
     "arc": "UTO||Uncanny v2: Gillen"
    },
-   "seq": 20
+   "seq": 200
   },
   {
    "issueId": "uncanny-x-men-2012-14",
@@ -10269,7 +10269,7 @@
     "key": "UTO||Uncanny X-Men (2011) #14",
     "arc": "UTO||Uncanny v2: Gillen"
    },
-   "seq": 60
+   "seq": 600
   },
   {
    "issueId": "uncanny-x-force-2010-27",
@@ -10296,7 +10296,7 @@
     "key": "UTO||Uncanny X-Force #27",
     "arc": "UTO||UXF: Final Execution"
    },
-   "seq": 40
+   "seq": 400
   },
   {
    "issueId": "uncanny-x-force-2010-28",
@@ -10323,7 +10323,7 @@
     "key": "UTO||Uncanny X-Force #28",
     "arc": "UTO||UXF: Final Execution"
    },
-   "seq": 80
+   "seq": 800
   },
   {
    "issueId": "deadpool-2008-52",
@@ -10350,7 +10350,7 @@
     "key": "UTO||Deadpool (2008) #52",
     "arc": "UTO||Deadpool (2008): Daniel Way"
    },
-   "seq": 60
+   "seq": 600
   },
   {
    "issueId": "deadpool-2008-53",
@@ -10377,7 +10377,7 @@
     "key": "UTO||Deadpool (2008) #53",
     "arc": "UTO||Deadpool (2008): Daniel Way"
    },
-   "seq": 40
+   "seq": 400
   },
   {
    "issueId": "deadpool-2008-54",
@@ -10404,7 +10404,7 @@
     "key": "UTO||Deadpool (2008) #54",
     "arc": "UTO||Deadpool (2008): Daniel Way"
    },
-   "seq": 40
+   "seq": 400
   },
   {
    "issueId": "wolverine-2010-300",
@@ -10434,7 +10434,7 @@
     "key": "UTO||Wolverine (2010) #300",
     "arc": "UTO||Wolverine (2010): Back in Japan"
    },
-   "seq": 40
+   "seq": 400
   },
   {
    "issueId": "avengers-vs-x-men-2012-8",
@@ -10461,7 +10461,7 @@
     "key": "UTO||Avengers vs. X-Men #8",
     "arc": "UTO||Avengers vs X-Men"
    },
-   "seq": 60
+   "seq": 600
   },
   {
    "issueId": "avengers-vs-x-men-2012-9",
@@ -10488,7 +10488,7 @@
     "key": "UTO||Avengers vs. X-Men #9",
     "arc": "UTO||Avengers vs X-Men"
    },
-   "seq": 10
+   "seq": 100
   },
   {
    "issueId": "wolverine-2010-900",
@@ -10525,7 +10525,33 @@
    "flags": [
     "SPECIAL_NUMBERING"
    ],
-   "seq": 30
+   "seq": 300
+  },
+  {
+   "issueId": "avengers-academy-2010-22",
+   "series": "Avengers Academy",
+   "vol": "2010",
+   "num": "22",
+   "title": "Avengers Academy #22",
+   "era": "utopia-era",
+   "arc": "avengers-academy-second-semester",
+   "date": {
+    "cover": "2012-01",
+    "onsale": "2011-11-16",
+    "source": "Marvel Database, \"Avengers Academy Vol 1 22\" (rev 11305416, fetched 2026-12-18): cover January 2012; Marvel Database, \"Avengers Academy Vol 1 22\" (rev 11305416, fetched 2026-12-18): release date November 16, 2011; Grand Comics Database, \"Avengers Academy (2010 series) #22\" (https://www.comics.org/issue/894639/, fetched 2026-12-18): on sale 2011-11-16; on sale 2011-11-16: both sources agree"
+   },
+   "credits": {
+    "writers": [
+     "Christos N. Gage"
+    ],
+    "artists": [
+     "Sean Chen"
+    ]
+   },
+   "complete": {
+    "source": "John, 18 Dec: \"All 39, Complete only\" and \"Template change T-X9\"; Comic Book Reading Orders, https://comicbookreadingorders.com/marvel/events/x-men-regenesis-reading-order/ (fetched 2026-12-18): a tie-in from another line, in no X-Men event"
+   },
+   "seq": 700
   },
   {
    "issueId": "wolverine-2010-annual-1",
@@ -10552,7 +10578,7 @@
     "key": "UTO||Wolverine (2010) Annual #1",
     "arc": "UTO||Wolverine (2010): Back in Japan"
    },
-   "seq": 50
+   "seq": 500
   },
   {
    "issueId": "wolverine-and-the-x-men-2011-13",
@@ -10579,7 +10605,7 @@
     "key": "UTO||Wolverine and the X-Men #13",
     "arc": "UTO||Wolverine and the X-Men"
    },
-   "seq": 50
+   "seq": 500
   },
   {
    "issueId": "wolverine-and-the-x-men-2011-14",
@@ -10606,7 +10632,7 @@
     "key": "UTO||Wolverine and the X-Men #14",
     "arc": "UTO||Wolverine and the X-Men"
    },
-   "seq": 90
+   "seq": 900
   },
   {
    "issueId": "uncanny-x-men-2012-15",
@@ -10633,7 +10659,7 @@
     "key": "UTO||Uncanny X-Men (2011) #15",
     "arc": "UTO||Uncanny v2: Gillen"
    },
-   "seq": 20
+   "seq": 200
   },
   {
    "issueId": "uncanny-x-men-2012-16",
@@ -10660,7 +10686,7 @@
     "key": "UTO||Uncanny X-Men (2011) #16",
     "arc": "UTO||Uncanny v2: Gillen"
    },
-   "seq": 70
+   "seq": 700
   },
   {
    "issueId": "uncanny-x-force-2010-29",
@@ -10687,7 +10713,7 @@
     "key": "UTO||Uncanny X-Force #29",
     "arc": "UTO||UXF: Final Execution"
    },
-   "seq": 20
+   "seq": 200
   },
   {
    "issueId": "deadpool-2008-55",
@@ -10714,7 +10740,7 @@
     "key": "UTO||Deadpool (2008) #55",
     "arc": "UTO||Deadpool (2008): Daniel Way"
    },
-   "seq": 70
+   "seq": 700
   },
   {
    "issueId": "wolverine-2010-301",
@@ -10742,7 +10768,7 @@
     "key": "UTO||Wolverine (2010) #301",
     "arc": "UTO||Wolverine (2010): Back in Japan"
    },
-   "seq": 70
+   "seq": 700
   },
   {
    "issueId": "avengers-vs-x-men-2012-10",
@@ -10769,7 +10795,7 @@
     "key": "UTO||Avengers vs. X-Men #10",
     "arc": "UTO||Avengers vs X-Men"
    },
-   "seq": 30
+   "seq": 300
   },
   {
    "issueId": "avengers-vs-x-men-2012-11",
@@ -10797,7 +10823,7 @@
     "key": "UTO||Avengers vs. X-Men #11",
     "arc": "UTO||Avengers vs X-Men"
    },
-   "seq": 10
+   "seq": 100
   },
   {
    "issueId": "wolverine-and-the-x-men-2011-15",
@@ -10824,7 +10850,7 @@
     "key": "UTO||Wolverine and the X-Men #15",
     "arc": "UTO||Wolverine and the X-Men"
    },
-   "seq": 70
+   "seq": 700
   },
   {
    "issueId": "uncanny-x-men-2012-17",
@@ -10853,7 +10879,7 @@
     "key": "UTO||Uncanny X-Men (2011) #17",
     "arc": "UTO||Uncanny v2: Gillen"
    },
-   "seq": 60
+   "seq": 600
   },
   {
    "issueId": "uncanny-x-men-2012-18",
@@ -10880,7 +10906,7 @@
     "key": "UTO||Uncanny X-Men (2011) #18",
     "arc": "UTO||Uncanny v2: Gillen"
    },
-   "seq": 20
+   "seq": 200
   },
   {
    "issueId": "uncanny-x-force-2010-30",
@@ -10907,7 +10933,7 @@
     "key": "UTO||Uncanny X-Force #30",
     "arc": "UTO||UXF: Final Execution"
    },
-   "seq": 80
+   "seq": 800
   },
   {
    "issueId": "uncanny-x-force-2010-31",
@@ -10934,7 +10960,7 @@
     "key": "UTO||Uncanny X-Force #31",
     "arc": "UTO||UXF: Final Execution"
    },
-   "seq": 30
+   "seq": 300
   },
   {
    "issueId": "deadpool-2008-56",
@@ -10961,7 +10987,7 @@
     "key": "UTO||Deadpool (2008) #56",
     "arc": "UTO||Deadpool (2008): Daniel Way"
    },
-   "seq": 40
+   "seq": 400
   },
   {
    "issueId": "deadpool-2008-57",
@@ -10988,7 +11014,7 @@
     "key": "UTO||Deadpool (2008) #57",
     "arc": "UTO||Deadpool (2008): Daniel Way"
    },
-   "seq": 30
+   "seq": 300
   },
   {
    "issueId": "deadpool-2008-58",
@@ -11015,7 +11041,7 @@
     "key": "UTO||Deadpool (2008) #58",
     "arc": "UTO||Deadpool (2008): Daniel Way"
    },
-   "seq": 100
+   "seq": 1000
   },
   {
    "issueId": "wolverine-2010-302",
@@ -11043,7 +11069,7 @@
     "key": "UTO||Wolverine (2010) #302",
     "arc": "UTO||Wolverine (2010): Back in Japan"
    },
-   "seq": 20
+   "seq": 200
   },
   {
    "issueId": "avengers-vs-x-men-2012-12",
@@ -11071,7 +11097,7 @@
     "key": "UTO||Avengers vs. X-Men #12",
     "arc": "UTO||Avengers vs X-Men"
    },
-   "seq": 10
+   "seq": 100
   },
   {
    "issueId": "wolverine-and-the-x-men-2011-16",
@@ -11098,7 +11124,7 @@
     "key": "UTO||Wolverine and the X-Men #16",
     "arc": "UTO||Wolverine and the X-Men"
    },
-   "seq": 40
+   "seq": 400
   },
   {
    "issueId": "wolverine-and-the-x-men-2011-17",
@@ -11125,7 +11151,7 @@
     "key": "UTO||Wolverine and the X-Men #17",
     "arc": "UTO||Wolverine and the X-Men"
    },
-   "seq": 50
+   "seq": 500
   },
   {
    "issueId": "uncanny-x-men-2012-19",
@@ -11152,7 +11178,7 @@
     "key": "UTO||Uncanny X-Men (2011) #19",
     "arc": "UTO||Uncanny v2: Gillen"
    },
-   "seq": 20
+   "seq": 200
   },
   {
    "issueId": "uncanny-x-men-2012-20",
@@ -11179,7 +11205,7 @@
     "key": "UTO||Uncanny X-Men (2011) #20",
     "arc": "UTO||Uncanny v2: Gillen"
    },
-   "seq": 50
+   "seq": 500
   },
   {
    "issueId": "uncanny-x-force-2010-32",
@@ -11206,7 +11232,7 @@
     "key": "UTO||Uncanny X-Force #32",
     "arc": "UTO||UXF: Final Execution"
    },
-   "seq": 30
+   "seq": 300
   },
   {
    "issueId": "deadpool-2008-59",
@@ -11233,7 +11259,7 @@
     "key": "UTO||Deadpool (2008) #59",
     "arc": "UTO||Deadpool (2008): Daniel Way"
    },
-   "seq": 40
+   "seq": 400
   },
   {
    "issueId": "wolverine-2010-303",
@@ -11262,7 +11288,7 @@
     "key": "UTO||Wolverine (2010) #303",
     "arc": "UTO||Wolverine (2010): Back in Japan"
    },
-   "seq": 70
+   "seq": 700
   },
   {
    "issueId": "avx-consequences-2012-1",
@@ -11289,7 +11315,7 @@
     "key": "UTO||AvX: Consequences #1",
     "arc": "UTO||Avengers vs X-Men"
    },
-   "seq": 40
+   "seq": 400
   },
   {
    "issueId": "avx-consequences-2012-2",
@@ -11316,7 +11342,7 @@
     "key": "UTO||AvX: Consequences #2",
     "arc": "UTO||Avengers vs X-Men"
    },
-   "seq": 60
+   "seq": 600
   },
   {
    "issueId": "avx-consequences-2012-3",
@@ -11343,7 +11369,7 @@
     "key": "UTO||AvX: Consequences #3",
     "arc": "UTO||Avengers vs X-Men"
    },
-   "seq": 70
+   "seq": 700
   },
   {
    "issueId": "avx-consequences-2012-4",
@@ -11370,7 +11396,7 @@
     "key": "UTO||AvX: Consequences #4",
     "arc": "UTO||Avengers vs X-Men"
    },
-   "seq": 80
+   "seq": 800
   },
   {
    "issueId": "avx-consequences-2012-5",
@@ -11397,7 +11423,7 @@
     "key": "UTO||AvX: Consequences #5",
     "arc": "UTO||Avengers vs X-Men"
    },
-   "seq": 10
+   "seq": 100
   }
  ]
 }

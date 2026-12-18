@@ -35,7 +35,7 @@
     "arc": "N90||Age of Apocalypse"
    },
    "mo": "M",
-   "seq": 60
+   "seq": 600
   },
   {
    "issueId": "astonishing-x-men-1995-1",
@@ -65,7 +65,7 @@
     "key": "N90||Astonishing X-Men (1995) #1",
     "arc": "N90||Age of Apocalypse"
    },
-   "seq": 10
+   "seq": 100
   },
   {
    "issueId": "x-calibre-1995-1",
@@ -95,7 +95,7 @@
     "key": "N90||X-Calibre #1",
     "arc": "N90||Age of Apocalypse"
    },
-   "seq": 20
+   "seq": 200
   },
   {
    "issueId": "gambit-and-the-x-ternals-1995-1",
@@ -125,7 +125,7 @@
     "key": "N90||Gambit and the X-Ternals #1",
     "arc": "N90||Age of Apocalypse"
    },
-   "seq": 30
+   "seq": 300
   },
   {
    "issueId": "generation-next-1995-1",
@@ -155,7 +155,7 @@
     "key": "N90||Generation Next #1",
     "arc": "N90||Age of Apocalypse"
    },
-   "seq": 40
+   "seq": 400
   },
   {
    "issueId": "weapon-x-1995-1",
@@ -185,7 +185,7 @@
     "key": "N90||Weapon X (1995) #1",
     "arc": "N90||Age of Apocalypse"
    },
-   "seq": 50
+   "seq": 500
   },
   {
    "issueId": "amazing-x-men-1995-1",
@@ -215,7 +215,7 @@
     "key": "N90||Amazing X-Men (1995) #1",
     "arc": "N90||Age of Apocalypse"
    },
-   "seq": 60
+   "seq": 600
   },
   {
    "issueId": "factor-x-1995-1",
@@ -246,7 +246,7 @@
     "key": "N90||Factor X #1",
     "arc": "N90||Age of Apocalypse"
    },
-   "seq": 70
+   "seq": 700
   },
   {
    "issueId": "x-man-1995-1",
@@ -277,7 +277,7 @@
     "key": "N90||X-Man #1",
     "arc": "N90||Age of Apocalypse"
    },
-   "seq": 80
+   "seq": 800
   },
   {
    "issueId": "amazing-x-men-1995-2",
@@ -307,7 +307,7 @@
     "key": "N90||Amazing X-Men (1995) #2",
     "arc": "N90||Age of Apocalypse"
    },
-   "seq": 10
+   "seq": 100
   },
   {
    "issueId": "factor-x-1995-2",
@@ -337,7 +337,7 @@
     "key": "N90||Factor X #2",
     "arc": "N90||Age of Apocalypse"
    },
-   "seq": 20
+   "seq": 200
   },
   {
    "issueId": "weapon-x-1995-2",
@@ -367,7 +367,7 @@
     "key": "N90||Weapon X (1995) #2",
     "arc": "N90||Age of Apocalypse"
    },
-   "seq": 30
+   "seq": 300
   },
   {
    "issueId": "gambit-and-the-x-ternals-1995-2",
@@ -397,7 +397,7 @@
     "key": "N90||Gambit and the X-Ternals #2",
     "arc": "N90||Age of Apocalypse"
    },
-   "seq": 40
+   "seq": 400
   },
   {
    "issueId": "x-calibre-1995-2",
@@ -430,7 +430,7 @@
     "key": "N90||X-Calibre #2",
     "arc": "N90||Age of Apocalypse"
    },
-   "seq": 50
+   "seq": 500
   },
   {
    "issueId": "generation-next-1995-2",
@@ -460,7 +460,7 @@
     "key": "N90||Generation Next #2",
     "arc": "N90||Age of Apocalypse"
    },
-   "seq": 60
+   "seq": 600
   },
   {
    "issueId": "astonishing-x-men-1995-2",
@@ -490,7 +490,7 @@
     "key": "N90||Astonishing X-Men (1995) #2",
     "arc": "N90||Age of Apocalypse"
    },
-   "seq": 70
+   "seq": 700
   },
   {
    "issueId": "x-man-1995-2",
@@ -520,7 +520,7 @@
     "key": "N90||X-Man #2",
     "arc": "N90||Age of Apocalypse"
    },
-   "seq": 80
+   "seq": 800
   },
   {
    "issueId": "factor-x-1995-3",
@@ -551,7 +551,7 @@
     "key": "N90||Factor X #3",
     "arc": "N90||Age of Apocalypse"
    },
-   "seq": 10
+   "seq": 100
   },
   {
    "issueId": "astonishing-x-men-1995-3",
@@ -582,7 +582,7 @@
     "key": "N90||Astonishing X-Men (1995) #3",
     "arc": "N90||Age of Apocalypse"
    },
-   "seq": 20
+   "seq": 200
   },
   {
    "issueId": "amazing-x-men-1995-3",
@@ -612,7 +612,7 @@
     "key": "N90||Amazing X-Men (1995) #3",
     "arc": "N90||Age of Apocalypse"
    },
-   "seq": 30
+   "seq": 300
   },
   {
    "issueId": "x-calibre-1995-3",
@@ -642,7 +642,7 @@
     "key": "N90||X-Calibre #3",
     "arc": "N90||Age of Apocalypse"
    },
-   "seq": 40
+   "seq": 400
   },
   {
    "issueId": "gambit-and-the-x-ternals-1995-3",
@@ -672,7 +672,7 @@
     "key": "N90||Gambit and the X-Ternals #3",
     "arc": "N90||Age of Apocalypse"
    },
-   "seq": 50
+   "seq": 500
   },
   {
    "issueId": "generation-next-1995-3",
@@ -702,7 +702,7 @@
     "key": "N90||Generation Next #3",
     "arc": "N90||Age of Apocalypse"
    },
-   "seq": 60
+   "seq": 600
   },
   {
    "issueId": "x-man-1995-3",
@@ -732,7 +732,7 @@
     "key": "N90||X-Man #3",
     "arc": "N90||Age of Apocalypse"
    },
-   "seq": 70
+   "seq": 700
   },
   {
    "issueId": "weapon-x-1995-3",
@@ -762,7 +762,7 @@
     "key": "N90||Weapon X (1995) #3",
     "arc": "N90||Age of Apocalypse"
    },
-   "seq": 80
+   "seq": 800
   },
   {
    "issueId": "x-calibre-1995-4",
@@ -792,7 +792,7 @@
     "key": "N90||X-Calibre #4",
     "arc": "N90||Age of Apocalypse"
    },
-   "seq": 10
+   "seq": 100
   },
   {
    "issueId": "generation-next-1995-4",
@@ -822,7 +822,7 @@
     "key": "N90||Generation Next #4",
     "arc": "N90||Age of Apocalypse"
    },
-   "seq": 20
+   "seq": 200
   },
   {
    "issueId": "astonishing-x-men-1995-4",
@@ -852,7 +852,7 @@
     "key": "N90||Astonishing X-Men (1995) #4",
     "arc": "N90||Age of Apocalypse"
    },
-   "seq": 30
+   "seq": 300
   },
   {
    "issueId": "x-man-1995-4",
@@ -882,7 +882,7 @@
     "key": "N90||X-Man #4",
     "arc": "N90||Age of Apocalypse"
    },
-   "seq": 40
+   "seq": 400
   },
   {
    "issueId": "factor-x-1995-4",
@@ -913,7 +913,7 @@
     "key": "N90||Factor X #4",
     "arc": "N90||Age of Apocalypse"
    },
-   "seq": 50
+   "seq": 500
   },
   {
    "issueId": "weapon-x-1995-4",
@@ -943,7 +943,7 @@
     "key": "N90||Weapon X (1995) #4",
     "arc": "N90||Age of Apocalypse"
    },
-   "seq": 60
+   "seq": 600
   },
   {
    "issueId": "gambit-and-the-x-ternals-1995-4",
@@ -973,7 +973,7 @@
     "key": "N90||Gambit and the X-Ternals #4",
     "arc": "N90||Age of Apocalypse"
    },
-   "seq": 70
+   "seq": 700
   },
   {
    "issueId": "amazing-x-men-1995-4",
@@ -1003,7 +1003,7 @@
     "key": "N90||Amazing X-Men (1995) #4",
     "arc": "N90||Age of Apocalypse"
    },
-   "seq": 80
+   "seq": 800
   },
   {
    "issueId": "x-men-omega-1995-1",
@@ -1037,7 +1037,7 @@
     "arc": "N90||Age of Apocalypse"
    },
    "mo": "M",
-   "seq": 90
+   "seq": 900
   },
   {
    "issueId": "exiles-2001-1",
@@ -1068,7 +1068,7 @@
     "key": "MOR||Exiles #1",
     "arc": "MOR||Exiles"
    },
-   "seq": 90
+   "seq": 900
   },
   {
    "issueId": "exiles-2001-2",
@@ -1098,7 +1098,7 @@
     "key": "MOR||Exiles #2",
     "arc": "MOR||Exiles"
    },
-   "seq": 100
+   "seq": 1000
   },
   {
    "issueId": "exiles-2001-3",
@@ -1128,7 +1128,7 @@
     "key": "MOR||Exiles #3",
     "arc": "MOR||Exiles"
    },
-   "seq": 80
+   "seq": 800
   },
   {
    "issueId": "exiles-2001-4",
@@ -1158,7 +1158,7 @@
     "key": "MOR||Exiles #4",
     "arc": "MOR||Exiles"
    },
-   "seq": 90
+   "seq": 900
   },
   {
    "issueId": "exiles-2001-5",
@@ -1189,7 +1189,7 @@
     "key": "MOR||Exiles #5",
     "arc": "MOR||Exiles"
    },
-   "seq": 90
+   "seq": 900
   },
   {
    "issueId": "exiles-2001-6",
@@ -1219,7 +1219,7 @@
     "key": "MOR||Exiles #6",
     "arc": "MOR||Exiles"
    },
-   "seq": 90
+   "seq": 900
   },
   {
    "issueId": "exiles-2001-7",
@@ -1249,7 +1249,7 @@
     "key": "MOR||Exiles #7",
     "arc": "MOR||Exiles"
    },
-   "seq": 110
+   "seq": 1100
   },
   {
    "issueId": "exiles-2001-8",
@@ -1279,7 +1279,7 @@
     "key": "MOR||Exiles #8",
     "arc": "MOR||Exiles"
    },
-   "seq": 90
+   "seq": 900
   },
   {
    "issueId": "exiles-2001-9",
@@ -1309,7 +1309,7 @@
     "key": "MOR||Exiles #9",
     "arc": "MOR||Exiles"
    },
-   "seq": 90
+   "seq": 900
   },
   {
    "issueId": "exiles-2001-10",
@@ -1339,7 +1339,7 @@
     "key": "MOR||Exiles #10",
     "arc": "MOR||Exiles"
    },
-   "seq": 100
+   "seq": 1000
   },
   {
    "issueId": "exiles-2001-11",
@@ -1369,7 +1369,7 @@
     "key": "MOR||Exiles #11",
     "arc": "MOR||Exiles"
    },
-   "seq": 90
+   "seq": 900
   },
   {
    "issueId": "exiles-2001-12",
@@ -1399,7 +1399,7 @@
     "key": "MOR||Exiles #12",
     "arc": "MOR||Exiles"
    },
-   "seq": 80
+   "seq": 800
   },
   {
    "issueId": "exiles-2001-13",
@@ -1429,7 +1429,7 @@
     "key": "MOR||Exiles #13",
     "arc": "MOR||Exiles"
    },
-   "seq": 80
+   "seq": 800
   },
   {
    "issueId": "exiles-2001-14",
@@ -1459,7 +1459,7 @@
     "key": "MOR||Exiles #14",
     "arc": "MOR||Exiles"
    },
-   "seq": 100
+   "seq": 1000
   },
   {
    "issueId": "exiles-2001-15",
@@ -1489,7 +1489,7 @@
     "key": "MOR||Exiles #15",
     "arc": "MOR||Exiles"
    },
-   "seq": 100
+   "seq": 1000
   },
   {
    "issueId": "exiles-2001-16",
@@ -1519,7 +1519,7 @@
     "key": "MOR||Exiles #16",
     "arc": "MOR||Exiles"
    },
-   "seq": 80
+   "seq": 800
   },
   {
    "issueId": "exiles-2001-17",
@@ -1549,7 +1549,7 @@
     "key": "MOR||Exiles #17",
     "arc": "MOR||Exiles"
    },
-   "seq": 70
+   "seq": 700
   },
   {
    "issueId": "exiles-2001-18",
@@ -1579,7 +1579,7 @@
     "key": "MOR||Exiles #18",
     "arc": "MOR||Exiles"
    },
-   "seq": 60
+   "seq": 600
   },
   {
    "issueId": "exiles-2001-19",
@@ -1609,7 +1609,7 @@
     "key": "MOR||Exiles #19",
     "arc": "MOR||Exiles"
    },
-   "seq": 50
+   "seq": 500
   },
   {
    "issueId": "exiles-2001-20",
@@ -1639,7 +1639,7 @@
     "key": "MOR||Exiles #20",
     "arc": "MOR||Exiles"
    },
-   "seq": 50
+   "seq": 500
   },
   {
    "issueId": "exiles-2001-21",
@@ -1669,7 +1669,7 @@
     "key": "MOR||Exiles #21",
     "arc": "MOR||Exiles"
    },
-   "seq": 70
+   "seq": 700
   },
   {
    "issueId": "exiles-2001-22",
@@ -1699,7 +1699,7 @@
     "key": "MOR||Exiles #22",
     "arc": "MOR||Exiles"
    },
-   "seq": 60
+   "seq": 600
   },
   {
    "issueId": "exiles-2001-23",
@@ -1729,7 +1729,7 @@
     "key": "MOR||Exiles #23",
     "arc": "MOR||Exiles"
    },
-   "seq": 80
+   "seq": 800
   },
   {
    "issueId": "exiles-2001-24",
@@ -1759,7 +1759,7 @@
     "key": "MOR||Exiles #24",
     "arc": "MOR||Exiles"
    },
-   "seq": 90
+   "seq": 900
   },
   {
    "issueId": "exiles-2001-25",
@@ -1789,7 +1789,7 @@
     "key": "MOR||Exiles #25",
     "arc": "MOR||Exiles"
    },
-   "seq": 80
+   "seq": 800
   },
   {
    "issueId": "exiles-2001-26",
@@ -1819,7 +1819,7 @@
     "key": "MOR||Exiles #26",
     "arc": "MOR||Exiles"
    },
-   "seq": 70
+   "seq": 700
   },
   {
    "issueId": "exiles-2001-27",
@@ -1849,7 +1849,7 @@
     "key": "MOR||Exiles #27",
     "arc": "MOR||Exiles"
    },
-   "seq": 80
+   "seq": 800
   },
   {
    "issueId": "exiles-2001-28",
@@ -1879,7 +1879,7 @@
     "key": "MOR||Exiles #28",
     "arc": "MOR||Exiles"
    },
-   "seq": 80
+   "seq": 800
   },
   {
    "issueId": "exiles-2001-29",
@@ -1909,7 +1909,7 @@
     "key": "MOR||Exiles #29",
     "arc": "MOR||Exiles"
    },
-   "seq": 60
+   "seq": 600
   },
   {
    "issueId": "exiles-2001-30",
@@ -1939,7 +1939,7 @@
     "key": "MOR||Exiles #30",
     "arc": "MOR||Exiles"
    },
-   "seq": 70
+   "seq": 700
   },
   {
    "issueId": "exiles-2001-31",
@@ -1969,7 +1969,7 @@
     "key": "MOR||Exiles #31",
     "arc": "MOR||Exiles"
    },
-   "seq": 90
+   "seq": 900
   },
   {
    "issueId": "exiles-2001-32",
@@ -1999,7 +1999,7 @@
     "key": "MOR||Exiles #32",
     "arc": "MOR||Exiles"
    },
-   "seq": 100
+   "seq": 1000
   },
   {
    "issueId": "exiles-2001-33",
@@ -2029,7 +2029,7 @@
     "key": "MOR||Exiles #33",
     "arc": "MOR||Exiles"
    },
-   "seq": 70
+   "seq": 700
   },
   {
    "issueId": "exiles-2001-34",
@@ -2059,7 +2059,7 @@
     "key": "MOR||Exiles #34",
     "arc": "MOR||Exiles"
    },
-   "seq": 80
+   "seq": 800
   },
   {
    "issueId": "exiles-2001-35",
@@ -2089,7 +2089,7 @@
     "key": "MOR||Exiles #35",
     "arc": "MOR||Exiles"
    },
-   "seq": 70
+   "seq": 700
   },
   {
    "issueId": "exiles-2001-36",
@@ -2119,7 +2119,7 @@
     "key": "MOR||Exiles #36",
     "arc": "MOR||Exiles"
    },
-   "seq": 80
+   "seq": 800
   },
   {
    "issueId": "exiles-2001-37",
@@ -2149,7 +2149,7 @@
     "key": "MOR||Exiles #37",
     "arc": "MOR||Exiles"
    },
-   "seq": 90
+   "seq": 900
   },
   {
    "issueId": "exiles-2001-38",
@@ -2179,7 +2179,7 @@
     "key": "MOR||Exiles #38",
     "arc": "MOR||Exiles"
    },
-   "seq": 100
+   "seq": 1000
   },
   {
    "issueId": "exiles-2001-39",
@@ -2209,7 +2209,7 @@
     "key": "MOR||Exiles #39",
     "arc": "MOR||Exiles"
    },
-   "seq": 110
+   "seq": 1100
   },
   {
    "issueId": "exiles-2001-40",
@@ -2239,7 +2239,7 @@
     "key": "MOR||Exiles #40",
     "arc": "MOR||Exiles"
    },
-   "seq": 80
+   "seq": 800
   },
   {
    "issueId": "exiles-2001-41",
@@ -2269,7 +2269,7 @@
     "key": "MOR||Exiles #41",
     "arc": "MOR||Exiles"
    },
-   "seq": 90
+   "seq": 900
   },
   {
    "issueId": "exiles-2001-42",
@@ -2299,7 +2299,7 @@
     "key": "MOR||Exiles #42",
     "arc": "MOR||Exiles"
    },
-   "seq": 80
+   "seq": 800
   },
   {
    "issueId": "exiles-2001-43",
@@ -2329,7 +2329,7 @@
     "key": "MOR||Exiles #43",
     "arc": "MOR||Exiles"
    },
-   "seq": 90
+   "seq": 900
   },
   {
    "issueId": "exiles-2001-44",
@@ -2359,7 +2359,7 @@
     "key": "MOR||Exiles #44",
     "arc": "MOR||Exiles"
    },
-   "seq": 80
+   "seq": 800
   },
   {
    "issueId": "exiles-2001-45",
@@ -2389,7 +2389,7 @@
     "key": "MOR||Exiles #45",
     "arc": "MOR||Exiles"
    },
-   "seq": 90
+   "seq": 900
   },
   {
    "issueId": "exiles-2001-46",
@@ -2419,7 +2419,7 @@
     "key": "MOR||Exiles #46",
     "arc": "MOR||Exiles"
    },
-   "seq": 60
+   "seq": 600
   },
   {
    "issueId": "exiles-2001-47",
@@ -2449,7 +2449,7 @@
     "key": "MOR||Exiles #47",
     "arc": "MOR||Exiles"
    },
-   "seq": 70
+   "seq": 700
   },
   {
    "issueId": "exiles-2001-48",
@@ -2479,7 +2479,7 @@
     "key": "MOR||Exiles #48",
     "arc": "MOR||Exiles"
    },
-   "seq": 50
+   "seq": 500
   },
   {
    "issueId": "exiles-2001-49",
@@ -2509,7 +2509,7 @@
     "key": "MOR||Exiles #49",
     "arc": "MOR||Exiles"
    },
-   "seq": 50
+   "seq": 500
   },
   {
    "issueId": "exiles-2001-50",
@@ -2539,7 +2539,7 @@
     "key": "MOR||Exiles #50",
     "arc": "MOR||Exiles"
    },
-   "seq": 50
+   "seq": 500
   },
   {
    "issueId": "exiles-2001-51",
@@ -2569,7 +2569,7 @@
     "key": "MOR||Exiles #51",
     "arc": "MOR||Exiles"
    },
-   "seq": 60
+   "seq": 600
   },
   {
    "issueId": "exiles-2001-52",
@@ -2599,7 +2599,7 @@
     "key": "MOR||Exiles #52",
     "arc": "MOR||Exiles"
    },
-   "seq": 50
+   "seq": 500
   },
   {
    "issueId": "exiles-2001-53",
@@ -2629,7 +2629,7 @@
     "key": "MOR||Exiles #53",
     "arc": "MOR||Exiles"
    },
-   "seq": 60
+   "seq": 600
   },
   {
    "issueId": "exiles-2001-54",
@@ -2659,7 +2659,7 @@
     "key": "MOR||Exiles #54",
     "arc": "MOR||Exiles"
    },
-   "seq": 50
+   "seq": 500
   },
   {
    "issueId": "exiles-2001-55",
@@ -2689,7 +2689,7 @@
     "key": "MOR||Exiles #55",
     "arc": "MOR||Exiles"
    },
-   "seq": 50
+   "seq": 500
   },
   {
    "issueId": "exiles-2001-56",
@@ -2719,7 +2719,7 @@
     "key": "MOR||Exiles #56",
     "arc": "MOR||Exiles"
    },
-   "seq": 60
+   "seq": 600
   },
   {
    "issueId": "exiles-2001-57",
@@ -2749,7 +2749,7 @@
     "key": "MOR||Exiles #57",
     "arc": "MOR||Exiles"
    },
-   "seq": 70
+   "seq": 700
   },
   {
    "issueId": "exiles-2001-58",
@@ -2779,7 +2779,7 @@
     "key": "MOR||Exiles #58",
     "arc": "MOR||Exiles"
    },
-   "seq": 70
+   "seq": 700
   },
   {
    "issueId": "exiles-2001-59",
@@ -2809,7 +2809,7 @@
     "key": "MOR||Exiles #59",
     "arc": "MOR||Exiles"
    },
-   "seq": 40
+   "seq": 400
   },
   {
    "issueId": "exiles-2001-60",
@@ -2839,7 +2839,7 @@
     "key": "MOR||Exiles #60",
     "arc": "MOR||Exiles"
    },
-   "seq": 50
+   "seq": 500
   },
   {
    "issueId": "exiles-2001-61",
@@ -2869,7 +2869,7 @@
     "key": "MOR||Exiles #61",
     "arc": "MOR||Exiles"
    },
-   "seq": 60
+   "seq": 600
   },
   {
    "issueId": "exiles-2001-62",
@@ -2899,7 +2899,7 @@
     "key": "MOR||Exiles #62",
     "arc": "MOR||Exiles"
    },
-   "seq": 40
+   "seq": 400
   },
   {
    "issueId": "exiles-2001-63",
@@ -2929,7 +2929,7 @@
     "key": "MOR||Exiles #63",
     "arc": "MOR||Exiles"
    },
-   "seq": 50
+   "seq": 500
   },
   {
    "issueId": "exiles-2001-64",
@@ -2959,7 +2959,7 @@
     "key": "MOR||Exiles #64",
     "arc": "MOR||Exiles"
    },
-   "seq": 50
+   "seq": 500
   },
   {
    "issueId": "exiles-2001-65",
@@ -2989,7 +2989,7 @@
     "key": "MOR||Exiles #65",
     "arc": "MOR||Exiles"
    },
-   "seq": 60
+   "seq": 600
   },
   {
    "issueId": "exiles-2001-66",
@@ -3019,7 +3019,7 @@
     "key": "MOR||Exiles #66",
     "arc": "MOR||Exiles"
    },
-   "seq": 50
+   "seq": 500
   },
   {
    "issueId": "exiles-2001-67",
@@ -3049,7 +3049,7 @@
     "key": "MOR||Exiles #67",
     "arc": "MOR||Exiles"
    },
-   "seq": 60
+   "seq": 600
   },
   {
    "issueId": "exiles-2001-68",
@@ -3079,7 +3079,7 @@
     "key": "MOR||Exiles #68",
     "arc": "MOR||Exiles"
    },
-   "seq": 50
+   "seq": 500
   },
   {
    "issueId": "exiles-2001-69",
@@ -3109,7 +3109,7 @@
     "key": "MOR||Exiles #69",
     "arc": "MOR||Exiles"
    },
-   "seq": 60
+   "seq": 600
   },
   {
    "issueId": "exiles-2001-70",
@@ -3139,7 +3139,7 @@
     "key": "MOR||Exiles #70",
     "arc": "MOR||Exiles"
    },
-   "seq": 70
+   "seq": 700
   },
   {
    "issueId": "exiles-2001-71",
@@ -3169,7 +3169,7 @@
     "key": "MOR||Exiles #71",
     "arc": "MOR||Exiles"
    },
-   "seq": 50
+   "seq": 500
   },
   {
    "issueId": "exiles-2001-72",
@@ -3199,7 +3199,7 @@
     "key": "MOR||Exiles #72",
     "arc": "MOR||Exiles"
    },
-   "seq": 90
+   "seq": 900
   },
   {
    "issueId": "exiles-2001-73",
@@ -3229,7 +3229,7 @@
     "key": "MOR||Exiles #73",
     "arc": "MOR||Exiles"
    },
-   "seq": 100
+   "seq": 1000
   },
   {
    "issueId": "exiles-2001-74",
@@ -3259,7 +3259,7 @@
     "key": "MOR||Exiles #74",
     "arc": "MOR||Exiles"
    },
-   "seq": 110
+   "seq": 1100
   },
   {
    "issueId": "exiles-2001-75",
@@ -3289,7 +3289,7 @@
     "key": "MOR||Exiles #75",
     "arc": "MOR||Exiles"
    },
-   "seq": 100
+   "seq": 1000
   },
   {
    "issueId": "exiles-2001-76",
@@ -3319,7 +3319,7 @@
     "key": "MOR||Exiles #76",
     "arc": "MOR||Exiles"
    },
-   "seq": 110
+   "seq": 1100
   },
   {
    "issueId": "exiles-2001-77",
@@ -3349,7 +3349,7 @@
     "key": "MOR||Exiles #77",
     "arc": "MOR||Exiles"
    },
-   "seq": 100
+   "seq": 1000
   },
   {
    "issueId": "exiles-2001-78",
@@ -3379,7 +3379,7 @@
     "key": "MOR||Exiles #78",
     "arc": "MOR||Exiles"
    },
-   "seq": 90
+   "seq": 900
   },
   {
    "issueId": "exiles-2001-79",
@@ -3409,7 +3409,7 @@
     "key": "MOR||Exiles #79",
     "arc": "MOR||Exiles"
    },
-   "seq": 90
+   "seq": 900
   },
   {
    "issueId": "exiles-2001-80",
@@ -3439,7 +3439,7 @@
     "key": "MOR||Exiles #80",
     "arc": "MOR||Exiles"
    },
-   "seq": 90
+   "seq": 900
   },
   {
    "issueId": "exiles-2001-81",
@@ -3469,7 +3469,7 @@
     "key": "MOR||Exiles #81",
     "arc": "MOR||Exiles"
    },
-   "seq": 100
+   "seq": 1000
   },
   {
    "issueId": "exiles-2001-82",
@@ -3499,7 +3499,7 @@
     "key": "MOR||Exiles #82",
     "arc": "MOR||Exiles"
    },
-   "seq": 80
+   "seq": 800
   },
   {
    "issueId": "exiles-2001-annual-1",
@@ -3532,7 +3532,7 @@
     "key": "MOR||Exiles Annual #1",
     "arc": "MOR||Exiles annuals"
    },
-   "seq": 100
+   "seq": 1000
   },
   {
    "issueId": "exiles-2001-83",
@@ -3562,7 +3562,7 @@
     "key": "MOR||Exiles #83",
     "arc": "MOR||Exiles"
    },
-   "seq": 90
+   "seq": 900
   },
   {
    "issueId": "exiles-2001-84",
@@ -3592,7 +3592,7 @@
     "key": "MOR||Exiles #84",
     "arc": "MOR||Exiles"
    },
-   "seq": 80
+   "seq": 800
   },
   {
    "issueId": "exiles-2001-85",
@@ -3622,7 +3622,7 @@
     "key": "MOR||Exiles #85",
     "arc": "MOR||Exiles"
    },
-   "seq": 80
+   "seq": 800
   },
   {
    "issueId": "exiles-2001-86",
@@ -3652,7 +3652,7 @@
     "key": "MOR||Exiles #86",
     "arc": "MOR||Exiles"
    },
-   "seq": 80
+   "seq": 800
   },
   {
    "issueId": "exiles-2001-87",
@@ -3682,7 +3682,7 @@
     "key": "MOR||Exiles #87",
     "arc": "MOR||Exiles"
    },
-   "seq": 80
+   "seq": 800
   },
   {
    "issueId": "exiles-2001-88",
@@ -3712,7 +3712,7 @@
     "key": "MOR||Exiles #88",
     "arc": "MOR||Exiles"
    },
-   "seq": 70
+   "seq": 700
   },
   {
    "issueId": "exiles-2001-89",
@@ -3742,7 +3742,7 @@
     "key": "MOR||Exiles #89",
     "arc": "MOR||Exiles"
    },
-   "seq": 110
+   "seq": 1100
   },
   {
    "issueId": "exiles-2001-90",
@@ -3772,7 +3772,7 @@
     "key": "MOR||Exiles #90",
     "arc": "MOR||Exiles"
    },
-   "seq": 90
+   "seq": 900
   },
   {
    "issueId": "exiles-2001-91",
@@ -3802,7 +3802,7 @@
     "key": "MOR||Exiles #91",
     "arc": "MOR||Exiles"
    },
-   "seq": 80
+   "seq": 800
   },
   {
    "issueId": "exiles-2001-92",
@@ -3832,7 +3832,7 @@
     "key": "MOR||Exiles #92",
     "arc": "MOR||Exiles"
    },
-   "seq": 90
+   "seq": 900
   },
   {
    "issueId": "exiles-2001-93",
@@ -3862,7 +3862,7 @@
     "key": "MOR||Exiles #93",
     "arc": "MOR||Exiles"
    },
-   "seq": 80
+   "seq": 800
   },
   {
    "issueId": "exiles-2001-94",
@@ -3892,7 +3892,7 @@
     "key": "MOR||Exiles #94",
     "arc": "MOR||Exiles"
    },
-   "seq": 80
+   "seq": 800
   },
   {
    "issueId": "exiles-2001-95",
@@ -3922,7 +3922,7 @@
     "key": "MOR||Exiles #95",
     "arc": "MOR||Exiles"
    },
-   "seq": 80
+   "seq": 800
   },
   {
    "issueId": "exiles-2001-96",
@@ -3952,7 +3952,7 @@
     "key": "MOR||Exiles #96",
     "arc": "MOR||Exiles"
    },
-   "seq": 80
+   "seq": 800
   },
   {
    "issueId": "exiles-2001-97",
@@ -3982,7 +3982,7 @@
     "key": "MOR||Exiles #97",
     "arc": "MOR||Exiles"
    },
-   "seq": 90
+   "seq": 900
   },
   {
    "issueId": "exiles-2001-98",
@@ -4012,7 +4012,7 @@
     "key": "MOR||Exiles #98",
     "arc": "MOR||Exiles"
    },
-   "seq": 90
+   "seq": 900
   },
   {
    "issueId": "exiles-2001-99",
@@ -4042,7 +4042,7 @@
     "key": "MOR||Exiles #99",
     "arc": "MOR||Exiles"
    },
-   "seq": 90
+   "seq": 900
   },
   {
    "issueId": "exiles-2001-100",
@@ -4072,7 +4072,7 @@
     "key": "UTO||Exiles #100",
     "arc": "UTO||Exiles"
    },
-   "seq": 80
+   "seq": 800
   },
   {
    "issueId": "old-man-logan-2015-1",
@@ -4085,7 +4085,7 @@
    "date": {
     "cover": "2015-07",
     "onsale": "2015-05-27",
-    "source": "Marvel Database, \"Old Man Logan Vol 1 1\" (rev 11324805, fetched 2026-12-17): cover July 2015; Marvel Database, \"Old Man Logan Vol 1 1\" (rev 11324805, fetched 2026-12-17): release date May 27, 2015; Grand Comics Database, \"Old Man Logan (2015 series) #1\" (https://www.comics.org/issue/1370211/, fetched 2026-12-17): on sale 2015-05-27; on sale 2015-05-27: both sources agree"
+    "source": "Marvel Database, \"Old Man Logan Vol 1 1\" (rev 11324805, fetched 2026-12-18): cover July 2015; Marvel Database, \"Old Man Logan Vol 1 1\" (rev 11324805, fetched 2026-12-18): release date May 27, 2015; Grand Comics Database, \"Old Man Logan (2015 series) #1\" (https://www.comics.org/issue/1370211/, fetched 2026-12-17): on sale 2015-05-27; on sale 2015-05-27: both sources agree"
    },
    "credits": {
     "writers": [
@@ -4102,7 +4102,7 @@
     "key": "BEN||Secret Wars X-tie-ins (bundle) Old Man Logan + House of M + Inferno + X-Men '92 minis",
     "arc": "BEN||Secret Wars X-tie-ins"
    },
-   "seq": 20
+   "seq": 200
   },
   {
    "issueId": "old-man-logan-2015-2",
@@ -4115,7 +4115,7 @@
    "date": {
     "cover": "2015-08",
     "onsale": "2015-06-17",
-    "source": "Marvel Database, \"Old Man Logan Vol 1 2\" (rev 11324806, fetched 2026-12-17): cover August 2015; Marvel Database, \"Old Man Logan Vol 1 2\" (rev 11324806, fetched 2026-12-17): release date June 17, 2015; Grand Comics Database, \"Old Man Logan (2015 series) #2\" (https://www.comics.org/issue/1420669/, fetched 2026-12-17): on sale 2015-06-17; on sale 2015-06-17: both sources agree"
+    "source": "Marvel Database, \"Old Man Logan Vol 1 2\" (rev 11324806, fetched 2026-12-18): cover August 2015; Marvel Database, \"Old Man Logan Vol 1 2\" (rev 11324806, fetched 2026-12-18): release date June 17, 2015; Grand Comics Database, \"Old Man Logan (2015 series) #2\" (https://www.comics.org/issue/1420669/, fetched 2026-12-17): on sale 2015-06-17; on sale 2015-06-17: both sources agree"
    },
    "credits": {
     "writers": [
@@ -4132,7 +4132,7 @@
     "key": "BEN||Secret Wars X-tie-ins (bundle) Old Man Logan + House of M + Inferno + X-Men '92 minis",
     "arc": "BEN||Secret Wars X-tie-ins"
    },
-   "seq": 30
+   "seq": 300
   },
   {
    "issueId": "old-man-logan-2015-3",
@@ -4145,7 +4145,7 @@
    "date": {
     "cover": "2015-09",
     "onsale": "2015-07-22",
-    "source": "Marvel Database, \"Old Man Logan Vol 1 3\" (rev 11324808, fetched 2026-12-17): cover September 2015; Marvel Database, \"Old Man Logan Vol 1 3\" (rev 11324808, fetched 2026-12-17): release date July 22, 2015; Grand Comics Database, \"Old Man Logan (2015 series) #3\" (https://www.comics.org/issue/1438502/, fetched 2026-12-17): on sale 2015-07-22; on sale 2015-07-22: both sources agree"
+    "source": "Marvel Database, \"Old Man Logan Vol 1 3\" (rev 11324808, fetched 2026-12-18): cover September 2015; Marvel Database, \"Old Man Logan Vol 1 3\" (rev 11324808, fetched 2026-12-18): release date July 22, 2015; Grand Comics Database, \"Old Man Logan (2015 series) #3\" (https://www.comics.org/issue/1438502/, fetched 2026-12-17): on sale 2015-07-22; on sale 2015-07-22: both sources agree"
    },
    "credits": {
     "writers": [
@@ -4162,7 +4162,7 @@
     "key": "BEN||Secret Wars X-tie-ins (bundle) Old Man Logan + House of M + Inferno + X-Men '92 minis",
     "arc": "BEN||Secret Wars X-tie-ins"
    },
-   "seq": 30
+   "seq": 300
   },
   {
    "issueId": "old-man-logan-2015-4",
@@ -4175,7 +4175,7 @@
    "date": {
     "cover": "2015-10",
     "onsale": "2015-08-26",
-    "source": "Marvel Database, \"Old Man Logan Vol 1 4\" (rev 11324809, fetched 2026-12-17): cover October 2015; Marvel Database, \"Old Man Logan Vol 1 4\" (rev 11324809, fetched 2026-12-17): release date August 26, 2015; Grand Comics Database, \"Old Man Logan (2015 series) #4\" (https://www.comics.org/issue/1450275/, fetched 2026-12-17): on sale 2015-08-26; on sale 2015-08-26: both sources agree"
+    "source": "Marvel Database, \"Old Man Logan Vol 1 4\" (rev 11324809, fetched 2026-12-18): cover October 2015; Marvel Database, \"Old Man Logan Vol 1 4\" (rev 11324809, fetched 2026-12-18): release date August 26, 2015; Grand Comics Database, \"Old Man Logan (2015 series) #4\" (https://www.comics.org/issue/1450275/, fetched 2026-12-17): on sale 2015-08-26; on sale 2015-08-26: both sources agree"
    },
    "credits": {
     "writers": [
@@ -4192,7 +4192,7 @@
     "key": "BEN||Secret Wars X-tie-ins (bundle) Old Man Logan + House of M + Inferno + X-Men '92 minis",
     "arc": "BEN||Secret Wars X-tie-ins"
    },
-   "seq": 40
+   "seq": 400
   },
   {
    "issueId": "old-man-logan-2015-5",
@@ -4205,7 +4205,7 @@
    "date": {
     "cover": "2015-12",
     "onsale": "2015-10-07",
-    "source": "Marvel Database, \"Old Man Logan Vol 1 5\" (rev 11324810, fetched 2026-12-17): cover December 2015; Marvel Database, \"Old Man Logan Vol 1 5\" (rev 11324810, fetched 2026-12-17): release date October 7, 2015; Grand Comics Database, \"Old Man Logan (2015 series) #5\" (https://www.comics.org/issue/1466249/, fetched 2026-12-17): on sale 2015-10-07; on sale 2015-10-07: both sources agree"
+    "source": "Marvel Database, \"Old Man Logan Vol 1 5\" (rev 11324810, fetched 2026-12-18): cover December 2015; Marvel Database, \"Old Man Logan Vol 1 5\" (rev 11324810, fetched 2026-12-18): release date October 7, 2015; Grand Comics Database, \"Old Man Logan (2015 series) #5\" (https://www.comics.org/issue/1466249/, fetched 2026-12-17): on sale 2015-10-07; on sale 2015-10-07: both sources agree"
    },
    "credits": {
     "writers": [
@@ -4222,7 +4222,7 @@
     "key": "BEN||Secret Wars X-tie-ins (bundle) Old Man Logan + House of M + Inferno + X-Men '92 minis",
     "arc": "BEN||Secret Wars X-tie-ins"
    },
-   "seq": 10
+   "seq": 100
   },
   {
    "issueId": "house-of-m-2015-1",
@@ -4235,7 +4235,7 @@
    "date": {
     "cover": "2015-10",
     "onsale": "2015-08-19",
-    "source": "Marvel Database, \"House of M Vol 2 1\" (rev 11316547, fetched 2026-12-17): cover October 2015; Marvel Database, \"House of M Vol 2 1\" (rev 11316547, fetched 2026-12-17): release date August 19, 2015; Grand Comics Database, \"House of M (2015 series) #1\" (https://www.comics.org/issue/1449212/, fetched 2026-12-17): on sale 2015-08-19; on sale 2015-08-19: both sources agree"
+    "source": "Marvel Database, \"House of M Vol 2 1\" (rev 11316547, fetched 2026-12-18): cover October 2015; Marvel Database, \"House of M Vol 2 1\" (rev 11316547, fetched 2026-12-18): release date August 19, 2015; Grand Comics Database, \"House of M (2015 series) #1\" (https://www.comics.org/issue/1449212/, fetched 2026-12-17): on sale 2015-08-19; on sale 2015-08-19: both sources agree"
    },
    "credits": {
     "writers": [
@@ -4252,7 +4252,7 @@
     "key": "BEN||Secret Wars X-tie-ins (bundle) Old Man Logan + House of M + Inferno + X-Men '92 minis",
     "arc": "BEN||Secret Wars X-tie-ins"
    },
-   "seq": 20
+   "seq": 200
   },
   {
    "issueId": "house-of-m-2015-2",
@@ -4265,7 +4265,7 @@
    "date": {
     "cover": "2015-11",
     "onsale": "2015-09-02",
-    "source": "Marvel Database, \"House of M Vol 2 2\" (rev 11316548, fetched 2026-12-17): cover November 2015; Marvel Database, \"House of M Vol 2 2\" (rev 11316548, fetched 2026-12-17): release date September 2, 2015; Grand Comics Database, \"House of M (2015 series) #2\" (https://www.comics.org/issue/1453575/, fetched 2026-12-17): on sale 2015-09-02; on sale 2015-09-02: both sources agree"
+    "source": "Marvel Database, \"House of M Vol 2 2\" (rev 11316548, fetched 2026-12-18): cover November 2015; Marvel Database, \"House of M Vol 2 2\" (rev 11316548, fetched 2026-12-18): release date September 2, 2015; Grand Comics Database, \"House of M (2015 series) #2\" (https://www.comics.org/issue/1453575/, fetched 2026-12-17): on sale 2015-09-02; on sale 2015-09-02: both sources agree"
    },
    "credits": {
     "writers": [
@@ -4283,7 +4283,7 @@
     "key": "BEN||Secret Wars X-tie-ins (bundle) Old Man Logan + House of M + Inferno + X-Men '92 minis",
     "arc": "BEN||Secret Wars X-tie-ins"
    },
-   "seq": 10
+   "seq": 100
   },
   {
    "issueId": "house-of-m-2015-3",
@@ -4296,7 +4296,7 @@
    "date": {
     "cover": "2015-11",
     "onsale": "2015-09-16",
-    "source": "Marvel Database, \"House of M Vol 2 3\" (rev 11316549, fetched 2026-12-17): cover November 2015; Marvel Database, \"House of M Vol 2 3\" (rev 11316549, fetched 2026-12-17): release date September 16, 2015; Grand Comics Database, \"House of M (2015 series) #3\" (https://www.comics.org/issue/1458092/, fetched 2026-12-17): on sale 2015-09-16; on sale 2015-09-16: both sources agree"
+    "source": "Marvel Database, \"House of M Vol 2 3\" (rev 11316549, fetched 2026-12-18): cover November 2015; Marvel Database, \"House of M Vol 2 3\" (rev 11316549, fetched 2026-12-18): release date September 16, 2015; Grand Comics Database, \"House of M (2015 series) #3\" (https://www.comics.org/issue/1458092/, fetched 2026-12-17): on sale 2015-09-16; on sale 2015-09-16: both sources agree"
    },
    "credits": {
     "writers": [
@@ -4314,7 +4314,7 @@
     "key": "BEN||Secret Wars X-tie-ins (bundle) Old Man Logan + House of M + Inferno + X-Men '92 minis",
     "arc": "BEN||Secret Wars X-tie-ins"
    },
-   "seq": 20
+   "seq": 200
   },
   {
    "issueId": "house-of-m-2015-4",
@@ -4327,7 +4327,7 @@
    "date": {
     "cover": "2015-12",
     "onsale": "2015-10-28",
-    "source": "Marvel Database, \"House of M Vol 2 4\" (rev 11316550, fetched 2026-12-17): cover December 2015; Marvel Database, \"House of M Vol 2 4\" (rev 11316550, fetched 2026-12-17): release date October 28, 2015; Grand Comics Database, \"House of M (2015 series) #4\" (https://www.comics.org/issue/1485019/, fetched 2026-12-17): on sale 2015-10-28; on sale 2015-10-28: both sources agree"
+    "source": "Marvel Database, \"House of M Vol 2 4\" (rev 11316550, fetched 2026-12-18): cover December 2015; Marvel Database, \"House of M Vol 2 4\" (rev 11316550, fetched 2026-12-18): release date October 28, 2015; Grand Comics Database, \"House of M (2015 series) #4\" (https://www.comics.org/issue/1485019/, fetched 2026-12-17): on sale 2015-10-28; on sale 2015-10-28: both sources agree"
    },
    "credits": {
     "writers": [
@@ -4345,7 +4345,7 @@
     "key": "BEN||Secret Wars X-tie-ins (bundle) Old Man Logan + House of M + Inferno + X-Men '92 minis",
     "arc": "BEN||Secret Wars X-tie-ins"
    },
-   "seq": 20
+   "seq": 200
   },
   {
    "issueId": "inferno-2015-1",
@@ -4358,7 +4358,7 @@
    "date": {
     "cover": "2015-07",
     "onsale": "2015-05-27",
-    "source": "Marvel Database, \"Inferno Vol 1 1\" (rev 11317879, fetched 2026-12-17): cover July 2015; Marvel Database, \"Inferno Vol 1 1\" (rev 11317879, fetched 2026-12-17): release date May 27, 2015; Grand Comics Database, \"Inferno (2015 series) #1\" (https://www.comics.org/issue/1370216/, fetched 2026-12-17): on sale 2015-05-27; on sale 2015-05-27: both sources agree"
+    "source": "Marvel Database, \"Inferno Vol 1 1\" (rev 11317879, fetched 2026-12-18): cover July 2015; Marvel Database, \"Inferno Vol 1 1\" (rev 11317879, fetched 2026-12-18): release date May 27, 2015; Grand Comics Database, \"Inferno (2015 series) #1\" (https://www.comics.org/issue/1370216/, fetched 2026-12-17): on sale 2015-05-27; on sale 2015-05-27: both sources agree"
    },
    "credits": {
     "writers": [
@@ -4375,7 +4375,7 @@
     "key": "BEN||Secret Wars X-tie-ins (bundle) Old Man Logan + House of M + Inferno + X-Men '92 minis",
     "arc": "BEN||Secret Wars X-tie-ins"
    },
-   "seq": 30
+   "seq": 300
   },
   {
    "issueId": "inferno-2015-2",
@@ -4388,7 +4388,7 @@
    "date": {
     "cover": "2015-08",
     "onsale": "2015-06-10",
-    "source": "Marvel Database, \"Inferno Vol 1 2\" (rev 11317880, fetched 2026-12-17): cover August 2015; Marvel Database, \"Inferno Vol 1 2\" (rev 11317880, fetched 2026-12-17): release date June 10, 2015; Grand Comics Database, \"Inferno (2015 series) #2\" (https://www.comics.org/issue/1388549/, fetched 2026-12-17): on sale 2015-06-10; on sale 2015-06-10: both sources agree"
+    "source": "Marvel Database, \"Inferno Vol 1 2\" (rev 11317880, fetched 2026-12-18): cover August 2015; Marvel Database, \"Inferno Vol 1 2\" (rev 11317880, fetched 2026-12-18): release date June 10, 2015; Grand Comics Database, \"Inferno (2015 series) #2\" (https://www.comics.org/issue/1388549/, fetched 2026-12-17): on sale 2015-06-10; on sale 2015-06-10: both sources agree"
    },
    "credits": {
     "writers": [
@@ -4405,7 +4405,7 @@
     "key": "BEN||Secret Wars X-tie-ins (bundle) Old Man Logan + House of M + Inferno + X-Men '92 minis",
     "arc": "BEN||Secret Wars X-tie-ins"
    },
-   "seq": 20
+   "seq": 200
   },
   {
    "issueId": "inferno-2015-3",
@@ -4418,7 +4418,7 @@
    "date": {
     "cover": "2015-09",
     "onsale": "2015-07-08",
-    "source": "Marvel Database, \"Inferno Vol 1 3\" (rev 11317882, fetched 2026-12-17): cover September 2015; Marvel Database, \"Inferno Vol 1 3\" (rev 11317882, fetched 2026-12-17): release date July 8, 2015; Grand Comics Database, \"Inferno (2015 series) #3\" (https://www.comics.org/issue/1431967/, fetched 2026-12-17): on sale 2015-07-08; on sale 2015-07-08: both sources agree"
+    "source": "Marvel Database, \"Inferno Vol 1 3\" (rev 11317882, fetched 2026-12-18): cover September 2015; Marvel Database, \"Inferno Vol 1 3\" (rev 11317882, fetched 2026-12-18): release date July 8, 2015; Grand Comics Database, \"Inferno (2015 series) #3\" (https://www.comics.org/issue/1431967/, fetched 2026-12-17): on sale 2015-07-08; on sale 2015-07-08: both sources agree"
    },
    "credits": {
     "writers": [
@@ -4435,7 +4435,7 @@
     "key": "BEN||Secret Wars X-tie-ins (bundle) Old Man Logan + House of M + Inferno + X-Men '92 minis",
     "arc": "BEN||Secret Wars X-tie-ins"
    },
-   "seq": 20
+   "seq": 200
   },
   {
    "issueId": "inferno-2015-4",
@@ -4448,7 +4448,7 @@
    "date": {
     "cover": "2015-10",
     "onsale": "2015-08-19",
-    "source": "Marvel Database, \"Inferno Vol 1 4\" (rev 11317884, fetched 2026-12-17): cover October 2015; Marvel Database, \"Inferno Vol 1 4\" (rev 11317884, fetched 2026-12-17): release date August 19, 2015; Grand Comics Database, \"Inferno (2015 series) #4\" (https://www.comics.org/issue/1448753/, fetched 2026-12-17): on sale 2015-08-19; on sale 2015-08-19: both sources agree"
+    "source": "Marvel Database, \"Inferno Vol 1 4\" (rev 11317884, fetched 2026-12-18): cover October 2015; Marvel Database, \"Inferno Vol 1 4\" (rev 11317884, fetched 2026-12-18): release date August 19, 2015; Grand Comics Database, \"Inferno (2015 series) #4\" (https://www.comics.org/issue/1448753/, fetched 2026-12-17): on sale 2015-08-19; on sale 2015-08-19: both sources agree"
    },
    "credits": {
     "writers": [
@@ -4465,7 +4465,7 @@
     "key": "BEN||Secret Wars X-tie-ins (bundle) Old Man Logan + House of M + Inferno + X-Men '92 minis",
     "arc": "BEN||Secret Wars X-tie-ins"
    },
-   "seq": 30
+   "seq": 300
   },
   {
    "issueId": "inferno-2015-5",
@@ -4478,7 +4478,7 @@
    "date": {
     "cover": "2015-11",
     "onsale": "2015-09-30",
-    "source": "Marvel Database, \"Inferno Vol 1 5\" (rev 11317885, fetched 2026-12-17): cover November 2015; Marvel Database, \"Inferno Vol 1 5\" (rev 11317885, fetched 2026-12-17): release date September 30, 2015; Grand Comics Database, \"Inferno (2015 series) #5\" (https://www.comics.org/issue/1462592/, fetched 2026-12-17): on sale 2015-09-30; on sale 2015-09-30: both sources agree"
+    "source": "Marvel Database, \"Inferno Vol 1 5\" (rev 11317885, fetched 2026-12-18): cover November 2015; Marvel Database, \"Inferno Vol 1 5\" (rev 11317885, fetched 2026-12-18): release date September 30, 2015; Grand Comics Database, \"Inferno (2015 series) #5\" (https://www.comics.org/issue/1462592/, fetched 2026-12-17): on sale 2015-09-30; on sale 2015-09-30: both sources agree"
    },
    "credits": {
     "writers": [
@@ -4495,7 +4495,7 @@
     "key": "BEN||Secret Wars X-tie-ins (bundle) Old Man Logan + House of M + Inferno + X-Men '92 minis",
     "arc": "BEN||Secret Wars X-tie-ins"
    },
-   "seq": 30
+   "seq": 300
   },
   {
    "issueId": "x-men-92-2015-1",
@@ -4508,7 +4508,7 @@
    "date": {
     "cover": "2015-08",
     "onsale": "2015-06-24",
-    "source": "Marvel Database, \"X-Men '92 Vol 1 1\" (rev 9355119, fetched 2026-12-17): cover August 2015; Marvel Database, \"X-Men '92 Vol 1 1\" (rev 9355119, fetched 2026-12-17): release date June 24, 2015; Grand Comics Database, \"X-Men '92 (2015 series) #1\" (https://www.comics.org/issue/1430069/, fetched 2026-12-17): on sale 2015-06-24; on sale 2015-06-24: both sources agree"
+    "source": "Marvel Database, \"X-Men '92 Vol 1 1\" (rev 9355119, fetched 2026-12-18): cover August 2015; Marvel Database, \"X-Men '92 Vol 1 1\" (rev 9355119, fetched 2026-12-18): release date June 24, 2015; Grand Comics Database, \"X-Men '92 (2015 series) #1\" (https://www.comics.org/issue/1430069/, fetched 2026-12-17): on sale 2015-06-24; on sale 2015-06-24: both sources agree"
    },
    "flags": [
     "ALT"
@@ -4517,7 +4517,7 @@
     "key": "BEN||Secret Wars X-tie-ins (bundle) Old Man Logan + House of M + Inferno + X-Men '92 minis",
     "arc": "BEN||Secret Wars X-tie-ins"
    },
-   "seq": 40
+   "seq": 400
   },
   {
    "issueId": "x-men-92-2015-2",
@@ -4530,7 +4530,7 @@
    "date": {
     "cover": "2015-09",
     "onsale": "2015-07-29",
-    "source": "Marvel Database, \"X-Men '92 Vol 1 2\" (rev 9321145, fetched 2026-12-17): cover September 2015; Marvel Database, \"X-Men '92 Vol 1 2\" (rev 9321145, fetched 2026-12-17): release date July 29, 2015; Grand Comics Database, \"X-Men '92 (2015 series) #2\" (https://www.comics.org/issue/1443455/, fetched 2026-12-17): on sale 2015-07-29; on sale 2015-07-29: both sources agree"
+    "source": "Marvel Database, \"X-Men '92 Vol 1 2\" (rev 9321145, fetched 2026-12-18): cover September 2015; Marvel Database, \"X-Men '92 Vol 1 2\" (rev 9321145, fetched 2026-12-18): release date July 29, 2015; Grand Comics Database, \"X-Men '92 (2015 series) #2\" (https://www.comics.org/issue/1443455/, fetched 2026-12-17): on sale 2015-07-29; on sale 2015-07-29: both sources agree"
    },
    "flags": [
     "ALT"
@@ -4539,7 +4539,7 @@
     "key": "BEN||Secret Wars X-tie-ins (bundle) Old Man Logan + House of M + Inferno + X-Men '92 minis",
     "arc": "BEN||Secret Wars X-tie-ins"
    },
-   "seq": 40
+   "seq": 400
   },
   {
    "issueId": "x-men-92-2015-3",
@@ -4552,7 +4552,7 @@
    "date": {
     "cover": "2015-10",
     "onsale": "2015-08-26",
-    "source": "Marvel Database, \"X-Men '92 Vol 1 3\" (rev 11171212, fetched 2026-12-17): cover October 2015; Marvel Database, \"X-Men '92 Vol 1 3\" (rev 11171212, fetched 2026-12-17): release date August 26, 2015; Grand Comics Database, \"X-Men '92 (2015 series) #3\" (https://www.comics.org/issue/1450277/, fetched 2026-12-17): on sale 2015-08-26; on sale 2015-08-26: both sources agree"
+    "source": "Marvel Database, \"X-Men '92 Vol 1 3\" (rev 11171212, fetched 2026-12-18): cover October 2015; Marvel Database, \"X-Men '92 Vol 1 3\" (rev 11171212, fetched 2026-12-18): release date August 26, 2015; Grand Comics Database, \"X-Men '92 (2015 series) #3\" (https://www.comics.org/issue/1450277/, fetched 2026-12-17): on sale 2015-08-26; on sale 2015-08-26: both sources agree"
    },
    "flags": [
     "ALT"
@@ -4561,7 +4561,7 @@
     "key": "BEN||Secret Wars X-tie-ins (bundle) Old Man Logan + House of M + Inferno + X-Men '92 minis",
     "arc": "BEN||Secret Wars X-tie-ins"
    },
-   "seq": 50
+   "seq": 500
   },
   {
    "issueId": "x-men-92-2015-4",
@@ -4574,7 +4574,7 @@
    "date": {
     "cover": "2015-11",
     "onsale": "2015-09-30",
-    "source": "Marvel Database, \"X-Men '92 Vol 1 4\" (rev 9321141, fetched 2026-12-17): cover November 2015; Marvel Database, \"X-Men '92 Vol 1 4\" (rev 9321141, fetched 2026-12-17): release date September 30, 2015; Grand Comics Database, \"X-Men '92 (2015 series) #4\" (https://www.comics.org/issue/1462593/, fetched 2026-12-17): on sale 2015-09-30; on sale 2015-09-30: both sources agree"
+    "source": "Marvel Database, \"X-Men '92 Vol 1 4\" (rev 9321141, fetched 2026-12-18): cover November 2015; Marvel Database, \"X-Men '92 Vol 1 4\" (rev 9321141, fetched 2026-12-18): release date September 30, 2015; Grand Comics Database, \"X-Men '92 (2015 series) #4\" (https://www.comics.org/issue/1462593/, fetched 2026-12-17): on sale 2015-09-30; on sale 2015-09-30: both sources agree"
    },
    "flags": [
     "ALT"
@@ -4583,7 +4583,7 @@
     "key": "BEN||Secret Wars X-tie-ins (bundle) Old Man Logan + House of M + Inferno + X-Men '92 minis",
     "arc": "BEN||Secret Wars X-tie-ins"
    },
-   "seq": 40
+   "seq": 400
   }
  ]
 }

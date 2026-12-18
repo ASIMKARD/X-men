@@ -162,6 +162,37 @@ folder, t-x8-design.md.
     - the two failures, and a non-boolean `alt`.
   - `9d-story-filters`: the Complete-only own row hidden in Essential view and listed in Complete view, in both frames.
 
+## A row's own Complete only, and a row with two old keys (T-X9)
+
+John approved this for X-Men on 18 Dec ("Approve, add to PR #25"). Until T-X9 a row could be Complete only only as an
+event's tie-in. It changes the build, the row schema, these notes and the harness; the app already follows
+`issueCompleteOnly` and an old key's rows, so no app code changes.
+
+- **A row's own Complete only:** `"complete": {"source": "<citation>"}` on a tracker's own row.
+  - The row reads only in the Complete view. Essential view, its era's count and the Essential totals leave it out.
+  - It keeps its `id`, its place in both orders (its key and `altKey` are as before), its `legacy` keys and every mark.
+  - The source says why, cited like a date: for X-Men, a tie-in from another line that the reading-order source lists
+    but no X-Men event's file holds (John, 18 Dec: "All 39, Complete only").
+  - One Complete-only row is enough for the Essential/Complete switch: the data gives it something to do, so the
+    capability map offers it even in a tracker without events.
+  - The build refuses it on a gap note, without a non-empty `source` or with anything else in it, on an own row an event
+    lists (the chapter's role and relevance decide that row, T-X8), and on a chapter in an event file.
+- **A row with two old keys:** a row's `legacy.key` may be a list of distinct old keys (`MIGRATING.md`, section 3).
+  - Each old key reaches the row in `data.js`'s `legacy.k`. The app never overwrites a mark, so the first mark found is
+    kept, and the row is bookmarked once.
+  - X-Men's case: X-Men (1991) Annual 2001 was renamed New X-Men Annual 2001, and its marks carry to that row (John,
+    18 Dec: "Carry to New X-Men Annual").
+  - The build refuses an empty list, an empty key and a key listed twice.
+- **Nothing else changes:** Green Lantern's and Absolute's data and every fixture build byte for byte as before.
+- **The checks:**
+  - `50-events`:
+    - a Complete-only row: the view, its id, both orders unchanged, the counts, the event's figures untouched;
+    - the minimal fixture (no events) with one Complete-only row offers the switch;
+    - a Complete-only row keeps its old key;
+    - the seven refusals.
+  - `9r-legacy-keymap`: two old keys mapped to one row, the first mark kept and one bookmark, and the four refusals.
+  - `10-schema`: the schema takes and refuses the same shapes as the build.
+
 ## The event note on its first chapter's arc (T9)
 
 John decided this for Green Lantern on 3 Dec ("Fix it, T9").
@@ -806,6 +837,14 @@ spectrum order. Each re-colours the accent; a signature skin can let its whole l
     Without that, a #900 read between #12 and #13 failed #13.
   - A flashback (`FB`) reads at its story time by design, so the order shown leaves it out of the interleave check,
     as it does ALT rows. Its number is still checked: a flashback series read out of order still fails.
+- **One or two issues can't interleave (T-X10; John, 18 Dec).** `tools/verify.py` calls two series "blocked, not
+  interleaved" when, inside the window they share, every issue of one reads after every issue of the other. A series
+  with only one or two issues in that window (an event chapter from another line, read at its on-sale date) is called
+  blocked whenever it lands after the other's last issue there, and never when it lands before it. The gate lists that
+  finding as a warning, naming the side and its count (`not a failure (T-X10: …)`), and fails every other "blocked"
+  finding. It works the pairs out by `tools/verify.py`'s own steps, on the same rows in its order, so two pairs that give the
+  same text are told apart. The order shown already skips such a pair by the same rule (fewer than 3 on a side).
+  `tools/verify.py` itself is unchanged.
 
 ## Testing
 

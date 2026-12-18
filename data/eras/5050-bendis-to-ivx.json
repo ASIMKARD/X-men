@@ -27,7 +27,7 @@
     "key": "BEN||Wolverine and the X-Men #18",
     "arc": "BEN||Wolverine and the X-Men"
    },
-   "seq": 90
+   "seq": 900
   },
   {
    "issueId": "uncanny-x-force-2010-33",
@@ -54,7 +54,7 @@
     "key": "BEN||Uncanny X-Force #33",
     "arc": "BEN||UXF: Final Execution"
    },
-   "seq": 20
+   "seq": 200
   },
   {
    "issueId": "uncanny-x-force-2010-34",
@@ -82,7 +82,7 @@
     "key": "BEN||Uncanny X-Force #34",
     "arc": "BEN||UXF: Final Execution"
    },
-   "seq": 70
+   "seq": 700
   },
   {
    "issueId": "deadpool-2008-60",
@@ -109,7 +109,7 @@
     "key": "BEN||Deadpool (2008) #60",
     "arc": "BEN||Deadpool (2008): Daniel Way"
    },
-   "seq": 60
+   "seq": 600
   },
   {
    "issueId": "deadpool-2008-61",
@@ -136,7 +136,7 @@
     "key": "BEN||Deadpool (2008) #61",
     "arc": "BEN||Deadpool (2008): Daniel Way"
    },
-   "seq": 70
+   "seq": 700
   },
   {
    "issueId": "deadpool-2008-62",
@@ -164,7 +164,7 @@
     "key": "BEN||Deadpool (2008) #62",
     "arc": "BEN||Deadpool (2008): Daniel Way"
    },
-   "seq": 100
+   "seq": 1000
   },
   {
    "issueId": "wolverine-2010-304",
@@ -193,7 +193,7 @@
     "key": "BEN||Wolverine (2010) #304",
     "arc": "BEN||Wolverine (2010): Back in Japan"
    },
-   "seq": 90
+   "seq": 900
   },
   {
    "issueId": "wolverine-2010-1000",
@@ -230,7 +230,7 @@
    "flags": [
     "SPECIAL_NUMBERING"
    ],
-   "seq": 70
+   "seq": 700
   },
   {
    "issueId": "wolverine-and-the-x-men-2011-19",
@@ -258,7 +258,7 @@
     "key": "BEN||Wolverine and the X-Men #19",
     "arc": "BEN||Wolverine and the X-Men"
    },
-   "seq": 140
+   "seq": 1400
   },
   {
    "issueId": "wolverine-and-the-x-men-2011-20",
@@ -285,7 +285,7 @@
     "key": "BEN||Wolverine and the X-Men #20",
     "arc": "BEN||Wolverine and the X-Men"
    },
-   "seq": 40
+   "seq": 400
   },
   {
    "issueId": "uncanny-x-force-2010-35",
@@ -313,7 +313,7 @@
     "key": "BEN||Uncanny X-Force #35",
     "arc": "BEN||UXF: Final Execution"
    },
-   "seq": 40
+   "seq": 400
   },
   {
    "issueId": "deadpool-2008-63",
@@ -340,7 +340,7 @@
     "key": "BEN||Deadpool (2008) #63",
     "arc": "BEN||Deadpool (2008): Daniel Way"
    },
-   "seq": 120
+   "seq": 1200
   },
   {
    "issueId": "wolverine-2010-305",
@@ -367,7 +367,7 @@
     "key": "BEN||Wolverine (2010) #305",
     "arc": "BEN||Wolverine (2010): Back in Japan"
    },
-   "seq": 100
+   "seq": 1000
   },
   {
    "issueId": "all-new-x-men-2013-1",
@@ -395,7 +395,7 @@
     "key": "BEN||All-New X-Men #1",
     "arc": "BEN||All-New X-Men"
    },
-   "seq": 50
+   "seq": 500
   },
   {
    "issueId": "deadpool-2013-1",
@@ -424,7 +424,7 @@
     "key": "BEN||Deadpool (2012) #1",
     "arc": "BEN||Deadpool (2012): Posehn and Duggan"
    },
-   "seq": 30
+   "seq": 300
   },
   {
    "issueId": "x-men-legacy-2013-1",
@@ -452,7 +452,7 @@
     "key": "BEN||X-Men Legacy (2012) #1",
     "arc": "BEN||X-Men Legacy: Legion"
    },
-   "seq": 60
+   "seq": 600
   },
   {
    "issueId": "wolverine-and-the-x-men-2011-21",
@@ -479,7 +479,7 @@
     "key": "BEN||Wolverine and the X-Men #21",
     "arc": "BEN||Wolverine and the X-Men"
    },
-   "seq": 80
+   "seq": 800
   },
   {
    "issueId": "wolverine-2010-306",
@@ -506,7 +506,7 @@
     "key": "BEN||Wolverine (2010) #306",
     "arc": "BEN||Wolverine (2010): Back in Japan"
    },
-   "seq": 90
+   "seq": 900
   },
   {
    "issueId": "all-new-x-men-2013-2",
@@ -533,7 +533,7 @@
     "key": "BEN||All-New X-Men #2",
     "arc": "BEN||All-New X-Men"
    },
-   "seq": 110
+   "seq": 1100
   },
   {
    "issueId": "deadpool-2013-2",
@@ -561,7 +561,7 @@
     "key": "BEN||Deadpool (2012) #2",
     "arc": "BEN||Deadpool (2012): Posehn and Duggan"
    },
-   "seq": 90
+   "seq": 900
   },
   {
    "issueId": "x-men-legacy-2013-2",
@@ -588,7 +588,7 @@
     "key": "BEN||X-Men Legacy (2012) #2",
     "arc": "BEN||X-Men Legacy: Legion"
    },
-   "seq": 120
+   "seq": 1200
   },
   {
    "issueId": "all-new-x-men-2013-3",
@@ -615,7 +615,7 @@
     "key": "BEN||All-New X-Men #3",
     "arc": "BEN||All-New X-Men"
    },
-   "seq": 10
+   "seq": 100
   },
   {
    "issueId": "wolverine-and-the-x-men-2011-22",
@@ -642,7 +642,7 @@
     "key": "BEN||Wolverine and the X-Men #22",
     "arc": "BEN||Wolverine and the X-Men"
    },
-   "seq": 50
+   "seq": 500
   },
   {
    "issueId": "wolverine-and-the-x-men-2011-23",
@@ -669,7 +669,7 @@
     "key": "BEN||Wolverine and the X-Men #23",
     "arc": "BEN||Wolverine and the X-Men"
    },
-   "seq": 20
+   "seq": 200
   },
   {
    "issueId": "wolverine-2010-307",
@@ -696,7 +696,7 @@
     "key": "BEN||Wolverine (2010) #307",
     "arc": "BEN||Wolverine (2010): Back in Japan"
    },
-   "seq": 100
+   "seq": 1000
   },
   {
    "issueId": "deadpool-2013-3",
@@ -724,7 +724,7 @@
     "key": "BEN||Deadpool (2012) #3",
     "arc": "BEN||Deadpool (2012): Posehn and Duggan"
    },
-   "seq": 20
+   "seq": 200
   },
   {
    "issueId": "x-men-legacy-2013-3",
@@ -751,7 +751,7 @@
     "key": "BEN||X-Men Legacy (2012) #3",
     "arc": "BEN||X-Men Legacy: Legion"
    },
-   "seq": 60
+   "seq": 600
   },
   {
    "issueId": "all-new-x-men-2013-4",
@@ -778,7 +778,7 @@
     "key": "BEN||All-New X-Men #4",
     "arc": "BEN||All-New X-Men"
    },
-   "seq": 70
+   "seq": 700
   },
   {
    "issueId": "all-new-x-men-2013-5",
@@ -805,7 +805,7 @@
     "key": "BEN||All-New X-Men #5",
     "arc": "BEN||All-New X-Men"
    },
-   "seq": 10
+   "seq": 100
   },
   {
    "issueId": "wolverine-and-the-x-men-2011-24",
@@ -832,7 +832,7 @@
     "key": "BEN||Wolverine and the X-Men #24",
     "arc": "BEN||Wolverine and the X-Men"
    },
-   "seq": 50
+   "seq": 500
   },
   {
    "issueId": "wolverine-2010-308",
@@ -859,7 +859,7 @@
     "key": "BEN||Wolverine (2010) #308",
     "arc": "BEN||Wolverine (2010): Back in Japan"
    },
-   "seq": 80
+   "seq": 800
   },
   {
    "issueId": "uncanny-x-men-2013-1",
@@ -887,7 +887,7 @@
     "key": "BEN||Uncanny X-Men (2013) #1",
     "arc": "BEN||Uncanny v3: the revolution"
    },
-   "seq": 20
+   "seq": 200
   },
   {
    "issueId": "deadpool-2013-4",
@@ -915,7 +915,7 @@
     "key": "BEN||Deadpool (2012) #4",
     "arc": "BEN||Deadpool (2012): Posehn and Duggan"
    },
-   "seq": 60
+   "seq": 600
   },
   {
    "issueId": "x-men-legacy-2013-4",
@@ -942,7 +942,7 @@
     "key": "BEN||X-Men Legacy (2012) #4",
     "arc": "BEN||X-Men Legacy: Legion"
    },
-   "seq": 30
+   "seq": 300
   },
   {
    "issueId": "deadpool-2013-5",
@@ -970,7 +970,7 @@
     "key": "BEN||Deadpool (2012) #5",
     "arc": "BEN||Deadpool (2012): Posehn and Duggan"
    },
-   "seq": 40
+   "seq": 400
   },
   {
    "issueId": "all-new-x-men-2013-6",
@@ -997,7 +997,7 @@
     "key": "BEN||All-New X-Men #6",
     "arc": "BEN||All-New X-Men"
    },
-   "seq": 40
+   "seq": 400
   },
   {
    "issueId": "all-new-x-men-2013-7",
@@ -1024,7 +1024,7 @@
     "key": "BEN||All-New X-Men #7",
     "arc": "BEN||All-New X-Men"
    },
-   "seq": 10
+   "seq": 100
   },
   {
    "issueId": "wolverine-and-the-x-men-2011-25",
@@ -1051,7 +1051,7 @@
     "key": "BEN||Wolverine and the X-Men #25",
     "arc": "BEN||Wolverine and the X-Men"
    },
-   "seq": 30
+   "seq": 300
   },
   {
    "issueId": "wolverine-and-the-x-men-2011-26",
@@ -1078,7 +1078,7 @@
     "key": "BEN||Wolverine and the X-Men #26",
     "arc": "BEN||Wolverine and the X-Men"
    },
-   "seq": 20
+   "seq": 200
   },
   {
    "issueId": "wolverine-2010-309",
@@ -1105,7 +1105,7 @@
     "key": "BEN||Wolverine (2010) #309",
     "arc": "BEN||Wolverine (2010): Back in Japan"
    },
-   "seq": 110
+   "seq": 1100
   },
   {
    "issueId": "wolverine-2013-1",
@@ -1133,7 +1133,7 @@
     "key": "BEN||Wolverine (2013) #1",
     "arc": "BEN||Wolverine (2013): Cornell"
    },
-   "seq": 30
+   "seq": 300
   },
   {
    "issueId": "uncanny-x-men-2013-2",
@@ -1160,7 +1160,7 @@
     "key": "BEN||Uncanny X-Men (2013) #2",
     "arc": "BEN||Uncanny v3: the revolution"
    },
-   "seq": 50
+   "seq": 500
   },
   {
    "issueId": "uncanny-x-men-2013-3",
@@ -1187,7 +1187,7 @@
     "key": "BEN||Uncanny X-Men (2013) #3",
     "arc": "BEN||Uncanny v3: the revolution"
    },
-   "seq": 40
+   "seq": 400
   },
   {
    "issueId": "x-men-legacy-2013-5",
@@ -1214,7 +1214,7 @@
     "key": "BEN||X-Men Legacy (2012) #5",
     "arc": "BEN||X-Men Legacy: Legion"
    },
-   "seq": 70
+   "seq": 700
   },
   {
    "issueId": "deadpool-2013-6",
@@ -1242,7 +1242,7 @@
     "key": "BEN||Deadpool (2012) #6",
     "arc": "BEN||Deadpool (2012): Posehn and Duggan"
    },
-   "seq": 60
+   "seq": 600
   },
   {
    "issueId": "all-new-x-men-2013-8",
@@ -1269,7 +1269,7 @@
     "key": "BEN||All-New X-Men #8",
     "arc": "BEN||All-New X-Men"
    },
-   "seq": 10
+   "seq": 100
   },
   {
    "issueId": "wolverine-and-the-x-men-2011-27",
@@ -1296,7 +1296,7 @@
     "key": "BEN||Wolverine and the X-Men #27",
     "arc": "BEN||Wolverine and the X-Men"
    },
-   "seq": 80
+   "seq": 800
   },
   {
    "issueId": "wolverine-and-the-x-men-2011-28",
@@ -1323,7 +1323,7 @@
     "key": "BEN||Wolverine and the X-Men #28",
     "arc": "BEN||Wolverine and the X-Men"
    },
-   "seq": 60
+   "seq": 600
   },
   {
    "issueId": "wolverine-2010-310",
@@ -1350,7 +1350,7 @@
     "key": "BEN||Wolverine (2010) #310",
     "arc": "BEN||Wolverine (2010): Back in Japan"
    },
-   "seq": 120
+   "seq": 1200
   },
   {
    "issueId": "x-men-2013-1",
@@ -1378,7 +1378,7 @@
     "key": "BEN||X-Men (2013) #1",
     "arc": "BEN||X-Men (all-women team)"
    },
-   "seq": 90
+   "seq": 900
   },
   {
    "issueId": "wolverine-2013-2",
@@ -1405,7 +1405,7 @@
     "key": "BEN||Wolverine (2013) #2",
     "arc": "BEN||Wolverine (2013): Cornell"
    },
-   "seq": 30
+   "seq": 300
   },
   {
    "issueId": "uncanny-x-men-2013-4",
@@ -1432,7 +1432,7 @@
     "key": "BEN||Uncanny X-Men (2013) #4",
     "arc": "BEN||Uncanny v3: the revolution"
    },
-   "seq": 40
+   "seq": 400
   },
   {
    "issueId": "uncanny-x-men-2013-5",
@@ -1459,7 +1459,7 @@
     "key": "BEN||Uncanny X-Men (2013) #5",
     "arc": "BEN||Uncanny v3: the revolution"
    },
-   "seq": 70
+   "seq": 700
   },
   {
    "issueId": "x-men-legacy-2013-6",
@@ -1486,7 +1486,7 @@
     "key": "BEN||X-Men Legacy (2012) #6",
     "arc": "BEN||X-Men Legacy: Legion"
    },
-   "seq": 60
+   "seq": 600
   },
   {
    "issueId": "deadpool-2013-7",
@@ -1514,7 +1514,7 @@
     "key": "BEN||Deadpool (2012) #7",
     "arc": "BEN||Deadpool (2012): Posehn and Duggan"
    },
-   "seq": 10
+   "seq": 100
   },
   {
    "issueId": "x-men-legacy-2013-7",
@@ -1541,7 +1541,7 @@
     "key": "BEN||X-Men Legacy (2012) #7",
     "arc": "BEN||X-Men Legacy: Legion"
    },
-   "seq": 50
+   "seq": 500
   },
   {
    "issueId": "all-new-x-men-2013-9",
@@ -1568,7 +1568,7 @@
     "key": "BEN||All-New X-Men #9",
     "arc": "BEN||All-New X-Men"
    },
-   "seq": 70
+   "seq": 700
   },
   {
    "issueId": "all-new-x-men-2013-10",
@@ -1595,7 +1595,7 @@
     "key": "BEN||All-New X-Men #10",
     "arc": "BEN||All-New X-Men"
    },
-   "seq": 20
+   "seq": 200
   },
   {
    "issueId": "wolverine-and-the-x-men-2011-29",
@@ -1622,7 +1622,7 @@
     "key": "BEN||Wolverine and the X-Men #29",
     "arc": "BEN||Wolverine and the X-Men"
    },
-   "seq": 50
+   "seq": 500
   },
   {
    "issueId": "wolverine-2010-311",
@@ -1649,7 +1649,7 @@
     "key": "BEN||Wolverine (2010) #311",
     "arc": "BEN||Wolverine (2010): Back in Japan"
    },
-   "seq": 90
+   "seq": 900
   },
   {
    "issueId": "x-men-2013-2",
@@ -1676,7 +1676,7 @@
     "key": "BEN||X-Men (2013) #2",
     "arc": "BEN||X-Men (all-women team)"
    },
-   "seq": 60
+   "seq": 600
   },
   {
    "issueId": "wolverine-2013-3",
@@ -1703,7 +1703,7 @@
     "key": "BEN||Wolverine (2013) #3",
     "arc": "BEN||Wolverine (2013): Cornell"
    },
-   "seq": 30
+   "seq": 300
   },
   {
    "issueId": "uncanny-x-men-2013-6",
@@ -1730,7 +1730,7 @@
     "key": "BEN||Uncanny X-Men (2013) #6",
     "arc": "BEN||Uncanny v3: the revolution"
    },
-   "seq": 60
+   "seq": 600
   },
   {
    "issueId": "uncanny-x-men-2013-7",
@@ -1757,7 +1757,7 @@
     "key": "BEN||Uncanny X-Men (2013) #7",
     "arc": "BEN||Uncanny v3: the revolution"
    },
-   "seq": 70
+   "seq": 700
   },
   {
    "issueId": "deadpool-2013-8",
@@ -1785,7 +1785,7 @@
     "key": "BEN||Deadpool (2012) #8",
     "arc": "BEN||Deadpool (2012): Posehn and Duggan"
    },
-   "seq": 80
+   "seq": 800
   },
   {
    "issueId": "x-men-legacy-2013-8",
@@ -1812,7 +1812,7 @@
     "key": "BEN||X-Men Legacy (2012) #8",
     "arc": "BEN||X-Men Legacy: Legion"
    },
-   "seq": 90
+   "seq": 900
   },
   {
    "issueId": "all-new-x-men-2013-11",
@@ -1839,7 +1839,7 @@
     "key": "BEN||All-New X-Men #11",
     "arc": "BEN||All-New X-Men"
    },
-   "seq": 10
+   "seq": 100
   },
   {
    "issueId": "all-new-x-men-2013-12",
@@ -1866,7 +1866,7 @@
     "key": "BEN||All-New X-Men #12",
     "arc": "BEN||All-New X-Men"
    },
-   "seq": 10
+   "seq": 100
   },
   {
    "issueId": "wolverine-and-the-x-men-2011-30",
@@ -1895,7 +1895,7 @@
     "key": "BEN||Wolverine and the X-Men #30",
     "arc": "BEN||Wolverine and the X-Men"
    },
-   "seq": 100
+   "seq": 1000
   },
   {
    "issueId": "wolverine-and-the-x-men-2011-31",
@@ -1922,7 +1922,7 @@
     "key": "BEN||Wolverine and the X-Men #31",
     "arc": "BEN||Wolverine and the X-Men"
    },
-   "seq": 20
+   "seq": 200
   },
   {
    "issueId": "wolverine-2010-312",
@@ -1950,7 +1950,7 @@
     "key": "BEN||Wolverine (2010) #312",
     "arc": "BEN||Wolverine (2010): Back in Japan"
    },
-   "seq": 100
+   "seq": 1000
   },
   {
    "issueId": "x-men-2013-3",
@@ -1977,7 +1977,7 @@
     "key": "BEN||X-Men (2013) #3",
     "arc": "BEN||X-Men (all-women team)"
    },
-   "seq": 80
+   "seq": 800
   },
   {
    "issueId": "wolverine-2013-4",
@@ -2004,7 +2004,7 @@
     "key": "BEN||Wolverine (2013) #4",
     "arc": "BEN||Wolverine (2013): Cornell"
    },
-   "seq": 30
+   "seq": 300
   },
   {
    "issueId": "uncanny-x-men-2013-8",
@@ -2031,7 +2031,7 @@
     "key": "BEN||Uncanny X-Men (2013) #8",
     "arc": "BEN||Uncanny v3: the revolution"
    },
-   "seq": 20
+   "seq": 200
   },
   {
    "issueId": "deadpool-2013-9",
@@ -2059,7 +2059,7 @@
     "key": "BEN||Deadpool (2012) #9",
     "arc": "BEN||Deadpool (2012): Posehn and Duggan"
    },
-   "seq": 40
+   "seq": 400
   },
   {
    "issueId": "uncanny-x-men-2013-9",
@@ -2086,7 +2086,7 @@
     "key": "BEN||Uncanny X-Men (2013) #9",
     "arc": "BEN||Uncanny v3: the revolution"
    },
-   "seq": 90
+   "seq": 900
   },
   {
    "issueId": "x-men-legacy-2013-9",
@@ -2113,7 +2113,7 @@
     "key": "BEN||X-Men Legacy (2012) #9",
     "arc": "BEN||X-Men Legacy: Legion"
    },
-   "seq": 50
+   "seq": 500
   },
   {
    "issueId": "all-new-x-men-2013-13",
@@ -2140,7 +2140,7 @@
     "key": "BEN||All-New X-Men #13",
     "arc": "BEN||All-New X-Men"
    },
-   "seq": 80
+   "seq": 800
   },
   {
    "issueId": "all-new-x-men-2013-14",
@@ -2167,7 +2167,7 @@
     "key": "BEN||All-New X-Men #14",
     "arc": "BEN||All-New X-Men"
    },
-   "seq": 40
+   "seq": 400
   },
   {
    "issueId": "wolverine-and-the-x-men-2011-32",
@@ -2194,7 +2194,7 @@
     "key": "BEN||Wolverine and the X-Men #32",
     "arc": "BEN||Wolverine and the X-Men"
    },
-   "seq": 90
+   "seq": 900
   },
   {
    "issueId": "wolverine-2010-313",
@@ -2221,7 +2221,7 @@
     "key": "BEN||Wolverine (2010) #313",
     "arc": "BEN||Wolverine (2010): Back in Japan"
    },
-   "seq": 80
+   "seq": 800
   },
   {
    "issueId": "x-men-2013-4",
@@ -2249,7 +2249,7 @@
     "key": "BEN||X-Men (2013) #4",
     "arc": "BEN||X-Men (all-women team)"
    },
-   "seq": 50
+   "seq": 500
   },
   {
    "id": "gap-x-men-2013-5-gap-note",
@@ -2263,7 +2263,7 @@
    "date": {
     "cover": "2013-10"
    },
-   "seq": 55
+   "seq": 550
   },
   {
    "issueId": "wolverine-2013-5",
@@ -2290,7 +2290,7 @@
     "key": "BEN||Wolverine (2013) #5",
     "arc": "BEN||Wolverine (2013): Cornell"
    },
-   "seq": 100
+   "seq": 1000
   },
   {
    "issueId": "deadpool-2013-10",
@@ -2318,7 +2318,7 @@
     "key": "BEN||Deadpool (2012) #10",
     "arc": "BEN||Deadpool (2012): Posehn and Duggan"
    },
-   "seq": 70
+   "seq": 700
   },
   {
    "issueId": "uncanny-x-men-2013-10",
@@ -2345,7 +2345,7 @@
     "key": "BEN||Uncanny X-Men (2013) #10",
     "arc": "BEN||Uncanny v3: the revolution"
    },
-   "seq": 20
+   "seq": 200
   },
   {
    "issueId": "x-men-legacy-2013-10",
@@ -2372,7 +2372,7 @@
     "key": "BEN||X-Men Legacy (2012) #10",
     "arc": "BEN||X-Men Legacy: Legion"
    },
-   "seq": 20
+   "seq": 200
   },
   {
    "issueId": "deadpool-2013-11",
@@ -2400,7 +2400,7 @@
     "key": "BEN||Deadpool (2012) #11",
     "arc": "BEN||Deadpool (2012): Posehn and Duggan"
    },
-   "seq": 40
+   "seq": 400
   },
   {
    "issueId": "uncanny-x-men-2013-11",
@@ -2428,7 +2428,7 @@
     "key": "BEN||Uncanny X-Men (2013) #11",
     "arc": "BEN||Uncanny v3: the revolution"
    },
-   "seq": 70
+   "seq": 700
   },
   {
    "id": "gap-uncanny-x-men-2013-12-gap-note",
@@ -2442,7 +2442,7 @@
    "date": {
     "cover": "2013-10"
    },
-   "seq": 75
+   "seq": 750
   },
   {
    "issueId": "all-new-x-men-2013-15",
@@ -2469,7 +2469,7 @@
     "key": "BEN||All-New X-Men #15",
     "arc": "BEN||All-New X-Men"
    },
-   "seq": 10
+   "seq": 100
   },
   {
    "issueId": "wolverine-and-the-x-men-2011-33",
@@ -2496,7 +2496,7 @@
     "key": "BEN||Wolverine and the X-Men #33",
     "arc": "BEN||Wolverine and the X-Men"
    },
-   "seq": 60
+   "seq": 600
   },
   {
    "issueId": "wolverine-and-the-x-men-2011-34",
@@ -2523,7 +2523,7 @@
     "key": "BEN||Wolverine and the X-Men #34",
     "arc": "BEN||Wolverine and the X-Men"
    },
-   "seq": 110
+   "seq": 1100
   },
   {
    "issueId": "wolverine-2010-314",
@@ -2550,7 +2550,7 @@
     "key": "BEN||Wolverine (2010) #314",
     "arc": "BEN||Wolverine (2010): Back in Japan"
    },
-   "seq": 110
+   "seq": 1100
   },
   {
    "issueId": "x-men-battle-of-the-atom-2013-1",
@@ -2579,7 +2579,7 @@
     "key": "BEN||X-Men: Battle of the Atom #1",
     "arc": "BEN||Battle of the Atom"
    },
-   "seq": 10
+   "seq": 100
   },
   {
    "issueId": "all-new-x-men-2013-16",
@@ -2606,7 +2606,7 @@
     "key": "BEN||All-New X-Men #16",
     "arc": "BEN||Battle of the Atom"
    },
-   "seq": 20
+   "seq": 200
   },
   {
    "issueId": "x-men-2013-5",
@@ -2633,7 +2633,7 @@
     "key": "BEN||X-Men (2013) #5",
     "arc": "BEN||Battle of the Atom"
    },
-   "seq": 30
+   "seq": 300
   },
   {
    "id": "gap-x-men-2013-6-gap-note",
@@ -2647,7 +2647,7 @@
    "date": {
     "cover": "2013-11"
    },
-   "seq": 35
+   "seq": 350
   },
   {
    "issueId": "uncanny-x-men-2013-12",
@@ -2674,7 +2674,7 @@
     "key": "BEN||Uncanny X-Men (2013) #12",
     "arc": "BEN||Battle of the Atom"
    },
-   "seq": 60
+   "seq": 600
   },
   {
    "id": "gap-uncanny-x-men-2013-13-gap-note",
@@ -2688,7 +2688,7 @@
    "date": {
     "cover": "2013-11"
    },
-   "seq": 65
+   "seq": 650
   },
   {
    "issueId": "wolverine-and-the-x-men-2011-36",
@@ -2715,7 +2715,7 @@
     "key": "BEN||Wolverine and the X-Men #36",
     "arc": "BEN||Battle of the Atom"
    },
-   "seq": 80
+   "seq": 800
   },
   {
    "id": "gap-wolverine-and-the-x-men-37-gap-note",
@@ -2729,7 +2729,7 @@
    "date": {
     "cover": "2013-11"
    },
-   "seq": 85
+   "seq": 850
   },
   {
    "issueId": "all-new-x-men-2013-17",
@@ -2756,7 +2756,7 @@
     "key": "BEN||All-New X-Men #17",
     "arc": "BEN||Battle of the Atom"
    },
-   "seq": 10
+   "seq": 100
   },
   {
    "issueId": "x-men-2013-6",
@@ -2783,7 +2783,7 @@
     "key": "BEN||X-Men (2013) #6",
     "arc": "BEN||Battle of the Atom"
    },
-   "seq": 20
+   "seq": 200
   },
   {
    "issueId": "uncanny-x-men-2013-13",
@@ -2810,7 +2810,7 @@
     "key": "BEN||Uncanny X-Men (2013) #13",
     "arc": "BEN||Battle of the Atom"
    },
-   "seq": 50
+   "seq": 500
   },
   {
    "issueId": "wolverine-and-the-x-men-2011-37",
@@ -2837,7 +2837,7 @@
     "key": "BEN||Wolverine and the X-Men #37",
     "arc": "BEN||Battle of the Atom"
    },
-   "seq": 70
+   "seq": 700
   },
   {
    "issueId": "x-men-battle-of-the-atom-2013-2",
@@ -2865,7 +2865,7 @@
     "key": "BEN||X-Men: Battle of the Atom #2",
     "arc": "BEN||Battle of the Atom"
    },
-   "seq": 80
+   "seq": 800
   },
   {
    "issueId": "x-men-legacy-2013-300",
@@ -2897,7 +2897,7 @@
     "key": "BEN||X-Men Legacy #300",
     "arc": "BEN||X-Men Legacy: Legion"
    },
-   "seq": 20
+   "seq": 200
   },
   {
    "issueId": "wolverine-2013-6",
@@ -2924,7 +2924,7 @@
     "key": "BEN||Wolverine (2013) #6",
     "arc": "BEN||Wolverine (2013): Cornell"
    },
-   "seq": 30
+   "seq": 300
   },
   {
    "issueId": "x-men-legacy-2013-11",
@@ -2952,7 +2952,7 @@
     "key": "BEN||X-Men Legacy (2012) #11",
     "arc": "BEN||X-Men Legacy: Legion"
    },
-   "seq": 80
+   "seq": 800
   },
   {
    "issueId": "deadpool-2013-12",
@@ -2980,7 +2980,7 @@
     "key": "BEN||Deadpool (2012) #12",
     "arc": "BEN||Deadpool (2012): Posehn and Duggan"
    },
-   "seq": 110
+   "seq": 1100
   },
   {
    "issueId": "wolverine-and-the-x-men-2011-35",
@@ -3007,7 +3007,7 @@
     "key": "BEN||Wolverine and the X-Men #35",
     "arc": "BEN||Wolverine and the X-Men"
    },
-   "seq": 80
+   "seq": 800
   },
   {
    "id": "gap-wolverine-and-the-x-men-36-gap-note",
@@ -3021,7 +3021,7 @@
    "date": {
     "cover": "2013-10"
    },
-   "seq": 85
+   "seq": 850
   },
   {
    "issueId": "wolverine-2010-315",
@@ -3048,7 +3048,7 @@
     "key": "BEN||Wolverine (2010) #315",
     "arc": "BEN||Wolverine (2010): Back in Japan"
    },
-   "seq": 130
+   "seq": 1300
   },
   {
    "issueId": "wolverine-and-the-x-men-annual-2014-1",
@@ -3075,7 +3075,7 @@
     "key": "BEN||Wolverine and the X-Men Annual #1",
     "arc": "BEN||Wolverine and the X-Men"
    },
-   "seq": 70
+   "seq": 700
   },
   {
    "issueId": "wolverine-2013-7",
@@ -3102,7 +3102,7 @@
     "key": "BEN||Wolverine (2013) #7",
     "arc": "BEN||Wolverine (2013): Cornell"
    },
-   "seq": 70
+   "seq": 700
   },
   {
    "issueId": "wolverine-2013-8",
@@ -3129,7 +3129,7 @@
     "key": "BEN||Wolverine (2013) #8",
     "arc": "BEN||Wolverine (2013): Cornell"
    },
-   "seq": 30
+   "seq": 300
   },
   {
    "issueId": "x-men-legacy-2013-12",
@@ -3157,7 +3157,7 @@
     "key": "BEN||X-Men Legacy (2012) #12",
     "arc": "BEN||X-Men Legacy: Legion"
    },
-   "seq": 50
+   "seq": 500
   },
   {
    "issueId": "deadpool-2013-13",
@@ -3185,7 +3185,7 @@
     "key": "BEN||Deadpool (2012) #13",
     "arc": "BEN||Deadpool (2012): Posehn and Duggan"
    },
-   "seq": 50
+   "seq": 500
   },
   {
    "issueId": "wolverine-2010-316",
@@ -3212,7 +3212,7 @@
     "key": "BEN||Wolverine (2010) #316",
     "arc": "BEN||Wolverine (2010): Back in Japan"
    },
-   "seq": 100
+   "seq": 1000
   },
   {
    "issueId": "deadpool-2013-annual-1",
@@ -3240,7 +3240,7 @@
     "key": "BEN||Deadpool (2012) Annual #1",
     "arc": "BEN||Deadpool (2012): Posehn and Duggan"
    },
-   "seq": 80
+   "seq": 800
   },
   {
    "issueId": "uncanny-x-men-2013-annual-1",
@@ -3268,7 +3268,7 @@
     "key": "BEN||Uncanny X-Men (2013) Annual #1",
     "arc": "BEN||Uncanny v3: the revolution"
    },
-   "seq": 20
+   "seq": 200
   },
   {
    "issueId": "x-men-2013-7",
@@ -3295,7 +3295,7 @@
     "key": "BEN||X-Men (2013) #7",
     "arc": "BEN||X-Men (all-women team)"
    },
-   "seq": 40
+   "seq": 400
   },
   {
    "issueId": "wolverine-2013-9",
@@ -3322,7 +3322,7 @@
     "key": "BEN||Wolverine (2013) #9",
     "arc": "BEN||Wolverine (2013): Cornell"
    },
-   "seq": 40
+   "seq": 400
   },
   {
    "issueId": "x-men-legacy-2013-13",
@@ -3349,7 +3349,7 @@
     "key": "BEN||X-Men Legacy (2012) #13",
     "arc": "BEN||X-Men Legacy: Legion"
    },
-   "seq": 10
+   "seq": 100
   },
   {
    "issueId": "deadpool-2013-14",
@@ -3377,7 +3377,7 @@
     "key": "BEN||Deadpool (2012) #14",
     "arc": "BEN||Deadpool (2012): Posehn and Duggan"
    },
-   "seq": 40
+   "seq": 400
   },
   {
    "issueId": "uncanny-x-men-2013-14",
@@ -3404,7 +3404,7 @@
     "key": "BEN||Uncanny X-Men (2013) #14",
     "arc": "BEN||Uncanny v3: the revolution"
    },
-   "seq": 50
+   "seq": 500
   },
   {
    "issueId": "wolverine-and-the-x-men-2011-38",
@@ -3431,7 +3431,7 @@
     "key": "BEN||Wolverine and the X-Men #38",
     "arc": "BEN||Wolverine and the X-Men"
    },
-   "seq": 90
+   "seq": 900
   },
   {
    "issueId": "wolverine-2010-317",
@@ -3458,7 +3458,7 @@
     "key": "BEN||Wolverine (2010) #317",
     "arc": "BEN||Wolverine (2010): Back in Japan"
    },
-   "seq": 30
+   "seq": 300
   },
   {
    "issueId": "all-new-x-men-2013-annual-1",
@@ -3485,7 +3485,7 @@
     "key": "BEN||All-New X-Men Annual #1",
     "arc": "BEN||All-New X-Men"
    },
-   "seq": 40
+   "seq": 400
   },
   {
    "issueId": "amazing-x-men-2014-1",
@@ -3512,7 +3512,7 @@
     "key": "BEN||Amazing X-Men #1",
     "arc": "BEN||Amazing X-Men: Quest for Nightcrawler"
    },
-   "seq": 10
+   "seq": 100
   },
   {
    "issueId": "x-men-2013-8",
@@ -3540,7 +3540,7 @@
     "key": "BEN||X-Men (2013) #8",
     "arc": "BEN||X-Men (all-women team)"
    },
-   "seq": 70
+   "seq": 700
   },
   {
    "issueId": "wolverine-2013-10",
@@ -3567,7 +3567,7 @@
     "key": "BEN||Wolverine (2013) #10",
     "arc": "BEN||Wolverine (2013): Cornell"
    },
-   "seq": 30
+   "seq": 300
   },
   {
    "issueId": "x-men-legacy-2013-14",
@@ -3594,7 +3594,7 @@
     "key": "BEN||X-Men Legacy (2012) #14",
     "arc": "BEN||X-Men Legacy: Legion"
    },
-   "seq": 100
+   "seq": 1000
   },
   {
    "issueId": "deadpool-2013-15",
@@ -3622,7 +3622,7 @@
     "key": "BEN||Deadpool (2012) #15",
     "arc": "BEN||Deadpool (2012): Posehn and Duggan"
    },
-   "seq": 90
+   "seq": 900
   },
   {
    "issueId": "uncanny-x-men-2013-15",
@@ -3649,7 +3649,7 @@
     "key": "BEN||Uncanny X-Men (2013) #15",
     "arc": "BEN||Uncanny v3: the revolution"
    },
-   "seq": 40
+   "seq": 400
   },
   {
    "issueId": "wolverine-and-the-x-men-2011-39",
@@ -3676,7 +3676,7 @@
     "key": "BEN||Wolverine and the X-Men #39",
     "arc": "BEN||Wolverine and the X-Men"
    },
-   "seq": 50
+   "seq": 500
   },
   {
    "issueId": "all-new-x-men-2013-22",
@@ -3704,7 +3704,7 @@
     "key": "BEN||All-New X-Men #22",
     "arc": "BEN||The Trial of Jean Grey"
    },
-   "seq": 50
+   "seq": 500
   },
   {
    "issueId": "guardians-of-the-galaxy-2013-11",
@@ -3731,7 +3731,7 @@
     "key": "BEN||Guardians of the Galaxy #11",
     "arc": "BEN||The Trial of Jean Grey"
    },
-   "seq": 80
+   "seq": 800
   },
   {
    "issueId": "all-new-x-men-2013-23",
@@ -3758,7 +3758,7 @@
     "key": "BEN||All-New X-Men #23",
     "arc": "BEN||The Trial of Jean Grey"
    },
-   "seq": 30
+   "seq": 300
   },
   {
    "issueId": "guardians-of-the-galaxy-2013-12",
@@ -3786,7 +3786,7 @@
     "key": "BEN||Guardians of the Galaxy #12",
     "arc": "BEN||The Trial of Jean Grey"
    },
-   "seq": 90
+   "seq": 900
   },
   {
    "issueId": "all-new-x-men-2013-24",
@@ -3813,7 +3813,7 @@
     "key": "BEN||All-New X-Men #24",
     "arc": "BEN||The Trial of Jean Grey"
    },
-   "seq": 30
+   "seq": 300
   },
   {
    "issueId": "guardians-of-the-galaxy-2013-13",
@@ -3841,7 +3841,7 @@
     "key": "BEN||Guardians of the Galaxy #13",
     "arc": "BEN||The Trial of Jean Grey"
    },
-   "seq": 70
+   "seq": 700
   },
   {
    "issueId": "amazing-x-men-2014-2",
@@ -3868,7 +3868,7 @@
     "key": "BEN||Amazing X-Men #2",
     "arc": "BEN||Amazing X-Men: Quest for Nightcrawler"
    },
-   "seq": 10
+   "seq": 100
   },
   {
    "issueId": "x-men-2013-9",
@@ -3895,7 +3895,7 @@
     "key": "BEN||X-Men (2013) #9",
     "arc": "BEN||X-Men (all-women team)"
    },
-   "seq": 60
+   "seq": 600
   },
   {
    "issueId": "wolverine-2013-11",
@@ -3922,7 +3922,7 @@
     "key": "BEN||Wolverine (2013) #11",
     "arc": "BEN||Wolverine (2013): Cornell"
    },
-   "seq": 30
+   "seq": 300
   },
   {
    "issueId": "x-men-legacy-2013-15",
@@ -3949,7 +3949,7 @@
     "key": "BEN||X-Men Legacy (2012) #15",
     "arc": "BEN||X-Men Legacy: Legion"
    },
-   "seq": 60
+   "seq": 600
   },
   {
    "issueId": "deadpool-2013-16",
@@ -3977,7 +3977,7 @@
     "key": "BEN||Deadpool (2012) #16",
     "arc": "BEN||Deadpool (2012): Posehn and Duggan"
    },
-   "seq": 50
+   "seq": 500
   },
   {
    "issueId": "wolverine-and-the-x-men-2011-40",
@@ -4004,7 +4004,7 @@
     "key": "BEN||Wolverine and the X-Men #40",
     "arc": "BEN||Wolverine and the X-Men"
    },
-   "seq": 70
+   "seq": 700
   },
   {
    "issueId": "wolverine-and-the-x-men-2011-41",
@@ -4032,7 +4032,7 @@
     "key": "BEN||Wolverine and the X-Men #41",
     "arc": "BEN||Wolverine and the X-Men"
    },
-   "seq": 40
+   "seq": 400
   },
   {
    "issueId": "amazing-x-men-2014-3",
@@ -4059,7 +4059,7 @@
     "key": "BEN||Amazing X-Men #3",
     "arc": "BEN||Amazing X-Men: Quest for Nightcrawler"
    },
-   "seq": 30
+   "seq": 300
   },
   {
    "issueId": "x-men-2013-10",
@@ -4087,7 +4087,7 @@
     "key": "BEN||X-Men (2013) #10",
     "arc": "BEN||X-Men (all-women team)"
    },
-   "seq": 10
+   "seq": 100
   },
   {
    "issueId": "wolverine-2013-12",
@@ -4114,7 +4114,7 @@
     "key": "BEN||Wolverine (2013) #12",
     "arc": "BEN||Wolverine (2013): Cornell"
    },
-   "seq": 60
+   "seq": 600
   },
   {
    "issueId": "x-men-legacy-2013-16",
@@ -4141,7 +4141,7 @@
     "key": "BEN||X-Men Legacy (2012) #16",
     "arc": "BEN||X-Men Legacy: Legion"
    },
-   "seq": 100
+   "seq": 1000
   },
   {
    "issueId": "deadpool-2013-17",
@@ -4169,7 +4169,7 @@
     "key": "BEN||Deadpool (2012) #17",
     "arc": "BEN||Deadpool (2012): Posehn and Duggan"
    },
-   "seq": 90
+   "seq": 900
   },
   {
    "issueId": "deadpool-2013-18",
@@ -4197,7 +4197,7 @@
     "key": "BEN||Deadpool (2012) #18",
     "arc": "BEN||Deadpool (2012): Posehn and Duggan"
    },
-   "seq": 40
+   "seq": 400
   },
   {
    "issueId": "wolverine-and-the-x-men-2011-42",
@@ -4230,7 +4230,7 @@
     "key": "BEN||Wolverine and the X-Men #42",
     "arc": "BEN||Wolverine and the X-Men"
    },
-   "seq": 100
+   "seq": 1000
   },
   {
    "issueId": "amazing-x-men-2014-4",
@@ -4257,7 +4257,7 @@
     "key": "BEN||Amazing X-Men #4",
     "arc": "BEN||Amazing X-Men: Quest for Nightcrawler"
    },
-   "seq": 70
+   "seq": 700
   },
   {
    "issueId": "x-men-2013-11",
@@ -4285,7 +4285,7 @@
     "key": "BEN||X-Men (2013) #11",
     "arc": "BEN||X-Men (all-women team)"
    },
-   "seq": 80
+   "seq": 800
   },
   {
    "issueId": "wolverine-2013-13",
@@ -4312,7 +4312,7 @@
     "key": "BEN||Wolverine (2013) #13",
     "arc": "BEN||Wolverine (2013): Cornell"
    },
-   "seq": 10
+   "seq": 100
   },
   {
    "issueId": "x-men-legacy-2013-17",
@@ -4339,7 +4339,7 @@
     "key": "BEN||X-Men Legacy (2012) #17",
     "arc": "BEN||X-Men Legacy: Legion"
    },
-   "seq": 70
+   "seq": 700
   },
   {
    "issueId": "deadpool-2013-19",
@@ -4367,7 +4367,7 @@
     "key": "BEN||Deadpool (2012) #19",
     "arc": "BEN||Deadpool (2012): Posehn and Duggan"
    },
-   "seq": 100
+   "seq": 1000
   },
   {
    "issueId": "magneto-2014-1",
@@ -4395,7 +4395,7 @@
     "key": "BEN||Magneto (2014) #1",
     "arc": "BEN||Magneto solo"
    },
-   "seq": 10
+   "seq": 100
   },
   {
    "issueId": "amazing-x-men-2014-5",
@@ -4422,7 +4422,7 @@
     "key": "BEN||Amazing X-Men #5",
     "arc": "BEN||Amazing X-Men: Quest for Nightcrawler"
    },
-   "seq": 80
+   "seq": 800
   },
   {
    "issueId": "x-men-2013-12",
@@ -4450,7 +4450,7 @@
     "key": "BEN||X-Men (2013) #12",
     "arc": "BEN||X-Men (all-women team)"
    },
-   "seq": 60
+   "seq": 600
   },
   {
    "issueId": "x-men-legacy-2013-18",
@@ -4477,7 +4477,7 @@
     "key": "BEN||X-Men Legacy (2012) #18",
     "arc": "BEN||X-Men Legacy: Legion"
    },
-   "seq": 60
+   "seq": 600
   },
   {
    "issueId": "x-men-legacy-2013-19",
@@ -4504,7 +4504,7 @@
     "key": "BEN||X-Men Legacy (2012) #19",
     "arc": "BEN||X-Men Legacy: Legion"
    },
-   "seq": 20
+   "seq": 200
   },
   {
    "issueId": "deadpool-2013-20",
@@ -4532,7 +4532,7 @@
     "key": "BEN||Deadpool (2012) #20",
     "arc": "BEN||Deadpool (2012): Posehn and Duggan"
    },
-   "seq": 20
+   "seq": 200
   },
   {
    "issueId": "magneto-2014-2",
@@ -4559,7 +4559,7 @@
     "key": "BEN||Magneto (2014) #2",
     "arc": "BEN||Magneto solo"
    },
-   "seq": 10
+   "seq": 100
   },
   {
    "issueId": "magneto-2014-3",
@@ -4586,7 +4586,7 @@
     "key": "BEN||Magneto (2014) #3",
     "arc": "BEN||Magneto solo"
    },
-   "seq": 10
+   "seq": 100
   },
   {
    "issueId": "amazing-x-men-2014-6",
@@ -4614,7 +4614,7 @@
     "key": "BEN||Amazing X-Men #6",
     "arc": "BEN||Amazing X-Men: Quest for Nightcrawler"
    },
-   "seq": 30
+   "seq": 300
   },
   {
    "issueId": "x-men-2013-13",
@@ -4642,7 +4642,7 @@
     "key": "BEN||X-Men (2013) #13",
     "arc": "BEN||X-Men (all-women team)"
    },
-   "seq": 40
+   "seq": 400
   },
   {
    "issueId": "x-men-legacy-2013-20",
@@ -4669,7 +4669,7 @@
     "key": "BEN||X-Men Legacy (2012) #20",
     "arc": "BEN||X-Men Legacy: Legion"
    },
-   "seq": 60
+   "seq": 600
   },
   {
    "issueId": "deadpool-2013-21",
@@ -4697,7 +4697,7 @@
     "key": "BEN||Deadpool (2012) #21",
     "arc": "BEN||Deadpool (2012): Posehn and Duggan"
    },
-   "seq": 80
+   "seq": 800
   },
   {
    "issueId": "wolverine-2014-1",
@@ -4724,7 +4724,7 @@
     "key": "BEN||Wolverine (2014) #1",
     "arc": "BEN||Wolverine (2014): Three Months to Die"
    },
-   "seq": 20
+   "seq": 200
   },
   {
    "issueId": "wolverine-2014-2",
@@ -4751,7 +4751,7 @@
     "key": "BEN||Wolverine (2014) #2",
     "arc": "BEN||Wolverine (2014): Three Months to Die"
    },
-   "seq": 110
+   "seq": 1100
   },
   {
    "issueId": "magneto-2014-4",
@@ -4778,7 +4778,7 @@
     "key": "BEN||Magneto (2014) #4",
     "arc": "BEN||Magneto solo"
    },
-   "seq": 30
+   "seq": 300
   },
   {
    "issueId": "x-men-2013-14",
@@ -4806,7 +4806,7 @@
     "key": "BEN||X-Men (2013) #14",
     "arc": "BEN||X-Men (all-women team)"
    },
-   "seq": 40
+   "seq": 400
   },
   {
    "issueId": "x-men-legacy-2013-21",
@@ -4833,7 +4833,7 @@
     "key": "BEN||X-Men Legacy (2012) #21",
     "arc": "BEN||X-Men Legacy: Legion"
    },
-   "seq": 30
+   "seq": 300
   },
   {
    "issueId": "deadpool-2013-22",
@@ -4861,7 +4861,7 @@
     "key": "BEN||Deadpool (2012) #22",
     "arc": "BEN||Deadpool (2012): Posehn and Duggan"
    },
-   "seq": 20
+   "seq": 200
   },
   {
    "issueId": "wolverine-2014-annual-1",
@@ -4888,7 +4888,7 @@
     "key": "BEN||Wolverine (2014) Annual #1",
     "arc": "BEN||Wolverine (2014): Rot"
    },
-   "seq": 30
+   "seq": 300
   },
   {
    "issueId": "wolverine-2014-3",
@@ -4915,7 +4915,7 @@
     "key": "BEN||Wolverine (2014) #3",
     "arc": "BEN||Wolverine (2014): Three Months to Die"
    },
-   "seq": 40
+   "seq": 400
   },
   {
    "issueId": "wolverine-2014-4",
@@ -4943,7 +4943,7 @@
     "key": "BEN||Wolverine (2014) #4",
     "arc": "BEN||Wolverine (2014): Rot"
    },
-   "seq": 50
+   "seq": 500
   },
   {
    "issueId": "magneto-2014-5",
@@ -4970,7 +4970,7 @@
     "key": "BEN||Magneto (2014) #5",
     "arc": "BEN||Magneto solo"
    },
-   "seq": 10
+   "seq": 100
   },
   {
    "issueId": "wolverine-2014-5",
@@ -4997,7 +4997,7 @@
     "key": "BEN||Wolverine (2014) #5",
     "arc": "BEN||Wolverine (2014): Rot"
    },
-   "seq": 60
+   "seq": 600
   },
   {
    "issueId": "wolverine-2014-6",
@@ -5024,7 +5024,7 @@
     "key": "BEN||Wolverine (2014) #6",
     "arc": "BEN||Wolverine (2014): Rot"
    },
-   "seq": 20
+   "seq": 200
   },
   {
    "issueId": "x-men-2013-15",
@@ -5052,7 +5052,7 @@
     "key": "BEN||X-Men (2013) #15",
     "arc": "BEN||X-Men (all-women team)"
    },
-   "seq": 50
+   "seq": 500
   },
   {
    "issueId": "x-men-legacy-2013-22",
@@ -5079,7 +5079,7 @@
     "key": "BEN||X-Men Legacy (2012) #22",
     "arc": "BEN||X-Men Legacy: Legion"
    },
-   "seq": 40
+   "seq": 400
   },
   {
    "issueId": "deadpool-2013-23",
@@ -5107,7 +5107,7 @@
     "key": "BEN||Deadpool (2012) #23",
     "arc": "BEN||Deadpool (2012): Posehn and Duggan"
    },
-   "seq": 50
+   "seq": 500
   },
   {
    "issueId": "deadpool-2013-24",
@@ -5135,7 +5135,7 @@
     "key": "BEN||Deadpool (2012) #24",
     "arc": "BEN||Deadpool (2012): Posehn and Duggan"
    },
-   "seq": 120
+   "seq": 1200
   },
   {
    "issueId": "amazing-x-men-2014-annual-1",
@@ -5164,7 +5164,7 @@
     "key": "BEN||Amazing X-Men Annual #1",
     "arc": "BEN||Amazing X-Men: Quest for Nightcrawler"
    },
-   "seq": 20
+   "seq": 200
   },
   {
    "issueId": "magneto-2014-6",
@@ -5191,7 +5191,7 @@
     "key": "BEN||Magneto (2014) #6",
     "arc": "BEN||Magneto solo"
    },
-   "seq": 10
+   "seq": 100
   },
   {
    "issueId": "magneto-2014-7",
@@ -5219,7 +5219,7 @@
     "key": "BEN||Magneto (2014) #7",
     "arc": "BEN||Magneto solo"
    },
-   "seq": 40
+   "seq": 400
   },
   {
    "issueId": "wolverine-2014-7",
@@ -5246,7 +5246,7 @@
     "key": "BEN||Wolverine (2014) #7",
     "arc": "BEN||Wolverine (2014): Rot"
    },
-   "seq": 70
+   "seq": 700
   },
   {
    "issueId": "wolverine-2014-8",
@@ -5273,7 +5273,7 @@
     "key": "BEN||Wolverine (2014) #8",
     "arc": "BEN||Wolverine (2014): Rot"
    },
-   "seq": 30
+   "seq": 300
   },
   {
    "issueId": "wolverine-2014-9",
@@ -5300,7 +5300,7 @@
     "key": "BEN||Wolverine (2014) #9",
     "arc": "BEN||Wolverine (2014): Rot"
    },
-   "seq": 60
+   "seq": 600
   },
   {
    "issueId": "wolverine-2014-10",
@@ -5327,7 +5327,7 @@
     "key": "BEN||Wolverine (2014) #10",
     "arc": "BEN||Wolverine (2014): Rot"
    },
-   "seq": 20
+   "seq": 200
   },
   {
    "issueId": "x-men-2013-16",
@@ -5355,7 +5355,7 @@
     "key": "BEN||X-Men (2013) #16",
     "arc": "BEN||X-Men (all-women team)"
    },
-   "seq": 50
+   "seq": 500
   },
   {
    "issueId": "x-men-legacy-2013-23",
@@ -5382,7 +5382,7 @@
     "key": "BEN||X-Men Legacy (2012) #23",
     "arc": "BEN||X-Men Legacy: Legion"
    },
-   "seq": 90
+   "seq": 900
   },
   {
    "issueId": "deadpool-2013-25",
@@ -5410,7 +5410,7 @@
     "key": "BEN||Deadpool (2012) #25",
     "arc": "BEN||Deadpool (2012): Posehn and Duggan"
    },
-   "seq": 50
+   "seq": 500
   },
   {
    "issueId": "death-of-wolverine-2014-1",
@@ -5437,7 +5437,7 @@
     "key": "BEN||Death of Wolverine #1",
     "arc": "BEN||Death of Wolverine"
    },
-   "seq": 10
+   "seq": 100
   },
   {
    "issueId": "death-of-wolverine-2014-2",
@@ -5464,7 +5464,7 @@
     "key": "BEN||Death of Wolverine #2",
     "arc": "BEN||Death of Wolverine"
    },
-   "seq": 30
+   "seq": 300
   },
   {
    "issueId": "death-of-wolverine-2014-3",
@@ -5491,7 +5491,7 @@
     "key": "BEN||Death of Wolverine #3",
     "arc": "BEN||Death of Wolverine"
    },
-   "seq": 80
+   "seq": 800
   },
   {
    "issueId": "death-of-wolverine-2014-4",
@@ -5519,7 +5519,7 @@
     "key": "BEN||Death of Wolverine #4",
     "arc": "BEN||Death of Wolverine"
    },
-   "seq": 20
+   "seq": 200
   },
   {
    "issueId": "magneto-2014-8",
@@ -5546,7 +5546,7 @@
     "key": "BEN||Magneto (2014) #8",
     "arc": "BEN||Magneto solo"
    },
-   "seq": 40
+   "seq": 400
   },
   {
    "issueId": "wolverine-2014-11",
@@ -5573,7 +5573,7 @@
     "key": "BEN||Wolverine (2014) #11",
     "arc": "BEN||Wolverine (2014): Rot"
    },
-   "seq": 50
+   "seq": 500
   },
   {
    "issueId": "wolverine-2014-12",
@@ -5602,7 +5602,7 @@
     "key": "BEN||Wolverine (2014) #12",
     "arc": "BEN||Wolverine (2014): Rot"
    },
-   "seq": 60
+   "seq": 600
   },
   {
    "issueId": "x-men-2013-17",
@@ -5630,7 +5630,7 @@
     "key": "BEN||X-Men (2013) #17",
     "arc": "BEN||X-Men (all-women team)"
    },
-   "seq": 70
+   "seq": 700
   },
   {
    "issueId": "x-men-legacy-2013-24",
@@ -5657,7 +5657,7 @@
     "key": "BEN||X-Men Legacy (2012) #24",
     "arc": "BEN||X-Men Legacy: Legion"
    },
-   "seq": 60
+   "seq": 600
   },
   {
    "issueId": "deadpool-2013-26",
@@ -5685,7 +5685,7 @@
     "key": "BEN||Deadpool (2012) #26",
     "arc": "BEN||Deadpool (2012): Posehn and Duggan"
    },
-   "seq": 90
+   "seq": 900
   },
   {
    "issueId": "magneto-2014-9",
@@ -5712,7 +5712,7 @@
     "key": "BEN||Magneto (2014) #9",
     "arc": "BEN||Magneto solo"
    },
-   "seq": 40
+   "seq": 400
   },
   {
    "issueId": "magneto-2014-10",
@@ -5740,7 +5740,7 @@
     "key": "BEN||Magneto (2014) #10",
     "arc": "BEN||Magneto solo"
    },
-   "seq": 60
+   "seq": 600
   },
   {
    "issueId": "x-men-2013-18",
@@ -5767,7 +5767,7 @@
     "key": "BEN||X-Men (2013) #18",
     "arc": "BEN||X-Men (all-women team)"
    },
-   "seq": 10
+   "seq": 100
   },
   {
    "issueId": "deadpool-2013-27",
@@ -5815,7 +5815,7 @@
     "key": "BEN||Deadpool (2012) #27",
     "arc": "BEN||Deadpool (2012): Posehn and Duggan"
    },
-   "seq": 20
+   "seq": 200
   },
   {
    "issueId": "deadpool-2013-annual-2",
@@ -5842,7 +5842,7 @@
     "key": "BEN||Deadpool (2012) Annual #2",
     "arc": "BEN||Deadpool (2012): Posehn and Duggan"
    },
-   "seq": 50
+   "seq": 500
   },
   {
    "issueId": "magneto-2014-11",
@@ -5869,7 +5869,7 @@
     "key": "BEN||Magneto (2014) #11",
     "arc": "BEN||Magneto solo"
    },
-   "seq": 30
+   "seq": 300
   },
   {
    "issueId": "x-men-2013-19",
@@ -5897,7 +5897,7 @@
     "key": "BEN||X-Men (2013) #19",
     "arc": "BEN||X-Men (all-women team)"
    },
-   "seq": 20
+   "seq": 200
   },
   {
    "issueId": "deadpool-2013-28",
@@ -5925,7 +5925,7 @@
     "key": "BEN||Deadpool (2012) #28",
     "arc": "BEN||Deadpool (2012): Posehn and Duggan"
    },
-   "seq": 60
+   "seq": 600
   },
   {
    "issueId": "deadpool-2013-29",
@@ -5953,7 +5953,7 @@
     "key": "BEN||Deadpool (2012) #29",
     "arc": "BEN||Deadpool (2012): Posehn and Duggan"
    },
-   "seq": 80
+   "seq": 800
   },
   {
    "issueId": "magneto-2014-12",
@@ -5980,7 +5980,7 @@
     "key": "BEN||Magneto (2014) #12",
     "arc": "BEN||Magneto solo"
    },
-   "seq": 20
+   "seq": 200
   },
   {
    "issueId": "magneto-2014-13",
@@ -6007,7 +6007,7 @@
     "key": "BEN||Magneto (2014) #13",
     "arc": "BEN||Magneto solo"
    },
-   "seq": 50
+   "seq": 500
   },
   {
    "issueId": "x-men-2013-20",
@@ -6035,7 +6035,7 @@
     "key": "BEN||X-Men (2013) #20",
     "arc": "BEN||X-Men (all-women team)"
    },
-   "seq": 10
+   "seq": 100
   },
   {
    "issueId": "deadpool-2013-30",
@@ -6063,7 +6063,7 @@
     "key": "BEN||Deadpool (2012) #30",
     "arc": "BEN||Deadpool (2012): Posehn and Duggan"
    },
-   "seq": 40
+   "seq": 400
   },
   {
    "issueId": "deadpool-2013-31",
@@ -6091,7 +6091,7 @@
     "key": "BEN||Deadpool (2012) #31",
     "arc": "BEN||Deadpool (2012): Posehn and Duggan"
    },
-   "seq": 30
+   "seq": 300
   },
   {
    "issueId": "magneto-2014-14",
@@ -6118,7 +6118,7 @@
     "key": "BEN||Magneto (2014) #14",
     "arc": "BEN||Magneto solo"
    },
-   "seq": 30
+   "seq": 300
   },
   {
    "issueId": "x-men-2013-21",
@@ -6146,7 +6146,7 @@
     "key": "BEN||X-Men (2013) #21",
     "arc": "BEN||X-Men (all-women team)"
    },
-   "seq": 10
+   "seq": 100
   },
   {
    "issueId": "deadpool-2013-32",
@@ -6174,7 +6174,7 @@
     "key": "BEN||Deadpool (2012) #32",
     "arc": "BEN||Deadpool (2012): Posehn and Duggan"
    },
-   "seq": 60
+   "seq": 600
   },
   {
    "issueId": "deadpool-2013-33",
@@ -6202,7 +6202,7 @@
     "key": "BEN||Deadpool (2012) #33",
     "arc": "BEN||Deadpool (2012): Posehn and Duggan"
    },
-   "seq": 20
+   "seq": 200
   },
   {
    "issueId": "magneto-2014-15",
@@ -6229,7 +6229,7 @@
     "key": "BEN||Magneto (2014) #15",
     "arc": "BEN||Magneto solo"
    },
-   "seq": 20
+   "seq": 200
   },
   {
    "issueId": "magneto-2014-16",
@@ -6256,7 +6256,7 @@
     "key": "BEN||Magneto (2014) #16",
     "arc": "BEN||Magneto solo"
    },
-   "seq": 30
+   "seq": 300
   },
   {
    "issueId": "x-men-2013-22",
@@ -6284,7 +6284,7 @@
     "key": "BEN||X-Men (2013) #22",
     "arc": "BEN||X-Men (all-women team)"
    },
-   "seq": 30
+   "seq": 300
   },
   {
    "issueId": "deadpool-2013-34",
@@ -6312,7 +6312,7 @@
     "key": "BEN||Deadpool (2012) #34",
     "arc": "BEN||Deadpool (2012): Posehn and Duggan"
    },
-   "seq": 50
+   "seq": 500
   },
   {
    "issueId": "deadpool-2013-35",
@@ -6340,7 +6340,7 @@
     "key": "BEN||Deadpool (2012) #35",
     "arc": "BEN||Deadpool (2012): Posehn and Duggan"
    },
-   "seq": 70
+   "seq": 700
   },
   {
    "issueId": "magneto-2014-17",
@@ -6367,7 +6367,7 @@
     "key": "BEN||Magneto (2014) #17",
     "arc": "BEN||Magneto solo"
    },
-   "seq": 20
+   "seq": 200
   },
   {
    "issueId": "x-men-2013-23",
@@ -6394,7 +6394,7 @@
     "key": "BEN||X-Men (2013) #23",
     "arc": "BEN||X-Men (all-women team)"
    },
-   "seq": 10
+   "seq": 100
   },
   {
    "issueId": "deadpool-2013-36",
@@ -6422,7 +6422,7 @@
     "key": "BEN||Deadpool (2012) #36",
     "arc": "BEN||Deadpool (2012): Posehn and Duggan"
    },
-   "seq": 40
+   "seq": 400
   },
   {
    "issueId": "magneto-2014-18",
@@ -6449,7 +6449,7 @@
     "key": "BEN||Magneto (2014) #18",
     "arc": "BEN||Magneto solo"
    },
-   "seq": 10
+   "seq": 100
   },
   {
    "issueId": "x-men-2013-24",
@@ -6477,7 +6477,7 @@
     "key": "BEN||X-Men (2013) #24",
     "arc": "BEN||X-Men (all-women team)"
    },
-   "seq": 10
+   "seq": 100
   },
   {
    "issueId": "deadpool-2013-37",
@@ -6505,7 +6505,7 @@
     "key": "BEN||Deadpool (2012) #37",
     "arc": "BEN||Deadpool (2012): Posehn and Duggan"
    },
-   "seq": 30
+   "seq": 300
   },
   {
    "issueId": "deadpool-2013-38",
@@ -6533,7 +6533,7 @@
     "key": "BEN||Deadpool (2012) #38",
     "arc": "BEN||Deadpool (2012): Posehn and Duggan"
    },
-   "seq": 10
+   "seq": 100
   },
   {
    "issueId": "magneto-2014-19",
@@ -6560,7 +6560,7 @@
     "key": "BEN||Magneto (2014) #19",
     "arc": "BEN||Magneto solo"
    },
-   "seq": 10
+   "seq": 100
   },
   {
    "issueId": "magneto-2014-20",
@@ -6587,7 +6587,7 @@
     "key": "BEN||Magneto (2014) #20",
     "arc": "BEN||Magneto solo"
    },
-   "seq": 10
+   "seq": 100
   },
   {
    "issueId": "x-men-2013-25",
@@ -6614,7 +6614,7 @@
     "key": "BEN||X-Men (2013) #25",
     "arc": "BEN||X-Men (all-women team)"
    },
-   "seq": 10
+   "seq": 100
   },
   {
    "issueId": "deadpool-2013-39",
@@ -6643,7 +6643,7 @@
     "key": "BEN||Deadpool (2012) #39",
     "arc": "BEN||Deadpool (2012): Posehn and Duggan"
    },
-   "seq": 60
+   "seq": 600
   },
   {
    "issueId": "deadpool-2013-40",
@@ -6671,7 +6671,7 @@
     "key": "BEN||Deadpool (2012) #40",
     "arc": "BEN||Deadpool (2012): Posehn and Duggan"
    },
-   "seq": 20
+   "seq": 200
   },
   {
    "issueId": "magneto-2014-21",
@@ -6698,7 +6698,7 @@
     "key": "BEN||Magneto (2014) #21",
     "arc": "BEN||Magneto solo"
    },
-   "seq": 10
+   "seq": 100
   },
   {
    "issueId": "x-men-2013-26",
@@ -6725,7 +6725,7 @@
     "key": "BEN||X-Men (2013) #26",
     "arc": "BEN||X-Men (all-women team)"
    },
-   "seq": 30
+   "seq": 300
   },
   {
    "issueId": "deadpool-2013-41",
@@ -6753,7 +6753,7 @@
     "key": "BEN||Deadpool (2012) #41",
     "arc": "BEN||Deadpool (2012): Posehn and Duggan"
    },
-   "seq": 40
+   "seq": 400
   },
   {
    "issueId": "deadpool-2013-42",
@@ -6781,7 +6781,7 @@
     "key": "BEN||Deadpool (2012) #42",
     "arc": "BEN||Deadpool (2012): Posehn and Duggan"
    },
-   "seq": 30
+   "seq": 300
   },
   {
    "issueId": "deadpool-2013-43",
@@ -6809,7 +6809,7 @@
     "key": "BEN||Deadpool (2012) #43",
     "arc": "BEN||Deadpool (2012): Posehn and Duggan"
    },
-   "seq": 20
+   "seq": 200
   },
   {
    "issueId": "deadpool-2013-44",
@@ -6837,7 +6837,7 @@
     "key": "BEN||Deadpool (2012) #44",
     "arc": "BEN||Deadpool (2012): Posehn and Duggan"
    },
-   "seq": 40
+   "seq": 400
   },
   {
    "issueId": "deadpool-2013-45",
@@ -6881,7 +6881,7 @@
     "key": "BEN||Deadpool (2012) #45",
     "arc": "BEN||Deadpool (2012): Posehn and Duggan"
    },
-   "seq": 10
+   "seq": 100
   },
   {
    "issueId": "deadpool-2016-3-1",
@@ -6913,7 +6913,7 @@
    "flags": [
     "SPECIAL_NUMBERING"
    ],
-   "seq": 20
+   "seq": 200
   },
   {
    "issueId": "deadpool-2016-1",
@@ -6941,7 +6941,7 @@
     "key": "BEN||Deadpool (2015) #1",
     "arc": "BEN||Deadpool (2015): World's Greatest"
    },
-   "seq": 10
+   "seq": 100
   },
   {
    "issueId": "all-new-wolverine-2016-1",
@@ -6970,7 +6970,7 @@
     "key": "BEN||All-New Wolverine #1",
     "arc": "BEN||All-New Wolverine"
    },
-   "seq": 30
+   "seq": 300
   },
   {
    "issueId": "extraordinary-x-men-2016-1",
@@ -6998,7 +6998,7 @@
     "key": "BEN||Extraordinary X-Men #1",
     "arc": "BEN||Extraordinary X-Men"
    },
-   "seq": 20
+   "seq": 200
   },
   {
    "issueId": "deadpool-2016-2",
@@ -7025,7 +7025,7 @@
     "key": "BEN||Deadpool (2015) #2",
     "arc": "BEN||Deadpool (2015): World's Greatest"
    },
-   "seq": 40
+   "seq": 400
   },
   {
    "issueId": "all-new-wolverine-2016-2",
@@ -7054,7 +7054,7 @@
     "key": "BEN||All-New Wolverine #2",
     "arc": "BEN||All-New Wolverine"
    },
-   "seq": 60
+   "seq": 600
   },
   {
    "issueId": "extraordinary-x-men-2016-2",
@@ -7081,7 +7081,7 @@
     "key": "BEN||Extraordinary X-Men #2",
     "arc": "BEN||Extraordinary X-Men"
    },
-   "seq": 50
+   "seq": 500
   },
   {
    "issueId": "deadpool-2016-3",
@@ -7108,7 +7108,7 @@
     "key": "BEN||Deadpool (2015) #3",
     "arc": "BEN||Deadpool (2015): World's Greatest"
    },
-   "seq": 30
+   "seq": 300
   },
   {
    "issueId": "deadpool-2016-4",
@@ -7135,7 +7135,7 @@
     "key": "BEN||Deadpool (2015) #4",
     "arc": "BEN||Deadpool (2015): World's Greatest"
    },
-   "seq": 40
+   "seq": 400
   },
   {
    "issueId": "uncanny-x-men-2016-1",
@@ -7165,7 +7165,7 @@
     "key": "BEN||Uncanny X-Men (2016) #1",
     "arc": "BEN||Uncanny v4"
    },
-   "seq": 10
+   "seq": 100
   },
   {
    "issueId": "all-new-wolverine-2016-3",
@@ -7193,7 +7193,7 @@
     "key": "BEN||All-New Wolverine #3",
     "arc": "BEN||All-New Wolverine"
    },
-   "seq": 60
+   "seq": 600
   },
   {
    "issueId": "extraordinary-x-men-2016-3",
@@ -7220,7 +7220,7 @@
     "key": "BEN||Extraordinary X-Men #3",
     "arc": "BEN||Extraordinary X-Men"
    },
-   "seq": 10
+   "seq": 100
   },
   {
    "issueId": "extraordinary-x-men-2016-4",
@@ -7247,7 +7247,7 @@
     "key": "BEN||Extraordinary X-Men #4",
     "arc": "BEN||Extraordinary X-Men"
    },
-   "seq": 50
+   "seq": 500
   },
   {
    "issueId": "deadpool-2016-5",
@@ -7274,7 +7274,7 @@
     "key": "BEN||Deadpool (2015) #5",
     "arc": "BEN||Deadpool (2015): World's Greatest"
    },
-   "seq": 20
+   "seq": 200
   },
   {
    "issueId": "uncanny-x-men-2016-2",
@@ -7304,7 +7304,7 @@
     "key": "BEN||Uncanny X-Men (2016) #2",
     "arc": "BEN||Uncanny v4"
    },
-   "seq": 50
+   "seq": 500
   },
   {
    "issueId": "uncanny-x-men-2016-3",
@@ -7334,7 +7334,7 @@
     "key": "BEN||Uncanny X-Men (2016) #3",
     "arc": "BEN||Uncanny v4"
    },
-   "seq": 10
+   "seq": 100
   },
   {
    "issueId": "all-new-wolverine-2016-4",
@@ -7362,7 +7362,7 @@
     "key": "BEN||All-New Wolverine #4",
     "arc": "BEN||All-New Wolverine"
    },
-   "seq": 30
+   "seq": 300
   },
   {
    "issueId": "extraordinary-x-men-2016-5",
@@ -7389,7 +7389,7 @@
     "key": "BEN||Extraordinary X-Men #5",
     "arc": "BEN||Extraordinary X-Men"
    },
-   "seq": 40
+   "seq": 400
   },
   {
    "issueId": "deadpool-2016-6",
@@ -7416,7 +7416,7 @@
     "key": "BEN||Deadpool (2015) #6",
     "arc": "BEN||Deadpool (2015): World's Greatest"
    },
-   "seq": 60
+   "seq": 600
   },
   {
    "issueId": "uncanny-x-men-2016-4",
@@ -7446,7 +7446,7 @@
     "key": "BEN||Uncanny X-Men (2016) #4",
     "arc": "BEN||Uncanny v4"
    },
-   "seq": 10
+   "seq": 100
   },
   {
    "issueId": "all-new-wolverine-2016-5",
@@ -7474,7 +7474,7 @@
     "key": "BEN||All-New Wolverine #5",
     "arc": "BEN||All-New Wolverine"
    },
-   "seq": 20
+   "seq": 200
   },
   {
    "issueId": "all-new-wolverine-2016-6",
@@ -7502,7 +7502,7 @@
     "key": "BEN||All-New Wolverine #6",
     "arc": "BEN||All-New Wolverine"
    },
-   "seq": 30
+   "seq": 300
   },
   {
    "issueId": "extraordinary-x-men-2016-6",
@@ -7529,7 +7529,7 @@
     "key": "BEN||Extraordinary X-Men #6",
     "arc": "BEN||Extraordinary X-Men"
    },
-   "seq": 70
+   "seq": 700
   },
   {
    "issueId": "deadpool-2016-7",
@@ -7568,7 +7568,7 @@
     "key": "BEN||Deadpool (2015) #7",
     "arc": "BEN||Deadpool (2015): World's Greatest"
    },
-   "seq": 30
+   "seq": 300
   },
   {
    "issueId": "uncanny-x-men-2016-5",
@@ -7598,7 +7598,7 @@
     "key": "BEN||Uncanny X-Men (2016) #5",
     "arc": "BEN||Uncanny v4"
    },
-   "seq": 50
+   "seq": 500
   },
   {
    "issueId": "all-new-wolverine-2016-7",
@@ -7625,7 +7625,7 @@
     "key": "BEN||All-New Wolverine #7",
     "arc": "BEN||All-New Wolverine"
    },
-   "seq": 50
+   "seq": 500
   },
   {
    "issueId": "extraordinary-x-men-2016-7",
@@ -7652,7 +7652,7 @@
     "key": "BEN||Extraordinary X-Men #7",
     "arc": "BEN||Extraordinary X-Men"
    },
-   "seq": 40
+   "seq": 400
   },
   {
    "issueId": "deadpool-2016-8",
@@ -7679,7 +7679,7 @@
     "key": "BEN||Deadpool (2015) #8",
     "arc": "BEN||Deadpool (2015): World's Greatest"
    },
-   "seq": 20
+   "seq": 200
   },
   {
    "issueId": "deadpool-2016-9",
@@ -7706,7 +7706,7 @@
     "key": "BEN||Deadpool (2015) #9",
     "arc": "BEN||Deadpool (2015): World's Greatest"
    },
-   "seq": 10
+   "seq": 100
   },
   {
    "issueId": "uncanny-x-men-2016-6",
@@ -7737,7 +7737,7 @@
     "key": "BEN||Uncanny X-Men (2016) #6",
     "arc": "BEN||Uncanny v4"
    },
-   "seq": 20
+   "seq": 200
   },
   {
    "issueId": "uncanny-x-men-2016-7",
@@ -7767,7 +7767,7 @@
     "key": "BEN||Uncanny X-Men (2016) #7",
     "arc": "BEN||Uncanny v4"
    },
-   "seq": 10
+   "seq": 100
   },
   {
    "issueId": "all-new-wolverine-2016-8",
@@ -7794,7 +7794,7 @@
     "key": "BEN||All-New Wolverine #8",
     "arc": "BEN||All-New Wolverine"
    },
-   "seq": 30
+   "seq": 300
   },
   {
    "issueId": "extraordinary-x-men-2016-8",
@@ -7822,7 +7822,7 @@
     "key": "BEN||Extraordinary X-Men #8",
     "arc": "BEN||Extraordinary X-Men"
    },
-   "seq": 40
+   "seq": 400
   },
   {
    "issueId": "extraordinary-x-men-2016-9",
@@ -7849,7 +7849,7 @@
     "key": "BEN||Extraordinary X-Men #9",
     "arc": "BEN||Extraordinary X-Men"
    },
-   "seq": 30
+   "seq": 300
   },
   {
    "issueId": "deadpool-2016-10",
@@ -7877,7 +7877,7 @@
     "key": "BEN||Deadpool (2015) #10",
     "arc": "BEN||Deadpool (2015): World's Greatest"
    },
-   "seq": 40
+   "seq": 400
   },
   {
    "issueId": "uncanny-x-men-2016-8",
@@ -7907,7 +7907,7 @@
     "key": "BEN||Uncanny X-Men (2016) #8",
     "arc": "BEN||Uncanny v4"
    },
-   "seq": 30
+   "seq": 300
   },
   {
    "issueId": "all-new-wolverine-2016-9",
@@ -7934,7 +7934,7 @@
     "key": "BEN||All-New Wolverine #9",
     "arc": "BEN||All-New Wolverine"
    },
-   "seq": 10
+   "seq": 100
   },
   {
    "issueId": "extraordinary-x-men-2016-10",
@@ -7961,7 +7961,7 @@
     "key": "BEN||Extraordinary X-Men #10",
     "arc": "BEN||Extraordinary X-Men"
    },
-   "seq": 40
+   "seq": 400
   },
   {
    "issueId": "deadpool-2016-11",
@@ -7988,7 +7988,7 @@
     "key": "BEN||Deadpool (2015) #11",
     "arc": "BEN||Deadpool (2015): World's Greatest"
    },
-   "seq": 20
+   "seq": 200
   },
   {
    "issueId": "deadpool-2016-annual-1",
@@ -8018,7 +8018,7 @@
     "key": "BEN||Deadpool (2015) Annual #1 (2016)",
     "arc": "BEN||Deadpool (2015): World's Greatest"
    },
-   "seq": 40
+   "seq": 400
   },
   {
    "issueId": "uncanny-x-men-2016-9",
@@ -8048,7 +8048,7 @@
     "key": "BEN||Uncanny X-Men (2016) #9",
     "arc": "BEN||Uncanny v4"
    },
-   "seq": 50
+   "seq": 500
   },
   {
    "issueId": "all-new-wolverine-2016-10",
@@ -8075,7 +8075,7 @@
     "key": "BEN||All-New Wolverine #10",
     "arc": "BEN||All-New Wolverine"
    },
-   "seq": 20
+   "seq": 200
   },
   {
    "issueId": "uncanny-x-men-2016-10",
@@ -8105,7 +8105,7 @@
     "key": "BEN||Uncanny X-Men (2016) #10",
     "arc": "BEN||Uncanny v4"
    },
-   "seq": 30
+   "seq": 300
   },
   {
    "issueId": "extraordinary-x-men-2016-11",
@@ -8132,7 +8132,7 @@
     "key": "BEN||Extraordinary X-Men #11",
     "arc": "BEN||Extraordinary X-Men"
    },
-   "seq": 60
+   "seq": 600
   },
   {
    "issueId": "deadpool-2016-12",
@@ -8159,7 +8159,7 @@
     "key": "BEN||Deadpool (2015) #12",
     "arc": "BEN||Deadpool (2015): World's Greatest"
    },
-   "seq": 50
+   "seq": 500
   },
   {
    "issueId": "all-new-wolverine-2016-11",
@@ -8186,7 +8186,7 @@
     "key": "BEN||All-New Wolverine #11",
     "arc": "BEN||All-New Wolverine"
    },
-   "seq": 30
+   "seq": 300
   },
   {
    "issueId": "uncanny-x-men-2016-11",
@@ -8216,7 +8216,7 @@
     "key": "BEN||Uncanny X-Men (2016) #11",
     "arc": "BEN||Uncanny v4"
    },
-   "seq": 10
+   "seq": 100
   },
   {
    "issueId": "extraordinary-x-men-2016-12",
@@ -8243,7 +8243,7 @@
     "key": "BEN||Extraordinary X-Men #12",
     "arc": "BEN||Extraordinary X-Men"
    },
-   "seq": 40
+   "seq": 400
   },
   {
    "issueId": "deadpool-2016-13",
@@ -8275,7 +8275,7 @@
     "key": "BEN||Deadpool (2015) #13",
     "arc": "BEN||Deadpool (2015): World's Greatest"
    },
-   "seq": 20
+   "seq": 200
   },
   {
    "issueId": "extraordinary-x-men-2016-13",
@@ -8302,7 +8302,7 @@
     "key": "BEN||Extraordinary X-Men #13",
     "arc": "BEN||Extraordinary X-Men"
    },
-   "seq": 40
+   "seq": 400
   },
   {
    "issueId": "deadpool-2016-14",
@@ -8329,7 +8329,7 @@
     "key": "BEN||Deadpool (2015) #14",
     "arc": "BEN||Deadpool (2015): World's Greatest"
    },
-   "seq": 40
+   "seq": 400
   },
   {
    "issueId": "all-new-wolverine-2016-12",
@@ -8356,7 +8356,7 @@
     "key": "BEN||All-New Wolverine #12",
     "arc": "BEN||All-New Wolverine"
    },
-   "seq": 20
+   "seq": 200
   },
   {
    "issueId": "uncanny-x-men-2016-12",
@@ -8386,7 +8386,7 @@
     "key": "BEN||Uncanny X-Men (2016) #12",
     "arc": "BEN||Uncanny v4"
    },
-   "seq": 10
+   "seq": 100
   },
   {
    "issueId": "extraordinary-x-men-2016-14",
@@ -8414,7 +8414,7 @@
     "key": "BEN||Extraordinary X-Men #14",
     "arc": "BEN||Extraordinary X-Men"
    },
-   "seq": 50
+   "seq": 500
   },
   {
    "issueId": "deadpool-2016-15",
@@ -8441,7 +8441,7 @@
     "key": "BEN||Deadpool (2015) #15",
     "arc": "BEN||Deadpool (2015): World's Greatest"
    },
-   "seq": 10
+   "seq": 100
   },
   {
    "issueId": "death-of-x-2016-1",
@@ -8469,7 +8469,11 @@
     "key": "BEN||Death of X #1",
     "arc": "BEN||Death of X"
    },
-   "seq": 10
+   "place": {
+    "before": "extraordinary-x-men-2016-1",
+    "source": "John, 18 Dec: \"Story order should always put them at story time and publication order to put them at cover time or publication time\"; Comic Book Reading Orders, https://comicbookreadingorders.com/marvel/characters/x-men-reading-order/ (fetched 2026-12-18): Death of X #1 reads before Extraordinary X-Men #1"
+   },
+   "seq": 100
   },
   {
    "issueId": "death-of-x-2016-2",
@@ -8497,7 +8501,11 @@
     "key": "BEN||Death of X #2",
     "arc": "BEN||Death of X"
    },
-   "seq": 50
+   "place": {
+    "after": "death-of-x-2016-1",
+    "source": "John, 18 Dec: \"Story order should always put them at story time and publication order to put them at cover time or publication time\"; Comic Book Reading Orders, https://comicbookreadingorders.com/marvel/characters/x-men-reading-order/ (fetched 2026-12-18): Death of X #2 reads after Death of X #1"
+   },
+   "seq": 500
   },
   {
    "issueId": "all-new-wolverine-2016-13",
@@ -8524,7 +8532,7 @@
     "key": "BEN||All-New Wolverine #13",
     "arc": "BEN||All-New Wolverine"
    },
-   "seq": 20
+   "seq": 200
   },
   {
    "issueId": "uncanny-x-men-2016-13",
@@ -8554,7 +8562,7 @@
     "key": "BEN||Uncanny X-Men (2016) #13",
     "arc": "BEN||Uncanny v4"
    },
-   "seq": 30
+   "seq": 300
   },
   {
    "issueId": "all-new-wolverine-2016-14",
@@ -8581,7 +8589,7 @@
     "key": "BEN||All-New Wolverine #14",
     "arc": "BEN||All-New Wolverine"
    },
-   "seq": 30
+   "seq": 300
   },
   {
    "issueId": "uncanny-x-men-2016-14",
@@ -8611,7 +8619,7 @@
     "key": "BEN||Uncanny X-Men (2016) #14",
     "arc": "BEN||Uncanny v4"
    },
-   "seq": 30
+   "seq": 300
   },
   {
    "issueId": "extraordinary-x-men-2016-15",
@@ -8639,7 +8647,7 @@
     "key": "BEN||Extraordinary X-Men #15",
     "arc": "BEN||Extraordinary X-Men"
    },
-   "seq": 60
+   "seq": 600
   },
   {
    "issueId": "deadpool-2016-16",
@@ -8666,7 +8674,7 @@
     "key": "BEN||Deadpool (2015) #16",
     "arc": "BEN||Deadpool (2015): World's Greatest"
    },
-   "seq": 20
+   "seq": 200
   },
   {
    "issueId": "ivx-2017-0",
@@ -8696,7 +8704,7 @@
    "flags": [
     "SPECIAL_NUMBERING"
    ],
-   "seq": 50
+   "seq": 500
   },
   {
    "issueId": "ivx-2017-1",
@@ -8724,7 +8732,7 @@
     "key": "BEN||Inhumans vs. X-Men #1",
     "arc": "BEN||Inhumans vs X-Men"
    },
-   "seq": 20
+   "seq": 200
   },
   {
    "issueId": "death-of-x-2016-3",
@@ -8753,7 +8761,11 @@
     "key": "BEN||Death of X #3",
     "arc": "BEN||Death of X"
    },
-   "seq": 10
+   "place": {
+    "after": "death-of-x-2016-2",
+    "source": "John, 18 Dec: \"Story order should always put them at story time and publication order to put them at cover time or publication time\"; Comic Book Reading Orders, https://comicbookreadingorders.com/marvel/characters/x-men-reading-order/ (fetched 2026-12-18): Death of X #3 reads after Death of X #2"
+   },
+   "seq": 100
   },
   {
    "issueId": "death-of-x-2016-4",
@@ -8783,7 +8795,11 @@
     "key": "BEN||Death of X #4",
     "arc": "BEN||Death of X"
    },
-   "seq": 40
+   "place": {
+    "after": "death-of-x-2016-3",
+    "source": "John, 18 Dec: \"Story order should always put them at story time and publication order to put them at cover time or publication time\"; Comic Book Reading Orders, https://comicbookreadingorders.com/marvel/characters/x-men-reading-order/ (fetched 2026-12-18): Death of X #4 reads after Death of X #3"
+   },
+   "seq": 400
   },
   {
    "issueId": "all-new-wolverine-2016-15",
@@ -8810,7 +8826,7 @@
     "key": "BEN||All-New Wolverine #15",
     "arc": "BEN||All-New Wolverine"
    },
-   "seq": 10
+   "seq": 100
   },
   {
    "issueId": "uncanny-x-men-2016-15",
@@ -8841,7 +8857,7 @@
     "key": "BEN||Uncanny X-Men (2016) #15",
     "arc": "BEN||Uncanny v4"
    },
-   "seq": 20
+   "seq": 200
   },
   {
    "issueId": "extraordinary-x-men-2016-16",
@@ -8868,7 +8884,7 @@
     "key": "BEN||Extraordinary X-Men #16",
     "arc": "BEN||Extraordinary X-Men"
    },
-   "seq": 60
+   "seq": 600
   },
   {
    "issueId": "deadpool-2016-17",
@@ -8895,7 +8911,7 @@
     "key": "BEN||Deadpool (2015) #17",
     "arc": "BEN||Deadpool (2015): World's Greatest"
    },
-   "seq": 50
+   "seq": 500
   },
   {
    "issueId": "ivx-2017-2",
@@ -8923,7 +8939,7 @@
     "key": "BEN||Inhumans vs. X-Men #2",
     "arc": "BEN||Inhumans vs X-Men"
    },
-   "seq": 10
+   "seq": 100
   },
   {
    "issueId": "ivx-2017-3",
@@ -8951,7 +8967,7 @@
     "key": "BEN||Inhumans vs. X-Men #3",
     "arc": "BEN||Inhumans vs X-Men"
    },
-   "seq": 40
+   "seq": 400
   },
   {
    "issueId": "all-new-wolverine-2016-16",
@@ -8978,7 +8994,7 @@
     "key": "BEN||All-New Wolverine #16",
     "arc": "BEN||All-New Wolverine"
    },
-   "seq": 20
+   "seq": 200
   },
   {
    "issueId": "uncanny-x-men-2016-16",
@@ -9008,7 +9024,7 @@
     "key": "BEN||Uncanny X-Men (2016) #16",
     "arc": "BEN||Uncanny v4"
    },
-   "seq": 30
+   "seq": 300
   },
   {
    "issueId": "extraordinary-x-men-2016-17",
@@ -9035,7 +9051,7 @@
     "key": "BEN||Extraordinary X-Men #17",
     "arc": "BEN||Extraordinary X-Men"
    },
-   "seq": 40
+   "seq": 400
   },
   {
    "issueId": "deadpool-2016-18",
@@ -9063,7 +9079,7 @@
     "key": "BEN||Deadpool (2015) #18",
     "arc": "BEN||Deadpool (2015): World's Greatest"
    },
-   "seq": 60
+   "seq": 600
   },
   {
    "issueId": "extraordinary-x-men-2016-18",
@@ -9091,7 +9107,7 @@
     "key": "BEN||Extraordinary X-Men #18",
     "arc": "BEN||Extraordinary X-Men"
    },
-   "seq": 50
+   "seq": 500
   },
   {
    "issueId": "deadpool-2016-19",
@@ -9118,7 +9134,7 @@
     "key": "BEN||Deadpool (2015) #19",
     "arc": "BEN||Deadpool (2015): World's Greatest"
    },
-   "seq": 70
+   "seq": 700
   },
   {
    "issueId": "ivx-2017-4",
@@ -9146,7 +9162,7 @@
     "key": "BEN||Inhumans vs. X-Men #4",
     "arc": "BEN||Inhumans vs X-Men"
    },
-   "seq": 10
+   "seq": 100
   },
   {
    "issueId": "ivx-2017-5",
@@ -9174,7 +9190,7 @@
     "key": "BEN||Inhumans vs. X-Men #5",
     "arc": "BEN||Inhumans vs X-Men"
    },
-   "seq": 40
+   "seq": 400
   },
   {
    "issueId": "ivx-2017-6",
@@ -9203,7 +9219,7 @@
     "key": "BEN||Inhumans vs. X-Men #6",
     "arc": "BEN||Inhumans vs X-Men"
    },
-   "seq": 10
+   "seq": 100
   },
   {
    "issueId": "all-new-wolverine-2016-17",
@@ -9230,7 +9246,7 @@
     "key": "BEN||All-New Wolverine #17",
     "arc": "BEN||All-New Wolverine"
    },
-   "seq": 20
+   "seq": 200
   },
   {
    "issueId": "uncanny-x-men-2016-17",
@@ -9260,7 +9276,7 @@
     "key": "BEN||Uncanny X-Men (2016) #17",
     "arc": "BEN||Uncanny v4"
    },
-   "seq": 30
+   "seq": 300
   },
   {
    "issueId": "uncanny-x-men-2016-18",
@@ -9290,7 +9306,7 @@
     "key": "BEN||Uncanny X-Men (2016) #18",
     "arc": "BEN||Uncanny v4"
    },
-   "seq": 30
+   "seq": 300
   },
   {
    "issueId": "extraordinary-x-men-2016-19",
@@ -9317,7 +9333,7 @@
     "key": "BEN||Extraordinary X-Men #19",
     "arc": "BEN||Extraordinary X-Men"
    },
-   "seq": 50
+   "seq": 500
   },
   {
    "issueId": "deadpool-2016-20",
@@ -9344,7 +9360,7 @@
     "key": "BEN||Deadpool (2015) #20",
     "arc": "BEN||Deadpool (2015): World's Greatest"
    },
-   "seq": 40
+   "seq": 400
   }
  ]
 }

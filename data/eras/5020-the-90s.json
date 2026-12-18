@@ -33,7 +33,7 @@
     "key": "N90||Marvel Comics Presents #79",
     "arc": "N90||Weapon X"
    },
-   "seq": 30
+   "seq": 300
   },
   {
    "issueId": "x-men-1963-annual-15",
@@ -65,7 +65,7 @@
     "key": "N90||Uncanny X-Men Annual #15",
     "arc": "N90||Uncanny annuals"
    },
-   "seq": 60
+   "seq": 600
   },
   {
    "issueId": "x-men-1991-1",
@@ -95,7 +95,7 @@
     "key": "N90||X-Men (1991) #1",
     "arc": "N90||Mutant Genesis"
    },
-   "seq": 10
+   "seq": 100
   },
   {
    "issueId": "x-force-1991-3",
@@ -123,7 +123,7 @@
     "key": "N90||X-Force #3",
     "arc": "N90||X-Force launch"
    },
-   "seq": 60
+   "seq": 600
   },
   {
    "issueId": "wolverine-1988-34",
@@ -153,7 +153,7 @@
     "key": "N90||Wolverine #34",
     "arc": "N90||Wolverine: Patch and beyond"
    },
-   "seq": 40
+   "seq": 400
   },
   {
    "issueId": "wolverine-1988-35",
@@ -183,7 +183,7 @@
     "key": "N90||Wolverine #35",
     "arc": "N90||Wolverine: Patch and beyond"
    },
-   "seq": 40
+   "seq": 400
   },
   {
    "issueId": "excalibur-1988-42",
@@ -210,7 +210,7 @@
     "key": "N90||Excalibur #42",
     "arc": "N90||Excalibur: Alan Davis era"
    },
-   "seq": 40
+   "seq": 400
   },
   {
    "issueId": "x-factor-1986-71",
@@ -238,7 +238,7 @@
     "key": "N90||X-Factor #71",
     "arc": "N90||X-Factor: government team"
    },
-   "seq": 50
+   "seq": 500
   },
   {
    "issueId": "uncanny-x-men-1981-281",
@@ -267,7 +267,7 @@
     "key": "N90||Uncanny X-Men #281",
     "arc": "N90||Bishop arrives"
    },
-   "seq": 20
+   "seq": 200
   },
   {
    "issueId": "marvel-comics-presents-1988-80",
@@ -300,7 +300,7 @@
     "key": "N90||Marvel Comics Presents #80",
     "arc": "N90||Weapon X"
    },
-   "seq": 30
+   "seq": 300
   },
   {
    "issueId": "x-men-1991-2",
@@ -328,7 +328,7 @@
     "key": "N90||X-Men (1991) #2",
     "arc": "N90||Mutant Genesis"
    },
-   "seq": 40
+   "seq": 400
   },
   {
    "issueId": "x-force-1991-4",
@@ -356,7 +356,7 @@
     "key": "N90||X-Force #4",
     "arc": "N90||X-Force launch"
    },
-   "seq": 70
+   "seq": 700
   },
   {
    "issueId": "wolverine-1988-36",
@@ -386,7 +386,7 @@
     "key": "N90||Wolverine #36",
     "arc": "N90||Wolverine: Patch and beyond"
    },
-   "seq": 20
+   "seq": 200
   },
   {
    "issueId": "wolverine-1988-37",
@@ -416,7 +416,7 @@
     "key": "N90||Wolverine #37",
     "arc": "N90||Wolverine: Patch and beyond"
    },
-   "seq": 40
+   "seq": 400
   },
   {
    "issueId": "excalibur-1988-43",
@@ -443,7 +443,7 @@
     "key": "N90||Excalibur #43",
     "arc": "N90||Excalibur: Alan Davis era"
    },
-   "seq": 10
+   "seq": 100
   },
   {
    "issueId": "x-factor-1986-72",
@@ -470,7 +470,7 @@
     "key": "N90||X-Factor #72",
     "arc": "N90||X-Factor: government team"
    },
-   "seq": 50
+   "seq": 500
   },
   {
    "issueId": "uncanny-x-men-1981-282",
@@ -499,7 +499,7 @@
     "key": "N90||Uncanny X-Men #282",
     "arc": "N90||Bishop arrives"
    },
-   "seq": 20
+   "seq": 200
   },
   {
    "issueId": "excalibur-air-apparent-1991-1",
@@ -532,7 +532,7 @@
     "key": "N90||Excalibur Air Apparent special",
     "arc": "N90||Excalibur annuals"
    },
-   "seq": 70
+   "seq": 700
   },
   {
    "issueId": "marvel-comics-presents-1988-81",
@@ -565,7 +565,7 @@
     "key": "N90||Marvel Comics Presents #81",
     "arc": "N90||Weapon X"
    },
-   "seq": 50
+   "seq": 500
   },
   {
    "issueId": "x-men-1991-3",
@@ -594,7 +594,7 @@
     "key": "N90||X-Men (1991) #3",
     "arc": "N90||Mutant Genesis"
    },
-   "seq": 40
+   "seq": 400
   },
   {
    "issueId": "x-force-1991-5",
@@ -624,7 +624,7 @@
     "key": "N90||X-Force #5",
     "arc": "N90||X-Force launch"
    },
-   "seq": 60
+   "seq": 600
   },
   {
    "issueId": "wolverine-1988-38",
@@ -654,7 +654,7 @@
     "key": "N90||Wolverine #38",
     "arc": "N90||Wolverine: Patch and beyond"
    },
-   "seq": 40
+   "seq": 400
   },
   {
    "issueId": "excalibur-1988-44",
@@ -681,7 +681,7 @@
     "key": "N90||Excalibur #44",
     "arc": "N90||Excalibur: Alan Davis era"
    },
-   "seq": 60
+   "seq": 600
   },
   {
    "issueId": "x-factor-1986-73",
@@ -708,7 +708,7 @@
     "key": "N90||X-Factor #73",
     "arc": "N90||X-Factor: government team"
    },
-   "seq": 50
+   "seq": 500
   },
   {
    "issueId": "uncanny-x-men-1981-283",
@@ -736,7 +736,7 @@
     "key": "N90||Uncanny X-Men #283",
     "arc": "N90||Bishop arrives"
    },
-   "seq": 10
+   "seq": 100
   },
   {
    "issueId": "marvel-comics-presents-1988-82",
@@ -769,7 +769,7 @@
     "key": "N90||Marvel Comics Presents #82",
     "arc": "N90||Weapon X"
    },
-   "seq": 70
+   "seq": 700
   },
   {
    "issueId": "x-men-1991-4",
@@ -798,7 +798,7 @@
     "key": "N90||X-Men (1991) #4",
     "arc": "N90||Omega Red and Wolverine's past"
    },
-   "seq": 40
+   "seq": 400
   },
   {
    "issueId": "x-force-1991-6",
@@ -826,7 +826,7 @@
     "key": "N90||X-Force #6",
     "arc": "N90||X-Force launch"
    },
-   "seq": 60
+   "seq": 600
   },
   {
    "issueId": "wolverine-1988-39",
@@ -856,7 +856,7 @@
     "key": "N90||Wolverine #39",
     "arc": "N90||Wolverine: Patch and beyond"
    },
-   "seq": 30
+   "seq": 300
   },
   {
    "issueId": "wolverine-1988-40",
@@ -886,7 +886,7 @@
     "key": "N90||Wolverine #40",
     "arc": "N90||Wolverine: Patch and beyond"
    },
-   "seq": 20
+   "seq": 200
   },
   {
    "issueId": "excalibur-1988-45",
@@ -913,7 +913,7 @@
     "key": "N90||Excalibur #45",
     "arc": "N90||Excalibur: Alan Davis era"
    },
-   "seq": 20
+   "seq": 200
   },
   {
    "issueId": "excalibur-1988-46",
@@ -940,7 +940,7 @@
     "key": "N90||Excalibur #46",
     "arc": "N90||Excalibur: Alan Davis era"
    },
-   "seq": 10
+   "seq": 100
   },
   {
    "issueId": "x-factor-1986-74",
@@ -967,7 +967,7 @@
     "key": "N90||X-Factor #74",
     "arc": "N90||X-Factor: government team"
    },
-   "seq": 50
+   "seq": 500
   },
   {
    "issueId": "uncanny-x-men-1981-284",
@@ -995,7 +995,7 @@
     "key": "N90||Uncanny X-Men #284",
     "arc": "N90||Bishop arrives"
    },
-   "seq": 20
+   "seq": 200
   },
   {
    "issueId": "marvel-comics-presents-1988-83",
@@ -1030,7 +1030,7 @@
     "key": "N90||Marvel Comics Presents #83",
     "arc": "N90||Weapon X"
    },
-   "seq": 90
+   "seq": 900
   },
   {
    "issueId": "x-men-1991-5",
@@ -1058,7 +1058,7 @@
     "key": "N90||X-Men (1991) #5",
     "arc": "N90||Omega Red and Wolverine's past"
    },
-   "seq": 30
+   "seq": 300
   },
   {
    "issueId": "x-force-1991-7",
@@ -1086,7 +1086,7 @@
     "key": "N90||X-Force #7",
     "arc": "N90||X-Force launch"
    },
-   "seq": 60
+   "seq": 600
   },
   {
    "issueId": "wolverine-1988-41",
@@ -1116,7 +1116,7 @@
     "key": "N90||Wolverine #41",
     "arc": "N90||Wolverine: Patch and beyond"
    },
-   "seq": 40
+   "seq": 400
   },
   {
    "issueId": "excalibur-1988-47",
@@ -1143,7 +1143,7 @@
     "key": "N90||Excalibur #47",
     "arc": "N90||Excalibur: Alan Davis era"
    },
-   "seq": 40
+   "seq": 400
   },
   {
    "issueId": "x-factor-1986-75",
@@ -1170,7 +1170,7 @@
     "key": "N90||X-Factor #75",
     "arc": "N90||X-Factor: government team"
    },
-   "seq": 50
+   "seq": 500
   },
   {
    "issueId": "uncanny-x-men-1981-285",
@@ -1199,7 +1199,7 @@
     "key": "N90||Uncanny X-Men #285",
     "arc": "N90||Bishop arrives"
    },
-   "seq": 10
+   "seq": 100
   },
   {
    "issueId": "marvel-comics-presents-1988-84",
@@ -1229,7 +1229,7 @@
     "key": "N90||Marvel Comics Presents #84",
     "arc": "N90||Weapon X"
    },
-   "seq": 40
+   "seq": 400
   },
   {
    "issueId": "x-men-1991-6",
@@ -1257,7 +1257,7 @@
     "key": "N90||X-Men (1991) #6",
     "arc": "N90||Omega Red and Wolverine's past"
    },
-   "seq": 30
+   "seq": 300
   },
   {
    "issueId": "x-force-1991-8",
@@ -1286,7 +1286,7 @@
     "key": "N90||X-Force #8",
     "arc": "N90||X-Force launch"
    },
-   "seq": 60
+   "seq": 600
   },
   {
    "issueId": "wolverine-1988-42",
@@ -1316,7 +1316,7 @@
     "key": "N90||Wolverine #42",
     "arc": "N90||Wolverine: Patch and beyond"
    },
-   "seq": 60
+   "seq": 600
   },
   {
    "issueId": "wolverine-1988-43",
@@ -1346,7 +1346,7 @@
     "key": "N90||Wolverine #43",
     "arc": "N90||Wolverine: Patch and beyond"
    },
-   "seq": 80
+   "seq": 800
   },
   {
    "issueId": "excalibur-1988-48",
@@ -1373,7 +1373,7 @@
     "key": "N90||Excalibur #48",
     "arc": "N90||Excalibur: Alan Davis era"
    },
-   "seq": 40
+   "seq": 400
   },
   {
    "issueId": "x-factor-1986-76",
@@ -1401,7 +1401,7 @@
     "key": "N90||X-Factor #76",
     "arc": "N90||X-Factor: government team"
    },
-   "seq": 50
+   "seq": 500
   },
   {
    "issueId": "uncanny-x-men-1981-286",
@@ -1430,7 +1430,7 @@
     "key": "N90||Uncanny X-Men #286",
     "arc": "N90||Bishop arrives"
    },
-   "seq": 10
+   "seq": 100
   },
   {
    "issueId": "x-men-1991-7",
@@ -1458,7 +1458,7 @@
     "key": "N90||X-Men (1991) #7",
     "arc": "N90||Omega Red and Wolverine's past"
    },
-   "seq": 30
+   "seq": 300
   },
   {
    "issueId": "x-force-1991-9",
@@ -1487,7 +1487,7 @@
     "key": "N90||X-Force #9",
     "arc": "N90||X-Force launch"
    },
-   "seq": 60
+   "seq": 600
   },
   {
    "issueId": "wolverine-1988-44",
@@ -1518,7 +1518,7 @@
     "key": "N90||Wolverine #44",
     "arc": "N90||Wolverine: Patch and beyond"
    },
-   "seq": 100
+   "seq": 1000
   },
   {
    "issueId": "wolverine-1988-45",
@@ -1548,7 +1548,7 @@
     "key": "N90||Wolverine #45",
     "arc": "N90||Wolverine: Patch and beyond"
    },
-   "seq": 50
+   "seq": 500
   },
   {
    "issueId": "excalibur-1988-49",
@@ -1575,7 +1575,7 @@
     "key": "N90||Excalibur #49",
     "arc": "N90||Excalibur: Alan Davis era"
    },
-   "seq": 40
+   "seq": 400
   },
   {
    "issueId": "x-factor-1986-77",
@@ -1602,7 +1602,7 @@
     "key": "N90||X-Factor #77",
     "arc": "N90||X-Factor: government team"
    },
-   "seq": 50
+   "seq": 500
   },
   {
    "issueId": "uncanny-x-men-1981-287",
@@ -1630,7 +1630,7 @@
     "key": "N90||Uncanny X-Men #287",
     "arc": "N90||Bishop arrives"
    },
-   "seq": 10
+   "seq": 100
   },
   {
    "issueId": "excalibur-xx-crossing-1992-1",
@@ -1664,7 +1664,7 @@
     "key": "N90||Excalibur XX Crossing special",
     "arc": "N90||Excalibur annuals"
    },
-   "seq": 10
+   "seq": 100
   },
   {
    "issueId": "x-men-1991-8",
@@ -1692,7 +1692,7 @@
     "key": "N90||X-Men (1991) #8",
     "arc": "N90||Omega Red and Wolverine's past"
    },
-   "seq": 40
+   "seq": 400
   },
   {
    "issueId": "x-force-1991-10",
@@ -1720,7 +1720,7 @@
     "key": "N90||X-Force #10",
     "arc": "N90||X-Force launch"
    },
-   "seq": 70
+   "seq": 700
   },
   {
    "issueId": "wolverine-1988-46",
@@ -1750,7 +1750,7 @@
     "key": "N90||Wolverine #46",
     "arc": "N90||Wolverine: Patch and beyond"
    },
-   "seq": 60
+   "seq": 600
   },
   {
    "issueId": "excalibur-1988-50",
@@ -1777,7 +1777,7 @@
     "key": "N90||Excalibur #50",
     "arc": "N90||Excalibur: Alan Davis era"
    },
-   "seq": 80
+   "seq": 800
   },
   {
    "issueId": "x-factor-1986-78",
@@ -1805,7 +1805,7 @@
     "key": "N90||X-Factor #78",
     "arc": "N90||X-Factor: government team"
    },
-   "seq": 50
+   "seq": 500
   },
   {
    "issueId": "x-men-1991-9",
@@ -1833,7 +1833,7 @@
     "key": "N90||X-Men (1991) #9",
     "arc": "N90||Omega Red and Wolverine's past"
    },
-   "seq": 20
+   "seq": 200
   },
   {
    "issueId": "x-force-1991-11",
@@ -1862,7 +1862,7 @@
     "key": "N90||X-Force #11",
     "arc": "N90||X-Force launch"
    },
-   "seq": 50
+   "seq": 500
   },
   {
    "issueId": "wolverine-1988-47",
@@ -1892,7 +1892,7 @@
     "key": "N90||Wolverine #47",
     "arc": "N90||Wolverine: Patch and beyond"
    },
-   "seq": 30
+   "seq": 300
   },
   {
    "issueId": "wolverine-1988-48",
@@ -1922,7 +1922,7 @@
     "key": "N90||Wolverine #48",
     "arc": "N90||Wolverine: Patch and beyond"
    },
-   "seq": 30
+   "seq": 300
   },
   {
    "issueId": "excalibur-1988-51",
@@ -1949,7 +1949,7 @@
     "key": "N90||Excalibur #51",
     "arc": "N90||Excalibur: Alan Davis era"
    },
-   "seq": 30
+   "seq": 300
   },
   {
    "issueId": "excalibur-1988-52",
@@ -1976,7 +1976,7 @@
     "key": "N90||Excalibur #52",
     "arc": "N90||Excalibur: Alan Davis era"
    },
-   "seq": 30
+   "seq": 300
   },
   {
    "issueId": "x-factor-1986-79",
@@ -2003,7 +2003,7 @@
     "key": "N90||X-Factor #79",
     "arc": "N90||X-Factor: government team"
    },
-   "seq": 40
+   "seq": 400
   },
   {
    "issueId": "x-force-1991-12",
@@ -2031,7 +2031,7 @@
     "key": "N90||X-Force #12",
     "arc": "N90||X-Force launch"
    },
-   "seq": 50
+   "seq": 500
   },
   {
    "issueId": "wolverine-1988-49",
@@ -2061,7 +2061,7 @@
     "key": "N90||Wolverine #49",
     "arc": "N90||Wolverine: Patch and beyond"
    },
-   "seq": 30
+   "seq": 300
   },
   {
    "issueId": "wolverine-1988-50",
@@ -2091,7 +2091,7 @@
     "key": "N90||Wolverine #50",
     "arc": "N90||Wolverine: Patch and beyond"
    },
-   "seq": 30
+   "seq": 300
   },
   {
    "issueId": "excalibur-1988-53",
@@ -2118,7 +2118,7 @@
     "key": "N90||Excalibur #53",
     "arc": "N90||Excalibur: Alan Davis era"
    },
-   "seq": 20
+   "seq": 200
   },
   {
    "issueId": "x-factor-1986-80",
@@ -2145,7 +2145,7 @@
     "key": "N90||X-Factor #80",
     "arc": "N90||X-Factor: government team"
    },
-   "seq": 40
+   "seq": 400
   },
   {
    "issueId": "x-force-1991-13",
@@ -2172,7 +2172,7 @@
     "key": "N90||X-Force #13",
     "arc": "N90||X-Force launch"
    },
-   "seq": 40
+   "seq": 400
   },
   {
    "issueId": "wolverine-1988-51",
@@ -2202,7 +2202,7 @@
     "key": "N90||Wolverine #51",
     "arc": "N90||Wolverine: Patch and beyond"
    },
-   "seq": 20
+   "seq": 200
   },
   {
    "issueId": "excalibur-1988-54",
@@ -2229,7 +2229,7 @@
     "key": "N90||Excalibur #54",
     "arc": "N90||Excalibur: Alan Davis era"
    },
-   "seq": 20
+   "seq": 200
   },
   {
    "issueId": "x-factor-1986-81",
@@ -2256,7 +2256,7 @@
     "key": "N90||X-Factor #81",
     "arc": "N90||X-Factor: government team"
    },
-   "seq": 30
+   "seq": 300
   },
   {
    "issueId": "x-force-1991-14",
@@ -2283,7 +2283,7 @@
     "key": "N90||X-Force #14",
     "arc": "N90||X-Force launch"
    },
-   "seq": 40
+   "seq": 400
   },
   {
    "issueId": "wolverine-1988-52",
@@ -2313,7 +2313,7 @@
     "key": "N90||Wolverine #52",
     "arc": "N90||Wolverine: Patch and beyond"
    },
-   "seq": 20
+   "seq": 200
   },
   {
    "issueId": "wolverine-1988-53",
@@ -2343,7 +2343,7 @@
     "key": "N90||Wolverine #53",
     "arc": "N90||Wolverine: Patch and beyond"
    },
-   "seq": 20
+   "seq": 200
   },
   {
    "issueId": "excalibur-1988-55",
@@ -2370,7 +2370,7 @@
     "key": "N90||Excalibur #55",
     "arc": "N90||Excalibur: Alan Davis era"
    },
-   "seq": 20
+   "seq": 200
   },
   {
    "issueId": "x-factor-1986-82",
@@ -2397,7 +2397,7 @@
     "key": "N90||X-Factor #82",
     "arc": "N90||X-Factor: government team"
    },
-   "seq": 30
+   "seq": 300
   },
   {
    "issueId": "uncanny-x-men-1981-annual-16",
@@ -2427,7 +2427,7 @@
     "key": "N90||Uncanny X-Men Annual #16",
     "arc": "N90||Uncanny X-Men annuals"
    },
-   "seq": 20
+   "seq": 200
   },
   {
    "issueId": "x-factor-1986-annual-7",
@@ -2457,7 +2457,7 @@
     "key": "N90||X-Factor Annual #7",
     "arc": "N90||X-Factor annuals"
    },
-   "seq": 60
+   "seq": 600
   },
   {
    "issueId": "x-force-1991-annual-1",
@@ -2488,7 +2488,7 @@
     "key": "N90||X-Force Annual #1",
     "arc": "N90||X-Force annuals"
    },
-   "seq": 90
+   "seq": 900
   },
   {
    "issueId": "x-men-1991-annual-1",
@@ -2524,7 +2524,7 @@
     "key": "N90||X-Men (1991) Annual #1",
     "arc": "N90||X-Men (1991) annuals"
    },
-   "seq": 10
+   "seq": 100
   },
   {
    "issueId": "x-force-1991-15",
@@ -2551,7 +2551,7 @@
     "key": "N90||X-Force #15",
     "arc": "N90||X-Force launch"
    },
-   "seq": 40
+   "seq": 400
   },
   {
    "issueId": "wolverine-1988-54",
@@ -2581,7 +2581,7 @@
     "key": "N90||Wolverine #54",
     "arc": "N90||Wolverine: Patch and beyond"
    },
-   "seq": 30
+   "seq": 300
   },
   {
    "issueId": "excalibur-1988-56",
@@ -2608,7 +2608,7 @@
     "key": "N90||Excalibur #56",
     "arc": "N90||Excalibur: Alan Davis era"
    },
-   "seq": 10
+   "seq": 100
   },
   {
    "issueId": "x-factor-1986-83",
@@ -2635,7 +2635,7 @@
     "key": "N90||X-Factor #83",
     "arc": "N90||X-Factor: government team"
    },
-   "seq": 30
+   "seq": 300
   },
   {
    "id": "gap-x-factor-84-gap-note",
@@ -2649,7 +2649,7 @@
    "date": {
     "cover": "1992-10"
    },
-   "seq": 35
+   "seq": 350
   },
   {
    "issueId": "uncanny-x-men-1981-294",
@@ -2677,7 +2677,7 @@
     "key": "N90||Uncanny X-Men #294",
     "arc": "N90||X-Cutioner's Song"
    },
-   "seq": 20
+   "seq": 200
   },
   {
    "issueId": "x-factor-1986-84",
@@ -2704,7 +2704,7 @@
     "key": "N90||X-Factor #84",
     "arc": "N90||X-Cutioner's Song"
    },
-   "seq": 40
+   "seq": 400
   },
   {
    "id": "gap-x-factor-85-gap-note",
@@ -2718,7 +2718,7 @@
    "date": {
     "cover": "1992-11"
    },
-   "seq": 45
+   "seq": 450
   },
   {
    "issueId": "x-men-1991-14",
@@ -2745,7 +2745,7 @@
     "key": "N90||X-Men (1991) #14",
     "arc": "N90||X-Cutioner's Song"
    },
-   "seq": 50
+   "seq": 500
   },
   {
    "issueId": "x-force-1991-16",
@@ -2772,7 +2772,7 @@
     "key": "N90||X-Force #16",
     "arc": "N90||X-Cutioner's Song"
    },
-   "seq": 70
+   "seq": 700
   },
   {
    "issueId": "uncanny-x-men-1981-295",
@@ -2799,7 +2799,7 @@
     "key": "N90||Uncanny X-Men #295",
     "arc": "N90||X-Cutioner's Song"
    },
-   "seq": 10
+   "seq": 100
   },
   {
    "issueId": "x-factor-1986-85",
@@ -2826,7 +2826,7 @@
     "key": "N90||X-Factor #85",
     "arc": "N90||X-Cutioner's Song"
    },
-   "seq": 40
+   "seq": 400
   },
   {
    "id": "gap-x-factor-86-gap-note",
@@ -2840,7 +2840,7 @@
    "date": {
     "cover": "1992-12"
    },
-   "seq": 45
+   "seq": 450
   },
   {
    "issueId": "x-men-1991-15",
@@ -2867,7 +2867,7 @@
     "key": "N90||X-Men (1991) #15",
     "arc": "N90||X-Cutioner's Song"
    },
-   "seq": 50
+   "seq": 500
   },
   {
    "issueId": "x-force-1991-17",
@@ -2894,7 +2894,7 @@
     "key": "N90||X-Force #17",
     "arc": "N90||X-Cutioner's Song"
    },
-   "seq": 70
+   "seq": 700
   },
   {
    "issueId": "uncanny-x-men-1981-296",
@@ -2922,7 +2922,7 @@
     "key": "N90||Uncanny X-Men #296",
     "arc": "N90||X-Cutioner's Song"
    },
-   "seq": 10
+   "seq": 100
   },
   {
    "issueId": "x-factor-1986-86",
@@ -2949,7 +2949,7 @@
     "key": "N90||X-Factor #86",
     "arc": "N90||X-Cutioner's Song"
    },
-   "seq": 40
+   "seq": 400
   },
   {
    "issueId": "x-men-1991-16",
@@ -2976,7 +2976,7 @@
     "key": "N90||X-Men (1991) #16",
     "arc": "N90||X-Cutioner's Song"
    },
-   "seq": 50
+   "seq": 500
   },
   {
    "issueId": "x-force-1991-18",
@@ -3004,7 +3004,7 @@
     "key": "N90||X-Force #18",
     "arc": "N90||X-Cutioner's Song"
    },
-   "seq": 70
+   "seq": 700
   },
   {
    "issueId": "wolverine-1988-55",
@@ -3034,7 +3034,7 @@
     "key": "N90||Wolverine #55",
     "arc": "N90||Wolverine: Patch and beyond"
    },
-   "seq": 10
+   "seq": 100
   },
   {
    "issueId": "wolverine-1988-56",
@@ -3064,7 +3064,7 @@
     "key": "N90||Wolverine #56",
     "arc": "N90||Wolverine: Patch and beyond"
    },
-   "seq": 20
+   "seq": 200
   },
   {
    "issueId": "excalibur-1988-57",
@@ -3092,7 +3092,7 @@
     "key": "N90||Excalibur #57",
     "arc": "N90||Excalibur: Alan Davis era"
    },
-   "seq": 60
+   "seq": 600
   },
   {
    "issueId": "excalibur-1988-58",
@@ -3120,7 +3120,7 @@
     "key": "N90||Excalibur #58",
     "arc": "N90||Excalibur: Alan Davis era"
    },
-   "seq": 20
+   "seq": 200
   },
   {
    "issueId": "wolverine-1988-57",
@@ -3151,7 +3151,7 @@
     "key": "N90||Wolverine #57",
     "arc": "N90||Wolverine: Patch and beyond"
    },
-   "seq": 60
+   "seq": 600
   },
   {
    "issueId": "wolverine-1988-58",
@@ -3181,7 +3181,7 @@
     "key": "N90||Wolverine #58",
     "arc": "N90||Wolverine: Patch and beyond"
    },
-   "seq": 10
+   "seq": 100
   },
   {
    "issueId": "excalibur-1988-59",
@@ -3208,7 +3208,7 @@
     "key": "N90||Excalibur #59",
     "arc": "N90||Excalibur: Alan Davis era"
    },
-   "seq": 60
+   "seq": 600
   },
   {
    "issueId": "wolverine-1988-59",
@@ -3238,7 +3238,7 @@
     "key": "N90||Wolverine #59",
     "arc": "N90||Wolverine: Patch and beyond"
    },
-   "seq": 50
+   "seq": 500
   },
   {
    "issueId": "excalibur-1988-60",
@@ -3265,7 +3265,7 @@
     "key": "N90||Excalibur #60",
     "arc": "N90||Excalibur: Alan Davis era"
    },
-   "seq": 20
+   "seq": 200
   },
   {
    "issueId": "wolverine-1988-60",
@@ -3295,7 +3295,7 @@
     "key": "N90||Wolverine #60",
     "arc": "N90||Wolverine: Patch and beyond"
    },
-   "seq": 10
+   "seq": 100
   },
   {
    "issueId": "excalibur-1988-61",
@@ -3322,7 +3322,7 @@
     "key": "N90||Excalibur #61",
     "arc": "N90||Excalibur: Alan Davis era"
    },
-   "seq": 60
+   "seq": 600
   },
   {
    "issueId": "wolverine-1988-61",
@@ -3352,7 +3352,7 @@
     "key": "N90||Wolverine #61",
     "arc": "N90||Wolverine: Patch and beyond"
    },
-   "seq": 50
+   "seq": 500
   },
   {
    "issueId": "x-factor-1986-87",
@@ -3380,7 +3380,7 @@
     "key": "N90||X-Factor #87",
     "arc": "N90||X-Factor: government team"
    },
-   "seq": 20
+   "seq": 200
   },
   {
    "issueId": "excalibur-1988-62",
@@ -3408,7 +3408,7 @@
     "key": "N90||Excalibur #62",
     "arc": "N90||Excalibur: Alan Davis era"
    },
-   "seq": 30
+   "seq": 300
   },
   {
    "issueId": "wolverine-1988-62",
@@ -3438,7 +3438,7 @@
     "key": "N90||Wolverine #62",
     "arc": "N90||Wolverine: Patch and beyond"
    },
-   "seq": 10
+   "seq": 100
   },
   {
    "issueId": "x-factor-1986-88",
@@ -3466,7 +3466,7 @@
     "key": "N90||X-Factor #88",
     "arc": "N90||X-Factor: government team"
    },
-   "seq": 20
+   "seq": 200
   },
   {
    "issueId": "excalibur-1988-63",
@@ -3493,7 +3493,7 @@
     "key": "N90||Excalibur #63",
     "arc": "N90||Excalibur: Alan Davis era"
    },
-   "seq": 30
+   "seq": 300
   },
   {
    "issueId": "wolverine-1988-63",
@@ -3523,7 +3523,7 @@
     "key": "N90||Wolverine #63",
     "arc": "N90||Wolverine: Patch and beyond"
    },
-   "seq": 30
+   "seq": 300
   },
   {
    "issueId": "excalibur-1988-64",
@@ -3550,7 +3550,7 @@
     "key": "N90||Excalibur #64",
     "arc": "N90||Excalibur: Alan Davis era"
    },
-   "seq": 20
+   "seq": 200
   },
   {
    "issueId": "wolverine-1988-64",
@@ -3580,7 +3580,7 @@
     "key": "N90||Wolverine #64",
     "arc": "N90||Wolverine: Patch and beyond"
    },
-   "seq": 30
+   "seq": 300
   },
   {
    "issueId": "x-factor-1986-89",
@@ -3608,7 +3608,7 @@
     "key": "N90||X-Factor #89",
     "arc": "N90||X-Factor: government team"
    },
-   "seq": 30
+   "seq": 300
   },
   {
    "issueId": "cable-1993-1",
@@ -3639,7 +3639,7 @@
     "key": "N90||Cable #1",
     "arc": "N90||Cable solo"
    },
-   "seq": 10
+   "seq": 100
   },
   {
    "issueId": "excalibur-1988-65",
@@ -3666,7 +3666,7 @@
     "key": "N90||Excalibur #65",
     "arc": "N90||Excalibur: Alan Davis era"
    },
-   "seq": 40
+   "seq": 400
   },
   {
    "issueId": "wolverine-1988-65",
@@ -3696,7 +3696,7 @@
     "key": "N90||Wolverine #65",
     "arc": "N90||Wolverine: Patch and beyond"
    },
-   "seq": 30
+   "seq": 300
   },
   {
    "issueId": "wolverine-1988-66",
@@ -3726,7 +3726,7 @@
     "key": "N90||Wolverine #66",
     "arc": "N90||Wolverine: Patch and beyond"
    },
-   "seq": 10
+   "seq": 100
   },
   {
    "issueId": "uncanny-x-men-1981-300",
@@ -3754,7 +3754,7 @@
     "key": "N90||Uncanny X-Men #300",
     "arc": "N90||Illyana and the Legacy Virus"
    },
-   "seq": 20
+   "seq": 200
   },
   {
    "issueId": "cable-1993-2",
@@ -3784,7 +3784,7 @@
     "key": "N90||Cable #2",
     "arc": "N90||Cable solo"
    },
-   "seq": 10
+   "seq": 100
   },
   {
    "issueId": "excalibur-1988-66",
@@ -3811,7 +3811,7 @@
     "key": "N90||Excalibur #66",
     "arc": "N90||Excalibur: Alan Davis era"
    },
-   "seq": 40
+   "seq": 400
   },
   {
    "issueId": "wolverine-1988-67",
@@ -3841,7 +3841,7 @@
     "key": "N90||Wolverine #67",
     "arc": "N90||Wolverine: Patch and beyond"
    },
-   "seq": 10
+   "seq": 100
   },
   {
    "issueId": "uncanny-x-men-1981-301",
@@ -3868,7 +3868,7 @@
     "key": "N90||Uncanny X-Men #301",
     "arc": "N90||Illyana and the Legacy Virus"
    },
-   "seq": 20
+   "seq": 200
   },
   {
    "issueId": "excalibur-1988-annual-1",
@@ -3898,7 +3898,7 @@
     "key": "N90||Excalibur Annual #1",
     "arc": "N90||Excalibur annuals"
    },
-   "seq": 60
+   "seq": 600
   },
   {
    "issueId": "excalibur-1988-67",
@@ -3925,7 +3925,7 @@
     "key": "N90||Excalibur #67",
     "arc": "N90||Excalibur: Alan Davis era"
    },
-   "seq": 50
+   "seq": 500
   },
   {
    "issueId": "wolverine-1988-68",
@@ -3956,7 +3956,7 @@
     "key": "N90||Wolverine #68",
     "arc": "N90||Wolverine: Patch and beyond"
    },
-   "seq": 10
+   "seq": 100
   },
   {
    "issueId": "wolverine-1988-69",
@@ -3986,7 +3986,7 @@
     "key": "N90||Wolverine #69",
     "arc": "N90||Wolverine: Patch and beyond"
    },
-   "seq": 30
+   "seq": 300
   },
   {
    "issueId": "uncanny-x-men-1981-302",
@@ -4013,7 +4013,7 @@
     "key": "N90||Uncanny X-Men #302",
     "arc": "N90||Illyana and the Legacy Virus"
    },
-   "seq": 10
+   "seq": 100
   },
   {
    "issueId": "cable-1993-3",
@@ -4049,7 +4049,7 @@
     "key": "N90||Cable #3",
     "arc": "N90||Cable solo"
    },
-   "seq": 20
+   "seq": 200
   },
   {
    "issueId": "wolverine-1988-70",
@@ -4079,7 +4079,7 @@
     "key": "N90||Wolverine #70",
     "arc": "N90||Wolverine: Patch and beyond"
    },
-   "seq": 30
+   "seq": 300
   },
   {
    "issueId": "uncanny-x-men-1981-303",
@@ -4107,7 +4107,7 @@
     "key": "N90||Uncanny X-Men #303",
     "arc": "N90||Illyana and the Legacy Virus"
    },
-   "seq": 10
+   "seq": 100
   },
   {
    "issueId": "cable-1993-4",
@@ -4141,7 +4141,7 @@
     "key": "N90||Cable #4",
     "arc": "N90||Cable solo"
    },
-   "seq": 20
+   "seq": 200
   },
   {
    "issueId": "wolverine-1988-71",
@@ -4171,7 +4171,7 @@
     "key": "N90||Wolverine #71",
     "arc": "N90||Wolverine: Patch and beyond"
    },
-   "seq": 30
+   "seq": 300
   },
   {
    "issueId": "wolverine-1988-72",
@@ -4201,7 +4201,7 @@
     "key": "N90||Wolverine #72",
     "arc": "N90||Wolverine: Patch and beyond"
    },
-   "seq": 30
+   "seq": 300
   },
   {
    "issueId": "uncanny-x-men-1981-annual-17",
@@ -4229,7 +4229,7 @@
     "key": "N90||Uncanny X-Men Annual #17",
     "arc": "N90||Uncanny X-Men annuals"
    },
-   "seq": 50
+   "seq": 500
   },
   {
    "issueId": "x-factor-1986-annual-8",
@@ -4259,7 +4259,7 @@
     "key": "N90||X-Factor Annual #8",
     "arc": "N90||X-Factor annuals"
    },
-   "seq": 50
+   "seq": 500
   },
   {
    "issueId": "x-force-1991-annual-2",
@@ -4287,7 +4287,7 @@
     "key": "N90||X-Force Annual #2",
     "arc": "N90||X-Force annuals"
    },
-   "seq": 40
+   "seq": 400
   },
   {
    "issueId": "x-men-1991-annual-2",
@@ -4317,7 +4317,7 @@
     "key": "N90||X-Men (1991) Annual #2",
     "arc": "N90||X-Men (1991) annuals"
    },
-   "seq": 10
+   "seq": 100
   },
   {
    "issueId": "cable-1993-5",
@@ -4347,7 +4347,7 @@
     "key": "N90||Cable #5",
     "arc": "N90||Cable solo"
    },
-   "seq": 10
+   "seq": 100
   },
   {
    "issueId": "wolverine-1988-73",
@@ -4377,7 +4377,7 @@
     "key": "N90||Wolverine #73",
     "arc": "N90||Wolverine: Patch and beyond"
    },
-   "seq": 20
+   "seq": 200
   },
   {
    "issueId": "wolverine-1988-74",
@@ -4407,7 +4407,7 @@
     "key": "N90||Wolverine #74",
     "arc": "N90||Wolverine: Patch and beyond"
    },
-   "seq": 20
+   "seq": 200
   },
   {
    "id": "gap-wolverine-75-gap-note",
@@ -4421,7 +4421,7 @@
    "date": {
     "cover": "1993-10"
    },
-   "seq": 25
+   "seq": 250
   },
   {
    "issueId": "x-factor-1986-92",
@@ -4450,7 +4450,7 @@
     "key": "N90||X-Factor #92",
     "arc": "N90||Fatal Attractions"
    },
-   "seq": 40
+   "seq": 400
   },
   {
    "issueId": "x-force-1991-25",
@@ -4477,7 +4477,7 @@
     "key": "N90||X-Force #25",
     "arc": "N90||Fatal Attractions"
    },
-   "seq": 40
+   "seq": 400
   },
   {
    "issueId": "uncanny-x-men-1981-304",
@@ -4508,7 +4508,7 @@
     "key": "N90||Uncanny X-Men #304",
     "arc": "N90||Fatal Attractions"
    },
-   "seq": 10
+   "seq": 100
   },
   {
    "issueId": "x-men-1991-25",
@@ -4537,7 +4537,7 @@
     "key": "N90||X-Men (1991) #25",
     "arc": "N90||Fatal Attractions"
    },
-   "seq": 30
+   "seq": 300
   },
   {
    "issueId": "wolverine-1988-75",
@@ -4566,7 +4566,7 @@
     "key": "N90||Wolverine #75",
     "arc": "N90||Fatal Attractions"
    },
-   "seq": 20
+   "seq": 200
   },
   {
    "issueId": "excalibur-1988-71",
@@ -4595,7 +4595,7 @@
     "key": "N90||Excalibur #71",
     "arc": "N90||Fatal Attractions"
    },
-   "seq": 30
+   "seq": 300
   },
   {
    "issueId": "cable-1993-6",
@@ -4625,7 +4625,7 @@
     "key": "N90||Cable #6",
     "arc": "N90||Cable solo"
    },
-   "seq": 10
+   "seq": 100
   },
   {
    "issueId": "wolverine-1988-76",
@@ -4655,7 +4655,7 @@
     "key": "N90||Wolverine #76",
     "arc": "N90||Wolverine: Patch and beyond"
    },
-   "seq": 20
+   "seq": 200
   },
   {
    "issueId": "cable-1993-7",
@@ -4685,7 +4685,7 @@
     "key": "N90||Cable #7",
     "arc": "N90||Cable solo"
    },
-   "seq": 10
+   "seq": 100
   },
   {
    "issueId": "wolverine-1988-77",
@@ -4715,7 +4715,7 @@
     "key": "N90||Wolverine #77",
     "arc": "N90||Wolverine: Patch and beyond"
    },
-   "seq": 20
+   "seq": 200
   },
   {
    "issueId": "cable-1993-8",
@@ -4745,7 +4745,7 @@
     "key": "N90||Cable #8",
     "arc": "N90||Cable solo"
    },
-   "seq": 10
+   "seq": 100
   },
   {
    "issueId": "x-men-1991-30",
@@ -4773,7 +4773,7 @@
     "key": "N90||X-Men (1991) #30",
     "arc": "N90||Scott and Jean wed"
    },
-   "seq": 30
+   "seq": 300
   },
   {
    "issueId": "wolverine-1988-78",
@@ -4803,7 +4803,7 @@
     "key": "N90||Wolverine #78",
     "arc": "N90||Wolverine: Patch and beyond"
    },
-   "seq": 20
+   "seq": 200
   },
   {
    "issueId": "cable-1993-9",
@@ -4833,7 +4833,7 @@
     "key": "N90||Cable #9",
     "arc": "N90||Cable solo"
    },
-   "seq": 10
+   "seq": 100
   },
   {
    "issueId": "wolverine-1988-79",
@@ -4863,7 +4863,7 @@
     "key": "N90||Wolverine #79",
     "arc": "N90||Wolverine: Patch and beyond"
    },
-   "seq": 20
+   "seq": 200
   },
   {
    "issueId": "cable-1993-10",
@@ -4894,7 +4894,7 @@
     "key": "N90||Cable #10",
     "arc": "N90||Cable solo"
    },
-   "seq": 10
+   "seq": 100
   },
   {
    "issueId": "wolverine-1988-80",
@@ -4924,7 +4924,7 @@
     "key": "N90||Wolverine #80",
     "arc": "N90||Wolverine: Patch and beyond"
    },
-   "seq": 20
+   "seq": 200
   },
   {
    "issueId": "cable-1993-11",
@@ -4954,7 +4954,7 @@
     "key": "N90||Cable #11",
     "arc": "N90||Cable solo"
    },
-   "seq": 10
+   "seq": 100
   },
   {
    "issueId": "excalibur-1988-annual-2",
@@ -4987,7 +4987,7 @@
     "key": "N90||Excalibur Annual #2",
     "arc": "N90||Excalibur annuals"
    },
-   "seq": 10
+   "seq": 100
   },
   {
    "issueId": "cable-1993-12",
@@ -5018,7 +5018,7 @@
     "key": "N90||Cable #12",
     "arc": "N90||Cable solo"
    },
-   "seq": 10
+   "seq": 100
   },
   {
    "issueId": "wolverine-1988-81",
@@ -5048,7 +5048,7 @@
     "key": "N90||Wolverine #81",
     "arc": "N90||Wolverine: Patch and beyond"
    },
-   "seq": 20
+   "seq": 200
   },
   {
    "issueId": "wolverine-1988-82",
@@ -5079,7 +5079,7 @@
     "key": "N90||Wolverine #82",
     "arc": "N90||Wolverine: Patch and beyond"
    },
-   "seq": 20
+   "seq": 200
   },
   {
    "issueId": "uncanny-x-men-1981-316",
@@ -5107,7 +5107,7 @@
     "key": "N90||Uncanny X-Men #316",
     "arc": "N90||Phalanx Covenant"
    },
-   "seq": 10
+   "seq": 100
   },
   {
    "issueId": "x-men-1991-36",
@@ -5134,7 +5134,7 @@
     "key": "N90||X-Men (1991) #36",
     "arc": "N90||Phalanx Covenant"
    },
-   "seq": 30
+   "seq": 300
   },
   {
    "issueId": "uncanny-x-men-1981-317",
@@ -5162,7 +5162,7 @@
     "key": "N90||Uncanny X-Men #317",
     "arc": "N90||Phalanx Covenant"
    },
-   "seq": 20
+   "seq": 200
   },
   {
    "issueId": "x-men-1991-37",
@@ -5189,7 +5189,7 @@
     "key": "N90||X-Men (1991) #37",
     "arc": "N90||Phalanx Covenant"
    },
-   "seq": 50
+   "seq": 500
   },
   {
    "issueId": "wolverine-1988-85",
@@ -5216,7 +5216,7 @@
     "key": "N90||Wolverine #85",
     "arc": "N90||Phalanx Covenant"
    },
-   "seq": 40
+   "seq": 400
   },
   {
    "issueId": "x-factor-1986-106",
@@ -5245,7 +5245,7 @@
     "key": "N90||X-Factor #106",
     "arc": "N90||Phalanx Covenant"
    },
-   "seq": 50
+   "seq": 500
   },
   {
    "issueId": "x-force-1991-38",
@@ -5272,7 +5272,7 @@
     "key": "N90||X-Force #38",
     "arc": "N90||Phalanx Covenant"
    },
-   "seq": 60
+   "seq": 600
   },
   {
    "issueId": "excalibur-1988-82",
@@ -5301,7 +5301,7 @@
     "key": "N90||Excalibur #82",
     "arc": "N90||Phalanx Covenant"
    },
-   "seq": 60
+   "seq": 600
   },
   {
    "issueId": "cable-1993-16",
@@ -5328,7 +5328,7 @@
     "key": "N90||Cable #16",
     "arc": "N90||Phalanx Covenant"
    },
-   "seq": 70
+   "seq": 700
   },
   {
    "issueId": "cable-1993-13",
@@ -5358,7 +5358,7 @@
     "key": "N90||Cable #13",
     "arc": "N90||Cable solo"
    },
-   "seq": 20
+   "seq": 200
   },
   {
    "issueId": "wolverine-1988-83",
@@ -5388,7 +5388,7 @@
     "key": "N90||Wolverine #83",
     "arc": "N90||Wolverine: Patch and beyond"
    },
-   "seq": 30
+   "seq": 300
   },
   {
    "issueId": "uncanny-x-men-1981-annual-18",
@@ -5417,7 +5417,7 @@
     "key": "N90||Uncanny X-Men Annual #18",
     "arc": "N90||Uncanny X-Men annuals"
    },
-   "seq": 10
+   "seq": 100
   },
   {
    "issueId": "x-factor-1986-annual-9",
@@ -5447,7 +5447,7 @@
     "key": "N90||X-Factor Annual #9",
     "arc": "N90||X-Factor annuals"
    },
-   "seq": 30
+   "seq": 300
   },
   {
    "issueId": "x-force-1991-annual-3",
@@ -5476,7 +5476,7 @@
     "key": "N90||X-Force Annual #3",
     "arc": "N90||X-Force annuals"
    },
-   "seq": 30
+   "seq": 300
   },
   {
    "issueId": "x-men-1991-annual-3",
@@ -5505,7 +5505,7 @@
     "key": "N90||X-Men (1991) Annual #3",
     "arc": "N90||X-Men (1991) annuals"
    },
-   "seq": 80
+   "seq": 800
   },
   {
    "issueId": "cable-1993-14",
@@ -5535,7 +5535,7 @@
     "key": "N90||Cable #14",
     "arc": "N90||Cable solo"
    },
-   "seq": 10
+   "seq": 100
   },
   {
    "issueId": "wolverine-1988-84",
@@ -5566,7 +5566,7 @@
     "key": "N90||Wolverine #84",
     "arc": "N90||Wolverine: Patch and beyond"
    },
-   "seq": 20
+   "seq": 200
   },
   {
    "id": "gap-wolverine-85-gap-note",
@@ -5580,7 +5580,7 @@
    "date": {
     "cover": "1994-08"
    },
-   "seq": 25
+   "seq": 250
   },
   {
    "issueId": "generation-x-1994-1",
@@ -5608,7 +5608,7 @@
     "key": "N90||Generation X #1",
     "arc": "N90||Generation X"
    },
-   "seq": 20
+   "seq": 200
   },
   {
    "issueId": "cable-1993-15",
@@ -5638,7 +5638,7 @@
     "key": "N90||Cable #15",
     "arc": "N90||Cable solo"
    },
-   "seq": 20
+   "seq": 200
   },
   {
    "id": "gap-cable-16-gap-note",
@@ -5652,7 +5652,7 @@
    "date": {
     "cover": "1994-09"
    },
-   "seq": 25
+   "seq": 250
   },
   {
    "issueId": "generation-x-1994-2",
@@ -5679,7 +5679,7 @@
     "key": "N90||Generation X #2",
     "arc": "N90||Generation X"
    },
-   "seq": 20
+   "seq": 200
   },
   {
    "issueId": "uncanny-x-men-1981-320",
@@ -5707,7 +5707,7 @@
     "key": "N90||Uncanny X-Men #320",
     "arc": "N90||Legion Quest"
    },
-   "seq": 10
+   "seq": 100
   },
   {
    "issueId": "x-men-1991-40",
@@ -5735,7 +5735,7 @@
     "key": "N90||X-Men (1991) #40",
     "arc": "N90||Legion Quest"
    },
-   "seq": 50
+   "seq": 500
   },
   {
    "issueId": "uncanny-x-men-1981-321",
@@ -5763,7 +5763,7 @@
     "key": "N90||Uncanny X-Men #321",
     "arc": "N90||Legion Quest"
    },
-   "seq": 10
+   "seq": 100
   },
   {
    "issueId": "x-men-1991-41",
@@ -5793,7 +5793,7 @@
     "key": "N90||X-Men (1991) #41",
     "arc": "N90||Legion Quest"
    },
-   "seq": 50
+   "seq": 500
   },
   {
    "issueId": "generation-x-1994-3",
@@ -5820,7 +5820,7 @@
     "key": "N90||Generation X #3",
     "arc": "N90||Generation X"
    },
-   "seq": 30
+   "seq": 300
   },
   {
    "issueId": "wolverine-1988-86",
@@ -5850,7 +5850,7 @@
     "key": "N90||Wolverine #86",
     "arc": "N90||Wolverine: Patch and beyond"
    },
-   "seq": 40
+   "seq": 400
   },
   {
    "issueId": "generation-x-1994-4",
@@ -5877,7 +5877,7 @@
     "key": "N90||Generation X #4",
     "arc": "N90||Generation X"
    },
-   "seq": 30
+   "seq": 300
   },
   {
    "issueId": "cable-1993-17",
@@ -5907,7 +5907,7 @@
     "key": "N90||Cable #17",
     "arc": "N90||Cable solo"
    },
-   "seq": 10
+   "seq": 100
   },
   {
    "issueId": "wolverine-1988-87",
@@ -5937,7 +5937,7 @@
     "key": "N90||Wolverine #87",
     "arc": "N90||Wolverine: Patch and beyond"
    },
-   "seq": 30
+   "seq": 300
   },
   {
    "issueId": "cable-1993-18",
@@ -5967,7 +5967,7 @@
     "key": "N90||Cable #18",
     "arc": "N90||Cable solo"
    },
-   "seq": 10
+   "seq": 100
   },
   {
    "issueId": "wolverine-1988-88",
@@ -5998,7 +5998,7 @@
     "key": "N90||Wolverine #88",
     "arc": "N90||Wolverine: Patch and beyond"
    },
-   "seq": 30
+   "seq": 300
   },
   {
    "issueId": "cable-1993-19",
@@ -6028,7 +6028,7 @@
     "key": "N90||Cable #19",
     "arc": "N90||Cable solo"
    },
-   "seq": 20
+   "seq": 200
   },
   {
    "issueId": "wolverine-1988-89",
@@ -6058,7 +6058,7 @@
     "key": "N90||Wolverine #89",
     "arc": "N90||Wolverine: Patch and beyond"
    },
-   "seq": 40
+   "seq": 400
   },
   {
    "issueId": "cable-1993-20",
@@ -6088,7 +6088,7 @@
     "key": "N90||Cable #20",
     "arc": "N90||Cable solo"
    },
-   "seq": 20
+   "seq": 200
   },
   {
    "issueId": "wolverine-1988-90",
@@ -6119,7 +6119,7 @@
     "key": "N90||Wolverine #90",
     "arc": "N90||Wolverine: Patch and beyond"
    },
-   "seq": 40
+   "seq": 400
   },
   {
    "issueId": "x-men-prime-1995-1",
@@ -6155,7 +6155,7 @@
     "arc": "N90||Return and Sabretooth"
    },
    "type": "EVENT",
-   "seq": 50
+   "seq": 500
   },
   {
    "issueId": "generation-x-1994-5",
@@ -6182,7 +6182,7 @@
     "key": "N90||Generation X #5",
     "arc": "N90||Generation X"
    },
-   "seq": 20
+   "seq": 200
   },
   {
    "issueId": "x-man-1995-5",
@@ -6213,7 +6213,7 @@
     "key": "N90||X-Man #5",
     "arc": "N90||X-Man"
    },
-   "seq": 30
+   "seq": 300
   },
   {
    "issueId": "cable-1993-21",
@@ -6243,7 +6243,7 @@
     "key": "N90||Cable #21",
     "arc": "N90||Cable: Nicieza and Loeb"
    },
-   "seq": 10
+   "seq": 100
   },
   {
    "issueId": "wolverine-1988-91",
@@ -6273,7 +6273,7 @@
     "key": "N90||Wolverine #91",
     "arc": "N90||Wolverine: bone claws and back"
    },
-   "seq": 40
+   "seq": 400
   },
   {
    "issueId": "uncanny-x-men-1981-322",
@@ -6300,7 +6300,7 @@
     "key": "N90||Uncanny X-Men #322",
     "arc": "N90||Return and Sabretooth"
    },
-   "seq": 60
+   "seq": 600
   },
   {
    "issueId": "generation-x-1994-6",
@@ -6327,7 +6327,7 @@
     "key": "N90||Generation X #6",
     "arc": "N90||Generation X"
    },
-   "seq": 30
+   "seq": 300
   },
   {
    "issueId": "x-man-1995-6",
@@ -6357,7 +6357,7 @@
     "key": "N90||X-Man #6",
     "arc": "N90||X-Man"
    },
-   "seq": 50
+   "seq": 500
   },
   {
    "issueId": "cable-1993-22",
@@ -6387,7 +6387,7 @@
     "key": "N90||Cable #22",
     "arc": "N90||Cable: Nicieza and Loeb"
    },
-   "seq": 10
+   "seq": 100
   },
   {
    "issueId": "wolverine-1988-92",
@@ -6417,7 +6417,7 @@
     "key": "N90||Wolverine #92",
     "arc": "N90||Wolverine: bone claws and back"
    },
-   "seq": 40
+   "seq": 400
   },
   {
    "issueId": "uncanny-x-men-1981-323",
@@ -6444,7 +6444,7 @@
     "key": "N90||Uncanny X-Men #323",
     "arc": "N90||Return and Sabretooth"
    },
-   "seq": 20
+   "seq": 200
   },
   {
    "issueId": "generation-x-1994-7",
@@ -6471,7 +6471,7 @@
     "key": "N90||Generation X #7",
     "arc": "N90||Generation X"
    },
-   "seq": 30
+   "seq": 300
   },
   {
    "issueId": "x-man-1995-7",
@@ -6502,7 +6502,7 @@
     "key": "N90||X-Man #7",
     "arc": "N90||X-Man"
    },
-   "seq": 40
+   "seq": 400
   },
   {
    "issueId": "cable-1993-23",
@@ -6533,7 +6533,7 @@
     "key": "N90||Cable #23",
     "arc": "N90||Cable: Nicieza and Loeb"
    },
-   "seq": 10
+   "seq": 100
   },
   {
    "issueId": "wolverine-1988-93",
@@ -6563,7 +6563,7 @@
     "key": "N90||Wolverine #93",
     "arc": "N90||Wolverine: bone claws and back"
    },
-   "seq": 50
+   "seq": 500
   },
   {
    "issueId": "uncanny-x-men-1981-324",
@@ -6590,7 +6590,7 @@
     "key": "N90||Uncanny X-Men #324",
     "arc": "N90||Return and Sabretooth"
    },
-   "seq": 20
+   "seq": 200
   },
   {
    "issueId": "wolverine-1988-annual-1995",
@@ -6622,7 +6622,7 @@
     "key": "N90||Wolverine Annual '95 (Ghosts)",
     "arc": "N90||Wolverine: bone claws and back"
    },
-   "seq": 60
+   "seq": 600
   },
   {
    "issueId": "generation-x-1994-8",
@@ -6650,7 +6650,7 @@
     "key": "N90||Generation X #8",
     "arc": "N90||Generation X"
    },
-   "seq": 30
+   "seq": 300
   },
   {
    "issueId": "x-man-1995-8",
@@ -6682,7 +6682,7 @@
     "key": "N90||X-Man #8",
     "arc": "N90||X-Man"
    },
-   "seq": 40
+   "seq": 400
   },
   {
    "issueId": "cable-1993-24",
@@ -6712,7 +6712,7 @@
     "key": "N90||Cable #24",
     "arc": "N90||Cable: Nicieza and Loeb"
    },
-   "seq": 10
+   "seq": 100
   },
   {
    "issueId": "wolverine-1988-94",
@@ -6742,7 +6742,7 @@
     "key": "N90||Wolverine #94",
     "arc": "N90||Wolverine: bone claws and back"
    },
-   "seq": 50
+   "seq": 500
   },
   {
    "issueId": "uncanny-x-men-1981-325",
@@ -6770,7 +6770,7 @@
     "key": "N90||Uncanny X-Men #325",
     "arc": "N90||Return and Sabretooth"
    },
-   "seq": 20
+   "seq": 200
   },
   {
    "issueId": "generation-x-1994-annual-1995",
@@ -6800,7 +6800,7 @@
     "key": "N90||Generation X '95 Annual",
     "arc": "N90||Generation X annuals"
    },
-   "seq": 20
+   "seq": 200
   },
   {
    "issueId": "uncanny-x-men-1981-annual-1995",
@@ -6828,7 +6828,7 @@
     "key": "N90||Uncanny X-Men '95 Annual",
     "arc": "N90||Uncanny X-Men annuals"
    },
-   "seq": 80
+   "seq": 800
   },
   {
    "issueId": "x-force-cable-annual-1995-1995",
@@ -6858,7 +6858,7 @@
     "key": "N90||X-Force and Cable '95 Annual",
     "arc": "N90||X-Force annuals"
    },
-   "seq": 70
+   "seq": 700
   },
   {
    "issueId": "x-men-1991-annual-1995",
@@ -6890,7 +6890,7 @@
     "key": "N90||X-Men (1991) '95 Annual",
     "arc": "N90||X-Men (1991) annuals"
    },
-   "seq": 60
+   "seq": 600
   },
   {
    "issueId": "generation-x-1994-9",
@@ -6917,7 +6917,7 @@
     "key": "N90||Generation X #9",
     "arc": "N90||Generation X"
    },
-   "seq": 30
+   "seq": 300
   },
   {
    "issueId": "x-man-1995-9",
@@ -6949,7 +6949,7 @@
     "key": "N90||X-Man #9",
     "arc": "N90||X-Man"
    },
-   "seq": 40
+   "seq": 400
   },
   {
    "issueId": "cable-1993-25",
@@ -6980,7 +6980,7 @@
     "key": "N90||Cable #25",
     "arc": "N90||Cable: Nicieza and Loeb"
    },
-   "seq": 10
+   "seq": 100
   },
   {
    "issueId": "x-men-1991-46",
@@ -7007,7 +7007,7 @@
     "key": "N90||X-Men (1991) #46",
     "arc": "N90||Return and Sabretooth"
    },
-   "seq": 50
+   "seq": 500
   },
   {
    "issueId": "wolverine-1988-95",
@@ -7037,7 +7037,7 @@
     "key": "N90||Wolverine #95",
     "arc": "N90||Wolverine: bone claws and back"
    },
-   "seq": 70
+   "seq": 700
   },
   {
    "issueId": "uncanny-x-men-1981-326",
@@ -7064,7 +7064,7 @@
     "key": "N90||Uncanny X-Men #326",
     "arc": "N90||Return and Sabretooth"
    },
-   "seq": 60
+   "seq": 600
   },
   {
    "issueId": "generation-x-1994-10",
@@ -7091,7 +7091,7 @@
     "key": "N90||Generation X #10",
     "arc": "N90||Generation X"
    },
-   "seq": 20
+   "seq": 200
   },
   {
    "issueId": "x-man-1995-10",
@@ -7123,7 +7123,7 @@
     "key": "N90||X-Man #10",
     "arc": "N90||X-Man"
    },
-   "seq": 30
+   "seq": 300
   },
   {
    "issueId": "cable-1993-26",
@@ -7154,7 +7154,7 @@
     "key": "N90||Cable #26",
     "arc": "N90||Cable: Nicieza and Loeb"
    },
-   "seq": 10
+   "seq": 100
   },
   {
    "issueId": "x-men-1991-47",
@@ -7181,7 +7181,7 @@
     "key": "N90||X-Men (1991) #47",
     "arc": "N90||Return and Sabretooth"
    },
-   "seq": 40
+   "seq": 400
   },
   {
    "issueId": "wolverine-1988-96",
@@ -7212,7 +7212,7 @@
     "key": "N90||Wolverine #96",
     "arc": "N90||Wolverine: bone claws and back"
    },
-   "seq": 60
+   "seq": 600
   },
   {
    "issueId": "uncanny-x-men-1981-327",
@@ -7239,7 +7239,7 @@
     "key": "N90||Uncanny X-Men #327",
     "arc": "N90||Return and Sabretooth"
    },
-   "seq": 50
+   "seq": 500
   },
   {
    "issueId": "generation-x-1994-11",
@@ -7267,7 +7267,7 @@
     "key": "N90||Generation X #11",
     "arc": "N90||Generation X"
    },
-   "seq": 20
+   "seq": 200
   },
   {
    "issueId": "x-man-1995-11",
@@ -7297,7 +7297,7 @@
     "key": "N90||X-Man #11",
     "arc": "N90||X-Man"
    },
-   "seq": 30
+   "seq": 300
   },
   {
    "issueId": "cable-1993-27",
@@ -7327,7 +7327,7 @@
     "key": "N90||Cable #27",
     "arc": "N90||Cable: Nicieza and Loeb"
    },
-   "seq": 10
+   "seq": 100
   },
   {
    "issueId": "x-men-1991-48",
@@ -7354,7 +7354,7 @@
     "key": "N90||X-Men (1991) #48",
     "arc": "N90||Return and Sabretooth"
    },
-   "seq": 40
+   "seq": 400
   },
   {
    "issueId": "wolverine-1988-97",
@@ -7384,7 +7384,7 @@
     "key": "N90||Wolverine #97",
     "arc": "N90||Wolverine: bone claws and back"
    },
-   "seq": 60
+   "seq": 600
   },
   {
    "issueId": "uncanny-x-men-1981-328",
@@ -7412,7 +7412,7 @@
     "key": "N90||Uncanny X-Men #328",
     "arc": "N90||Return and Sabretooth"
    },
-   "seq": 50
+   "seq": 500
   },
   {
    "issueId": "generation-x-1994-12",
@@ -7440,7 +7440,7 @@
     "key": "N90||Generation X #12",
     "arc": "N90||Generation X"
    },
-   "seq": 20
+   "seq": 200
   },
   {
    "issueId": "x-man-1995-12",
@@ -7470,7 +7470,7 @@
     "key": "N90||X-Man #12",
     "arc": "N90||X-Man"
    },
-   "seq": 30
+   "seq": 300
   },
   {
    "issueId": "cable-1993-28",
@@ -7500,7 +7500,7 @@
     "key": "N90||Cable #28",
     "arc": "N90||Cable: Nicieza and Loeb"
    },
-   "seq": 10
+   "seq": 100
   },
   {
    "issueId": "x-men-1991-49",
@@ -7528,7 +7528,7 @@
     "key": "N90||X-Men (1991) #49",
     "arc": "N90||Return and Sabretooth"
    },
-   "seq": 40
+   "seq": 400
   },
   {
    "issueId": "wolverine-1988-98",
@@ -7558,7 +7558,7 @@
     "key": "N90||Wolverine #98",
     "arc": "N90||Wolverine: bone claws and back"
    },
-   "seq": 50
+   "seq": 500
   },
   {
    "issueId": "generation-x-1994-13",
@@ -7585,7 +7585,7 @@
     "key": "N90||Generation X #13",
     "arc": "N90||Generation X"
    },
-   "seq": 20
+   "seq": 200
   },
   {
    "issueId": "x-man-1995-13",
@@ -7615,7 +7615,7 @@
     "key": "N90||X-Man #13",
     "arc": "N90||X-Man"
    },
-   "seq": 30
+   "seq": 300
   },
   {
    "issueId": "cable-1993-29",
@@ -7645,7 +7645,7 @@
     "key": "N90||Cable #29",
     "arc": "N90||Cable: Nicieza and Loeb"
    },
-   "seq": 10
+   "seq": 100
   },
   {
    "issueId": "x-men-1991-50",
@@ -7673,7 +7673,7 @@
     "key": "N90||X-Men (1991) #50",
     "arc": "N90||Return and Sabretooth"
    },
-   "seq": 40
+   "seq": 400
   },
   {
    "issueId": "wolverine-1988-99",
@@ -7703,7 +7703,7 @@
     "key": "N90||Wolverine #99",
     "arc": "N90||Wolverine: bone claws and back"
    },
-   "seq": 50
+   "seq": 500
   },
   {
    "issueId": "generation-x-1994-14",
@@ -7730,7 +7730,7 @@
     "key": "N90||Generation X #14",
     "arc": "N90||Generation X"
    },
-   "seq": 20
+   "seq": 200
   },
   {
    "issueId": "x-man-1995-14",
@@ -7761,7 +7761,7 @@
     "key": "N90||X-Man #14",
     "arc": "N90||X-Man"
    },
-   "seq": 30
+   "seq": 300
   },
   {
    "issueId": "cable-1993-30",
@@ -7792,7 +7792,7 @@
     "key": "N90||Cable #30",
     "arc": "N90||Cable: Nicieza and Loeb"
    },
-   "seq": 10
+   "seq": 100
   },
   {
    "issueId": "wolverine-1988-100",
@@ -7822,7 +7822,7 @@
     "key": "N90||Wolverine #100",
     "arc": "N90||Wolverine: bone claws and back"
    },
-   "seq": 40
+   "seq": 400
   },
   {
    "issueId": "generation-x-1994-15",
@@ -7850,7 +7850,7 @@
     "key": "N90||Generation X #15",
     "arc": "N90||Generation X"
    },
-   "seq": 20
+   "seq": 200
   },
   {
    "issueId": "x-man-1995-15",
@@ -7881,7 +7881,7 @@
     "key": "N90||X-Man #15",
     "arc": "N90||X-Man"
    },
-   "seq": 30
+   "seq": 300
   },
   {
    "issueId": "cable-1993-31",
@@ -7912,7 +7912,7 @@
     "key": "N90||Cable #31",
     "arc": "N90||Cable: Nicieza and Loeb"
    },
-   "seq": 10
+   "seq": 100
   },
   {
    "issueId": "wolverine-1988-101",
@@ -7942,7 +7942,7 @@
     "key": "N90||Wolverine #101",
     "arc": "N90||Wolverine: bone claws and back"
    },
-   "seq": 40
+   "seq": 400
   },
   {
    "issueId": "uncanny-x-men-1981-333",
@@ -7969,7 +7969,7 @@
     "key": "N90||Uncanny X-Men #333",
     "arc": "N90||Onslaught"
    },
-   "seq": 10
+   "seq": 100
   },
   {
    "issueId": "x-men-1991-53",
@@ -7997,7 +7997,7 @@
     "key": "N90||X-Men (1991) #53",
     "arc": "N90||Onslaught"
    },
-   "seq": 40
+   "seq": 400
   },
   {
    "issueId": "generation-x-1994-16",
@@ -8025,7 +8025,7 @@
     "key": "N90||Generation X #16",
     "arc": "N90||Generation X"
    },
-   "seq": 30
+   "seq": 300
   },
   {
    "issueId": "x-man-1995-16",
@@ -8055,7 +8055,7 @@
     "key": "N90||X-Man #16",
     "arc": "N90||X-Man"
    },
-   "seq": 50
+   "seq": 500
   },
   {
    "issueId": "cable-1993-32",
@@ -8085,7 +8085,7 @@
     "key": "N90||Cable #32",
     "arc": "N90||Cable: Nicieza and Loeb"
    },
-   "seq": 20
+   "seq": 200
   },
   {
    "issueId": "wolverine-1988-102",
@@ -8115,7 +8115,7 @@
     "key": "N90||Wolverine #102",
     "arc": "N90||Wolverine: bone claws and back"
    },
-   "seq": 60
+   "seq": 600
   },
   {
    "issueId": "uncanny-x-men-1981-334",
@@ -8142,7 +8142,7 @@
     "key": "N90||Uncanny X-Men #334",
     "arc": "N90||Onslaught"
    },
-   "seq": 10
+   "seq": 100
   },
   {
    "issueId": "x-men-1991-54",
@@ -8170,7 +8170,7 @@
     "key": "N90||X-Men (1991) #54",
     "arc": "N90||Onslaught"
    },
-   "seq": 40
+   "seq": 400
   },
   {
    "issueId": "generation-x-1994-17",
@@ -8198,7 +8198,7 @@
     "key": "N90||Generation X #17",
     "arc": "N90||Generation X"
    },
-   "seq": 30
+   "seq": 300
   },
   {
    "issueId": "x-man-1995-17",
@@ -8228,7 +8228,7 @@
     "key": "N90||X-Man #17",
     "arc": "N90||X-Man"
    },
-   "seq": 50
+   "seq": 500
   },
   {
    "issueId": "cable-1993-33",
@@ -8259,7 +8259,7 @@
     "key": "N90||Cable #33",
     "arc": "N90||Cable: Nicieza and Loeb"
    },
-   "seq": 20
+   "seq": 200
   },
   {
    "issueId": "wolverine-1988-103",
@@ -8289,7 +8289,7 @@
     "key": "N90||Wolverine #103",
     "arc": "N90||Wolverine: bone claws and back"
    },
-   "seq": 60
+   "seq": 600
   },
   {
    "issueId": "onslaught-x-men-1996-1",
@@ -8318,7 +8318,7 @@
     "key": "N90||Onslaught: X-Men #1",
     "arc": "N90||Onslaught"
    },
-   "seq": 10
+   "seq": 100
   },
   {
    "issueId": "uncanny-x-men-1981-335",
@@ -8345,7 +8345,7 @@
     "key": "N90||Uncanny X-Men #335",
     "arc": "N90||Onslaught"
    },
-   "seq": 20
+   "seq": 200
   },
   {
    "issueId": "x-men-1991-55",
@@ -8372,7 +8372,7 @@
     "key": "N90||X-Men (1991) #55",
     "arc": "N90||Onslaught"
    },
-   "seq": 60
+   "seq": 600
   },
   {
    "issueId": "generation-x-1994-18",
@@ -8399,7 +8399,7 @@
     "key": "N90||Generation X #18",
     "arc": "N90||Generation X"
    },
-   "seq": 40
+   "seq": 400
   },
   {
    "issueId": "x-man-1995-18",
@@ -8429,7 +8429,7 @@
     "key": "N90||X-Man #18",
     "arc": "N90||X-Man"
    },
-   "seq": 50
+   "seq": 500
   },
   {
    "issueId": "cable-1993-34",
@@ -8459,7 +8459,7 @@
     "key": "N90||Cable #34",
     "arc": "N90||Cable: Nicieza and Loeb"
    },
-   "seq": 30
+   "seq": 300
   },
   {
    "issueId": "wolverine-1988-104",
@@ -8489,7 +8489,7 @@
     "key": "N90||Wolverine #104",
     "arc": "N90||Wolverine: bone claws and back"
    },
-   "seq": 70
+   "seq": 700
   },
   {
    "issueId": "uncanny-x-men-1981-336",
@@ -8516,7 +8516,7 @@
     "key": "N90||Uncanny X-Men #336",
     "arc": "N90||Onslaught"
    },
-   "seq": 10
+   "seq": 100
   },
   {
    "issueId": "x-men-1991-56",
@@ -8544,7 +8544,7 @@
     "key": "N90||X-Men (1991) #56",
     "arc": "N90||Onslaught"
    },
-   "seq": 50
+   "seq": 500
   },
   {
    "issueId": "generation-x-1994-19",
@@ -8571,7 +8571,7 @@
     "key": "N90||Generation X #19",
     "arc": "N90||Generation X"
    },
-   "seq": 30
+   "seq": 300
   },
   {
    "issueId": "x-man-1995-19",
@@ -8601,7 +8601,7 @@
     "key": "N90||X-Man #19",
     "arc": "N90||X-Man"
    },
-   "seq": 40
+   "seq": 400
   },
   {
    "issueId": "cable-1993-35",
@@ -8631,7 +8631,7 @@
     "key": "N90||Cable #35",
     "arc": "N90||Cable: Nicieza and Loeb"
    },
-   "seq": 20
+   "seq": 200
   },
   {
    "issueId": "wolverine-1988-105",
@@ -8661,7 +8661,7 @@
     "key": "N90||Wolverine #105",
     "arc": "N90||Wolverine: bone claws and back"
    },
-   "seq": 60
+   "seq": 600
   },
   {
    "issueId": "onslaught-marvel-universe-1996-1",
@@ -8691,7 +8691,7 @@
     "key": "N90||Onslaught: Marvel Universe #1",
     "arc": "N90||Onslaught"
    },
-   "seq": 10
+   "seq": 100
   },
   {
    "issueId": "uncanny-x-men-1981-337",
@@ -8718,7 +8718,7 @@
     "key": "N90||Uncanny X-Men #337",
     "arc": "N90||Onslaught"
    },
-   "seq": 20
+   "seq": 200
   },
   {
    "issueId": "x-men-1991-57",
@@ -8746,7 +8746,7 @@
     "key": "N90||X-Men (1991) #57",
     "arc": "N90||Onslaught"
    },
-   "seq": 60
+   "seq": 600
   },
   {
    "issueId": "wolverine-1988-annual-1996",
@@ -8779,7 +8779,7 @@
     "key": "N90||Wolverine Annual '96 (Blood Hungry)",
     "arc": "N90||Wolverine: bone claws and back"
    },
-   "seq": 80
+   "seq": 800
   },
   {
    "issueId": "generation-x-1994-20",
@@ -8806,7 +8806,7 @@
     "key": "N90||Generation X #20",
     "arc": "N90||Generation X"
    },
-   "seq": 40
+   "seq": 400
   },
   {
    "issueId": "x-man-1995-20",
@@ -8836,7 +8836,7 @@
     "key": "N90||X-Man #20",
     "arc": "N90||X-Man"
    },
-   "seq": 70
+   "seq": 700
   },
   {
    "issueId": "cable-1993-36",
@@ -8866,7 +8866,7 @@
     "key": "N90||Cable #36",
     "arc": "N90||Cable: Nicieza and Loeb"
    },
-   "seq": 30
+   "seq": 300
   },
   {
    "issueId": "wolverine-1988-106",
@@ -8896,7 +8896,7 @@
     "key": "N90||Wolverine #106",
     "arc": "N90||Wolverine: bone claws and back"
    },
-   "seq": 90
+   "seq": 900
   },
   {
    "issueId": "generation-x-1994-annual-1996",
@@ -8923,7 +8923,7 @@
     "key": "N90||Generation X '96 Annual",
     "arc": "N90||Generation X annuals"
    },
-   "seq": 50
+   "seq": 500
   },
   {
    "issueId": "uncanny-x-men-1981-annual-1996",
@@ -8952,7 +8952,7 @@
     "key": "N90||Uncanny X-Men '96 Annual",
     "arc": "N90||Uncanny X-Men annuals"
    },
-   "seq": 70
+   "seq": 700
   },
   {
    "issueId": "x-force-cable-annual-1995-1996",
@@ -8982,7 +8982,7 @@
     "key": "N90||X-Force and Cable '96 Annual",
     "arc": "N90||X-Force annuals"
    },
-   "seq": 50
+   "seq": 500
   },
   {
    "issueId": "x-man-1995-annual-1996",
@@ -9011,7 +9011,7 @@
     "key": "N90||X-Man '96 Annual",
     "arc": "N90||X-Man annuals"
    },
-   "seq": 40
+   "seq": 400
   },
   {
    "issueId": "x-men-1991-annual-1996",
@@ -9039,7 +9039,7 @@
     "key": "N90||X-Men (1991) '96 Annual",
     "arc": "N90||X-Men (1991) annuals"
    },
-   "seq": 60
+   "seq": 600
   },
   {
    "issueId": "generation-x-1994-21",
@@ -9066,7 +9066,7 @@
     "key": "N90||Generation X #21",
     "arc": "N90||Generation X"
    },
-   "seq": 20
+   "seq": 200
   },
   {
    "issueId": "x-man-1995-21",
@@ -9096,7 +9096,7 @@
     "key": "N90||X-Man #21",
     "arc": "N90||X-Man"
    },
-   "seq": 30
+   "seq": 300
   },
   {
    "issueId": "cable-1993-37",
@@ -9126,7 +9126,7 @@
     "key": "N90||Cable #37",
     "arc": "N90||Cable: Nicieza and Loeb"
    },
-   "seq": 10
+   "seq": 100
   },
   {
    "issueId": "wolverine-1988-107",
@@ -9156,7 +9156,7 @@
     "key": "N90||Wolverine #107",
     "arc": "N90||Wolverine: bone claws and back"
    },
-   "seq": 40
+   "seq": 400
   },
   {
    "issueId": "generation-x-1994-22",
@@ -9184,7 +9184,7 @@
     "key": "N90||Generation X #22",
     "arc": "N90||Generation X"
    },
-   "seq": 20
+   "seq": 200
   },
   {
    "issueId": "x-man-1995-22",
@@ -9215,7 +9215,7 @@
     "key": "N90||X-Man #22",
     "arc": "N90||X-Man"
    },
-   "seq": 30
+   "seq": 300
   },
   {
    "issueId": "cable-1993-38",
@@ -9245,7 +9245,7 @@
     "key": "N90||Cable #38",
     "arc": "N90||Cable: Nicieza and Loeb"
    },
-   "seq": 10
+   "seq": 100
   },
   {
    "issueId": "deadpool-1997-1",
@@ -9273,7 +9273,7 @@
     "key": "N90||Deadpool #1",
     "arc": "N90||Deadpool: Joe Kelly run"
    },
-   "seq": 50
+   "seq": 500
   },
   {
    "issueId": "generation-x-1994-23",
@@ -9300,7 +9300,7 @@
     "key": "N90||Generation X #23",
     "arc": "N90||Generation X"
    },
-   "seq": 20
+   "seq": 200
   },
   {
    "issueId": "x-man-1995-23",
@@ -9331,7 +9331,7 @@
     "key": "N90||X-Man #23",
     "arc": "N90||X-Man"
    },
-   "seq": 30
+   "seq": 300
   },
   {
    "issueId": "cable-1993-39",
@@ -9361,7 +9361,7 @@
     "key": "N90||Cable #39",
     "arc": "N90||Cable: Nicieza and Loeb"
    },
-   "seq": 10
+   "seq": 100
   },
   {
    "issueId": "wolverine-1988-108",
@@ -9391,7 +9391,7 @@
     "key": "N90||Wolverine #108",
     "arc": "N90||Wolverine: bone claws and back"
    },
-   "seq": 40
+   "seq": 400
   },
   {
    "issueId": "deadpool-1997-2",
@@ -9418,7 +9418,7 @@
     "key": "N90||Deadpool #2",
     "arc": "N90||Deadpool: Joe Kelly run"
    },
-   "seq": 40
+   "seq": 400
   },
   {
    "issueId": "generation-x-1994-24",
@@ -9446,7 +9446,7 @@
     "key": "N90||Generation X #24",
     "arc": "N90||Generation X"
    },
-   "seq": 20
+   "seq": 200
   },
   {
    "issueId": "x-man-1995-24",
@@ -9476,7 +9476,7 @@
     "key": "N90||X-Man #24",
     "arc": "N90||X-Man"
    },
-   "seq": 30
+   "seq": 300
   },
   {
    "issueId": "cable-1993-40",
@@ -9506,7 +9506,7 @@
     "key": "N90||Cable #40",
     "arc": "N90||Cable: Nicieza and Loeb"
    },
-   "seq": 10
+   "seq": 100
   },
   {
    "issueId": "wolverine-1988-109",
@@ -9536,7 +9536,7 @@
     "key": "N90||Wolverine #109",
     "arc": "N90||Wolverine: bone claws and back"
    },
-   "seq": 60
+   "seq": 600
   },
   {
    "issueId": "deadpool-1997-3",
@@ -9563,7 +9563,7 @@
     "key": "N90||Deadpool #3",
     "arc": "N90||Deadpool: Joe Kelly run"
    },
-   "seq": 50
+   "seq": 500
   },
   {
    "issueId": "generation-x-1994-25",
@@ -9590,7 +9590,7 @@
     "key": "N90||Generation X #25",
     "arc": "N90||Generation X"
    },
-   "seq": 20
+   "seq": 200
   },
   {
    "issueId": "x-man-1995-25",
@@ -9621,7 +9621,7 @@
     "key": "N90||X-Man #25",
     "arc": "N90||X-Man"
    },
-   "seq": 30
+   "seq": 300
   },
   {
    "issueId": "cable-1993-41",
@@ -9651,7 +9651,7 @@
     "key": "N90||Cable #41",
     "arc": "N90||Cable: Nicieza and Loeb"
    },
-   "seq": 10
+   "seq": 100
   },
   {
    "issueId": "wolverine-1988-110",
@@ -9681,7 +9681,7 @@
     "key": "N90||Wolverine #110",
     "arc": "N90||Wolverine: bone claws and back"
    },
-   "seq": 50
+   "seq": 500
   },
   {
    "issueId": "generation-x-1994-26",
@@ -9709,7 +9709,7 @@
     "key": "N90||Generation X #26",
     "arc": "N90||Operation: Zero Tolerance"
    },
-   "seq": 20
+   "seq": 200
   },
   {
    "issueId": "deadpool-1997-4",
@@ -9736,7 +9736,7 @@
     "key": "N90||Deadpool #4",
     "arc": "N90||Deadpool: Joe Kelly run"
    },
-   "seq": 50
+   "seq": 500
   },
   {
    "issueId": "x-man-1995-26",
@@ -9766,7 +9766,7 @@
     "key": "N90||X-Man #26",
     "arc": "N90||X-Man"
    },
-   "seq": 30
+   "seq": 300
   },
   {
    "issueId": "cable-1993-42",
@@ -9796,7 +9796,7 @@
     "key": "N90||Cable #42",
     "arc": "N90||Cable: Nicieza and Loeb"
    },
-   "seq": 10
+   "seq": 100
   },
   {
    "issueId": "wolverine-1988-111",
@@ -9826,7 +9826,7 @@
     "key": "N90||Wolverine #111",
     "arc": "N90||Wolverine: bone claws and back"
    },
-   "seq": 40
+   "seq": 400
   },
   {
    "issueId": "deadpool-1997-5",
@@ -9854,7 +9854,7 @@
     "key": "N90||Deadpool #5",
     "arc": "N90||Deadpool: Joe Kelly run"
    },
-   "seq": 40
+   "seq": 400
   },
   {
    "issueId": "x-man-1995-27",
@@ -9884,7 +9884,7 @@
     "key": "N90||X-Man #27",
     "arc": "N90||X-Man"
    },
-   "seq": 30
+   "seq": 300
   },
   {
    "issueId": "cable-1993-43",
@@ -9916,7 +9916,7 @@
     "key": "N90||Cable #43",
     "arc": "N90||Cable: Nicieza and Loeb"
    },
-   "seq": 10
+   "seq": 100
   },
   {
    "issueId": "wolverine-1988-112",
@@ -9946,7 +9946,7 @@
     "key": "N90||Wolverine #112",
     "arc": "N90||Wolverine: bone claws and back"
    },
-   "seq": 40
+   "seq": 400
   },
   {
    "issueId": "x-men-1991-65",
@@ -9973,7 +9973,7 @@
     "key": "N90||X-Men (1991) #65",
     "arc": "N90||Operation: Zero Tolerance"
    },
-   "seq": 20
+   "seq": 200
   },
   {
    "issueId": "deadpool-1997-6",
@@ -10000,7 +10000,7 @@
     "key": "N90||Deadpool #6",
     "arc": "N90||Deadpool: Joe Kelly run"
    },
-   "seq": 60
+   "seq": 600
   },
   {
    "issueId": "x-man-1995-28",
@@ -10030,7 +10030,7 @@
     "key": "N90||X-Man #28",
     "arc": "N90||X-Man"
    },
-   "seq": 30
+   "seq": 300
   },
   {
    "issueId": "cable-1993-44",
@@ -10061,7 +10061,7 @@
     "key": "N90||Cable #44",
     "arc": "N90||Cable: Nicieza and Loeb"
    },
-   "seq": 10
+   "seq": 100
   },
   {
    "id": "gap-cable-45-gap-note",
@@ -10075,7 +10075,7 @@
    "date": {
     "cover": "1997-06"
    },
-   "seq": 15
+   "seq": 150
   },
   {
    "issueId": "wolverine-1988-113",
@@ -10105,7 +10105,7 @@
     "key": "N90||Wolverine #113",
     "arc": "N90||Wolverine: bone claws and back"
    },
-   "seq": 50
+   "seq": 500
   },
   {
    "issueId": "cable-1993-minus-1",
@@ -10137,7 +10137,7 @@
     "key": "N90||Cable #-1",
     "arc": "N90||Cable solo"
    },
-   "seq": 10
+   "seq": 100
   },
   {
    "issueId": "deadpool-1997-minus-1",
@@ -10168,7 +10168,7 @@
    "flags": [
     "SPECIAL_NUMBERING"
    ],
-   "seq": 20
+   "seq": 200
   },
   {
    "issueId": "wolverine-1988-minus-1",
@@ -10200,7 +10200,7 @@
     "key": "N90||Wolverine #-1",
     "arc": "N90||Wolverine: Patch and beyond"
    },
-   "seq": 30
+   "seq": 300
   },
   {
    "issueId": "x-force-1991-67",
@@ -10227,7 +10227,7 @@
     "key": "N90||X-Force #67",
     "arc": "N90||Operation: Zero Tolerance"
    },
-   "seq": 40
+   "seq": 400
   },
   {
    "issueId": "deadpool-1997-7",
@@ -10254,7 +10254,7 @@
     "key": "N90||Deadpool #7",
     "arc": "N90||Deadpool: Joe Kelly run"
    },
-   "seq": 80
+   "seq": 800
   },
   {
    "issueId": "x-man-1995-29",
@@ -10284,7 +10284,7 @@
     "key": "N90||X-Man #29",
     "arc": "N90||X-Man"
    },
-   "seq": 30
+   "seq": 300
   },
   {
    "issueId": "wolverine-1988-114",
@@ -10314,7 +10314,7 @@
     "key": "N90||Wolverine #114",
     "arc": "N90||Wolverine: bone claws and back"
    },
-   "seq": 70
+   "seq": 700
   },
   {
    "id": "gap-wolverine-115-gap-note",
@@ -10328,7 +10328,7 @@
    "date": {
     "cover": "1997-06"
    },
-   "seq": 75
+   "seq": 750
   },
   {
    "issueId": "x-men-1991-66",
@@ -10356,7 +10356,7 @@
     "key": "N90||X-Men (1991) #66",
     "arc": "N90||Operation: Zero Tolerance"
    },
-   "seq": 10
+   "seq": 100
   },
   {
    "issueId": "uncanny-x-men-1981-346",
@@ -10384,7 +10384,7 @@
     "key": "N90||Uncanny X-Men #346",
     "arc": "N90||Operation: Zero Tolerance"
    },
-   "seq": 20
+   "seq": 200
   },
   {
    "issueId": "wolverine-1988-115",
@@ -10411,7 +10411,7 @@
     "key": "N90||Wolverine #115",
     "arc": "N90||Operation: Zero Tolerance"
    },
-   "seq": 40
+   "seq": 400
   },
   {
    "id": "gap-wolverine-116-gap-note",
@@ -10425,7 +10425,7 @@
    "date": {
     "cover": "1997-08"
    },
-   "seq": 45
+   "seq": 450
   },
   {
    "issueId": "cable-1993-45",
@@ -10452,7 +10452,7 @@
     "key": "N90||Cable #45",
     "arc": "N90||Operation: Zero Tolerance"
    },
-   "seq": 50
+   "seq": 500
   },
   {
    "id": "gap-cable-46-gap-note",
@@ -10466,7 +10466,7 @@
    "date": {
     "cover": "1997-08"
    },
-   "seq": 55
+   "seq": 550
   },
   {
    "issueId": "generation-x-1994-27",
@@ -10496,7 +10496,7 @@
     "key": "N90||Generation X #27",
     "arc": "N90||Operation: Zero Tolerance"
    },
-   "seq": 20
+   "seq": 200
   },
   {
    "issueId": "deadpool-1997-8",
@@ -10526,7 +10526,7 @@
     "key": "N90||Deadpool #8",
     "arc": "N90||Deadpool: Joe Kelly run"
    },
-   "seq": 70
+   "seq": 700
   },
   {
    "issueId": "x-man-1995-30",
@@ -10557,7 +10557,7 @@
     "key": "N90||X-Man #30",
     "arc": "N90||X-Man"
    },
-   "seq": 20
+   "seq": 200
   },
   {
    "issueId": "x-men-1991-67",
@@ -10585,7 +10585,7 @@
     "key": "N90||X-Men (1991) #67",
     "arc": "N90||Operation: Zero Tolerance"
    },
-   "seq": 10
+   "seq": 100
   },
   {
    "issueId": "x-force-1991-68",
@@ -10612,7 +10612,7 @@
     "key": "N90||X-Force #68",
     "arc": "N90||Operation: Zero Tolerance"
    },
-   "seq": 60
+   "seq": 600
   },
   {
    "issueId": "wolverine-1988-116",
@@ -10639,7 +10639,7 @@
     "key": "N90||Wolverine #116",
     "arc": "N90||Operation: Zero Tolerance"
    },
-   "seq": 30
+   "seq": 300
   },
   {
    "id": "gap-wolverine-117-gap-note",
@@ -10653,7 +10653,7 @@
    "date": {
     "cover": "1997-09"
    },
-   "seq": 35
+   "seq": 350
   },
   {
    "issueId": "cable-1993-46",
@@ -10681,7 +10681,7 @@
     "key": "N90||Cable #46",
     "arc": "N90||Operation: Zero Tolerance"
    },
-   "seq": 40
+   "seq": 400
   },
   {
    "id": "gap-cable-47-gap-note",
@@ -10695,7 +10695,7 @@
    "date": {
     "cover": "1997-09"
    },
-   "seq": 45
+   "seq": 450
   },
   {
    "issueId": "generation-x-1994-28",
@@ -10723,7 +10723,7 @@
     "key": "N90||Generation X #28",
     "arc": "N90||Operation: Zero Tolerance"
    },
-   "seq": 50
+   "seq": 500
   },
   {
    "issueId": "deadpool-1997-9",
@@ -10751,7 +10751,7 @@
     "key": "N90||Deadpool #9",
     "arc": "N90||Deadpool: Joe Kelly run"
    },
-   "seq": 40
+   "seq": 400
   },
   {
    "issueId": "x-man-1995-31",
@@ -10781,7 +10781,7 @@
     "key": "N90||X-Man #31",
     "arc": "N90||X-Man"
    },
-   "seq": 10
+   "seq": 100
   },
   {
    "issueId": "x-men-1991-68",
@@ -10809,7 +10809,7 @@
     "key": "N90||X-Men (1991) #68",
     "arc": "N90||Operation: Zero Tolerance"
    },
-   "seq": 20
+   "seq": 200
   },
   {
    "issueId": "x-force-1991-69",
@@ -10836,7 +10836,7 @@
     "key": "N90||X-Force #69",
     "arc": "N90||Operation: Zero Tolerance"
    },
-   "seq": 50
+   "seq": 500
   },
   {
    "issueId": "wolverine-1988-117",
@@ -10863,7 +10863,7 @@
     "key": "N90||Wolverine #117",
     "arc": "N90||Operation: Zero Tolerance"
    },
-   "seq": 50
+   "seq": 500
   },
   {
    "id": "gap-wolverine-118-gap-note",
@@ -10877,7 +10877,7 @@
    "date": {
     "cover": "1997-10"
    },
-   "seq": 55
+   "seq": 550
   },
   {
    "issueId": "cable-1993-47",
@@ -10904,7 +10904,7 @@
     "key": "N90||Cable #47",
     "arc": "N90||Operation: Zero Tolerance"
    },
-   "seq": 60
+   "seq": 600
   },
   {
    "issueId": "generation-x-1994-29",
@@ -10931,7 +10931,7 @@
     "key": "N90||Generation X #29",
     "arc": "N90||Operation: Zero Tolerance"
    },
-   "seq": 70
+   "seq": 700
   },
   {
    "issueId": "wolverine-1988-annual-1997",
@@ -10962,7 +10962,7 @@
     "key": "N90||Wolverine Annual '97 (Roadkill)",
     "arc": "N90||Wolverine: bone claws and back"
    },
-   "seq": 10
+   "seq": 100
   },
   {
    "issueId": "deadpool-1997-10",
@@ -10989,7 +10989,7 @@
     "key": "N90||Deadpool #10",
     "arc": "N90||Deadpool: Joe Kelly run"
    },
-   "seq": 40
+   "seq": 400
   },
   {
    "issueId": "x-man-1995-32",
@@ -11019,7 +11019,7 @@
     "key": "N90||X-Man #32",
     "arc": "N90||X-Man"
    },
-   "seq": 20
+   "seq": 200
   },
   {
    "issueId": "cable-1993-48",
@@ -11049,7 +11049,7 @@
     "key": "N90||Cable #48",
     "arc": "N90||Cable: Ladronn and Robinson"
    },
-   "seq": 10
+   "seq": 100
   },
   {
    "issueId": "x-men-1991-69",
@@ -11077,7 +11077,7 @@
     "key": "N90||X-Men (1991) #69",
     "arc": "N90||Operation: Zero Tolerance"
    },
-   "seq": 30
+   "seq": 300
   },
   {
    "issueId": "x-force-1991-70",
@@ -11104,7 +11104,7 @@
     "key": "N90||X-Force #70",
     "arc": "N90||Operation: Zero Tolerance"
    },
-   "seq": 70
+   "seq": 700
   },
   {
    "issueId": "wolverine-1988-118",
@@ -11131,7 +11131,7 @@
     "key": "N90||Wolverine #118",
     "arc": "N90||Operation: Zero Tolerance"
    },
-   "seq": 50
+   "seq": 500
   },
   {
    "issueId": "generation-x-1994-30",
@@ -11158,7 +11158,7 @@
     "key": "N90||Generation X #30",
     "arc": "N90||Operation: Zero Tolerance"
    },
-   "seq": 60
+   "seq": 600
   },
   {
    "issueId": "generation-x-1994-annual-1997",
@@ -11185,7 +11185,7 @@
     "key": "N90||Generation X '97 Annual",
     "arc": "N90||Generation X annuals"
    },
-   "seq": 80
+   "seq": 800
   },
   {
    "issueId": "uncanny-x-men-1981-annual-1997",
@@ -11212,7 +11212,7 @@
     "key": "N90||Uncanny X-Men '97 Annual",
     "arc": "N90||Uncanny X-Men annuals"
    },
-   "seq": 30
+   "seq": 300
   },
   {
    "issueId": "x-force-cable-annual-1995-1997",
@@ -11240,7 +11240,7 @@
     "key": "N90||X-Force and Cable '97 Annual",
     "arc": "N90||X-Force annuals"
    },
-   "seq": 80
+   "seq": 800
   },
   {
    "issueId": "x-man-1995-annual-1997",
@@ -11267,7 +11267,7 @@
     "key": "N90||X-Man '97 Annual",
     "arc": "N90||X-Man annuals"
    },
-   "seq": 10
+   "seq": 100
   },
   {
    "issueId": "x-men-1991-annual-1997",
@@ -11294,7 +11294,7 @@
     "key": "N90||X-Men (1991) '97 Annual",
     "arc": "N90||X-Men (1991) annuals"
    },
-   "seq": 60
+   "seq": 600
   },
   {
    "issueId": "deadpool-1997-11",
@@ -11322,7 +11322,7 @@
     "key": "N90||Deadpool #11",
     "arc": "N90||Deadpool: Joe Kelly run"
    },
-   "seq": 60
+   "seq": 600
   },
   {
    "issueId": "x-man-1995-33",
@@ -11352,7 +11352,7 @@
     "key": "N90||X-Man #33",
     "arc": "N90||X-Man"
    },
-   "seq": 40
+   "seq": 400
   },
   {
    "issueId": "x-man-1995-34",
@@ -11382,7 +11382,7 @@
     "key": "N90||X-Man #34",
     "arc": "N90||X-Man"
    },
-   "seq": 30
+   "seq": 300
   },
   {
    "issueId": "cable-1993-49",
@@ -11412,7 +11412,7 @@
     "key": "N90||Cable #49",
     "arc": "N90||Cable: Ladronn and Robinson"
    },
-   "seq": 10
+   "seq": 100
   },
   {
    "issueId": "x-men-1991-70",
@@ -11439,7 +11439,7 @@
     "key": "N90||X-Men (1991) #70",
     "arc": "N90||Operation: Zero Tolerance"
    },
-   "seq": 30
+   "seq": 300
   },
   {
    "issueId": "generation-x-1994-31",
@@ -11466,7 +11466,7 @@
     "key": "N90||Generation X #31",
     "arc": "N90||Operation: Zero Tolerance"
    },
-   "seq": 90
+   "seq": 900
   },
   {
    "issueId": "deadpool-1997-12",
@@ -11493,7 +11493,7 @@
     "key": "N90||Deadpool #12",
     "arc": "N90||Deadpool: Joe Kelly run"
    },
-   "seq": 50
+   "seq": 500
   },
   {
    "issueId": "x-man-1995-35",
@@ -11524,7 +11524,7 @@
     "key": "N90||X-Man #35",
     "arc": "N90||X-Man"
    },
-   "seq": 40
+   "seq": 400
   },
   {
    "issueId": "cable-1993-50",
@@ -11554,7 +11554,7 @@
     "key": "N90||Cable #50",
     "arc": "N90||Cable: Ladronn and Robinson"
    },
-   "seq": 20
+   "seq": 200
   },
   {
    "issueId": "wolverine-1988-119",
@@ -11584,7 +11584,7 @@
     "key": "N90||Wolverine #119",
     "arc": "N90||Wolverine: bone claws and back"
    },
-   "seq": 50
+   "seq": 500
   },
   {
    "issueId": "uncanny-x-men-1981-350",
@@ -11613,7 +11613,7 @@
     "key": "N90||Uncanny X-Men #350",
     "arc": "N90||Seagle and Kelly era"
    },
-   "seq": 20
+   "seq": 200
   },
   {
    "issueId": "deadpool-1997-13",
@@ -11640,7 +11640,7 @@
     "key": "N90||Deadpool #13",
     "arc": "N90||Deadpool: Joe Kelly run"
    },
-   "seq": 60
+   "seq": 600
   },
   {
    "issueId": "x-man-1995-36",
@@ -11670,7 +11670,7 @@
     "key": "N90||X-Man #36",
     "arc": "N90||X-Man"
    },
-   "seq": 30
+   "seq": 300
   },
   {
    "issueId": "cable-1993-51",
@@ -11701,7 +11701,7 @@
     "key": "N90||Cable #51",
     "arc": "N90||Cable: Ladronn and Robinson"
    },
-   "seq": 20
+   "seq": 200
   },
   {
    "issueId": "wolverine-1988-120",
@@ -11731,7 +11731,7 @@
     "key": "N90||Wolverine #120",
     "arc": "N90||Wolverine: bone claws and back"
    },
-   "seq": 60
+   "seq": 600
   },
   {
    "issueId": "uncanny-x-men-1981-351",
@@ -11758,7 +11758,7 @@
     "key": "N90||Uncanny X-Men #351",
     "arc": "N90||Seagle and Kelly era"
    },
-   "seq": 40
+   "seq": 400
   },
   {
    "issueId": "deadpool-1997-14",
@@ -11785,7 +11785,7 @@
     "key": "N90||Deadpool #14",
     "arc": "N90||Deadpool: Joe Kelly run"
    },
-   "seq": 40
+   "seq": 400
   },
   {
    "issueId": "x-man-1995-37",
@@ -11815,7 +11815,7 @@
     "key": "N90||X-Man #37",
     "arc": "N90||X-Man"
    },
-   "seq": 30
+   "seq": 300
   },
   {
    "issueId": "cable-1993-52",
@@ -11845,7 +11845,7 @@
     "key": "N90||Cable #52",
     "arc": "N90||Cable: Ladronn and Robinson"
    },
-   "seq": 20
+   "seq": 200
   },
   {
    "issueId": "uncanny-x-men-1981-352",
@@ -11877,7 +11877,7 @@
     "key": "N90||Uncanny X-Men #352",
     "arc": "N90||Seagle and Kelly era"
    },
-   "seq": 30
+   "seq": 300
   },
   {
    "issueId": "deadpool-1997-15",
@@ -11904,7 +11904,7 @@
     "key": "N90||Deadpool #15",
     "arc": "N90||Deadpool: Joe Kelly run"
    },
-   "seq": 40
+   "seq": 400
   },
   {
    "issueId": "x-man-1995-38",
@@ -11935,7 +11935,7 @@
     "key": "N90||X-Man #38",
     "arc": "N90||X-Man"
    },
-   "seq": 30
+   "seq": 300
   },
   {
    "issueId": "cable-1993-53",
@@ -11965,7 +11965,7 @@
     "key": "N90||Cable #53",
     "arc": "N90||Cable: Ladronn and Robinson"
    },
-   "seq": 10
+   "seq": 100
   },
   {
    "issueId": "wolverine-1988-121",
@@ -11995,7 +11995,7 @@
     "key": "N90||Wolverine #121",
     "arc": "N90||Wolverine: bone claws and back"
    },
-   "seq": 50
+   "seq": 500
   },
   {
    "issueId": "uncanny-x-men-1981-353",
@@ -12022,7 +12022,7 @@
     "key": "N90||Uncanny X-Men #353",
     "arc": "N90||Seagle and Kelly era"
    },
-   "seq": 10
+   "seq": 100
   },
   {
    "issueId": "deadpool-1997-16",
@@ -12049,7 +12049,7 @@
     "key": "N90||Deadpool #16",
     "arc": "N90||Deadpool: Joe Kelly run"
    },
-   "seq": 40
+   "seq": 400
   },
   {
    "issueId": "x-man-1995-39",
@@ -12079,7 +12079,7 @@
     "key": "N90||X-Man #39",
     "arc": "N90||X-Man"
    },
-   "seq": 30
+   "seq": 300
   },
   {
    "issueId": "cable-1993-54",
@@ -12109,7 +12109,7 @@
     "key": "N90||Cable #54",
     "arc": "N90||Cable: Ladronn and Robinson"
    },
-   "seq": 10
+   "seq": 100
   },
   {
    "issueId": "wolverine-1988-122",
@@ -12139,7 +12139,7 @@
     "key": "N90||Wolverine #122",
     "arc": "N90||Wolverine: bone claws and back"
    },
-   "seq": 50
+   "seq": 500
   },
   {
    "issueId": "uncanny-x-men-1981-354",
@@ -12166,7 +12166,7 @@
     "key": "N90||Uncanny X-Men #354",
     "arc": "N90||Seagle and Kelly era"
    },
-   "seq": 20
+   "seq": 200
   },
   {
    "issueId": "deadpool-1997-17",
@@ -12193,7 +12193,7 @@
     "key": "N90||Deadpool #17",
     "arc": "N90||Deadpool: Joe Kelly run"
    },
-   "seq": 50
+   "seq": 500
   },
   {
    "issueId": "x-man-1995-40",
@@ -12223,7 +12223,7 @@
     "key": "N90||X-Man #40",
     "arc": "N90||X-Man"
    },
-   "seq": 30
+   "seq": 300
   },
   {
    "issueId": "cable-1993-55",
@@ -12253,7 +12253,7 @@
     "key": "N90||Cable #55",
     "arc": "N90||Cable: Ladronn and Robinson"
    },
-   "seq": 10
+   "seq": 100
   },
   {
    "issueId": "uncanny-x-men-1981-355",
@@ -12280,7 +12280,7 @@
     "key": "N90||Uncanny X-Men #355",
     "arc": "N90||Seagle and Kelly era"
    },
-   "seq": 20
+   "seq": 200
   },
   {
    "issueId": "x-man-1995-41",
@@ -12310,7 +12310,7 @@
     "key": "N90||X-Man #41",
     "arc": "N90||X-Man"
    },
-   "seq": 30
+   "seq": 300
   },
   {
    "issueId": "cable-1993-56",
@@ -12340,7 +12340,7 @@
     "key": "N90||Cable #56",
     "arc": "N90||Cable: Ladronn and Robinson"
    },
-   "seq": 10
+   "seq": 100
   },
   {
    "issueId": "wolverine-1988-123",
@@ -12370,7 +12370,7 @@
     "key": "N90||Wolverine #123",
     "arc": "N90||Wolverine: bone claws and back"
    },
-   "seq": 50
+   "seq": 500
   },
   {
    "issueId": "uncanny-x-men-1981-356",
@@ -12397,7 +12397,7 @@
     "key": "N90||Uncanny X-Men #356",
     "arc": "N90||Seagle and Kelly era"
    },
-   "seq": 20
+   "seq": 200
   },
   {
    "issueId": "deadpool-1997-18",
@@ -12424,7 +12424,7 @@
     "key": "N90||Deadpool #18",
     "arc": "N90||Deadpool: Joe Kelly run"
    },
-   "seq": 40
+   "seq": 400
   },
   {
    "issueId": "x-man-1995-42",
@@ -12454,7 +12454,7 @@
     "key": "N90||X-Man #42",
     "arc": "N90||X-Man"
    },
-   "seq": 30
+   "seq": 300
   },
   {
    "issueId": "cable-1993-57",
@@ -12484,7 +12484,7 @@
     "key": "N90||Cable #57",
     "arc": "N90||Cable: Ladronn and Robinson"
    },
-   "seq": 10
+   "seq": 100
   },
   {
    "issueId": "wolverine-1988-124",
@@ -12514,7 +12514,7 @@
     "key": "N90||Wolverine #124",
     "arc": "N90||Wolverine: bone claws and back"
    },
-   "seq": 50
+   "seq": 500
   },
   {
    "issueId": "uncanny-x-men-1981-357",
@@ -12541,7 +12541,7 @@
     "key": "N90||Uncanny X-Men #357",
     "arc": "N90||Seagle and Kelly era"
    },
-   "seq": 20
+   "seq": 200
   },
   {
    "issueId": "uncanny-x-men-fantastic-four-annual-1998-1998",
@@ -12569,7 +12569,7 @@
     "key": "N90||Uncanny X-Men / Fantastic Four '98 Annual",
     "arc": "N90||Uncanny X-Men annuals"
    },
-   "seq": 40
+   "seq": 400
   },
   {
    "issueId": "x-men-dr-doom-annual-1998-1998",
@@ -12596,7 +12596,7 @@
     "key": "N90||X-Men / Dr. Doom '98 Annual",
     "arc": "N90||X-Men annuals"
    },
-   "seq": 60
+   "seq": 600
   },
   {
    "issueId": "deadpool-1997-19",
@@ -12623,7 +12623,7 @@
     "key": "N90||Deadpool #19",
     "arc": "N90||Deadpool: Joe Kelly run"
    },
-   "seq": 40
+   "seq": 400
   },
   {
    "issueId": "x-man-1995-43",
@@ -12653,7 +12653,7 @@
     "key": "N90||X-Man #43",
     "arc": "N90||X-Man"
    },
-   "seq": 30
+   "seq": 300
   },
   {
    "issueId": "cable-1993-58",
@@ -12684,7 +12684,7 @@
     "key": "N90||Cable #58",
     "arc": "N90||Cable: Ladronn and Robinson"
    },
-   "seq": 10
+   "seq": 100
   },
   {
    "issueId": "wolverine-1988-125",
@@ -12714,7 +12714,7 @@
     "key": "N90||Wolverine #125",
     "arc": "N90||Wolverine: bone claws and back"
    },
-   "seq": 40
+   "seq": 400
   },
   {
    "issueId": "uncanny-x-men-1981-358",
@@ -12741,7 +12741,7 @@
     "key": "N90||Uncanny X-Men #358",
     "arc": "N90||Seagle and Kelly era"
    },
-   "seq": 20
+   "seq": 200
   },
   {
    "issueId": "deadpool-1997-20",
@@ -12768,7 +12768,7 @@
     "key": "N90||Deadpool #20",
     "arc": "N90||Deadpool: Joe Kelly run"
    },
-   "seq": 50
+   "seq": 500
   },
   {
    "issueId": "x-man-1995-44",
@@ -12798,7 +12798,7 @@
     "key": "N90||X-Man #44",
     "arc": "N90||X-Man"
    },
-   "seq": 30
+   "seq": 300
   },
   {
    "issueId": "cable-1993-59",
@@ -12828,7 +12828,7 @@
     "key": "N90||Cable #59",
     "arc": "N90||Cable: Ladronn and Robinson"
    },
-   "seq": 10
+   "seq": 100
   },
   {
    "issueId": "uncanny-x-men-1981-359",
@@ -12857,7 +12857,7 @@
     "key": "N90||Uncanny X-Men #359",
     "arc": "N90||Seagle and Kelly era"
    },
-   "seq": 20
+   "seq": 200
   },
   {
    "issueId": "deadpool-1997-21",
@@ -12884,7 +12884,7 @@
     "key": "N90||Deadpool #21",
     "arc": "N90||Deadpool: Joe Kelly run"
    },
-   "seq": 40
+   "seq": 400
   },
   {
    "issueId": "x-man-1995-45",
@@ -12914,7 +12914,7 @@
     "key": "N90||X-Man #45",
     "arc": "N90||X-Man"
    },
-   "seq": 10
+   "seq": 100
   },
   {
    "issueId": "cable-1993-60",
@@ -12944,7 +12944,7 @@
     "key": "N90||Cable #60",
     "arc": "N90||Cable: Ladronn and Robinson"
    },
-   "seq": 10
+   "seq": 100
   },
   {
    "issueId": "wolverine-1988-126",
@@ -12974,7 +12974,7 @@
     "key": "N90||Wolverine #126",
     "arc": "N90||Wolverine: bone claws and back"
    },
-   "seq": 60
+   "seq": 600
   },
   {
    "issueId": "uncanny-x-men-1981-360",
@@ -13001,7 +13001,7 @@
     "key": "N90||Uncanny X-Men #360",
     "arc": "N90||Seagle and Kelly era"
    },
-   "seq": 20
+   "seq": 200
   },
   {
    "issueId": "deadpool-1997-22",
@@ -13028,7 +13028,7 @@
     "key": "N90||Deadpool #22",
     "arc": "N90||Deadpool: Joe Kelly run"
    },
-   "seq": 60
+   "seq": 600
   },
   {
    "issueId": "x-man-1995-46",
@@ -13058,7 +13058,7 @@
     "key": "N90||X-Man #46",
     "arc": "N90||X-Man"
    },
-   "seq": 40
+   "seq": 400
   },
   {
    "issueId": "cable-1993-61",
@@ -13088,7 +13088,7 @@
     "key": "N90||Cable #61",
     "arc": "N90||Cable: Ladronn and Robinson"
    },
-   "seq": 50
+   "seq": 500
   },
   {
    "issueId": "wolverine-1988-127",
@@ -13123,7 +13123,7 @@
     "key": "N90||Wolverine #127",
     "arc": "N90||Wolverine: bone claws and back"
    },
-   "seq": 50
+   "seq": 500
   },
   {
    "issueId": "uncanny-x-men-1981-361",
@@ -13150,7 +13150,7 @@
     "key": "N90||Uncanny X-Men #361",
     "arc": "N90||Seagle and Kelly era"
    },
-   "seq": 20
+   "seq": 200
   },
   {
    "issueId": "deadpool-death-annual-1998-1998",
@@ -13177,7 +13177,7 @@
     "key": "N90||Deadpool Deadpool/Death Annual '98",
     "arc": "N90||Deadpool: Joe Kelly run"
    },
-   "seq": 50
+   "seq": 500
   },
   {
    "issueId": "deadpool-1997-23",
@@ -13204,7 +13204,7 @@
     "key": "N90||Deadpool #23",
     "arc": "N90||Deadpool: Joe Kelly run"
    },
-   "seq": 50
+   "seq": 500
   },
   {
    "issueId": "x-man-1995-47",
@@ -13234,7 +13234,7 @@
     "key": "N90||X-Man #47",
     "arc": "N90||X-Man"
    },
-   "seq": 40
+   "seq": 400
   },
   {
    "issueId": "cable-1993-62",
@@ -13264,7 +13264,7 @@
     "key": "N90||Cable #62",
     "arc": "N90||Cable: Ladronn and Robinson"
    },
-   "seq": 20
+   "seq": 200
   },
   {
    "issueId": "wolverine-1988-128",
@@ -13295,7 +13295,7 @@
     "key": "N90||Wolverine #128",
     "arc": "N90||Wolverine: bone claws and back"
    },
-   "seq": 60
+   "seq": 600
   },
   {
    "issueId": "uncanny-x-men-1981-362",
@@ -13322,7 +13322,7 @@
     "key": "N90||Uncanny X-Men #362",
     "arc": "N90||Seagle and Kelly era"
    },
-   "seq": 30
+   "seq": 300
   },
   {
    "issueId": "deadpool-1997-24",
@@ -13349,7 +13349,7 @@
     "key": "N90||Deadpool #24",
     "arc": "N90||Deadpool: Joe Kelly run"
    },
-   "seq": 50
+   "seq": 500
   },
   {
    "issueId": "x-man-1995-48",
@@ -13379,7 +13379,7 @@
     "key": "N90||X-Man #48",
     "arc": "N90||X-Man"
    },
-   "seq": 40
+   "seq": 400
   },
   {
    "issueId": "cable-1993-63",
@@ -13409,7 +13409,7 @@
     "key": "N90||Cable #63",
     "arc": "N90||Cable: Ladronn and Robinson"
    },
-   "seq": 10
+   "seq": 100
   },
   {
    "issueId": "uncanny-x-men-1981-363",
@@ -13436,7 +13436,7 @@
     "key": "N90||Uncanny X-Men #363",
     "arc": "N90||Seagle and Kelly era"
    },
-   "seq": 20
+   "seq": 200
   },
   {
    "issueId": "deadpool-1997-25",
@@ -13463,7 +13463,7 @@
     "key": "N90||Deadpool #25",
     "arc": "N90||Deadpool: Joe Kelly run"
    },
-   "seq": 50
+   "seq": 500
   },
   {
    "issueId": "x-man-1995-49",
@@ -13493,7 +13493,7 @@
     "key": "N90||X-Man #49",
     "arc": "N90||X-Man"
    },
-   "seq": 20
+   "seq": 200
   },
   {
    "issueId": "cable-1993-64",
@@ -13523,7 +13523,7 @@
     "key": "N90||Cable #64",
     "arc": "N90||Cable: Ladronn and Robinson"
    },
-   "seq": 10
+   "seq": 100
   },
   {
    "issueId": "wolverine-1988-129",
@@ -13553,7 +13553,7 @@
     "key": "N90||Wolverine #129",
     "arc": "N90||Wolverine: bone claws and back"
    },
-   "seq": 50
+   "seq": 500
   },
   {
    "issueId": "uncanny-x-men-1981-364",
@@ -13580,7 +13580,7 @@
     "key": "N90||Uncanny X-Men #364",
     "arc": "N90||Seagle and Kelly era"
    },
-   "seq": 30
+   "seq": 300
   },
   {
    "issueId": "x-men-1991-86",
@@ -13608,7 +13608,7 @@
     "key": "N90||X-Men (1991) #86",
     "arc": "N90||Magneto War"
    },
-   "seq": 30
+   "seq": 300
   },
   {
    "issueId": "uncanny-x-men-1981-366",
@@ -13636,7 +13636,7 @@
     "key": "N90||Uncanny X-Men #366",
     "arc": "N90||Magneto War"
    },
-   "seq": 40
+   "seq": 400
   },
   {
    "issueId": "x-men-1991-87",
@@ -13663,7 +13663,7 @@
     "key": "N90||X-Men (1991) #87",
     "arc": "N90||Magneto War"
    },
-   "seq": 20
+   "seq": 200
   },
   {
    "issueId": "uncanny-x-men-1981-367",
@@ -13692,7 +13692,7 @@
     "key": "N90||Uncanny X-Men #367",
     "arc": "N90||Magneto War"
    },
-   "seq": 30
+   "seq": 300
   },
   {
    "issueId": "deadpool-1997-26",
@@ -13720,7 +13720,7 @@
     "key": "N90||Deadpool #26",
     "arc": "N90||Deadpool: Joe Kelly run"
    },
-   "seq": 50
+   "seq": 500
   },
   {
    "issueId": "x-man-1995-50",
@@ -13750,7 +13750,7 @@
     "key": "N90||X-Man #50",
     "arc": "N90||X-Man"
    },
-   "seq": 40
+   "seq": 400
   },
   {
    "issueId": "cable-1993-65",
@@ -13780,7 +13780,7 @@
     "key": "N90||Cable #65",
     "arc": "N90||Cable: Ladronn and Robinson"
    },
-   "seq": 10
+   "seq": 100
   },
   {
    "issueId": "wolverine-1988-130",
@@ -13810,7 +13810,7 @@
     "key": "N90||Wolverine #130",
     "arc": "N90||Wolverine: bone claws and back"
    },
-   "seq": 40
+   "seq": 400
   },
   {
    "issueId": "uncanny-x-men-1981-365",
@@ -13837,7 +13837,7 @@
     "key": "N90||Uncanny X-Men #365",
     "arc": "N90||Seagle and Kelly era"
    },
-   "seq": 20
+   "seq": 200
   },
   {
    "issueId": "deadpool-1997-27",
@@ -13864,7 +13864,7 @@
     "key": "N90||Deadpool #27",
     "arc": "N90||Deadpool: Joe Kelly run"
    },
-   "seq": 50
+   "seq": 500
   },
   {
    "issueId": "x-man-1995-51",
@@ -13894,7 +13894,7 @@
     "key": "N90||X-Man #51",
     "arc": "N90||X-Man"
    },
-   "seq": 30
+   "seq": 400
   },
   {
    "issueId": "cable-1993-66",
@@ -13924,7 +13924,7 @@
     "key": "N90||Cable #66",
     "arc": "N90||Cable: Ladronn and Robinson"
    },
-   "seq": 10
+   "seq": 100
   },
   {
    "issueId": "magneto-rex-1999-1",
@@ -13951,7 +13951,7 @@
     "key": "N90||Magneto Rex #1",
     "arc": "N90||Magneto War and Genosha handover"
    },
-   "seq": 20
+   "seq": 300
   },
   {
    "issueId": "deadpool-1997-28",
@@ -13978,7 +13978,7 @@
     "key": "N90||Deadpool #28",
     "arc": "N90||Deadpool: Joe Kelly run"
    },
-   "seq": 40
+   "seq": 600
   },
   {
    "issueId": "x-man-1995-52",
@@ -14008,7 +14008,7 @@
     "key": "N90||X-Man #52",
     "arc": "N90||X-Man"
    },
-   "seq": 30
+   "seq": 400
   },
   {
    "issueId": "cable-1993-67",
@@ -14038,7 +14038,7 @@
     "key": "N90||Cable #67",
     "arc": "N90||Cable: Ladronn and Robinson"
    },
-   "seq": 10
+   "seq": 100
   },
   {
    "issueId": "wolverine-1988-131",
@@ -14069,7 +14069,7 @@
     "key": "N90||Wolverine #131",
     "arc": "N90||Wolverine: bone claws and back"
    },
-   "seq": 70
+   "seq": 700
   },
   {
    "issueId": "magneto-rex-1999-2",
@@ -14096,7 +14096,7 @@
     "key": "N90||Magneto Rex #2",
     "arc": "N90||Magneto War and Genosha handover"
    },
-   "seq": 10
+   "seq": 100
   },
   {
    "issueId": "deadpool-1997-29",
@@ -14123,7 +14123,7 @@
     "key": "N90||Deadpool #29",
     "arc": "N90||Deadpool: Joe Kelly run"
    },
-   "seq": 40
+   "seq": 600
   },
   {
    "issueId": "x-man-1995-53",
@@ -14153,7 +14153,7 @@
     "key": "N90||X-Man #53",
     "arc": "N90||X-Man"
    },
-   "seq": 30
+   "seq": 400
   },
   {
    "issueId": "cable-1993-68",
@@ -14183,7 +14183,7 @@
     "key": "N90||Cable #68",
     "arc": "N90||Cable: Ladronn and Robinson"
    },
-   "seq": 20
+   "seq": 200
   },
   {
    "issueId": "wolverine-1988-132",
@@ -14213,7 +14213,7 @@
     "key": "N90||Wolverine #132",
     "arc": "N90||Wolverine: bone claws and back"
    },
-   "seq": 60
+   "seq": 600
   },
   {
    "issueId": "magneto-rex-1999-3",
@@ -14240,7 +14240,7 @@
     "key": "N90||Magneto Rex #3",
     "arc": "N90||Magneto War and Genosha handover"
    },
-   "seq": 20
+   "seq": 300
   },
   {
    "issueId": "deadpool-1997-30",
@@ -14267,7 +14267,7 @@
     "key": "N90||Deadpool #30",
     "arc": "N90||Deadpool: Joe Kelly run"
    },
-   "seq": 40
+   "seq": 600
   },
   {
    "issueId": "x-man-1995-54",
@@ -14297,7 +14297,7 @@
     "key": "N90||X-Man #54",
     "arc": "N90||X-Man"
    },
-   "seq": 20
+   "seq": 300
   },
   {
    "issueId": "cable-1993-69",
@@ -14327,7 +14327,7 @@
     "key": "N90||Cable #69",
     "arc": "N90||Cable: Ladronn and Robinson"
    },
-   "seq": 10
+   "seq": 100
   },
   {
    "issueId": "wolverine-1988-133",
@@ -14357,7 +14357,7 @@
     "key": "N90||Wolverine #133",
     "arc": "N90||Wolverine: bone claws and back"
    },
-   "seq": 60
+   "seq": 600
   },
   {
    "issueId": "cable-1993-annual-1999",
@@ -14389,7 +14389,7 @@
     "key": "N90||Cable Annual '99",
     "arc": "N90||Cable: Ladronn and Robinson"
    },
-   "seq": 60
+   "seq": 600
   },
   {
    "issueId": "uncanny-x-men-1981-annual-1999",
@@ -14416,7 +14416,7 @@
     "key": "N90||Uncanny X-Men '99 Annual",
     "arc": "N90||Uncanny X-Men annuals"
    },
-   "seq": 70
+   "seq": 700
   },
   {
    "issueId": "x-force-1991-annual-1999",
@@ -14445,7 +14445,7 @@
     "key": "N90||X-Force '99 Annual",
     "arc": "N90||X-Force annuals"
    },
-   "seq": 10
+   "seq": 100
   },
   {
    "issueId": "x-men-1991-annual-1999",
@@ -14473,7 +14473,7 @@
     "key": "N90||X-Men (1991) '99 Annual",
     "arc": "N90||X-Men (1991) annuals"
    },
-   "seq": 30
+   "seq": 500
   },
   {
    "issueId": "deadpool-1997-31",
@@ -14500,7 +14500,7 @@
     "key": "N90||Deadpool #31",
     "arc": "N90||Deadpool: Joe Kelly run"
    },
-   "seq": 40
+   "seq": 600
   },
   {
    "issueId": "x-man-1995-55",
@@ -14530,7 +14530,7 @@
     "key": "N90||X-Man #55",
     "arc": "N90||X-Man"
    },
-   "seq": 20
+   "seq": 300
   },
   {
    "issueId": "cable-1993-70",
@@ -14560,7 +14560,7 @@
     "key": "N90||Cable #70",
     "arc": "N90||Cable: Ladronn and Robinson"
    },
-   "seq": 10
+   "seq": 100
   },
   {
    "issueId": "deadpool-1997-32",
@@ -14587,7 +14587,7 @@
     "key": "N90||Deadpool #32",
     "arc": "N90||Deadpool: Joe Kelly run"
    },
-   "seq": 30
+   "seq": 500
   },
   {
    "issueId": "x-man-1995-56",
@@ -14617,7 +14617,7 @@
     "key": "N90||X-Man #56",
     "arc": "N90||X-Man"
    },
-   "seq": 20
+   "seq": 400
   },
   {
    "issueId": "cable-1993-71",
@@ -14647,7 +14647,7 @@
     "key": "N90||Cable #71",
     "arc": "N90||Cable: Ladronn and Robinson"
    },
-   "seq": 10
+   "seq": 100
   },
   {
    "issueId": "wolverine-1988-134",
@@ -14677,7 +14677,7 @@
     "key": "N90||Wolverine #134",
     "arc": "N90||Wolverine: bone claws and back"
    },
-   "seq": 30
+   "seq": 300
   },
   {
    "issueId": "deadpool-1997-33",
@@ -14704,7 +14704,7 @@
     "key": "N90||Deadpool #33",
     "arc": "N90||Deadpool: Joe Kelly run"
    },
-   "seq": 40
+   "seq": 900
   },
   {
    "issueId": "x-man-1995-57",
@@ -14734,7 +14734,7 @@
     "key": "N90||X-Man #57",
     "arc": "N90||X-Man"
    },
-   "seq": 30
+   "seq": 400
   },
   {
    "issueId": "cable-1993-72",
@@ -14764,7 +14764,7 @@
     "key": "N90||Cable #72",
     "arc": "N90||Cable: Ladronn and Robinson"
    },
-   "seq": 10
+   "seq": 100
   },
   {
    "issueId": "wolverine-1988-135",
@@ -14794,7 +14794,7 @@
     "key": "N90||Wolverine #135",
     "arc": "N90||Wolverine: bone claws and back"
    },
-   "seq": 60
+   "seq": 600
   },
   {
    "issueId": "deadpool-1997-34",
@@ -14821,7 +14821,7 @@
     "key": "N90||Deadpool #34",
     "arc": "N90||Deadpool: Gischler and beyond"
    },
-   "seq": 40
+   "seq": 600
   },
   {
    "issueId": "x-man-1995-58",
@@ -14851,7 +14851,7 @@
     "key": "N90||X-Man #58",
     "arc": "N90||X-Man"
    },
-   "seq": 30
+   "seq": 500
   },
   {
    "issueId": "cable-1993-73",
@@ -14881,7 +14881,765 @@
     "key": "N90||Cable #73",
     "arc": "N90||Cable: Ladronn and Robinson"
    },
-   "seq": 20
+   "seq": 200
+  },
+  {
+   "issueId": "uncanny-x-men-1981-368",
+   "series": "Uncanny X-Men",
+   "vol": "1981",
+   "num": "368",
+   "title": "Uncanny X-Men #368",
+   "era": "the-90s",
+   "arc": "x-men-the-magneto-war",
+   "date": {
+    "cover": "1999-05",
+    "onsale": "1999-03-03",
+    "source": "Marvel Database, \"Uncanny X-Men Vol 1 368\" (rev 11334399, fetched 2026-12-18): cover May 1999; Marvel Database, \"Uncanny X-Men Vol 1 368\" (rev 11334399, fetched 2026-12-18): release date March 3, 1999; on sale 1999-03-03: one source (Marvel Database)"
+   },
+   "credits": {
+    "writers": [
+     "Alan Davis",
+     "Joe Casey"
+    ],
+    "artists": [
+     "Adam Kubert"
+    ]
+   },
+   "legacy": {
+    "key": "N90||Apocalypse: The Twelve preludes (various)",
+    "arc": "N90||Apocalypse: The Twelve"
+   },
+   "seq": 200
+  },
+  {
+   "issueId": "uncanny-x-men-1981-369",
+   "series": "Uncanny X-Men",
+   "vol": "1981",
+   "num": "369",
+   "title": "Uncanny X-Men #369",
+   "era": "the-90s",
+   "arc": "x-men-the-magneto-war",
+   "date": {
+    "cover": "1999-06",
+    "onsale": "1999-04-07",
+    "source": "Marvel Database, \"Uncanny X-Men Vol 1 369\" (rev 11334401, fetched 2026-12-18): cover June 1999; Marvel Database, \"Uncanny X-Men Vol 1 369\" (rev 11334401, fetched 2026-12-18): release date April 7, 1999; on sale 1999-04-07: one source (Marvel Database)"
+   },
+   "credits": {
+    "writers": [
+     "Alan Davis",
+     "Terry Kavanagh"
+    ],
+    "artists": [
+     "Adam Kubert"
+    ]
+   },
+   "legacy": {
+    "key": "N90||Apocalypse: The Twelve preludes (various)",
+    "arc": "N90||Apocalypse: The Twelve"
+   },
+   "seq": 300
+  },
+  {
+   "issueId": "uncanny-x-men-1981-370",
+   "series": "Uncanny X-Men",
+   "vol": "1981",
+   "num": "370",
+   "title": "Uncanny X-Men #370",
+   "era": "the-90s",
+   "arc": "x-men-the-magneto-war",
+   "date": {
+    "cover": "1999-07",
+    "onsale": "1999-05-05",
+    "source": "Marvel Database, \"Uncanny X-Men Vol 1 370\" (rev 11334402, fetched 2026-12-18): cover July 1999; Marvel Database, \"Uncanny X-Men Vol 1 370\" (rev 11334402, fetched 2026-12-18): release date May 5, 1999; on sale 1999-05-05: one source (Marvel Database)"
+   },
+   "credits": {
+    "writers": [
+     "Alan Davis",
+     "Terry Kavanagh"
+    ],
+    "artists": [
+     "Adam Kubert"
+    ]
+   },
+   "legacy": {
+    "key": "N90||Apocalypse: The Twelve preludes (various)",
+    "arc": "N90||Apocalypse: The Twelve"
+   },
+   "seq": 200
+  },
+  {
+   "issueId": "uncanny-x-men-1981-371",
+   "series": "Uncanny X-Men",
+   "vol": "1981",
+   "num": "371",
+   "title": "Uncanny X-Men #371",
+   "era": "the-90s",
+   "arc": "deathlok-rage-against-the-machine",
+   "date": {
+    "cover": "1999-08",
+    "onsale": "1999-06-02",
+    "source": "Marvel Database, \"Uncanny X-Men Vol 1 371\" (rev 11334403, fetched 2026-12-18): cover August 1999; Marvel Database, \"Uncanny X-Men Vol 1 371\" (rev 11334403, fetched 2026-12-18): release date June 2, 1999; on sale 1999-06-02: one source (Marvel Database)"
+   },
+   "credits": {
+    "writers": [
+     "Alan Davis",
+     "Terry Kavanagh"
+    ],
+    "artists": [
+     "Jim Cheung"
+    ]
+   },
+   "legacy": {
+    "key": "N90||Apocalypse: The Twelve preludes (various)",
+    "arc": "N90||Apocalypse: The Twelve"
+   },
+   "seq": 200
+  },
+  {
+   "issueId": "uncanny-x-men-1981-372",
+   "series": "Uncanny X-Men",
+   "vol": "1981",
+   "num": "372",
+   "title": "Uncanny X-Men #372",
+   "era": "the-90s",
+   "arc": "deathlok-rage-against-the-machine",
+   "date": {
+    "cover": "1999-09",
+    "onsale": "1999-07-07",
+    "source": "Marvel Database, \"Uncanny X-Men Vol 1 372\" (rev 11334404, fetched 2026-12-18): cover September 1999; Marvel Database, \"Uncanny X-Men Vol 1 372\" (rev 11334404, fetched 2026-12-18): release date July 7, 1999; on sale 1999-07-07: one source (Marvel Database)"
+   },
+   "credits": {
+    "writers": [
+     "Alan Davis",
+     "Terry Kavanagh"
+    ],
+    "artists": [
+     "Adam Kubert"
+    ]
+   },
+   "legacy": {
+    "key": "N90||Apocalypse: The Twelve preludes (various)",
+    "arc": "N90||Apocalypse: The Twelve"
+   },
+   "seq": 200
+  },
+  {
+   "issueId": "uncanny-x-men-1981-373",
+   "series": "Uncanny X-Men",
+   "vol": "1981",
+   "num": "373",
+   "title": "Uncanny X-Men #373",
+   "era": "the-90s",
+   "arc": "beauty-and-the-beast",
+   "date": {
+    "cover": "1999-10",
+    "onsale": "1999-08-04",
+    "source": "Marvel Database, \"Uncanny X-Men Vol 1 373\" (rev 11334405, fetched 2026-12-18): cover October 1999; Marvel Database, \"Uncanny X-Men Vol 1 373\" (rev 11334405, fetched 2026-12-18): release date August 4, 1999; on sale 1999-08-04: one source (Marvel Database)"
+   },
+   "credits": {
+    "writers": [
+     "Alan Davis",
+     "Terry Kavanagh"
+    ],
+    "artists": [
+     "Adam Kubert",
+     "Rob Jensen"
+    ]
+   },
+   "legacy": {
+    "key": "N90||Apocalypse: The Twelve preludes (various)",
+    "arc": "N90||Apocalypse: The Twelve"
+   },
+   "seq": 200
+  },
+  {
+   "issueId": "uncanny-x-men-1981-374",
+   "series": "Uncanny X-Men",
+   "vol": "1981",
+   "num": "374",
+   "title": "Uncanny X-Men #374",
+   "era": "the-90s",
+   "arc": "beauty-and-the-beast",
+   "date": {
+    "cover": "1999-11",
+    "onsale": "1999-09-01",
+    "source": "Marvel Database, \"Uncanny X-Men Vol 1 374\" (rev 11334406, fetched 2026-12-18): cover November 1999; Marvel Database, \"Uncanny X-Men Vol 1 374\" (rev 11334406, fetched 2026-12-18): release date September 1, 1999; on sale 1999-09-01: one source (Marvel Database)"
+   },
+   "credits": {
+    "writers": [
+     "Alan Davis",
+     "Jay Faerber",
+     "Glenn Herdling"
+    ],
+    "artists": [
+     "Tom Raney",
+     "Gregg Schigiel"
+    ]
+   },
+   "legacy": {
+    "key": "N90||Apocalypse: The Twelve preludes (various)",
+    "arc": "N90||Apocalypse: The Twelve"
+   },
+   "seq": 300
+  },
+  {
+   "issueId": "uncanny-x-men-1981-375",
+   "series": "Uncanny X-Men",
+   "vol": "1981",
+   "num": "375",
+   "title": "Uncanny X-Men #375",
+   "era": "the-90s",
+   "arc": "astonishing-x-men-death-wish",
+   "date": {
+    "cover": "1999-12",
+    "onsale": "1999-10-06",
+    "source": "Marvel Database, \"Uncanny X-Men Vol 1 375\" (rev 11334407, fetched 2026-12-18): cover December 1999; Marvel Database, \"Uncanny X-Men Vol 1 375\" (rev 11334407, fetched 2026-12-18): release date October 6, 1999; on sale 1999-10-06: one source (Marvel Database)"
+   },
+   "credits": {
+    "writers": [
+     "Alan Davis",
+     "Terry Kavanagh"
+    ],
+    "artists": [
+     "Adam Kubert"
+    ]
+   },
+   "legacy": {
+    "key": "N90||Apocalypse: The Twelve preludes (various)",
+    "arc": "N90||Apocalypse: The Twelve"
+   },
+   "type": "MAIN",
+   "seq": 200
+  },
+  {
+   "issueId": "uncanny-x-men-1981-378",
+   "series": "Uncanny X-Men",
+   "vol": "1981",
+   "num": "378",
+   "title": "Uncanny X-Men #378",
+   "era": "the-90s",
+   "arc": "first-and-last",
+   "date": {
+    "cover": "2000-03",
+    "onsale": "2000-01-05",
+    "source": "Marvel Database, \"Uncanny X-Men Vol 1 378\" (rev 11334410, fetched 2026-12-18): cover March 2000; Marvel Database, \"Uncanny X-Men Vol 1 378\" (rev 11334410, fetched 2026-12-18): release date January 5, 2000; Grand Comics Database, \"The Uncanny X-Men (1981 series) #378\" (https://www.comics.org/issue/84123/, fetched 2026-12-18): on sale 2000-01-05; on sale 2000-01-05: both sources agree"
+   },
+   "credits": {
+    "writers": [
+     "Alan Davis",
+     "Terry Kavanagh"
+    ],
+    "artists": [
+     "Adam Kubert",
+     "Graham Nolan"
+    ]
+   },
+   "legacy": {
+    "key": "N90||Apocalypse: The Twelve preludes (various)",
+    "arc": "N90||Apocalypse: The Twelve"
+   },
+   "seq": 200
+  },
+  {
+   "issueId": "x-men-1991-88",
+   "series": "X-Men",
+   "vol": "1991",
+   "num": "88",
+   "title": "X-Men (1991) #88",
+   "era": "the-90s",
+   "arc": "x-men-the-magneto-war",
+   "date": {
+    "cover": "1999-05",
+    "onsale": "1999-03-17",
+    "source": "Marvel Database, \"X-Men Vol 2 88\" (rev 11338768, fetched 2026-12-18): cover May 1999; Marvel Database, \"X-Men Vol 2 88\" (rev 11338768, fetched 2026-12-18): release date March 17, 1999; on sale 1999-03-17: one source (Marvel Database)"
+   },
+   "credits": {
+    "writers": [
+     "Alan Davis",
+     "Joe Casey"
+    ],
+    "artists": [
+     "Alan Davis"
+    ]
+   },
+   "legacy": {
+    "key": "N90||Apocalypse: The Twelve preludes (various)",
+    "arc": "N90||Apocalypse: The Twelve"
+   },
+   "seq": 500
+  },
+  {
+   "issueId": "x-men-1991-89",
+   "series": "X-Men",
+   "vol": "1991",
+   "num": "89",
+   "title": "X-Men (1991) #89",
+   "era": "the-90s",
+   "arc": "x-men-the-magneto-war",
+   "date": {
+    "cover": "1999-06",
+    "onsale": "1999-04-21",
+    "source": "Marvel Database, \"X-Men Vol 2 89\" (rev 11338769, fetched 2026-12-18): cover June 1999; Marvel Database, \"X-Men Vol 2 89\" (rev 11338769, fetched 2026-12-18): release date April 21, 1999; on sale 1999-04-21: one source (Marvel Database)"
+   },
+   "credits": {
+    "writers": [
+     "Alan Davis",
+     "Terry Kavanagh"
+    ],
+    "artists": [
+     "Alan Davis"
+    ]
+   },
+   "legacy": {
+    "key": "N90||Apocalypse: The Twelve preludes (various)",
+    "arc": "N90||Apocalypse: The Twelve"
+   },
+   "seq": 500
+  },
+  {
+   "issueId": "x-men-1991-90",
+   "series": "X-Men",
+   "vol": "1991",
+   "num": "90",
+   "title": "X-Men (1991) #90",
+   "era": "the-90s",
+   "arc": "x-men-the-magneto-war",
+   "date": {
+    "cover": "1999-07",
+    "onsale": "1999-05-19",
+    "source": "Marvel Database, \"X-Men Vol 2 90\" (rev 11338771, fetched 2026-12-18): cover July 1999; Marvel Database, \"X-Men Vol 2 90\" (rev 11338771, fetched 2026-12-18): release date May 19, 1999; on sale 1999-05-19: one source (Marvel Database)"
+   },
+   "credits": {
+    "writers": [
+     "Alan Davis",
+     "Terry Kavanagh"
+    ],
+    "artists": [
+     "Alan Davis"
+    ]
+   },
+   "legacy": {
+    "key": "N90||Apocalypse: The Twelve preludes (various)",
+    "arc": "N90||Apocalypse: The Twelve"
+   },
+   "seq": 500
+  },
+  {
+   "issueId": "x-men-1991-91",
+   "series": "X-Men",
+   "vol": "1991",
+   "num": "91",
+   "title": "X-Men (1991) #91",
+   "era": "the-90s",
+   "arc": "x-men-the-magneto-war",
+   "date": {
+    "cover": "1999-08",
+    "onsale": "1999-06-16",
+    "source": "Marvel Database, \"X-Men Vol 2 91\" (rev 11338772, fetched 2026-12-18): cover August 1999; Marvel Database, \"X-Men Vol 2 91\" (rev 11338772, fetched 2026-12-18): release date June 16, 1999; on sale 1999-06-16: one source (Marvel Database)"
+   },
+   "credits": {
+    "writers": [
+     "Alan Davis",
+     "Terry Kavanagh"
+    ],
+    "artists": [
+     "Andrew Robinson"
+    ]
+   },
+   "legacy": {
+    "key": "N90||Apocalypse: The Twelve preludes (various)",
+    "arc": "N90||Apocalypse: The Twelve"
+   },
+   "seq": 400
+  },
+  {
+   "issueId": "x-men-1991-92",
+   "series": "X-Men",
+   "vol": "1991",
+   "num": "92",
+   "title": "X-Men (1991) #92",
+   "era": "the-90s",
+   "arc": "dreams-end",
+   "date": {
+    "cover": "1999-09",
+    "onsale": "1999-07-21",
+    "source": "Marvel Database, \"X-Men Vol 2 92\" (rev 11338773, fetched 2026-12-18): cover September 1999; Marvel Database, \"X-Men Vol 2 92\" (rev 11338773, fetched 2026-12-18): release date July 21, 1999; on sale 1999-07-21: one source (Marvel Database)"
+   },
+   "credits": {
+    "writers": [
+     "Alan Davis",
+     "Terry Kavanagh"
+    ],
+    "artists": [
+     "Jeff Johnson"
+    ]
+   },
+   "legacy": {
+    "key": "N90||Apocalypse: The Twelve preludes (various)",
+    "arc": "N90||Apocalypse: The Twelve"
+   },
+   "seq": 400
+  },
+  {
+   "issueId": "x-men-1991-93",
+   "series": "X-Men",
+   "vol": "1991",
+   "num": "93",
+   "title": "X-Men (1991) #93",
+   "era": "the-90s",
+   "arc": "hidden-lives",
+   "date": {
+    "cover": "1999-10",
+    "onsale": "1999-08-18",
+    "source": "Marvel Database, \"X-Men Vol 2 93\" (rev 11338774, fetched 2026-12-18): cover October 1999; Marvel Database, \"X-Men Vol 2 93\" (rev 11338774, fetched 2026-12-18): release date August 18, 1999; on sale 1999-08-18: one source (Marvel Database)"
+   },
+   "credits": {
+    "writers": [
+     "Alan Davis",
+     "Terry Kavanagh"
+    ],
+    "artists": [
+     "Alan Davis"
+    ]
+   },
+   "legacy": {
+    "key": "N90||Apocalypse: The Twelve preludes (various)",
+    "arc": "N90||Apocalypse: The Twelve"
+   },
+   "seq": 500
+  },
+  {
+   "issueId": "x-men-1991-94",
+   "series": "X-Men",
+   "vol": "1991",
+   "num": "94",
+   "title": "X-Men (1991) #94",
+   "era": "the-90s",
+   "arc": "hidden-lives",
+   "date": {
+    "cover": "1999-11",
+    "onsale": "1999-09-22",
+    "source": "Marvel Database, \"X-Men Vol 2 94\" (rev 11338775, fetched 2026-12-18): cover November 1999; Marvel Database, \"X-Men Vol 2 94\" (rev 11338775, fetched 2026-12-18): release date September 22, 1999; on sale 1999-09-22: one source (Marvel Database)"
+   },
+   "credits": {
+    "writers": [
+     "Alan Davis",
+     "Terry Kavanagh",
+     "John Byrne"
+    ],
+    "artists": [
+     "Alan Davis",
+     "John Byrne"
+    ]
+   },
+   "legacy": {
+    "key": "N90||Apocalypse: The Twelve preludes (various)",
+    "arc": "N90||Apocalypse: The Twelve"
+   },
+   "seq": 700
+  },
+  {
+   "issueId": "x-men-1991-95",
+   "series": "X-Men",
+   "vol": "1991",
+   "num": "95",
+   "title": "X-Men (1991) #95",
+   "era": "the-90s",
+   "arc": "astonishing-x-men-death-wish",
+   "date": {
+    "cover": "1999-12",
+    "onsale": "1999-10-20",
+    "source": "Marvel Database, \"X-Men Vol 2 95\" (rev 11338776, fetched 2026-12-18): cover December 1999; Marvel Database, \"X-Men Vol 2 95\" (rev 11338776, fetched 2026-12-18): release date October 20, 1999; on sale 1999-10-20: one source (Marvel Database)"
+   },
+   "credits": {
+    "writers": [
+     "Alan Davis"
+    ],
+    "artists": [
+     "Tom Raney"
+    ]
+   },
+   "legacy": {
+    "key": "N90||Apocalypse: The Twelve preludes (various)",
+    "arc": "N90||Apocalypse: The Twelve"
+   },
+   "type": "MAIN",
+   "seq": 400
+  },
+  {
+   "issueId": "x-men-1991-98",
+   "series": "X-Men",
+   "vol": "1991",
+   "num": "98",
+   "title": "X-Men (1991) #98",
+   "era": "the-90s",
+   "arc": "first-and-last",
+   "date": {
+    "cover": "2000-03",
+    "onsale": "2000-01-19",
+    "source": "Marvel Database, \"X-Men Vol 2 98\" (rev 11338779, fetched 2026-12-18): cover March 2000; Marvel Database, \"X-Men Vol 2 98\" (rev 11338779, fetched 2026-12-18): release date January 26, 2000; Grand Comics Database, \"X-Men (1991 series) #98\" (https://www.comics.org/issue/84841/, fetched 2026-12-18): on sale 2000-01-19; on sale 2000-01-19: the sources disagree; a tie goes to GCD"
+   },
+   "credits": {
+    "writers": [
+     "Alan Davis"
+    ],
+    "artists": [
+     "Alan Davis"
+    ]
+   },
+   "legacy": {
+    "key": "N90||Apocalypse: The Twelve preludes (various)",
+    "arc": "N90||Apocalypse: The Twelve"
+   },
+   "seq": 400
+  },
+  {
+   "issueId": "astonishing-x-men-1999-1",
+   "series": "Astonishing X-Men",
+   "vol": "1999",
+   "num": "1",
+   "title": "Astonishing X-Men (1999) #1",
+   "era": "the-90s",
+   "arc": "astonishing-x-men-death-wish",
+   "date": {
+    "cover": "1999-09",
+    "onsale": "1999-07-28",
+    "source": "Marvel Database, \"Astonishing X-Men Vol 2 1\" (rev 11305254, fetched 2026-12-18): cover September 1999; Marvel Database, \"Astonishing X-Men Vol 2 1\" (rev 11305254, fetched 2026-12-18): release date July 28, 1999; Grand Comics Database, \"Astonishing X-Men (1999 series) #1\" (https://www.comics.org/issue/125705/, fetched 2026-12-18): on sale 1999-07-28; on sale 1999-07-28: both sources agree"
+   },
+   "credits": {
+    "writers": [
+     "Howard Mackie"
+    ],
+    "artists": [
+     "Brandon Peterson"
+    ]
+   },
+   "legacy": {
+    "key": "N90||Apocalypse: The Twelve preludes (various)",
+    "arc": "N90||Apocalypse: The Twelve"
+   },
+   "seq": 600
+  },
+  {
+   "issueId": "astonishing-x-men-1999-2",
+   "series": "Astonishing X-Men",
+   "vol": "1999",
+   "num": "2",
+   "title": "Astonishing X-Men (1999) #2",
+   "era": "the-90s",
+   "arc": "astonishing-x-men-death-wish",
+   "date": {
+    "cover": "1999-10",
+    "onsale": "1999-08-25",
+    "source": "Marvel Database, \"Astonishing X-Men Vol 2 2\" (rev 11305255, fetched 2026-12-18): cover October 1999; Marvel Database, \"Astonishing X-Men Vol 2 2\" (rev 11305255, fetched 2026-12-18): release date August 25, 1999; Grand Comics Database, \"Astonishing X-Men (1999 series) #2\" (https://www.comics.org/issue/125708/, fetched 2026-12-18): on sale 1999-08-25; on sale 1999-08-25: both sources agree"
+   },
+   "credits": {
+    "writers": [
+     "Howard Mackie"
+    ],
+    "artists": [
+     "Brandon Peterson",
+     "Brett Booth"
+    ]
+   },
+   "legacy": {
+    "key": "N90||Apocalypse: The Twelve preludes (various)",
+    "arc": "N90||Apocalypse: The Twelve"
+   },
+   "seq": 600
+  },
+  {
+   "issueId": "astonishing-x-men-1999-3",
+   "series": "Astonishing X-Men",
+   "vol": "1999",
+   "num": "3",
+   "title": "Astonishing X-Men (1999) #3",
+   "era": "the-90s",
+   "arc": "astonishing-x-men-death-wish",
+   "date": {
+    "cover": "1999-11",
+    "onsale": "1999-09-29",
+    "source": "Marvel Database, \"Astonishing X-Men Vol 2 3\" (rev 11305256, fetched 2026-12-18): cover November 1999; Marvel Database, \"Astonishing X-Men Vol 2 3\" (rev 11305256, fetched 2026-12-18): release date September 22, 1999; Grand Comics Database, \"Astonishing X-Men (1999 series) #3\" (https://www.comics.org/issue/125710/, fetched 2026-12-18): on sale 1999-09-29; on sale 1999-09-29: the sources disagree; a tie goes to GCD"
+   },
+   "credits": {
+    "writers": [
+     "Howard Mackie"
+    ],
+    "artists": [
+     "Brandon Peterson"
+    ]
+   },
+   "legacy": {
+    "key": "N90||Apocalypse: The Twelve preludes (various)",
+    "arc": "N90||Apocalypse: The Twelve"
+   },
+   "seq": 800
+  },
+  {
+   "issueId": "gambit-1999-8",
+   "series": "Gambit",
+   "vol": "1999",
+   "num": "8",
+   "title": "Gambit (1999) #8",
+   "era": "the-90s",
+   "arc": "x-men-gambit-the-complete-collection",
+   "date": {
+    "cover": "1999-09",
+    "onsale": "1999-07-28",
+    "source": "Marvel Database, \"Gambit Vol 3 8\" (rev 11315164, fetched 2026-12-18): cover September 1999; Marvel Database, \"Gambit Vol 3 8\" (rev 11315164, fetched 2026-12-18): release date July 28, 1999; on sale 1999-07-28: one source (Marvel Database)"
+   },
+   "credits": {
+    "writers": [
+     "Fabian Nicieza"
+    ],
+    "artists": [
+     "Mat Broome"
+    ]
+   },
+   "legacy": {
+    "key": "N90||Apocalypse: The Twelve preludes (various)",
+    "arc": "N90||Apocalypse: The Twelve"
+   },
+   "seq": 700
+  },
+  {
+   "issueId": "gambit-1999-9",
+   "series": "Gambit",
+   "vol": "1999",
+   "num": "9",
+   "title": "Gambit (1999) #9",
+   "era": "the-90s",
+   "arc": "x-men-gambit-the-complete-collection",
+   "date": {
+    "cover": "1999-10",
+    "onsale": "1999-08-25",
+    "source": "Marvel Database, \"Gambit Vol 3 9\" (rev 11315165, fetched 2026-12-18): cover October 1999; Marvel Database, \"Gambit Vol 3 9\" (rev 11315165, fetched 2026-12-18): release date August 25, 1999; on sale 1999-08-25: one source (Marvel Database)"
+   },
+   "credits": {
+    "writers": [
+     "Fabian Nicieza"
+    ],
+    "artists": [
+     "Anthony Williams"
+    ]
+   },
+   "legacy": {
+    "key": "N90||Apocalypse: The Twelve preludes (various)",
+    "arc": "N90||Apocalypse: The Twelve"
+   },
+   "seq": 700
+  },
+  {
+   "issueId": "x-men-unlimited-1993-25",
+   "series": "X-Men Unlimited",
+   "vol": "1993",
+   "num": "25",
+   "title": "X-Men Unlimited (1993) #25",
+   "era": "the-90s",
+   "arc": "x-men-unlimited",
+   "date": {
+    "cover": "1999-12",
+    "onsale": "1999-10-27",
+    "source": "Marvel Database, \"X-Men Unlimited Vol 1 25\" (rev 10379142, fetched 2026-12-18): cover December 1999; Marvel Database, \"X-Men Unlimited Vol 1 25\" (rev 10379142, fetched 2026-12-18): release date October 27, 1999; Grand Comics Database, \"X-Men Unlimited (1993 series) #25\" (https://www.comics.org/issue/89884/, fetched 2026-12-18): on sale 1999-10-27; on sale 1999-10-27: both sources agree"
+   },
+   "credits": {
+    "writers": [
+     "Joe Pruett",
+     "Doug Moench"
+    ],
+    "artists": [
+     "Brett Booth",
+     "Mark Texeira"
+    ]
+   },
+   "legacy": {
+    "key": "N90||Apocalypse: The Twelve preludes (various)",
+    "arc": "N90||Apocalypse: The Twelve"
+   },
+   "seq": 600
+  },
+  {
+   "issueId": "x-men-unlimited-1993-26",
+   "series": "X-Men Unlimited",
+   "vol": "1993",
+   "num": "26",
+   "title": "X-Men Unlimited (1993) #26",
+   "era": "the-90s",
+   "arc": "x-men-vs-apocalypse-the-ages-of-apocalypse",
+   "date": {
+    "cover": "2000-03",
+    "onsale": "2000-02-16",
+    "source": "Marvel Database, \"X-Men Unlimited Vol 1 26\" (rev 11338456, fetched 2026-12-18): cover March 2000; Marvel Database, \"X-Men Unlimited Vol 1 26\" (rev 11338456, fetched 2026-12-18): release date February 16, 2000; on sale 2000-02-16: one source (Marvel Database)"
+   },
+   "credits": {
+    "writers": [
+     "Joe Pruett",
+     "Matt Nixon"
+    ],
+    "artists": [
+     "Brett Booth",
+     "Toby Cypress"
+    ]
+   },
+   "legacy": {
+    "key": "N90||Apocalypse: The Twelve preludes (various)",
+    "arc": "N90||Apocalypse: The Twelve"
+   },
+   "seq": 800
+  },
+  {
+   "issueId": "bishop-the-last-x-man-1999-1",
+   "series": "Bishop: The Last X-Man",
+   "vol": "1999",
+   "num": "1",
+   "title": "Bishop the Last X-Man #1",
+   "era": "the-90s",
+   "arc": "bishop-the-last-x-man",
+   "date": {
+    "cover": "1999-10",
+    "onsale": "1999-08-11",
+    "source": "Marvel Database, \"Bishop the Last X-Man Vol 1 1\" (rev 10801025, fetched 2026-12-18): cover October 1999; Marvel Database, \"Bishop the Last X-Man Vol 1 1\" (rev 10801025, fetched 2026-12-18): release date August 11, 1999; Grand Comics Database, \"Bishop: The Last X-Man (1999 series) #1\" (https://www.comics.org/issue/84869/, fetched 2026-12-18): on sale 1999-08-11; on sale 1999-08-11: both sources agree"
+   },
+   "credits": {
+    "writers": [
+     "Joseph Harris"
+    ],
+    "artists": [
+     "Georges Jeanty"
+    ]
+   },
+   "legacy": {
+    "key": "N90||Apocalypse: The Twelve preludes (various)",
+    "arc": "N90||Apocalypse: The Twelve"
+   },
+   "seq": 300
+  },
+  {
+   "issueId": "hulk-1999-8",
+   "series": "Hulk",
+   "vol": "1999",
+   "num": "8",
+   "title": "Hulk (1999) #8",
+   "era": "the-90s",
+   "arc": "hulk-by-john-byrne-and-ron-garney",
+   "date": {
+    "cover": "1999-11",
+    "onsale": "1999-09-15",
+    "source": "Marvel Database, \"Hulk Vol 1 8\" (rev 11345154, fetched 2026-12-18): cover November 1999; Marvel Database, \"Hulk Vol 1 8\" (rev 11345154, fetched 2026-12-18): release date September 15, 1999; Grand Comics Database, \"Hulk (1999 series) #8\" (https://www.comics.org/issue/65542/, fetched 2026-12-18): on sale 1999-09-15; on sale 1999-09-15: both sources agree"
+   },
+   "credits": {
+    "writers": [
+     "Erik Larsen"
+    ],
+    "artists": [
+     "Ron Garney"
+    ]
+   },
+   "legacy": {
+    "key": "N90||Apocalypse: The Twelve preludes (various)",
+    "arc": "N90||Apocalypse: The Twelve"
+   },
+   "seq": 500
   },
   {
    "issueId": "deadpool-1997-35",
@@ -14908,7 +15666,7 @@
     "key": "N90||Deadpool #35",
     "arc": "N90||Deadpool: Gischler and beyond"
    },
-   "seq": 40
+   "seq": 700
   },
   {
    "issueId": "x-man-1995-59",
@@ -14938,7 +15696,7 @@
     "key": "N90||X-Man #59",
     "arc": "N90||X-Man"
    },
-   "seq": 30
+   "seq": 300
   },
   {
    "issueId": "cable-1993-74",
@@ -14968,7 +15726,7 @@
     "key": "N90||Cable #74",
     "arc": "N90||Cable: Ladronn and Robinson"
    },
-   "seq": 20
+   "seq": 300
   },
   {
    "issueId": "wolverine-1988-136",
@@ -14998,7 +15756,7 @@
     "key": "N90||Wolverine #136",
     "arc": "N90||Wolverine: bone claws and back"
    },
-   "seq": 60
+   "seq": 600
   },
   {
    "issueId": "uncanny-x-men-1981-376",
@@ -15028,7 +15786,7 @@
     "key": "N90||Uncanny X-Men #376",
     "arc": "N90||Apocalypse: The Twelve"
    },
-   "seq": 20
+   "seq": 200
   },
   {
    "issueId": "x-men-1991-96",
@@ -15055,7 +15813,7 @@
     "key": "N90||X-Men (1991) #96",
     "arc": "N90||Apocalypse: The Twelve"
    },
-   "seq": 40
+   "seq": 400
   },
   {
    "issueId": "wolverine-1988-146",
@@ -15083,7 +15841,7 @@
     "key": "N90||Wolverine #146",
     "arc": "N90||Apocalypse: The Twelve"
    },
-   "seq": 50
+   "seq": 500
   },
   {
    "id": "gap-wolverine-147-gap-note",
@@ -15097,7 +15855,7 @@
    "date": {
     "cover": "2000-01"
    },
-   "seq": 55
+   "seq": 550
   },
   {
    "issueId": "deadpool-1997-36",
@@ -15125,7 +15883,7 @@
     "key": "N90||Deadpool #36",
     "arc": "N90||Deadpool: Gischler and beyond"
    },
-   "seq": 70
+   "seq": 700
   },
   {
    "issueId": "x-man-1995-60",
@@ -15155,7 +15913,7 @@
     "key": "N90||X-Man #60",
     "arc": "N90||X-Man"
    },
-   "seq": 40
+   "seq": 400
   },
   {
    "issueId": "x-man-1995-61",
@@ -15185,7 +15943,7 @@
     "key": "N90||X-Man #61",
     "arc": "N90||X-Man"
    },
-   "seq": 30
+   "seq": 500
   },
   {
    "issueId": "cable-1993-75",
@@ -15216,7 +15974,7 @@
     "key": "N90||Cable #75",
     "arc": "N90||Cable: Ladronn and Robinson"
    },
-   "seq": 60
+   "seq": 600
   },
   {
    "issueId": "wolverine-1988-137",
@@ -15246,7 +16004,7 @@
     "key": "N90||Wolverine #137",
     "arc": "N90||Wolverine: bone claws and back"
    },
-   "seq": 70
+   "seq": 700
   },
   {
    "issueId": "uncanny-x-men-1981-377",
@@ -15274,7 +16032,7 @@
     "key": "N90||Uncanny X-Men #377",
     "arc": "N90||Apocalypse: The Twelve"
    },
-   "seq": 20
+   "seq": 200
   },
   {
    "issueId": "x-men-1991-97",
@@ -15303,7 +16061,7 @@
     "key": "N90||X-Men (1991) #97",
     "arc": "N90||Apocalypse: The Twelve"
    },
-   "seq": 50
+   "seq": 500
   },
   {
    "issueId": "wolverine-1988-147",
@@ -15331,7 +16089,7 @@
     "key": "N90||Wolverine #147",
     "arc": "N90||Apocalypse: The Twelve"
    },
-   "seq": 80
+   "seq": 800
   },
   {
    "issueId": "deadpool-1997-37",
@@ -15358,7 +16116,7 @@
     "key": "N90||Deadpool #37",
     "arc": "N90||Deadpool: Gischler and beyond"
    },
-   "seq": 60
+   "seq": 600
   },
   {
    "issueId": "x-man-1995-62",
@@ -15388,7 +16146,7 @@
     "key": "N90||X-Man #62",
     "arc": "N90||X-Man"
    },
-   "seq": 30
+   "seq": 300
   },
   {
    "issueId": "cable-1993-76",
@@ -15418,7 +16176,7 @@
     "key": "N90||Cable #76",
     "arc": "N90||Cable: Soldier X lead-in"
    },
-   "seq": 30
+   "seq": 300
   },
   {
    "issueId": "wolverine-1988-138",
@@ -15448,7 +16206,7 @@
     "key": "N90||Wolverine #138",
     "arc": "N90||Wolverine: bone claws and back"
    },
-   "seq": 50
+   "seq": 700
   },
   {
    "issueId": "deadpool-1997-38",
@@ -15475,7 +16233,7 @@
     "key": "N90||Deadpool #38",
     "arc": "N90||Deadpool: Gischler and beyond"
    },
-   "seq": 50
+   "seq": 700
   },
   {
    "issueId": "x-man-1995-63",
@@ -15506,7 +16264,7 @@
     "key": "N90||X-Man #63",
     "arc": "N90||X-Man"
    },
-   "seq": 30
+   "seq": 300
   },
   {
    "issueId": "cable-1993-77",
@@ -15536,7 +16294,7 @@
     "key": "N90||Cable #77",
     "arc": "N90||Cable: Soldier X lead-in"
    },
-   "seq": 20
+   "seq": 300
   },
   {
    "issueId": "deadpool-1997-39",
@@ -15563,7 +16321,7 @@
     "key": "N90||Deadpool #39",
     "arc": "N90||Deadpool: Gischler and beyond"
    },
-   "seq": 40
+   "seq": 400
   },
   {
    "issueId": "x-man-1995-64",
@@ -15594,7 +16352,7 @@
     "key": "N90||X-Man #64",
     "arc": "N90||X-Man"
    },
-   "seq": 30
+   "seq": 300
   },
   {
    "issueId": "cable-1993-78",
@@ -15624,7 +16382,7 @@
     "key": "N90||Cable #78",
     "arc": "N90||Cable: Soldier X lead-in"
    },
-   "seq": 20
+   "seq": 200
   },
   {
    "issueId": "wolverine-1988-139",
@@ -15654,7 +16412,7 @@
     "key": "N90||Wolverine #139",
     "arc": "N90||Wolverine: bone claws and back"
    },
-   "seq": 50
+   "seq": 700
   },
   {
    "issueId": "deadpool-1997-40",
@@ -15681,7 +16439,7 @@
     "key": "N90||Deadpool #40",
     "arc": "N90||Deadpool: Gischler and beyond"
    },
-   "seq": 50
+   "seq": 500
   },
   {
    "issueId": "x-man-1995-65",
@@ -15712,7 +16470,7 @@
     "key": "N90||X-Man #65",
     "arc": "N90||X-Man"
    },
-   "seq": 30
+   "seq": 300
   },
   {
    "issueId": "cable-1993-79",
@@ -15742,7 +16500,7 @@
     "key": "N90||Cable #79",
     "arc": "N90||Cable: Soldier X lead-in"
    },
-   "seq": 20
+   "seq": 200
   },
   {
    "issueId": "x-men-1991-100",
@@ -15773,7 +16531,7 @@
     "key": "N90||X-Men (1991) #100",
     "arc": "N90||Claremont's Revolution"
    },
-   "seq": 40
+   "seq": 400
   },
   {
    "issueId": "wolverine-1988-140",
@@ -15803,7 +16561,7 @@
     "key": "N90||Wolverine #140",
     "arc": "N90||Wolverine: bone claws and back"
    },
-   "seq": 50
+   "seq": 700
   },
   {
    "issueId": "deadpool-1997-41",
@@ -15830,7 +16588,7 @@
     "key": "N90||Deadpool #41",
     "arc": "N90||Deadpool: Gischler and beyond"
    },
-   "seq": 60
+   "seq": 600
   },
   {
    "issueId": "x-man-1995-66",
@@ -15861,7 +16619,7 @@
     "key": "N90||X-Man #66",
     "arc": "N90||X-Man"
    },
-   "seq": 30
+   "seq": 300
   },
   {
    "issueId": "cable-1993-80",
@@ -15891,7 +16649,7 @@
     "key": "N90||Cable #80",
     "arc": "N90||Cable: Soldier X lead-in"
    },
-   "seq": 20
+   "seq": 200
   },
   {
    "issueId": "x-men-1991-101",
@@ -15921,7 +16679,7 @@
     "key": "N90||X-Men (1991) #101",
     "arc": "N90||Claremont's Revolution"
    },
-   "seq": 40
+   "seq": 400
   },
   {
    "issueId": "wolverine-1988-141",
@@ -15951,7 +16709,7 @@
     "key": "N90||Wolverine #141",
     "arc": "N90||Wolverine: bone claws and back"
    },
-   "seq": 50
+   "seq": 700
   },
   {
    "issueId": "uncanny-x-men-1981-381",
@@ -15981,7 +16739,7 @@
     "key": "N90||Uncanny X-Men #381",
     "arc": "N90||Claremont's Revolution"
    },
-   "seq": 50
+   "seq": 500
   },
   {
    "issueId": "deadpool-1997-42",
@@ -16008,7 +16766,7 @@
     "key": "N90||Deadpool #42",
     "arc": "N90||Deadpool: Gischler and beyond"
    },
-   "seq": 60
+   "seq": 600
   },
   {
    "issueId": "x-man-1995-67",
@@ -16039,7 +16797,7 @@
     "key": "N90||X-Man #67",
     "arc": "N90||X-Man"
    },
-   "seq": 40
+   "seq": 400
   },
   {
    "issueId": "cable-1993-81",
@@ -16069,7 +16827,7 @@
     "key": "N90||Cable #81",
     "arc": "N90||Cable: Soldier X lead-in"
    },
-   "seq": 20
+   "seq": 200
   },
   {
    "issueId": "x-men-1991-102",
@@ -16099,7 +16857,7 @@
     "key": "N90||X-Men (1991) #102",
     "arc": "N90||Claremont's Revolution"
    },
-   "seq": 40
+   "seq": 400
   },
   {
    "issueId": "uncanny-x-men-1981-382",
@@ -16129,7 +16887,7 @@
     "key": "N90||Uncanny X-Men #382",
     "arc": "N90||Claremont's Revolution"
    },
-   "seq": 50
+   "seq": 500
   },
   {
    "issueId": "deadpool-1997-43",
@@ -16156,7 +16914,7 @@
     "key": "N90||Deadpool #43",
     "arc": "N90||Deadpool: Gischler and beyond"
    },
-   "seq": 60
+   "seq": 600
   },
   {
    "issueId": "x-man-1995-68",
@@ -16187,7 +16945,7 @@
     "key": "N90||X-Man #68",
     "arc": "N90||X-Man"
    },
-   "seq": 30
+   "seq": 300
   },
   {
    "issueId": "cable-1993-82",
@@ -16217,7 +16975,7 @@
     "key": "N90||Cable #82",
     "arc": "N90||Cable: Soldier X lead-in"
    },
-   "seq": 20
+   "seq": 200
   },
   {
    "issueId": "x-men-1991-103",
@@ -16247,7 +17005,7 @@
     "key": "N90||X-Men (1991) #103",
     "arc": "N90||Claremont's Revolution"
    },
-   "seq": 40
+   "seq": 400
   },
   {
    "issueId": "wolverine-1988-142",
@@ -16278,7 +17036,7 @@
     "key": "N90||Wolverine #142",
     "arc": "N90||Wolverine: bone claws and back"
    },
-   "seq": 40
+   "seq": 800
   },
   {
    "issueId": "uncanny-x-men-1981-383",
@@ -16308,7 +17066,7 @@
     "key": "N90||Uncanny X-Men #383",
     "arc": "N90||Claremont's Revolution"
    },
-   "seq": 50
+   "seq": 500
   },
   {
    "issueId": "deadpool-1997-44",
@@ -16335,7 +17093,7 @@
     "key": "N90||Deadpool #44",
     "arc": "N90||Deadpool: Gischler and beyond"
    },
-   "seq": 70
+   "seq": 700
   },
   {
    "issueId": "x-man-1995-69",
@@ -16366,7 +17124,7 @@
     "key": "N90||X-Man #69",
     "arc": "N90||X-Man"
    },
-   "seq": 30
+   "seq": 300
   },
   {
    "issueId": "cable-1993-83",
@@ -16396,7 +17154,7 @@
     "key": "N90||Cable #83",
     "arc": "N90||Cable: Soldier X lead-in"
    },
-   "seq": 30
+   "seq": 300
   },
   {
    "issueId": "x-men-1991-104",
@@ -16426,7 +17184,7 @@
     "key": "N90||X-Men (1991) #104",
     "arc": "N90||Claremont's Revolution"
    },
-   "seq": 50
+   "seq": 500
   },
   {
    "issueId": "wolverine-1988-143",
@@ -16457,7 +17215,7 @@
     "key": "N90||Wolverine #143",
     "arc": "N90||Wolverine: Rucka and Way"
    },
-   "seq": 30
+   "seq": 800
   },
   {
    "issueId": "uncanny-x-men-1981-384",
@@ -16487,7 +17245,7 @@
     "key": "N90||Uncanny X-Men #384",
     "arc": "N90||Claremont's Revolution"
    },
-   "seq": 60
+   "seq": 600
   },
   {
    "issueId": "uncanny-x-men-1981-annual-2000",
@@ -16515,7 +17273,7 @@
     "key": "N90||Uncanny X-Men 2000 Annual",
     "arc": "N90||Uncanny X-Men annuals"
    },
-   "seq": 70
+   "seq": 700
   },
   {
    "issueId": "x-men-1991-annual-2000",
@@ -16542,7 +17300,7 @@
     "key": "N90||X-Men (1991) 2000 Annual",
     "arc": "N90||X-Men (1991) annuals"
    },
-   "seq": 20
+   "seq": 200
   },
   {
    "issueId": "x-men-search-for-cyclops-2000-1",
@@ -16569,7 +17327,7 @@
     "key": "N90||X-Men: Search for Cyclops #1",
     "arc": "N90||Search for Cyclops"
    },
-   "seq": 20
+   "seq": 200
   },
   {
    "issueId": "deadpool-1997-45",
@@ -16596,7 +17354,7 @@
     "key": "N90||Deadpool #45",
     "arc": "N90||Deadpool: Gischler and beyond"
    },
-   "seq": 60
+   "seq": 600
   },
   {
    "issueId": "x-man-1995-70",
@@ -16627,7 +17385,7 @@
     "key": "N90||X-Man #70",
     "arc": "N90||X-Man"
    },
-   "seq": 40
+   "seq": 400
   },
   {
    "issueId": "cable-1993-84",
@@ -16657,7 +17415,7 @@
     "key": "N90||Cable #84",
     "arc": "N90||Cable: Soldier X lead-in"
    },
-   "seq": 20
+   "seq": 200
   },
   {
    "issueId": "x-men-1991-105",
@@ -16687,7 +17445,7 @@
     "key": "N90||X-Men (1991) #105",
     "arc": "N90||Claremont's Revolution"
    },
-   "seq": 40
+   "seq": 400
   },
   {
    "issueId": "uncanny-x-men-1981-385",
@@ -16719,7 +17477,7 @@
     "key": "N90||Uncanny X-Men #385",
     "arc": "N90||Claremont's Revolution"
    },
-   "seq": 50
+   "seq": 500
   },
   {
    "issueId": "wolverine-1988-annual-2000",
@@ -16749,7 +17507,7 @@
     "key": "N90||Wolverine 2000 Annual",
     "arc": "N90||Wolverine: bone claws and back"
    },
-   "seq": 20
+   "seq": 200
   },
   {
    "issueId": "x-men-search-for-cyclops-2000-2",
@@ -16776,7 +17534,7 @@
     "key": "N90||X-Men: Search for Cyclops #2",
     "arc": "N90||Search for Cyclops"
    },
-   "seq": 30
+   "seq": 300
   },
   {
    "issueId": "deadpool-1997-46",
@@ -16803,7 +17561,7 @@
     "key": "N90||Deadpool #46",
     "arc": "N90||Deadpool: Gischler and beyond"
    },
-   "seq": 40
+   "seq": 400
   },
   {
    "issueId": "x-man-1995-71",
@@ -16834,7 +17592,7 @@
     "key": "N90||X-Man #71",
     "arc": "N90||X-Man"
    },
-   "seq": 70
+   "seq": 700
   },
   {
    "issueId": "cable-1993-85",
@@ -16864,7 +17622,7 @@
     "key": "N90||Cable #85",
     "arc": "N90||Cable: Soldier X lead-in"
    },
-   "seq": 20
+   "seq": 200
   },
   {
    "issueId": "x-men-1991-106",
@@ -16896,7 +17654,7 @@
     "key": "N90||X-Men (1991) #106",
     "arc": "N90||Claremont's Revolution"
    },
-   "seq": 50
+   "seq": 500
   },
   {
    "issueId": "wolverine-1988-144",
@@ -16927,7 +17685,7 @@
     "key": "N90||Wolverine #144",
     "arc": "N90||Wolverine: Rucka and Way"
    },
-   "seq": 50
+   "seq": 900
   },
   {
    "issueId": "uncanny-x-men-1981-386",
@@ -16957,7 +17715,7 @@
     "key": "N90||Uncanny X-Men #386",
     "arc": "N90||Claremont's Revolution"
    },
-   "seq": 60
+   "seq": 600
   },
   {
    "issueId": "x-men-search-for-cyclops-2000-3",
@@ -16984,7 +17742,7 @@
     "key": "N90||X-Men: Search for Cyclops #3",
     "arc": "N90||Search for Cyclops"
    },
-   "seq": 80
+   "seq": 800
   },
   {
    "issueId": "deadpool-1997-47",
@@ -17011,7 +17769,7 @@
     "key": "N90||Deadpool #47",
     "arc": "N90||Deadpool: Gischler and beyond"
    },
-   "seq": 70
+   "seq": 700
   },
   {
    "issueId": "x-man-1995-72",
@@ -17042,7 +17800,7 @@
     "key": "N90||X-Man #72",
     "arc": "N90||X-Man"
    },
-   "seq": 40
+   "seq": 400
   },
   {
    "issueId": "cable-1993-86",
@@ -17072,7 +17830,7 @@
     "key": "N90||Cable #86",
     "arc": "N90||Cable: Soldier X lead-in"
    },
-   "seq": 30
+   "seq": 300
   },
   {
    "issueId": "x-men-1991-107",
@@ -17102,7 +17860,7 @@
     "key": "N90||X-Men (1991) #107",
     "arc": "N90||Claremont's Revolution"
    },
-   "seq": 50
+   "seq": 500
   },
   {
    "issueId": "wolverine-1988-145",
@@ -17132,7 +17890,7 @@
     "key": "N90||Wolverine #145",
     "arc": "N90||Wolverine: Rucka and Way"
    },
-   "seq": 50
+   "seq": 800
   },
   {
    "id": "gap-wolverine-146-gap-note",
@@ -17146,7 +17904,7 @@
    "date": {
     "cover": "1999-12"
    },
-   "seq": 55
+   "seq": 850
   },
   {
    "issueId": "uncanny-x-men-1981-387",
@@ -17176,7 +17934,7 @@
     "key": "N90||Uncanny X-Men #387",
     "arc": "N90||Claremont's Revolution"
    },
-   "seq": 60
+   "seq": 600
   },
   {
    "issueId": "x-men-search-for-cyclops-2000-4",
@@ -17204,7 +17962,7 @@
     "key": "N90||X-Men: Search for Cyclops #4",
     "arc": "N90||Search for Cyclops"
    },
-   "seq": 50
+   "seq": 500
   },
   {
    "issueId": "deadpool-1997-48",
@@ -17231,7 +17989,7 @@
     "key": "N90||Deadpool #48",
     "arc": "N90||Deadpool: Gischler and beyond"
    },
-   "seq": 80
+   "seq": 800
   },
   {
    "issueId": "x-man-1995-73",
@@ -17261,7 +18019,7 @@
     "key": "N90||X-Man #73",
     "arc": "N90||X-Man"
    },
-   "seq": 30
+   "seq": 300
   },
   {
    "issueId": "cable-1993-87",
@@ -17291,7 +18049,7 @@
     "key": "N90||Cable #87",
     "arc": "N90||Cable: Soldier X lead-in"
    },
-   "seq": 40
+   "seq": 400
   },
   {
    "issueId": "x-men-1991-108",
@@ -17322,7 +18080,7 @@
     "key": "N90||X-Men (1991) #108",
     "arc": "N90||Claremont's Revolution"
    },
-   "seq": 50
+   "seq": 500
   },
   {
    "issueId": "uncanny-x-men-1981-388",
@@ -17352,7 +18110,7 @@
     "key": "N90||Uncanny X-Men #388",
     "arc": "N90||Claremont's Revolution"
    },
-   "seq": 60
+   "seq": 600
   },
   {
    "issueId": "deadpool-1997-49",
@@ -17380,7 +18138,7 @@
     "key": "N90||Deadpool #49",
     "arc": "N90||Deadpool: Gischler and beyond"
    },
-   "seq": 20
+   "seq": 200
   },
   {
    "issueId": "x-man-1995-74",
@@ -17410,7 +18168,7 @@
     "key": "N90||X-Man #74",
     "arc": "N90||X-Man"
    },
-   "seq": 30
+   "seq": 300
   },
   {
    "issueId": "cable-1993-88",
@@ -17440,7 +18198,7 @@
     "key": "N90||Cable #88",
     "arc": "N90||Cable: Soldier X lead-in"
    },
-   "seq": 30
+   "seq": 300
   },
   {
    "issueId": "x-men-1991-109",
@@ -17470,7 +18228,7 @@
     "key": "N90||X-Men (1991) #109",
     "arc": "N90||Claremont's Revolution"
    },
-   "seq": 50
+   "seq": 500
   },
   {
    "issueId": "uncanny-x-men-1981-389",
@@ -17500,7 +18258,7 @@
     "key": "N90||Uncanny X-Men #389",
     "arc": "N90||Claremont's Revolution"
    },
-   "seq": 60
+   "seq": 600
   },
   {
    "issueId": "deadpool-1997-50",
@@ -17528,7 +18286,7 @@
     "key": "N90||Deadpool #50",
     "arc": "N90||Deadpool: Gischler and beyond"
    },
-   "seq": 40
+   "seq": 400
   },
   {
    "issueId": "x-man-1995-75",
@@ -17558,7 +18316,7 @@
     "key": "N90||X-Man #75",
     "arc": "N90||X-Man"
    },
-   "seq": 20
+   "seq": 200
   },
   {
    "issueId": "cable-1993-89",
@@ -17588,7 +18346,7 @@
     "key": "N90||Cable #89",
     "arc": "N90||Cable: Soldier X lead-in"
    },
-   "seq": 20
+   "seq": 200
   },
   {
    "issueId": "wolverine-1988-148",
@@ -17618,7 +18376,7 @@
     "key": "N90||Wolverine #148",
     "arc": "N90||Wolverine: Rucka and Way"
    },
-   "seq": 40
+   "seq": 600
   },
   {
    "issueId": "deadpool-1997-51",
@@ -17646,7 +18404,7 @@
     "key": "N90||Deadpool #51",
     "arc": "N90||Deadpool: Gischler and beyond"
    },
-   "seq": 40
+   "seq": 400
   },
   {
    "issueId": "deadpool-1997-52",
@@ -17674,7 +18432,7 @@
     "key": "N90||Deadpool #52",
     "arc": "N90||Deadpool: Gischler and beyond"
    },
-   "seq": 30
+   "seq": 300
   },
   {
    "issueId": "cable-1993-90",
@@ -17704,7 +18462,7 @@
     "key": "N90||Cable #90",
     "arc": "N90||Cable: Soldier X lead-in"
    },
-   "seq": 20
+   "seq": 200
   },
   {
    "issueId": "wolverine-1988-149",
@@ -17734,7 +18492,7 @@
     "key": "N90||Wolverine #149",
     "arc": "N90||Wolverine: Rucka and Way"
    },
-   "seq": 50
+   "seq": 500
   },
   {
    "issueId": "wolverine-1988-150",
@@ -17764,7 +18522,7 @@
     "key": "N90||Wolverine #150",
     "arc": "N90||Wolverine: Rucka and Way"
    },
-   "seq": 60
+   "seq": 600
   },
   {
    "issueId": "deadpool-1997-53",
@@ -17792,7 +18550,7 @@
     "key": "N90||Deadpool #53",
     "arc": "N90||Deadpool: Gischler and beyond"
    },
-   "seq": 30
+   "seq": 300
   },
   {
    "issueId": "cable-1993-91",
@@ -17822,7 +18580,7 @@
     "key": "N90||Cable #91",
     "arc": "N90||Cable: Soldier X lead-in"
    },
-   "seq": 40
+   "seq": 400
   },
   {
    "issueId": "wolverine-1988-151",
@@ -17852,7 +18610,7 @@
     "key": "N90||Wolverine #151",
     "arc": "N90||Wolverine: Rucka and Way"
    },
-   "seq": 70
+   "seq": 700
   },
   {
    "issueId": "deadpool-1997-54",
@@ -17880,7 +18638,7 @@
     "key": "N90||Deadpool #54",
     "arc": "N90||Deadpool: Gischler and beyond"
    },
-   "seq": 30
+   "seq": 300
   },
   {
    "issueId": "cable-1993-92",
@@ -17910,7 +18668,7 @@
     "key": "N90||Cable #92",
     "arc": "N90||Cable: Soldier X lead-in"
    },
-   "seq": 20
+   "seq": 200
   },
   {
    "issueId": "wolverine-1988-152",
@@ -17940,7 +18698,7 @@
     "key": "N90||Wolverine #152",
     "arc": "N90||Wolverine: Rucka and Way"
    },
-   "seq": 70
+   "seq": 700
   },
   {
    "issueId": "wolverine-1988-153",
@@ -17970,7 +18728,7 @@
     "key": "N90||Wolverine #153",
     "arc": "N90||Wolverine: Rucka and Way"
    },
-   "seq": 70
+   "seq": 700
   },
   {
    "issueId": "uncanny-x-men-1981-394",
@@ -18001,7 +18759,7 @@
     "key": "N90||Uncanny X-Men #394",
     "arc": "N90||Uncanny: Casey and Austen years"
    },
-   "seq": 20
+   "seq": 200
   }
  ]
 }

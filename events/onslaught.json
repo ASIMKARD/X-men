@@ -214,13 +214,14 @@
    "date": {
     "cover": "1996-08",
     "onsale": "1996-06-12",
-    "source": "Marvel Database, \"X-Factor Vol 1 125\" (rev 11337420, fetched 2026-12-17): cover August 1996; Marvel Database, \"X-Factor Vol 1 125\" (rev 11337420, fetched 2026-12-17): release date June 12, 1996; Grand Comics Database, \"X-Factor (1986 series) #125\" (https://www.comics.org/issue/84743/, fetched 2026-12-18): on sale 1996-06-12; on sale 1996-06-12: both sources agree"
+    "source": "Marvel Database, \"X-Factor Vol 1 125\" (rev 11337420, fetched 2026-12-18): cover August 1996; Marvel Database, \"X-Factor Vol 1 125\" (rev 11337420, fetched 2026-12-18): release date June 12, 1996; Grand Comics Database, \"X-Factor (1986 series) #125\" (https://www.comics.org/issue/84743/, fetched 2026-12-18): on sale 1996-06-12; on sale 1996-06-12: both sources agree"
    },
    "order": 9,
    "role": "tie-in",
    "relevant": [
     "x-men"
    ],
+   "seq": 401,
    "credits": {
     "writers": [
      "Howard Mackie"
@@ -265,13 +266,14 @@
    "date": {
     "cover": "1996-08",
     "onsale": "1996-06-19",
-    "source": "Marvel Database, \"Excalibur Vol 1 100\" (rev 11313339, fetched 2026-12-17): cover August 1996; Marvel Database, \"Excalibur Vol 1 100\" (rev 11313339, fetched 2026-12-17): release date June 19, 1996; Grand Comics Database, \"Excalibur (1988 series) #100\" (https://www.comics.org/issue/85451/, fetched 2026-12-17): on sale 1996-06-19; on sale 1996-06-19: both sources agree"
+    "source": "Marvel Database, \"Excalibur Vol 1 100\" (rev 11313339, fetched 2026-12-18): cover August 1996; Marvel Database, \"Excalibur Vol 1 100\" (rev 11313339, fetched 2026-12-18): release date June 19, 1996; Grand Comics Database, \"Excalibur (1988 series) #100\" (https://www.comics.org/issue/85451/, fetched 2026-12-17): on sale 1996-06-19; on sale 1996-06-19: both sources agree"
    },
    "order": 11,
    "role": "tie-in",
    "relevant": [
     "x-men"
    ],
+   "seq": 501,
    "credits": {
     "writers": [
      "Warren Ellis"
@@ -292,11 +294,12 @@
    "date": {
     "cover": "1996-08",
     "onsale": "1996-06-19",
-    "source": "Marvel Database, \"Fantastic Four Vol 1 415\" (rev 11314267, fetched 2026-12-17): cover August 1996; Marvel Database, \"Fantastic Four Vol 1 415\" (rev 11314267, fetched 2026-12-17): release date June 25, 1996; Grand Comics Database, \"Fantastic Four (1961 series) #415\" (https://www.comics.org/issue/97304/, fetched 2026-12-17): on sale 1996-06-19; on sale 1996-06-19: the sources disagree; a tie goes to GCD"
+    "source": "Marvel Database, \"Fantastic Four Vol 1 415\" (rev 11314267, fetched 2026-12-18): cover August 1996; Marvel Database, \"Fantastic Four Vol 1 415\" (rev 11314267, fetched 2026-12-18): release date June 25, 1996; Grand Comics Database, \"Fantastic Four (1961 series) #415\" (https://www.comics.org/issue/97304/, fetched 2026-12-17): on sale 1996-06-19; on sale 1996-06-19: the sources disagree; a tie goes to GCD"
    },
    "order": 12,
    "role": "tie-in",
    "relevant": [],
+   "seq": 502,
    "credits": {
     "writers": [
      "Tom DeFalco"
@@ -315,11 +318,12 @@
    "date": {
     "cover": "1996-08",
     "onsale": "1996-06-19",
-    "source": "Marvel Database, \"Incredible Hulk Vol 1 444\" (rev 11317582, fetched 2026-12-17): cover August 1996; Marvel Database, \"Incredible Hulk Vol 1 444\" (rev 11317582, fetched 2026-12-17): release date June 19, 1996; on sale 1996-06-19: one source (Marvel Database)"
+    "source": "Marvel Database, \"Incredible Hulk Vol 1 444\" (rev 11317582, fetched 2026-12-18): cover August 1996; Marvel Database, \"Incredible Hulk Vol 1 444\" (rev 11317582, fetched 2026-12-18): release date June 19, 1996; on sale 1996-06-19: one source (Marvel Database)"
    },
    "order": 13,
    "role": "tie-in",
    "relevant": [],
+   "seq": 503,
    "credits": {
     "writers": [
      "Peter David"
@@ -388,11 +392,12 @@
    "date": {
     "cover": "1996-08",
     "onsale": "1996-06-26",
-    "source": "Marvel Database, \"Avengers Vol 1 401\" (rev 11306416, fetched 2026-12-17): cover August 1996; Marvel Database, \"Avengers Vol 1 401\" (rev 11306416, fetched 2026-12-17): release date June 26, 1996; Grand Comics Database, \"The Avengers (1963 series) #401\" (https://www.comics.org/issue/59158/, fetched 2026-12-17): on sale 1996-06-26; on sale 1996-06-26: both sources agree"
+    "source": "Marvel Database, \"Avengers Vol 1 401\" (rev 11306416, fetched 2026-12-18): cover August 1996; Marvel Database, \"Avengers Vol 1 401\" (rev 11306416, fetched 2026-12-18): release date June 26, 1996; Grand Comics Database, \"The Avengers (1963 series) #401\" (https://www.comics.org/issue/59158/, fetched 2026-12-17): on sale 1996-06-26; on sale 1996-06-26: both sources agree"
    },
    "order": 16,
    "role": "tie-in",
    "relevant": [],
+   "seq": 701,
    "credits": {
     "writers": [
      "Mark Waid"
@@ -411,13 +416,14 @@
    "date": {
     "cover": "1996-08",
     "onsale": "1996-06-26",
-    "source": "Marvel Database, \"X-Force Vol 1 57\" (rev 11337751, fetched 2026-12-17): cover August 1996; Marvel Database, \"X-Force Vol 1 57\" (rev 11337751, fetched 2026-12-17): release date June 26, 1996; on sale 1996-06-26: one source (Marvel Database)"
+    "source": "Marvel Database, \"X-Force Vol 1 57\" (rev 11337751, fetched 2026-12-18): cover August 1996; Marvel Database, \"X-Force Vol 1 57\" (rev 11337751, fetched 2026-12-18): release date June 26, 1996; on sale 1996-06-26: one source (Marvel Database)"
    },
    "order": 17,
    "role": "tie-in",
    "relevant": [
     "x-men"
    ],
+   "seq": 702,
    "credits": {
     "writers": [
      "Jeph Loeb"
@@ -511,11 +517,12 @@
    "date": {
     "cover": "1996-09",
     "onsale": "1996-07-10",
-    "source": "Marvel Database, \"Amazing Spider-Man Vol 1 415\" (rev 11303968, fetched 2026-12-17): cover September 1996; Marvel Database, \"Amazing Spider-Man Vol 1 415\" (rev 11303968, fetched 2026-12-17): release date July 10, 1996; Grand Comics Database, \"The Amazing Spider-Man (1963 series) #415\" (https://www.comics.org/issue/83386/, fetched 2026-12-17): on sale 1996-07-10; on sale 1996-07-10: both sources agree"
+    "source": "Marvel Database, \"Amazing Spider-Man Vol 1 415\" (rev 11303968, fetched 2026-12-18): cover September 1996; Marvel Database, \"Amazing Spider-Man Vol 1 415\" (rev 11303968, fetched 2026-12-18): release date July 10, 1996; Grand Comics Database, \"The Amazing Spider-Man (1963 series) #415\" (https://www.comics.org/issue/83386/, fetched 2026-12-17): on sale 1996-07-10; on sale 1996-07-10: both sources agree"
    },
    "order": 21,
    "role": "tie-in",
    "relevant": [],
+   "seq": 301,
    "credits": {
     "writers": [
      "Tom DeFalco"
@@ -534,13 +541,14 @@
    "date": {
     "cover": "1996-09",
     "onsale": "1996-07-10",
-    "source": "Marvel Database, \"X-Factor Vol 1 126\" (rev 11337421, fetched 2026-12-17): cover September 1996; Marvel Database, \"X-Factor Vol 1 126\" (rev 11337421, fetched 2026-12-17): release date July 10, 1996; Grand Comics Database, \"X-Factor (1986 series) #126\" (https://www.comics.org/issue/84744/, fetched 2026-12-18): on sale 1996-07-10; on sale 1996-07-10: both sources agree"
+    "source": "Marvel Database, \"X-Factor Vol 1 126\" (rev 11337421, fetched 2026-12-18): cover September 1996; Marvel Database, \"X-Factor Vol 1 126\" (rev 11337421, fetched 2026-12-18): release date July 10, 1996; Grand Comics Database, \"X-Factor (1986 series) #126\" (https://www.comics.org/issue/84744/, fetched 2026-12-18): on sale 1996-07-10; on sale 1996-07-10: both sources agree"
    },
    "order": 22,
    "role": "tie-in",
    "relevant": [
     "x-men"
    ],
+   "seq": 302,
    "credits": {
     "writers": [
      "Howard Mackie"
@@ -584,11 +592,12 @@
    "date": {
     "cover": "1996-09",
     "onsale": "1996-07-17",
-    "source": "Marvel Database, \"Green Goblin Vol 1 12\" (rev 11315837, fetched 2026-12-17): cover September 1996; Marvel Database, \"Green Goblin Vol 1 12\" (rev 11315837, fetched 2026-12-17): release date July 17, 1996; on sale 1996-07-17: one source (Marvel Database)"
+    "source": "Marvel Database, \"Green Goblin Vol 1 12\" (rev 11315837, fetched 2026-12-18): cover September 1996; Marvel Database, \"Green Goblin Vol 1 12\" (rev 11315837, fetched 2026-12-18): release date July 17, 1996; on sale 1996-07-17: one source (Marvel Database)"
    },
    "order": 24,
    "role": "tie-in",
    "relevant": [],
+   "seq": 401,
    "credits": {
     "writers": [
      "Tom DeFalco"
@@ -607,11 +616,12 @@
    "date": {
     "cover": "1996-09",
     "onsale": "1996-07-17",
-    "source": "Marvel Database, \"Incredible Hulk Vol 1 445\" (rev 11348982, fetched 2026-12-17): cover September 1996; Marvel Database, \"Incredible Hulk Vol 1 445\" (rev 11348982, fetched 2026-12-17): release date July 17, 1996; on sale 1996-07-17: one source (Marvel Database)"
+    "source": "Marvel Database, \"Incredible Hulk Vol 1 445\" (rev 11348982, fetched 2026-12-18): cover September 1996; Marvel Database, \"Incredible Hulk Vol 1 445\" (rev 11348982, fetched 2026-12-18): release date July 17, 1996; on sale 1996-07-17: one source (Marvel Database)"
    },
    "order": 25,
    "role": "tie-in",
    "relevant": [],
+   "seq": 402,
    "credits": {
     "writers": [
      "Peter David"
@@ -630,11 +640,12 @@
    "date": {
     "cover": "1996-09",
     "onsale": "1996-07-17",
-    "source": "Marvel Database, \"Iron Man Vol 1 332\" (rev 11318743, fetched 2026-12-17): cover September 1996; Marvel Database, \"Iron Man Vol 1 332\" (rev 11318743, fetched 2026-12-17): release date July 17, 1996; on sale 1996-07-17: one source (Marvel Database)"
+    "source": "Marvel Database, \"Iron Man Vol 1 332\" (rev 11318743, fetched 2026-12-18): cover September 1996; Marvel Database, \"Iron Man Vol 1 332\" (rev 11318743, fetched 2026-12-18): release date July 17, 1996; on sale 1996-07-17: one source (Marvel Database)"
    },
    "order": 26,
    "role": "tie-in",
    "relevant": [],
+   "seq": 403,
    "credits": {
     "writers": [
      "Terry Kavanagh"
@@ -653,11 +664,12 @@
    "date": {
     "cover": "1996-09",
     "onsale": "1996-07-17",
-    "source": "Marvel Database, \"Punisher Vol 3 11\" (rev 11325914, fetched 2026-12-17): cover September 1996; Marvel Database, \"Punisher Vol 3 11\" (rev 11325914, fetched 2026-12-17): release date July 17, 1996; Grand Comics Database, \"Punisher (1995 series) #11\" (https://www.comics.org/issue/244360/, fetched 2026-12-18): on sale 1996-07-17; on sale 1996-07-17: both sources agree"
+    "source": "Marvel Database, \"Punisher Vol 3 11\" (rev 11325914, fetched 2026-12-18): cover September 1996; Marvel Database, \"Punisher Vol 3 11\" (rev 11325914, fetched 2026-12-18): release date July 17, 1996; Grand Comics Database, \"Punisher (1995 series) #11\" (https://www.comics.org/issue/244360/, fetched 2026-12-18): on sale 1996-07-17; on sale 1996-07-17: both sources agree"
    },
    "order": 27,
    "role": "tie-in",
    "relevant": [],
+   "seq": 404,
    "credits": {
     "writers": [
      "Jon Ostrander"
@@ -676,11 +688,12 @@
    "date": {
     "cover": "1996-09",
     "onsale": "1996-07-17",
-    "source": "Marvel Database, \"Spider-Man Vol 1 72\" (rev 11328923, fetched 2026-12-17): cover September 1996; Marvel Database, \"Spider-Man Vol 1 72\" (rev 11328923, fetched 2026-12-17): release date July 17, 1996; Grand Comics Database, \"Spider-Man (1990 series) #72\" (https://www.comics.org/issue/83616/, fetched 2026-12-18): on sale 1996-07-17; on sale 1996-07-17: both sources agree"
+    "source": "Marvel Database, \"Spider-Man Vol 1 72\" (rev 11328923, fetched 2026-12-18): cover September 1996; Marvel Database, \"Spider-Man Vol 1 72\" (rev 11328923, fetched 2026-12-18): release date July 17, 1996; Grand Comics Database, \"Spider-Man (1990 series) #72\" (https://www.comics.org/issue/83616/, fetched 2026-12-18): on sale 1996-07-17; on sale 1996-07-17: both sources agree"
    },
    "order": 28,
    "role": "tie-in",
    "relevant": [],
+   "seq": 405,
    "credits": {
     "writers": [
      "Howard Mackie"
@@ -750,13 +763,14 @@
    "date": {
     "cover": "1996-09",
     "onsale": "1996-07-24",
-    "source": "Marvel Database, \"X-Force Vol 1 58\" (rev 11348806, fetched 2026-12-17): cover September 1996; Marvel Database, \"X-Force Vol 1 58\" (rev 11348806, fetched 2026-12-17): release date July 24, 1996; on sale 1996-07-24: one source (Marvel Database)"
+    "source": "Marvel Database, \"X-Force Vol 1 58\" (rev 11348806, fetched 2026-12-18): cover September 1996; Marvel Database, \"X-Force Vol 1 58\" (rev 11348806, fetched 2026-12-18): release date July 24, 1996; on sale 1996-07-24: one source (Marvel Database)"
    },
    "order": 31,
    "role": "tie-in",
    "relevant": [
     "x-men"
    ],
+   "seq": 601,
    "credits": {
     "writers": [
      "Jeph Loeb"
@@ -775,13 +789,14 @@
    "date": {
     "cover": "1996-09",
     "onsale": "1996-07-24",
-    "source": "Marvel Database, \"X-Men Unlimited Vol 1 12\" (rev 11338445, fetched 2026-12-17): cover September 1996; Marvel Database, \"X-Men Unlimited Vol 1 12\" (rev 11338445, fetched 2026-12-17): release date July 24, 1996; on sale 1996-07-24: one source (Marvel Database)"
+    "source": "Marvel Database, \"X-Men Unlimited Vol 1 12\" (rev 11338445, fetched 2026-12-18): cover September 1996; Marvel Database, \"X-Men Unlimited Vol 1 12\" (rev 11338445, fetched 2026-12-18): release date July 24, 1996; on sale 1996-07-24: one source (Marvel Database)"
    },
    "order": 32,
    "role": "tie-in",
    "relevant": [
     "x-men"
    ],
+   "seq": 602,
    "credits": {
     "writers": [
      "John Francis Moore"
@@ -853,11 +868,12 @@
    "date": {
     "cover": "1996-09",
     "onsale": "1996-08-07",
-    "source": "Marvel Database, \"Avengers Vol 1 402\" (rev 11306417, fetched 2026-12-17): cover September 1996; Marvel Database, \"Avengers Vol 1 402\" (rev 11306417, fetched 2026-12-17): release date August 7, 1996; Grand Comics Database, \"The Avengers (1963 series) #402\" (https://www.comics.org/issue/59273/, fetched 2026-12-17): on sale 1996-08-07; on sale 1996-08-07: both sources agree"
+    "source": "Marvel Database, \"Avengers Vol 1 402\" (rev 11306417, fetched 2026-12-18): cover September 1996; Marvel Database, \"Avengers Vol 1 402\" (rev 11306417, fetched 2026-12-18): release date August 7, 1996; Grand Comics Database, \"The Avengers (1963 series) #402\" (https://www.comics.org/issue/59273/, fetched 2026-12-17): on sale 1996-08-07; on sale 1996-08-07: both sources agree"
    },
    "order": 35,
    "role": "tie-in",
    "relevant": [],
+   "seq": 1000001,
    "credits": {
     "writers": [
      "Mark Waid"
@@ -876,11 +892,12 @@
    "date": {
     "cover": "1996-09",
     "onsale": "1996-08-07",
-    "source": "Marvel Database, \"Fantastic Four Vol 1 416\" (rev 11314268, fetched 2026-12-17): cover September 1996; Marvel Database, \"Fantastic Four Vol 1 416\" (rev 11314268, fetched 2026-12-17): release date July 30, 1996; Grand Comics Database, \"Fantastic Four (1961 series) #416\" (https://www.comics.org/issue/97305/, fetched 2026-12-17): on sale 1996-08-07; on sale 1996-08-07: the sources disagree; a tie goes to GCD"
+    "source": "Marvel Database, \"Fantastic Four Vol 1 416\" (rev 11314268, fetched 2026-12-18): cover September 1996; Marvel Database, \"Fantastic Four Vol 1 416\" (rev 11314268, fetched 2026-12-18): release date July 30, 1996; Grand Comics Database, \"Fantastic Four (1961 series) #416\" (https://www.comics.org/issue/97305/, fetched 2026-12-17): on sale 1996-08-07; on sale 1996-08-07: the sources disagree; a tie goes to GCD"
    },
    "order": 36,
    "role": "tie-in",
    "relevant": [],
+   "seq": 1000002,
    "credits": {
     "writers": [
      "Tom DeFalco"
@@ -924,11 +941,12 @@
    "date": {
     "cover": "1997-02",
     "onsale": "1996-12-11",
-    "source": "Marvel Database, \"Onslaught: Epilogue Vol 1 1\" (rev 11324919, fetched 2026-12-17): cover February 1997; Marvel Database, \"Onslaught: Epilogue Vol 1 1\" (rev 11324919, fetched 2026-12-17): release date December 11, 1996; on sale 1996-12-11: one source (Marvel Database)"
+    "source": "Marvel Database, \"Onslaught: Epilogue Vol 1 1\" (rev 11324919, fetched 2026-12-18): cover February 1997; Marvel Database, \"Onslaught: Epilogue Vol 1 1\" (rev 11324919, fetched 2026-12-18): release date December 11, 1996; on sale 1996-12-11: one source (Marvel Database)"
    },
    "order": 38,
    "role": "core",
    "relevant": [],
+   "seq": 1,
    "credits": {
     "writers": [
      "Larry Hama"

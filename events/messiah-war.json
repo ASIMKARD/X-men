@@ -12,13 +12,14 @@
    "date": {
     "cover": "2009-04",
     "onsale": "2009-02-04",
-    "source": "Marvel Database, \"X-Men: The Times and Life of Lucas Bishop Vol 1 1\" (rev 11342447, fetched 2026-12-17): cover April 2009; Marvel Database, \"X-Men: The Times and Life of Lucas Bishop Vol 1 1\" (rev 11342447, fetched 2026-12-17): release date February 4, 2009; Grand Comics Database, \"X-Men: The Times and Life of Lucas Bishop (2009 series) #1\" (https://www.comics.org/issue/575331/, fetched 2026-12-18): on sale 2009-02-04; on sale 2009-02-04: both sources agree"
+    "source": "Marvel Database, \"X-Men: The Times and Life of Lucas Bishop Vol 1 1\" (rev 11342447, fetched 2026-12-18): cover April 2009; Marvel Database, \"X-Men: The Times and Life of Lucas Bishop Vol 1 1\" (rev 11342447, fetched 2026-12-18): release date February 4, 2009; Grand Comics Database, \"X-Men: The Times and Life of Lucas Bishop (2009 series) #1\" (https://www.comics.org/issue/575331/, fetched 2026-12-18): on sale 2009-02-04; on sale 2009-02-04: both sources agree"
    },
    "order": 1,
    "role": "core",
    "relevant": [
     "x-men"
    ],
+   "seq": 201,
    "credits": {
     "writers": [
      "Duane Swierczynski"
@@ -63,13 +64,14 @@
    "date": {
     "cover": "2009-05",
     "onsale": "2009-03-25",
-    "source": "Marvel Database, \"X-Men: The Times and Life of Lucas Bishop Vol 1 2\" (rev 11339492, fetched 2026-12-17): cover May 2009; Marvel Database, \"X-Men: The Times and Life of Lucas Bishop Vol 1 2\" (rev 11339492, fetched 2026-12-17): release date March 25, 2009; Grand Comics Database, \"X-Men: The Times and Life of Lucas Bishop (2009 series) #2\" (https://www.comics.org/issue/575332/, fetched 2026-12-18): on sale 2009-03-25; on sale 2009-03-25: both sources agree"
+    "source": "Marvel Database, \"X-Men: The Times and Life of Lucas Bishop Vol 1 2\" (rev 11339492, fetched 2026-12-18): cover May 2009; Marvel Database, \"X-Men: The Times and Life of Lucas Bishop Vol 1 2\" (rev 11339492, fetched 2026-12-18): release date March 25, 2009; Grand Comics Database, \"X-Men: The Times and Life of Lucas Bishop (2009 series) #2\" (https://www.comics.org/issue/575332/, fetched 2026-12-18): on sale 2009-03-25; on sale 2009-03-25: both sources agree"
    },
    "order": 3,
    "role": "core",
    "relevant": [
     "x-men"
    ],
+   "seq": 701,
    "credits": {
     "writers": [
      "Duane Swierczynski"
@@ -139,13 +141,14 @@
    "date": {
     "cover": "2009-06",
     "onsale": "2009-04-22",
-    "source": "Marvel Database, \"X-Men: The Times and Life of Lucas Bishop Vol 1 3\" (rev 11339493, fetched 2026-12-17): cover June 2009; Marvel Database, \"X-Men: The Times and Life of Lucas Bishop Vol 1 3\" (rev 11339493, fetched 2026-12-17): release date April 22, 2009; Grand Comics Database, \"X-Men: The Times and Life of Lucas Bishop (2009 series) #3\" (https://www.comics.org/issue/575333/, fetched 2026-12-18): on sale 2009-04-22; on sale 2009-04-22: both sources agree"
+    "source": "Marvel Database, \"X-Men: The Times and Life of Lucas Bishop Vol 1 3\" (rev 11339493, fetched 2026-12-18): cover June 2009; Marvel Database, \"X-Men: The Times and Life of Lucas Bishop Vol 1 3\" (rev 11339493, fetched 2026-12-18): release date April 22, 2009; Grand Comics Database, \"X-Men: The Times and Life of Lucas Bishop (2009 series) #3\" (https://www.comics.org/issue/575333/, fetched 2026-12-18): on sale 2009-04-22; on sale 2009-04-22: both sources agree"
    },
    "order": 6,
    "role": "core",
    "relevant": [
     "x-men"
    ],
+   "seq": 601,
    "credits": {
     "writers": [
      "Duane Swierczynski"

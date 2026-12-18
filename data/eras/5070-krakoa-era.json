@@ -27,7 +27,7 @@
     "key": "KRA||Deadpool (2018) #11",
     "arc": "KRA||Deadpool (2018): Skottie Young"
    },
-   "seq": 100
+   "seq": 1000
   },
   {
    "issueId": "uncanny-x-men-2019-17",
@@ -55,7 +55,7 @@
     "key": "KRA||Uncanny X-Men (2018) #17",
     "arc": "KRA||Uncanny: This Is Forever"
    },
-   "seq": 80
+   "seq": 800
   },
   {
    "issueId": "uncanny-x-men-2019-18",
@@ -82,7 +82,7 @@
     "key": "KRA||Uncanny X-Men (2018) #18",
     "arc": "KRA||Uncanny: This Is Forever"
    },
-   "seq": 100
+   "seq": 1000
   },
   {
    "issueId": "deadpool-2018-12",
@@ -109,7 +109,7 @@
     "key": "KRA||Deadpool (2018) #12",
     "arc": "KRA||Deadpool (2018): Skottie Young"
    },
-   "seq": 90
+   "seq": 900
   },
   {
    "issueId": "uncanny-x-men-2019-19",
@@ -138,7 +138,7 @@
     "key": "KRA||Uncanny X-Men (2018) #19",
     "arc": "KRA||Uncanny: This Is Forever"
    },
-   "seq": 70
+   "seq": 700
   },
   {
    "issueId": "uncanny-x-men-2019-20",
@@ -165,7 +165,7 @@
     "key": "KRA||Uncanny X-Men (2018) #20",
     "arc": "KRA||Uncanny: This Is Forever"
    },
-   "seq": 90
+   "seq": 900
   },
   {
    "issueId": "house-of-x-2019-1",
@@ -194,7 +194,7 @@
     "key": "KRA||House of X #1",
     "arc": "KRA||House of X / Powers of X"
    },
-   "seq": 70
+   "seq": 700
   },
   {
    "issueId": "powers-of-x-2019-1",
@@ -222,7 +222,7 @@
     "key": "KRA||Powers of X #1",
     "arc": "KRA||House of X / Powers of X"
    },
-   "seq": 80
+   "seq": 800
   },
   {
    "issueId": "house-of-x-2019-2",
@@ -251,7 +251,7 @@
     "key": "KRA||House of X #2",
     "arc": "KRA||House of X / Powers of X"
    },
-   "seq": 10
+   "seq": 100
   },
   {
    "issueId": "powers-of-x-2019-2",
@@ -279,7 +279,7 @@
     "key": "KRA||Powers of X #2",
     "arc": "KRA||House of X / Powers of X"
    },
-   "seq": 20
+   "seq": 200
   },
   {
    "issueId": "deadpool-2018-13",
@@ -306,7 +306,7 @@
     "key": "KRA||Deadpool (2018) #13",
     "arc": "KRA||Deadpool (2018): Skottie Young"
    },
-   "seq": 80
+   "seq": 800
   },
   {
    "issueId": "uncanny-x-men-2019-21",
@@ -333,7 +333,7 @@
     "key": "KRA||Uncanny X-Men (2018) #21",
     "arc": "KRA||Uncanny: This Is Forever"
    },
-   "seq": 40
+   "seq": 400
   },
   {
    "issueId": "uncanny-x-men-2019-22",
@@ -362,7 +362,7 @@
     "key": "KRA||Uncanny X-Men (2018) #22",
     "arc": "KRA||Uncanny: This Is Forever"
    },
-   "seq": 50
+   "seq": 500
   },
   {
    "issueId": "house-of-x-2019-3",
@@ -390,7 +390,7 @@
     "key": "KRA||House of X #3",
     "arc": "KRA||House of X / Powers of X"
    },
-   "seq": 30
+   "seq": 300
   },
   {
    "issueId": "house-of-x-2019-4",
@@ -418,7 +418,7 @@
     "key": "KRA||House of X #4",
     "arc": "KRA||House of X / Powers of X"
    },
-   "seq": 40
+   "seq": 400
   },
   {
    "issueId": "powers-of-x-2019-3",
@@ -446,7 +446,7 @@
     "key": "KRA||Powers of X #3",
     "arc": "KRA||House of X / Powers of X"
    },
-   "seq": 50
+   "seq": 500
   },
   {
    "issueId": "house-of-x-2019-5",
@@ -475,7 +475,7 @@
     "key": "KRA||House of X #5",
     "arc": "KRA||House of X / Powers of X"
    },
-   "seq": 10
+   "seq": 100
   },
   {
    "issueId": "powers-of-x-2019-4",
@@ -503,7 +503,7 @@
     "key": "KRA||Powers of X #4",
     "arc": "KRA||House of X / Powers of X"
    },
-   "seq": 20
+   "seq": 200
   },
   {
    "issueId": "deadpool-2018-14",
@@ -532,7 +532,7 @@
     "key": "KRA||Deadpool (2018) #14",
     "arc": "KRA||Deadpool (2018): Skottie Young"
    },
-   "seq": 100
+   "seq": 1000
   },
   {
    "issueId": "house-of-x-2019-6",
@@ -560,7 +560,7 @@
     "key": "KRA||House of X #6",
     "arc": "KRA||House of X / Powers of X"
    },
-   "seq": 10
+   "seq": 100
   },
   {
    "issueId": "powers-of-x-2019-5",
@@ -588,7 +588,7 @@
     "key": "KRA||Powers of X #5",
     "arc": "KRA||House of X / Powers of X"
    },
-   "seq": 30
+   "seq": 300
   },
   {
    "issueId": "powers-of-x-2019-6",
@@ -618,7 +618,7 @@
     "key": "KRA||Powers of X #6",
     "arc": "KRA||House of X / Powers of X"
    },
-   "seq": 20
+   "seq": 200
   },
   {
    "issueId": "x-force-2020-1",
@@ -647,7 +647,7 @@
     "key": "KRA||X-Force (2019) #1",
     "arc": "KRA||X-Force v6"
    },
-   "seq": 10
+   "seq": 100
   },
   {
    "issueId": "deadpool-2018-15",
@@ -675,7 +675,7 @@
     "key": "KRA||Deadpool (2018) #15",
     "arc": "KRA||Deadpool (2018): Skottie Young"
    },
-   "seq": 60
+   "seq": 600
   },
   {
    "issueId": "excalibur-2019-1",
@@ -703,7 +703,7 @@
     "key": "KRA||Excalibur (2019) #1",
     "arc": "KRA||Excalibur v4"
    },
-   "seq": 50
+   "seq": 500
   },
   {
    "issueId": "marauders-2019-1",
@@ -731,7 +731,7 @@
     "key": "KRA||Marauders #1",
     "arc": "KRA||Marauders"
    },
-   "seq": 40
+   "seq": 400
   },
   {
    "issueId": "new-mutants-2020-1",
@@ -762,7 +762,7 @@
     "key": "KRA||New Mutants (2019) #1",
     "arc": "KRA||New Mutants v4"
    },
-   "seq": 20
+   "seq": 200
   },
   {
    "issueId": "x-men-2019-1",
@@ -791,7 +791,7 @@
     "key": "KRA||X-Men (2019) #1",
     "arc": "KRA||X-Men: Hickman"
    },
-   "seq": 30
+   "seq": 300
   },
   {
    "issueId": "x-force-2020-2",
@@ -818,7 +818,7 @@
     "key": "KRA||X-Force (2019) #2",
     "arc": "KRA||X-Force v6"
    },
-   "seq": 60
+   "seq": 600
   },
   {
    "issueId": "excalibur-2019-2",
@@ -845,7 +845,7 @@
     "key": "KRA||Excalibur (2019) #2",
     "arc": "KRA||Excalibur v4"
    },
-   "seq": 40
+   "seq": 400
   },
   {
    "issueId": "marauders-2019-2",
@@ -872,7 +872,7 @@
     "key": "KRA||Marauders #2",
     "arc": "KRA||Marauders"
    },
-   "seq": 50
+   "seq": 500
   },
   {
    "issueId": "new-mutants-2020-2",
@@ -902,7 +902,7 @@
     "key": "KRA||New Mutants (2019) #2",
     "arc": "KRA||New Mutants v4"
    },
-   "seq": 70
+   "seq": 700
   },
   {
    "issueId": "x-men-2019-2",
@@ -929,7 +929,7 @@
     "key": "KRA||X-Men (2019) #2",
     "arc": "KRA||X-Men: Hickman"
    },
-   "seq": 30
+   "seq": 300
   },
   {
    "issueId": "x-force-2020-3",
@@ -956,7 +956,7 @@
     "key": "KRA||X-Force (2019) #3",
     "arc": "KRA||X-Force v6"
    },
-   "seq": 40
+   "seq": 400
   },
   {
    "issueId": "excalibur-2019-3",
@@ -983,7 +983,7 @@
     "key": "KRA||Excalibur (2019) #3",
     "arc": "KRA||Excalibur v4"
    },
-   "seq": 10
+   "seq": 100
   },
   {
    "issueId": "marauders-2019-3",
@@ -1010,7 +1010,7 @@
     "key": "KRA||Marauders #3",
     "arc": "KRA||Marauders"
    },
-   "seq": 20
+   "seq": 200
   },
   {
    "issueId": "new-mutants-2020-3",
@@ -1040,7 +1040,7 @@
     "key": "KRA||New Mutants (2019) #3",
     "arc": "KRA||New Mutants v4"
    },
-   "seq": 50
+   "seq": 500
   },
   {
    "issueId": "x-men-2019-3",
@@ -1067,7 +1067,7 @@
     "key": "KRA||X-Men (2019) #3",
     "arc": "KRA||X-Men: Hickman"
    },
-   "seq": 30
+   "seq": 300
   },
   {
    "issueId": "x-force-2020-4",
@@ -1094,7 +1094,7 @@
     "key": "KRA||X-Force (2019) #4",
     "arc": "KRA||X-Force v6"
    },
-   "seq": 60
+   "seq": 600
   },
   {
    "issueId": "excalibur-2019-4",
@@ -1121,7 +1121,7 @@
     "key": "KRA||Excalibur (2019) #4",
     "arc": "KRA||Excalibur v4"
    },
-   "seq": 70
+   "seq": 700
   },
   {
    "issueId": "marauders-2019-4",
@@ -1148,7 +1148,7 @@
     "key": "KRA||Marauders #4",
     "arc": "KRA||Marauders"
    },
-   "seq": 80
+   "seq": 800
   },
   {
    "issueId": "new-mutants-2020-4",
@@ -1178,7 +1178,7 @@
     "key": "KRA||New Mutants (2019) #4",
     "arc": "KRA||New Mutants v4"
    },
-   "seq": 90
+   "seq": 900
   },
   {
    "issueId": "x-men-2019-4",
@@ -1205,7 +1205,7 @@
     "key": "KRA||X-Men (2019) #4",
     "arc": "KRA||X-Men: Hickman"
    },
-   "seq": 10
+   "seq": 100
   },
   {
    "issueId": "x-force-2020-5",
@@ -1232,7 +1232,7 @@
     "key": "KRA||X-Force (2019) #5",
     "arc": "KRA||X-Force v6"
    },
-   "seq": 30
+   "seq": 300
   },
   {
    "issueId": "giant-size-x-men-jean-grey-and-emma-frost-2020-1",
@@ -1259,7 +1259,7 @@
     "key": "KRA||Giant-Size X-Men: Jean Grey and Emma Frost #1 ",
     "arc": "KRA||Giant-Size specials"
    },
-   "seq": 80
+   "seq": 800
   },
   {
    "issueId": "wolverine-2020-1",
@@ -1288,7 +1288,7 @@
     "key": "KRA||Wolverine (2020) #1",
     "arc": "KRA||Wolverine v7"
    },
-   "seq": 50
+   "seq": 500
   },
   {
    "issueId": "excalibur-2019-5",
@@ -1315,7 +1315,7 @@
     "key": "KRA||Excalibur (2019) #5",
     "arc": "KRA||Excalibur v4"
    },
-   "seq": 40
+   "seq": 400
   },
   {
    "issueId": "marauders-2019-5",
@@ -1343,7 +1343,7 @@
     "key": "KRA||Marauders #5",
     "arc": "KRA||Marauders"
    },
-   "seq": 20
+   "seq": 200
   },
   {
    "issueId": "new-mutants-2020-5",
@@ -1373,7 +1373,7 @@
     "key": "KRA||New Mutants (2019) #5",
     "arc": "KRA||New Mutants v4"
    },
-   "seq": 50
+   "seq": 500
   },
   {
    "issueId": "x-men-2019-5",
@@ -1400,7 +1400,7 @@
     "key": "KRA||X-Men (2019) #5",
     "arc": "KRA||X-Men: Hickman"
    },
-   "seq": 80
+   "seq": 800
   },
   {
    "issueId": "x-force-2020-6",
@@ -1427,7 +1427,7 @@
     "key": "KRA||X-Force (2019) #6",
     "arc": "KRA||X-Force v6"
    },
-   "seq": 90
+   "seq": 900
   },
   {
    "issueId": "cable-2020-1",
@@ -1457,7 +1457,7 @@
     "key": "KRA||Cable (2020) #1",
     "arc": "KRA||Cable v4"
    },
-   "seq": 30
+   "seq": 300
   },
   {
    "issueId": "hellions-2020-1",
@@ -1485,7 +1485,7 @@
     "key": "KRA||Hellions #1",
     "arc": "KRA||Hellions"
    },
-   "seq": 80
+   "seq": 800
   },
   {
    "issueId": "excalibur-2019-6",
@@ -1512,7 +1512,7 @@
     "key": "KRA||Excalibur (2019) #6",
     "arc": "KRA||Excalibur v4"
    },
-   "seq": 60
+   "seq": 600
   },
   {
    "issueId": "marauders-2019-6",
@@ -1540,7 +1540,7 @@
     "key": "KRA||Marauders #6",
     "arc": "KRA||Marauders"
    },
-   "seq": 70
+   "seq": 700
   },
   {
    "issueId": "new-mutants-2020-6",
@@ -1570,7 +1570,7 @@
     "key": "KRA||New Mutants (2019) #6",
     "arc": "KRA||New Mutants v4"
    },
-   "seq": 100
+   "seq": 1000
   },
   {
    "issueId": "x-men-2019-6",
@@ -1597,7 +1597,7 @@
     "key": "KRA||X-Men (2019) #6",
     "arc": "KRA||X-Men: Hickman"
    },
-   "seq": 20
+   "seq": 200
   },
   {
    "issueId": "giant-size-x-men-nightcrawler-2020-1",
@@ -1625,7 +1625,7 @@
     "key": "KRA||Giant-Size X-Men: Nightcrawler #1 ",
     "arc": "KRA||Giant-Size specials"
    },
-   "seq": 90
+   "seq": 900
   },
   {
    "issueId": "x-factor-2020-1",
@@ -1653,7 +1653,7 @@
     "key": "KRA||X-Factor (2020) #1",
     "arc": "KRA||X-Factor v4"
    },
-   "seq": 60
+   "seq": 600
   },
   {
    "issueId": "wolverine-2020-2",
@@ -1680,7 +1680,7 @@
     "key": "KRA||Wolverine (2020) #2",
     "arc": "KRA||Wolverine v7"
    },
-   "seq": 100
+   "seq": 1000
   },
   {
    "issueId": "excalibur-2019-7",
@@ -1707,7 +1707,7 @@
     "key": "KRA||Excalibur (2019) #7",
     "arc": "KRA||Excalibur v4"
    },
-   "seq": 30
+   "seq": 300
   },
   {
    "issueId": "marauders-2019-7",
@@ -1734,7 +1734,7 @@
     "key": "KRA||Marauders #7",
     "arc": "KRA||Marauders"
    },
-   "seq": 10
+   "seq": 100
   },
   {
    "issueId": "new-mutants-2020-7",
@@ -1764,7 +1764,7 @@
     "key": "KRA||New Mutants (2019) #7",
     "arc": "KRA||New Mutants v4"
    },
-   "seq": 60
+   "seq": 600
   },
   {
    "issueId": "x-force-2020-7",
@@ -1791,7 +1791,7 @@
     "key": "KRA||X-Force (2019) #7",
     "arc": "KRA||X-Force v6"
    },
-   "seq": 40
+   "seq": 400
   },
   {
    "issueId": "x-men-2019-7",
@@ -1818,7 +1818,7 @@
     "key": "KRA||X-Men (2019) #7",
     "arc": "KRA||X-Men: Hickman"
    },
-   "seq": 90
+   "seq": 900
   },
   {
    "issueId": "cable-2020-2",
@@ -1848,7 +1848,7 @@
     "key": "KRA||Cable (2020) #2",
     "arc": "KRA||Cable v4"
    },
-   "seq": 70
+   "seq": 700
   },
   {
    "issueId": "hellions-2020-2",
@@ -1875,7 +1875,7 @@
     "key": "KRA||Hellions #2",
     "arc": "KRA||Hellions"
    },
-   "seq": 30
+   "seq": 300
   },
   {
    "issueId": "excalibur-2019-8",
@@ -1903,7 +1903,7 @@
     "key": "KRA||Excalibur (2019) #8",
     "arc": "KRA||Excalibur v4"
    },
-   "seq": 10
+   "seq": 100
   },
   {
    "issueId": "marauders-2019-8",
@@ -1930,7 +1930,7 @@
     "key": "KRA||Marauders #8",
     "arc": "KRA||Marauders"
    },
-   "seq": 70
+   "seq": 700
   },
   {
    "issueId": "new-mutants-2020-8",
@@ -1960,7 +1960,7 @@
     "key": "KRA||New Mutants (2019) #8",
     "arc": "KRA||New Mutants v4"
    },
-   "seq": 100
+   "seq": 1000
   },
   {
    "issueId": "x-force-2020-8",
@@ -1987,7 +1987,7 @@
     "key": "KRA||X-Force (2019) #8",
     "arc": "KRA||X-Force v6"
    },
-   "seq": 110
+   "seq": 1100
   },
   {
    "issueId": "x-men-2019-8",
@@ -2014,7 +2014,7 @@
     "key": "KRA||X-Men (2019) #8",
     "arc": "KRA||X-Men: Hickman"
    },
-   "seq": 40
+   "seq": 400
   },
   {
    "issueId": "x-factor-2020-2",
@@ -2041,7 +2041,7 @@
     "key": "KRA||X-Factor (2020) #2",
     "arc": "KRA||X-Factor v4"
    },
-   "seq": 70
+   "seq": 700
   },
   {
    "issueId": "wolverine-2020-3",
@@ -2068,7 +2068,7 @@
     "key": "KRA||Wolverine (2020) #3",
     "arc": "KRA||Wolverine v7"
    },
-   "seq": 40
+   "seq": 400
   },
   {
    "issueId": "excalibur-2019-9",
@@ -2095,7 +2095,7 @@
     "key": "KRA||Excalibur (2019) #9",
     "arc": "KRA||Excalibur v4"
    },
-   "seq": 60
+   "seq": 600
   },
   {
    "issueId": "marauders-2019-9",
@@ -2122,7 +2122,7 @@
     "key": "KRA||Marauders #9",
     "arc": "KRA||Marauders"
    },
-   "seq": 20
+   "seq": 200
   },
   {
    "issueId": "new-mutants-2020-9",
@@ -2152,7 +2152,7 @@
     "key": "KRA||New Mutants (2019) #9",
     "arc": "KRA||New Mutants v4"
    },
-   "seq": 50
+   "seq": 500
   },
   {
    "issueId": "x-force-2020-9",
@@ -2179,7 +2179,7 @@
     "key": "KRA||X-Force (2019) #9",
     "arc": "KRA||X-Force v6"
    },
-   "seq": 70
+   "seq": 700
   },
   {
    "issueId": "x-men-2019-9",
@@ -2206,7 +2206,7 @@
     "key": "KRA||X-Men (2019) #9",
     "arc": "KRA||X-Men: Hickman"
    },
-   "seq": 110
+   "seq": 1100
   },
   {
    "issueId": "cable-2020-3",
@@ -2236,7 +2236,7 @@
     "key": "KRA||Cable (2020) #3",
     "arc": "KRA||Cable v4"
    },
-   "seq": 40
+   "seq": 400
   },
   {
    "issueId": "hellions-2020-3",
@@ -2263,7 +2263,7 @@
     "key": "KRA||Hellions #3",
     "arc": "KRA||Hellions"
    },
-   "seq": 80
+   "seq": 800
   },
   {
    "issueId": "wolverine-2020-4",
@@ -2290,7 +2290,7 @@
     "key": "KRA||Wolverine (2020) #4",
     "arc": "KRA||Wolverine v7"
    },
-   "seq": 50
+   "seq": 500
   },
   {
    "issueId": "excalibur-2019-10",
@@ -2317,7 +2317,7 @@
     "key": "KRA||Excalibur (2019) #10",
     "arc": "KRA||Excalibur v4"
    },
-   "seq": 10
+   "seq": 100
   },
   {
    "issueId": "marauders-2019-10",
@@ -2344,7 +2344,7 @@
     "key": "KRA||Marauders #10",
     "arc": "KRA||Marauders"
    },
-   "seq": 10
+   "seq": 100
   },
   {
    "issueId": "new-mutants-2020-10",
@@ -2374,7 +2374,7 @@
     "key": "KRA||New Mutants (2019) #10",
     "arc": "KRA||New Mutants v4"
    },
-   "seq": 20
+   "seq": 200
   },
   {
    "issueId": "x-force-2020-10",
@@ -2401,7 +2401,7 @@
     "key": "KRA||X-Force (2019) #10",
     "arc": "KRA||X-Force v6"
    },
-   "seq": 10
+   "seq": 100
   },
   {
    "issueId": "x-men-2019-10",
@@ -2428,7 +2428,7 @@
     "key": "KRA||X-Men (2019) #10",
     "arc": "KRA||X-Men: Hickman"
    },
-   "seq": 80
+   "seq": 800
   },
   {
    "issueId": "excalibur-2019-11",
@@ -2455,7 +2455,7 @@
     "key": "KRA||Excalibur (2019) #11",
     "arc": "KRA||Excalibur v4"
    },
-   "seq": 60
+   "seq": 600
   },
   {
    "issueId": "marauders-2019-11",
@@ -2482,7 +2482,7 @@
     "key": "KRA||Marauders #11",
     "arc": "KRA||Marauders"
    },
-   "seq": 20
+   "seq": 200
   },
   {
    "issueId": "new-mutants-2020-11",
@@ -2512,7 +2512,7 @@
     "key": "KRA||New Mutants (2019) #11",
     "arc": "KRA||New Mutants v4"
    },
-   "seq": 50
+   "seq": 500
   },
   {
    "issueId": "x-force-2020-11",
@@ -2539,7 +2539,7 @@
     "key": "KRA||X-Force (2019) #11",
     "arc": "KRA||X-Force v6"
    },
-   "seq": 30
+   "seq": 300
   },
   {
    "issueId": "x-men-2019-11",
@@ -2566,7 +2566,7 @@
     "key": "KRA||X-Men (2019) #11",
     "arc": "KRA||X-Men: Hickman"
    },
-   "seq": 90
+   "seq": 900
   },
   {
    "issueId": "giant-size-x-men-magneto-2020-1",
@@ -2593,7 +2593,7 @@
     "key": "KRA||Giant-Size X-Men: Magneto #1 ",
     "arc": "KRA||Giant-Size specials"
    },
-   "seq": 20
+   "seq": 200
   },
   {
    "issueId": "x-factor-2020-3",
@@ -2620,7 +2620,7 @@
     "key": "KRA||X-Factor (2020) #3",
     "arc": "KRA||X-Factor v4"
    },
-   "seq": 40
+   "seq": 400
   },
   {
    "id": "gap-x-factor-2020-4-gap-note",
@@ -2634,7 +2634,7 @@
    "date": {
     "cover": "2020-11"
    },
-   "seq": 45
+   "seq": 450
   },
   {
    "issueId": "cable-2020-4",
@@ -2664,7 +2664,7 @@
     "key": "KRA||Cable (2020) #4",
     "arc": "KRA||Cable v4"
    },
-   "seq": 10
+   "seq": 100
   },
   {
    "id": "gap-cable-2020-5-gap-note",
@@ -2678,7 +2678,7 @@
    "date": {
     "cover": "2020-11"
    },
-   "seq": 15
+   "seq": 150
   },
   {
    "issueId": "hellions-2020-4",
@@ -2705,7 +2705,7 @@
     "key": "KRA||Hellions #4",
     "arc": "KRA||Hellions"
    },
-   "seq": 70
+   "seq": 700
   },
   {
    "id": "gap-hellions-5-gap-note",
@@ -2719,7 +2719,7 @@
    "date": {
     "cover": "2020-11"
    },
-   "seq": 75
+   "seq": 750
   },
   {
    "issueId": "wolverine-2020-5",
@@ -2746,7 +2746,7 @@
     "key": "KRA||Wolverine (2020) #5",
     "arc": "KRA||Wolverine v7"
    },
-   "seq": 20
+   "seq": 200
   },
   {
    "id": "gap-wolverine-2020-6-gap-note",
@@ -2760,7 +2760,7 @@
    "date": {
     "cover": "2020-11"
    },
-   "seq": 25
+   "seq": 250
   },
   {
    "issueId": "excalibur-2019-12",
@@ -2787,7 +2787,7 @@
     "key": "KRA||Excalibur (2019) #12",
     "arc": "KRA||Excalibur v4"
    },
-   "seq": 80
+   "seq": 800
   },
   {
    "id": "gap-excalibur-2019-13-gap-note",
@@ -2801,7 +2801,7 @@
    "date": {
     "cover": "2020-11"
    },
-   "seq": 85
+   "seq": 850
   },
   {
    "issueId": "marauders-2019-12",
@@ -2828,7 +2828,7 @@
     "key": "KRA||Marauders #12",
     "arc": "KRA||Marauders"
    },
-   "seq": 50
+   "seq": 500
   },
   {
    "id": "gap-marauders-13-gap-note",
@@ -2842,7 +2842,7 @@
    "date": {
     "cover": "2020-11"
    },
-   "seq": 55
+   "seq": 550
   },
   {
    "issueId": "new-mutants-2020-12",
@@ -2872,7 +2872,7 @@
     "key": "KRA||New Mutants (2019) #12",
     "arc": "KRA||New Mutants v4"
    },
-   "seq": 30
+   "seq": 300
   },
   {
    "id": "gap-new-mutants-2019-13-gap-note",
@@ -2886,7 +2886,7 @@
    "date": {
     "cover": "2020-11"
    },
-   "seq": 35
+   "seq": 350
   },
   {
    "issueId": "x-force-2020-12",
@@ -2913,7 +2913,7 @@
     "key": "KRA||X-Force (2019) #12",
     "arc": "KRA||X-Force v6"
    },
-   "seq": 60
+   "seq": 600
   },
   {
    "id": "gap-x-force-2019-13-gap-note",
@@ -2927,7 +2927,7 @@
    "date": {
     "cover": "2020-11"
    },
-   "seq": 65
+   "seq": 650
   },
   {
    "issueId": "x-men-2019-12",
@@ -2954,7 +2954,7 @@
     "key": "KRA||X-Men (2019) #12",
     "arc": "KRA||X-Men: Hickman"
    },
-   "seq": 90
+   "seq": 900
   },
   {
    "id": "gap-x-men-2019-13-gap-note",
@@ -2968,7 +2968,7 @@
    "date": {
     "cover": "2020-11"
    },
-   "seq": 95
+   "seq": 950
   },
   {
    "issueId": "x-of-swords-creation-2020-1",
@@ -2998,7 +2998,7 @@
     "key": "KRA||X of Swords: Creation #1",
     "arc": "KRA||X of Swords"
    },
-   "seq": 110
+   "seq": 1100
   },
   {
    "issueId": "x-factor-2020-4",
@@ -3025,7 +3025,7 @@
     "key": "KRA||X-Factor (2020) #4",
     "arc": "KRA||X of Swords"
    },
-   "seq": 120
+   "seq": 1200
   },
   {
    "issueId": "wolverine-2020-6",
@@ -3052,7 +3052,7 @@
     "key": "KRA||Wolverine (2020) #6",
     "arc": "KRA||X of Swords"
    },
-   "seq": 10
+   "seq": 100
   },
   {
    "id": "gap-wolverine-2020-7-gap-note",
@@ -3066,7 +3066,7 @@
    "date": {
     "cover": "2020-12"
    },
-   "seq": 15
+   "seq": 150
   },
   {
    "issueId": "x-force-2020-13",
@@ -3093,7 +3093,7 @@
     "key": "KRA||X-Force (2019) #13",
     "arc": "KRA||X of Swords"
    },
-   "seq": 20
+   "seq": 200
   },
   {
    "id": "gap-x-force-2019-14-gap-note",
@@ -3107,7 +3107,7 @@
    "date": {
     "cover": "2020-12"
    },
-   "seq": 25
+   "seq": 250
   },
   {
    "issueId": "marauders-2019-13",
@@ -3134,7 +3134,7 @@
     "key": "KRA||Marauders #13",
     "arc": "KRA||X of Swords"
    },
-   "seq": 30
+   "seq": 300
   },
   {
    "id": "gap-marauders-14-gap-note",
@@ -3148,7 +3148,7 @@
    "date": {
     "cover": "2020-12"
    },
-   "seq": 35
+   "seq": 350
   },
   {
    "issueId": "hellions-2020-5",
@@ -3175,7 +3175,7 @@
     "key": "KRA||Hellions #5",
     "arc": "KRA||X of Swords"
    },
-   "seq": 40
+   "seq": 400
   },
   {
    "id": "gap-hellions-6-gap-note",
@@ -3189,7 +3189,7 @@
    "date": {
     "cover": "2020-12"
    },
-   "seq": 45
+   "seq": 450
   },
   {
    "issueId": "new-mutants-2020-13",
@@ -3216,7 +3216,7 @@
     "key": "KRA||New Mutants (2019) #13",
     "arc": "KRA||X of Swords"
    },
-   "seq": 50
+   "seq": 500
   },
   {
    "issueId": "cable-2020-5",
@@ -3244,7 +3244,7 @@
     "key": "KRA||Cable (2020) #5",
     "arc": "KRA||X of Swords"
    },
-   "seq": 60
+   "seq": 600
   },
   {
    "id": "gap-cable-2020-6-gap-note",
@@ -3258,7 +3258,7 @@
    "date": {
     "cover": "2020-12"
    },
-   "seq": 65
+   "seq": 650
   },
   {
    "issueId": "excalibur-2019-13",
@@ -3285,7 +3285,7 @@
     "key": "KRA||Excalibur (2019) #13",
     "arc": "KRA||X of Swords"
    },
-   "seq": 70
+   "seq": 700
   },
   {
    "id": "gap-excalibur-2019-14-gap-note",
@@ -3299,7 +3299,7 @@
    "date": {
     "cover": "2020-12"
    },
-   "seq": 75
+   "seq": 750
   },
   {
    "issueId": "x-men-2019-13",
@@ -3326,7 +3326,7 @@
     "key": "KRA||X-Men (2019) #13",
     "arc": "KRA||X of Swords"
    },
-   "seq": 80
+   "seq": 800
   },
   {
    "id": "gap-x-men-2019-14-gap-note",
@@ -3340,7 +3340,7 @@
    "date": {
     "cover": "2020-12"
    },
-   "seq": 85
+   "seq": 850
   },
   {
    "issueId": "x-of-swords-stasis-2020-1",
@@ -3369,7 +3369,7 @@
     "key": "KRA||X of Swords: Stasis #1",
     "arc": "KRA||X of Swords"
    },
-   "seq": 90
+   "seq": 900
   },
   {
    "issueId": "x-men-2019-14",
@@ -3397,7 +3397,7 @@
     "key": "KRA||X-Men (2019) #14",
     "arc": "KRA||X of Swords"
    },
-   "seq": 10
+   "seq": 100
   },
   {
    "id": "gap-x-men-2019-15-gap-note",
@@ -3411,7 +3411,7 @@
    "date": {
     "cover": "2021-01"
    },
-   "seq": 15
+   "seq": 150
   },
   {
    "issueId": "marauders-2019-14",
@@ -3439,7 +3439,7 @@
     "key": "KRA||Marauders #14",
     "arc": "KRA||X of Swords"
    },
-   "seq": 20
+   "seq": 200
   },
   {
    "id": "gap-marauders-15-gap-note",
@@ -3453,7 +3453,7 @@
    "date": {
     "cover": "2021-01"
    },
-   "seq": 25
+   "seq": 250
   },
   {
    "issueId": "marauders-2019-15",
@@ -3481,7 +3481,7 @@
     "key": "KRA||Marauders #15",
     "arc": "KRA||X of Swords"
    },
-   "seq": 30
+   "seq": 300
   },
   {
    "issueId": "excalibur-2019-14",
@@ -3508,7 +3508,7 @@
     "key": "KRA||Excalibur (2019) #14",
     "arc": "KRA||X of Swords"
    },
-   "seq": 40
+   "seq": 400
   },
   {
    "id": "gap-excalibur-2019-15-gap-note",
@@ -3522,7 +3522,7 @@
    "date": {
     "cover": "2021-01"
    },
-   "seq": 45
+   "seq": 450
   },
   {
    "issueId": "wolverine-2020-7",
@@ -3550,7 +3550,7 @@
     "key": "KRA||Wolverine (2020) #7",
     "arc": "KRA||X of Swords"
    },
-   "seq": 50
+   "seq": 500
   },
   {
    "issueId": "x-force-2020-14",
@@ -3578,7 +3578,7 @@
     "key": "KRA||X-Force (2019) #14",
     "arc": "KRA||X of Swords"
    },
-   "seq": 60
+   "seq": 600
   },
   {
    "issueId": "hellions-2020-6",
@@ -3605,7 +3605,7 @@
     "key": "KRA||Hellions #6",
     "arc": "KRA||X of Swords"
    },
-   "seq": 70
+   "seq": 700
   },
   {
    "issueId": "cable-2020-6",
@@ -3632,7 +3632,7 @@
     "key": "KRA||Cable (2020) #6",
     "arc": "KRA||X of Swords"
    },
-   "seq": 80
+   "seq": 800
   },
   {
    "issueId": "x-men-2019-15",
@@ -3659,7 +3659,7 @@
     "key": "KRA||X-Men (2019) #15",
     "arc": "KRA||X of Swords"
    },
-   "seq": 90
+   "seq": 900
   },
   {
    "issueId": "excalibur-2019-15",
@@ -3687,7 +3687,7 @@
     "key": "KRA||Excalibur (2019) #15",
     "arc": "KRA||X of Swords"
    },
-   "seq": 100
+   "seq": 1000
   },
   {
    "issueId": "x-of-swords-destruction-2021-1",
@@ -3717,7 +3717,7 @@
     "key": "KRA||X of Swords: Destruction #1",
     "arc": "KRA||X of Swords"
    },
-   "seq": 110
+   "seq": 1100
   },
   {
    "issueId": "giant-size-x-men-fantomex-2020-1",
@@ -3744,7 +3744,7 @@
     "key": "KRA||Giant-Size X-Men: Fantomex #1 ",
     "arc": "KRA||Giant-Size specials"
    },
-   "seq": 10
+   "seq": 100
   },
   {
    "issueId": "giant-size-x-men-storm-2020-1",
@@ -3771,7 +3771,7 @@
     "key": "KRA||Giant-Size X-Men: Storm #1 ",
     "arc": "KRA||Giant-Size specials"
    },
-   "seq": 100
+   "seq": 1000
   },
   {
    "issueId": "x-factor-2020-5",
@@ -3798,7 +3798,7 @@
     "key": "KRA||X-Factor (2020) #5",
     "arc": "KRA||X-Factor v4"
    },
-   "seq": 10
+   "seq": 100
   },
   {
    "issueId": "new-mutants-2020-14",
@@ -3828,7 +3828,7 @@
     "key": "KRA||New Mutants (2019) #14",
     "arc": "KRA||New Mutants v4"
    },
-   "seq": 50
+   "seq": 500
   },
   {
    "issueId": "x-force-2020-15",
@@ -3855,7 +3855,7 @@
     "key": "KRA||X-Force (2019) #15",
     "arc": "KRA||X-Force v6"
    },
-   "seq": 60
+   "seq": 600
   },
   {
    "issueId": "s-w-o-r-d-2021-1",
@@ -3883,7 +3883,7 @@
     "key": "KRA||S.W.O.R.D. #1",
     "arc": "KRA||S.W.O.R.D."
    },
-   "seq": 30
+   "seq": 300
   },
   {
    "issueId": "cable-2020-7",
@@ -3913,7 +3913,7 @@
     "key": "KRA||Cable (2020) #7",
     "arc": "KRA||Cable v4"
    },
-   "seq": 40
+   "seq": 400
   },
   {
    "issueId": "hellions-2020-7",
@@ -3940,7 +3940,7 @@
     "key": "KRA||Hellions #7",
     "arc": "KRA||Hellions"
    },
-   "seq": 20
+   "seq": 200
   },
   {
    "issueId": "wolverine-2020-8",
@@ -3968,7 +3968,7 @@
     "key": "KRA||Wolverine (2020) #8",
     "arc": "KRA||Wolverine v7"
    },
-   "seq": 80
+   "seq": 800
   },
   {
    "issueId": "new-mutants-2020-15",
@@ -3998,7 +3998,7 @@
     "key": "KRA||New Mutants (2019) #15",
     "arc": "KRA||New Mutants v4"
    },
-   "seq": 60
+   "seq": 600
   },
   {
    "issueId": "marauders-2019-16",
@@ -4025,7 +4025,7 @@
     "key": "KRA||Marauders #16",
     "arc": "KRA||Marauders"
    },
-   "seq": 40
+   "seq": 400
   },
   {
    "issueId": "x-force-2020-16",
@@ -4052,7 +4052,7 @@
     "key": "KRA||X-Force (2019) #16",
     "arc": "KRA||X-Force v6"
    },
-   "seq": 50
+   "seq": 500
   },
   {
    "issueId": "s-w-o-r-d-2021-2",
@@ -4079,7 +4079,7 @@
     "key": "KRA||S.W.O.R.D. #2",
     "arc": "KRA||S.W.O.R.D."
    },
-   "seq": 100
+   "seq": 1000
   },
   {
    "issueId": "x-factor-2020-6",
@@ -4106,7 +4106,7 @@
     "key": "KRA||X-Factor (2020) #6",
     "arc": "KRA||X-Factor v4"
    },
-   "seq": 10
+   "seq": 100
   },
   {
    "issueId": "hellions-2020-8",
@@ -4133,7 +4133,7 @@
     "key": "KRA||Hellions #8",
     "arc": "KRA||Hellions"
    },
-   "seq": 20
+   "seq": 200
   },
   {
    "issueId": "wolverine-2020-9",
@@ -4160,7 +4160,7 @@
     "key": "KRA||Wolverine (2020) #9",
     "arc": "KRA||Wolverine v7"
    },
-   "seq": 70
+   "seq": 700
   },
   {
    "issueId": "excalibur-2019-16",
@@ -4187,7 +4187,7 @@
     "key": "KRA||Excalibur (2019) #16",
     "arc": "KRA||Excalibur v4"
    },
-   "seq": 70
+   "seq": 700
   },
   {
    "issueId": "x-men-2019-16",
@@ -4214,7 +4214,7 @@
     "key": "KRA||X-Men (2019) #16",
     "arc": "KRA||X-Men: Hickman"
    },
-   "seq": 90
+   "seq": 900
   },
   {
    "issueId": "marauders-2019-17",
@@ -4241,7 +4241,7 @@
     "key": "KRA||Marauders #17",
     "arc": "KRA||Marauders"
    },
-   "seq": 30
+   "seq": 300
   },
   {
    "issueId": "s-w-o-r-d-2021-3",
@@ -4271,7 +4271,7 @@
     "key": "KRA||S.W.O.R.D. #3",
     "arc": "KRA||S.W.O.R.D."
    },
-   "seq": 30
+   "seq": 300
   },
   {
    "issueId": "x-factor-2020-7",
@@ -4298,7 +4298,7 @@
     "key": "KRA||X-Factor (2020) #7",
     "arc": "KRA||X-Factor v4"
    },
-   "seq": 10
+   "seq": 100
   },
   {
    "issueId": "cable-2020-8",
@@ -4328,7 +4328,7 @@
     "key": "KRA||Cable (2020) #8",
     "arc": "KRA||Cable v4"
    },
-   "seq": 60
+   "seq": 600
   },
   {
    "issueId": "hellions-2020-9",
@@ -4355,7 +4355,7 @@
     "key": "KRA||Hellions #9",
     "arc": "KRA||Hellions"
    },
-   "seq": 20
+   "seq": 200
   },
   {
    "issueId": "wolverine-2020-10",
@@ -4382,7 +4382,7 @@
     "key": "KRA||Wolverine (2020) #10",
     "arc": "KRA||Wolverine v7"
    },
-   "seq": 80
+   "seq": 800
   },
   {
    "issueId": "new-mutants-2020-16",
@@ -4412,7 +4412,7 @@
     "key": "KRA||New Mutants (2019) #16",
     "arc": "KRA||New Mutants v4"
    },
-   "seq": 90
+   "seq": 900
   },
   {
    "issueId": "excalibur-2019-17",
@@ -4439,7 +4439,7 @@
     "key": "KRA||Excalibur (2019) #17",
     "arc": "KRA||Excalibur v4"
    },
-   "seq": 80
+   "seq": 800
   },
   {
    "issueId": "x-force-2020-17",
@@ -4466,7 +4466,7 @@
     "key": "KRA||X-Force (2019) #17",
     "arc": "KRA||X-Force v6"
    },
-   "seq": 40
+   "seq": 400
   },
   {
    "issueId": "x-men-2019-17",
@@ -4493,7 +4493,7 @@
     "key": "KRA||X-Men (2019) #17",
     "arc": "KRA||X-Men: Hickman"
    },
-   "seq": 90
+   "seq": 900
   },
   {
    "issueId": "marauders-2019-18",
@@ -4521,7 +4521,7 @@
     "key": "KRA||Marauders #18",
     "arc": "KRA||Marauders"
    },
-   "seq": 70
+   "seq": 700
   },
   {
    "issueId": "x-factor-2020-8",
@@ -4548,7 +4548,7 @@
     "key": "KRA||X-Factor (2020) #8",
     "arc": "KRA||X-Factor v4"
    },
-   "seq": 20
+   "seq": 200
   },
   {
    "issueId": "new-mutants-2020-17",
@@ -4578,7 +4578,7 @@
     "key": "KRA||New Mutants (2019) #17",
     "arc": "KRA||New Mutants v4"
    },
-   "seq": 70
+   "seq": 700
   },
   {
    "issueId": "excalibur-2019-18",
@@ -4605,7 +4605,7 @@
     "key": "KRA||Excalibur (2019) #18",
     "arc": "KRA||Excalibur v4"
    },
-   "seq": 50
+   "seq": 500
   },
   {
    "issueId": "x-force-2020-18",
@@ -4632,7 +4632,7 @@
     "key": "KRA||X-Force (2019) #18",
     "arc": "KRA||X-Force v6"
    },
-   "seq": 30
+   "seq": 300
   },
   {
    "issueId": "x-men-2019-18",
@@ -4659,7 +4659,7 @@
     "key": "KRA||X-Men (2019) #18",
     "arc": "KRA||X-Men: Hickman"
    },
-   "seq": 100
+   "seq": 1000
   },
   {
    "issueId": "way-of-x-2021-1",
@@ -4687,7 +4687,7 @@
     "key": "KRA||Way of X #1",
     "arc": "KRA||Way of X"
    },
-   "seq": 40
+   "seq": 400
   },
   {
    "issueId": "s-w-o-r-d-2021-4",
@@ -4714,7 +4714,7 @@
     "key": "KRA||S.W.O.R.D. #4",
     "arc": "KRA||S.W.O.R.D."
    },
-   "seq": 40
+   "seq": 400
   },
   {
    "issueId": "cable-2020-9",
@@ -4744,7 +4744,7 @@
     "key": "KRA||Cable (2020) #9",
     "arc": "KRA||Cable v4"
    },
-   "seq": 50
+   "seq": 500
   },
   {
    "issueId": "hellions-2020-10",
@@ -4771,7 +4771,7 @@
     "key": "KRA||Hellions #10",
     "arc": "KRA||Hellions"
    },
-   "seq": 10
+   "seq": 100
   },
   {
    "issueId": "wolverine-2020-11",
@@ -4798,7 +4798,7 @@
     "key": "KRA||Wolverine (2020) #11",
     "arc": "KRA||Wolverine v7"
    },
-   "seq": 30
+   "seq": 300
   },
   {
    "issueId": "excalibur-2019-19",
@@ -4825,7 +4825,7 @@
     "key": "KRA||Excalibur (2019) #19",
     "arc": "KRA||Excalibur v4"
    },
-   "seq": 60
+   "seq": 600
   },
   {
    "issueId": "marauders-2019-19",
@@ -4852,7 +4852,7 @@
     "key": "KRA||Marauders #19",
     "arc": "KRA||Marauders"
    },
-   "seq": 10
+   "seq": 100
   },
   {
    "issueId": "x-men-2019-19",
@@ -4879,7 +4879,7 @@
     "key": "KRA||X-Men (2019) #19",
     "arc": "KRA||X-Men: Hickman"
    },
-   "seq": 70
+   "seq": 700
   },
   {
    "issueId": "way-of-x-2021-2",
@@ -4906,7 +4906,7 @@
     "key": "KRA||Way of X #2",
     "arc": "KRA||Way of X"
    },
-   "seq": 40
+   "seq": 400
   },
   {
    "id": "gap-way-of-x-3-gap-note",
@@ -4920,7 +4920,7 @@
    "date": {
     "cover": "2021-07"
    },
-   "seq": 45
+   "seq": 450
   },
   {
    "issueId": "s-w-o-r-d-2021-5",
@@ -4947,7 +4947,7 @@
     "key": "KRA||S.W.O.R.D. #5",
     "arc": "KRA||S.W.O.R.D."
    },
-   "seq": 50
+   "seq": 500
   },
   {
    "id": "gap-s-w-o-r-d-6-gap-note",
@@ -4961,7 +4961,7 @@
    "date": {
     "cover": "2021-06"
    },
-   "seq": 55
+   "seq": 550
   },
   {
    "issueId": "x-factor-2020-9",
@@ -4988,7 +4988,7 @@
     "key": "KRA||X-Factor (2020) #9",
     "arc": "KRA||X-Factor v4"
    },
-   "seq": 30
+   "seq": 300
   },
   {
    "id": "gap-x-factor-2020-10-gap-note",
@@ -5002,7 +5002,7 @@
    "date": {
     "cover": "2021-07"
    },
-   "seq": 35
+   "seq": 350
   },
   {
    "issueId": "cable-2020-10",
@@ -5032,7 +5032,7 @@
     "key": "KRA||Cable (2020) #10",
     "arc": "KRA||Cable v4"
    },
-   "seq": 80
+   "seq": 800
   },
   {
    "issueId": "hellions-2020-11",
@@ -5059,7 +5059,7 @@
     "key": "KRA||Hellions #11",
     "arc": "KRA||Hellions"
    },
-   "seq": 10
+   "seq": 100
   },
   {
    "id": "gap-hellions-12-gap-note",
@@ -5073,7 +5073,7 @@
    "date": {
     "cover": "2021-07"
    },
-   "seq": 15
+   "seq": 150
   },
   {
    "issueId": "wolverine-2020-12",
@@ -5100,7 +5100,7 @@
     "key": "KRA||Wolverine (2020) #12",
     "arc": "KRA||Wolverine v7"
    },
-   "seq": 50
+   "seq": 500
   },
   {
    "id": "gap-wolverine-2020-13-gap-note",
@@ -5114,7 +5114,7 @@
    "date": {
     "cover": "2021-07"
    },
-   "seq": 55
+   "seq": 550
   },
   {
    "issueId": "new-mutants-2020-18",
@@ -5144,7 +5144,7 @@
     "key": "KRA||New Mutants (2019) #18",
     "arc": "KRA||New Mutants v4"
    },
-   "seq": 60
+   "seq": 600
   },
   {
    "id": "gap-new-mutants-2019-19-gap-note",
@@ -5158,7 +5158,7 @@
    "date": {
     "cover": "2021-07"
    },
-   "seq": 65
+   "seq": 650
   },
   {
    "issueId": "x-force-2020-19",
@@ -5185,7 +5185,7 @@
     "key": "KRA||X-Force (2019) #19",
     "arc": "KRA||X-Force v6"
    },
-   "seq": 60
+   "seq": 600
   },
   {
    "id": "gap-x-force-2019-20-gap-note",
@@ -5199,7 +5199,7 @@
    "date": {
     "cover": "2021-06"
    },
-   "seq": 65
+   "seq": 650
   },
   {
    "issueId": "excalibur-2019-20",
@@ -5226,7 +5226,7 @@
     "key": "KRA||Excalibur (2019) #20",
     "arc": "KRA||Excalibur v4"
    },
-   "seq": 20
+   "seq": 200
   },
   {
    "id": "gap-excalibur-2019-21-gap-note",
@@ -5240,7 +5240,7 @@
    "date": {
     "cover": "2021-06"
    },
-   "seq": 25
+   "seq": 250
   },
   {
    "issueId": "marauders-2019-20",
@@ -5267,7 +5267,7 @@
     "key": "KRA||Marauders #20",
     "arc": "KRA||Marauders"
    },
-   "seq": 20
+   "seq": 200
   },
   {
    "id": "gap-marauders-21-gap-note",
@@ -5281,7 +5281,7 @@
    "date": {
     "cover": "2021-07"
    },
-   "seq": 25
+   "seq": 250
   },
   {
    "issueId": "x-men-2019-20",
@@ -5308,7 +5308,7 @@
     "key": "KRA||X-Men (2019) #20",
     "arc": "KRA||X-Men: Hickman"
    },
-   "seq": 70
+   "seq": 700
   },
   {
    "id": "gap-x-men-2019-21-gap-note",
@@ -5322,7 +5322,7 @@
    "date": {
     "cover": "2021-07"
    },
-   "seq": 75
+   "seq": 750
   },
   {
    "issueId": "marauders-2019-21",
@@ -5349,7 +5349,7 @@
     "key": "KRA||Marauders #21",
     "arc": "KRA||Hellfire Gala I / Planet-Size"
    },
-   "seq": 10
+   "seq": 100
   },
   {
    "issueId": "x-force-2020-20",
@@ -5376,7 +5376,7 @@
     "key": "KRA||X-Force (2019) #20",
     "arc": "KRA||Hellfire Gala I / Planet-Size"
    },
-   "seq": 20
+   "seq": 200
   },
   {
    "issueId": "hellions-2020-12",
@@ -5403,7 +5403,7 @@
     "key": "KRA||Hellions #12",
     "arc": "KRA||Hellfire Gala I / Planet-Size"
    },
-   "seq": 30
+   "seq": 300
   },
   {
    "issueId": "excalibur-2019-21",
@@ -5430,7 +5430,7 @@
     "key": "KRA||Excalibur (2019) #21",
     "arc": "KRA||Hellfire Gala I / Planet-Size"
    },
-   "seq": 40
+   "seq": 400
   },
   {
    "issueId": "x-men-2019-21",
@@ -5462,7 +5462,7 @@
     "key": "KRA||X-Men (2019) #21",
     "arc": "KRA||Hellfire Gala I / Planet-Size"
    },
-   "seq": 50
+   "seq": 500
   },
   {
    "issueId": "planet-size-x-men-2021-1",
@@ -5491,7 +5491,7 @@
     "key": "KRA||Planet-Size X-Men #1",
     "arc": "KRA||Hellfire Gala I / Planet-Size"
    },
-   "seq": 60
+   "seq": 600
   },
   {
    "issueId": "x-corp-2021-2",
@@ -5518,7 +5518,7 @@
     "key": "KRA||X-Corp #2",
     "arc": "KRA||Hellfire Gala I / Planet-Size"
    },
-   "seq": 70
+   "seq": 700
   },
   {
    "issueId": "new-mutants-2020-19",
@@ -5545,7 +5545,7 @@
     "key": "KRA||New Mutants (2019) #19",
     "arc": "KRA||Hellfire Gala I / Planet-Size"
    },
-   "seq": 80
+   "seq": 800
   },
   {
    "issueId": "s-w-o-r-d-2021-6",
@@ -5572,7 +5572,7 @@
     "key": "KRA||S.W.O.R.D. #6",
     "arc": "KRA||Hellfire Gala I / Planet-Size"
    },
-   "seq": 90
+   "seq": 900
   },
   {
    "issueId": "way-of-x-2021-3",
@@ -5599,7 +5599,7 @@
     "key": "KRA||Way of X #3",
     "arc": "KRA||Hellfire Gala I / Planet-Size"
    },
-   "seq": 100
+   "seq": 1000
   },
   {
    "issueId": "wolverine-2020-13",
@@ -5626,7 +5626,7 @@
     "key": "KRA||Wolverine (2020) #13",
     "arc": "KRA||Hellfire Gala I / Planet-Size"
    },
-   "seq": 110
+   "seq": 1100
   },
   {
    "issueId": "x-factor-2020-10",
@@ -5657,7 +5657,7 @@
     "key": "KRA||X-Factor (2020) #10",
     "arc": "KRA||Hellfire Gala I / Planet-Size"
    },
-   "seq": 120
+   "seq": 1200
   },
   {
    "issueId": "x-men-2021-1",
@@ -5686,7 +5686,7 @@
     "key": "KRA||X-Men (2021) #1",
     "arc": "KRA||X-Men v6: Duggan"
    },
-   "seq": 10
+   "seq": 100
   },
   {
    "issueId": "s-w-o-r-d-2021-7",
@@ -5713,7 +5713,7 @@
     "key": "KRA||S.W.O.R.D. #7",
     "arc": "KRA||S.W.O.R.D."
    },
-   "seq": 80
+   "seq": 800
   },
   {
    "issueId": "cable-2020-11",
@@ -5743,7 +5743,7 @@
     "key": "KRA||Cable (2020) #11",
     "arc": "KRA||Cable v4"
    },
-   "seq": 130
+   "seq": 1300
   },
   {
    "issueId": "hellions-2020-13",
@@ -5770,7 +5770,7 @@
     "key": "KRA||Hellions #13",
     "arc": "KRA||Hellions"
    },
-   "seq": 20
+   "seq": 200
   },
   {
    "issueId": "wolverine-2020-14",
@@ -5797,7 +5797,7 @@
     "key": "KRA||Wolverine (2020) #14",
     "arc": "KRA||Wolverine v7"
    },
-   "seq": 90
+   "seq": 900
   },
   {
    "issueId": "new-mutants-2020-20",
@@ -5827,7 +5827,7 @@
     "key": "KRA||New Mutants (2019) #20",
     "arc": "KRA||New Mutants v4"
    },
-   "seq": 60
+   "seq": 600
   },
   {
    "issueId": "x-force-2020-21",
@@ -5855,7 +5855,7 @@
     "key": "KRA||X-Force (2019) #21",
     "arc": "KRA||X-Force v6"
    },
-   "seq": 30
+   "seq": 300
   },
   {
    "issueId": "excalibur-2019-22",
@@ -5882,7 +5882,7 @@
     "key": "KRA||Excalibur (2019) #22",
     "arc": "KRA||Excalibur v4"
    },
-   "seq": 40
+   "seq": 400
   },
   {
    "issueId": "marauders-2019-22",
@@ -5909,7 +5909,7 @@
     "key": "KRA||Marauders #22",
     "arc": "KRA||Marauders"
    },
-   "seq": 70
+   "seq": 700
   },
   {
    "issueId": "inferno-2021-1",
@@ -5938,7 +5938,7 @@
     "key": "KRA||Inferno (2021) #1",
     "arc": "KRA||Inferno (2021)"
    },
-   "seq": 90
+   "seq": 900
   },
   {
    "issueId": "x-men-the-trial-of-magneto-2021-1",
@@ -5968,7 +5968,7 @@
     "key": "KRA||The Trial of Magneto #1",
     "arc": "KRA||The Trial of Magneto"
    },
-   "seq": 40
+   "seq": 400
   },
   {
    "issueId": "x-men-2021-2",
@@ -5995,7 +5995,7 @@
     "key": "KRA||X-Men (2021) #2",
     "arc": "KRA||X-Men v6: Duggan"
    },
-   "seq": 10
+   "seq": 100
   },
   {
    "issueId": "way-of-x-2021-4",
@@ -6022,7 +6022,7 @@
     "key": "KRA||Way of X #4",
     "arc": "KRA||Way of X"
    },
-   "seq": 50
+   "seq": 500
   },
   {
    "issueId": "s-w-o-r-d-2021-8",
@@ -6049,7 +6049,7 @@
     "key": "KRA||S.W.O.R.D. #8",
     "arc": "KRA||S.W.O.R.D."
    },
-   "seq": 100
+   "seq": 1000
   },
   {
    "issueId": "hellions-2020-14",
@@ -6076,7 +6076,7 @@
     "key": "KRA||Hellions #14",
     "arc": "KRA||Hellions"
    },
-   "seq": 20
+   "seq": 200
   },
   {
    "issueId": "hellions-2020-15",
@@ -6103,7 +6103,7 @@
     "key": "KRA||Hellions #15",
     "arc": "KRA||Hellions"
    },
-   "seq": 10
+   "seq": 100
   },
   {
    "issueId": "wolverine-2020-15",
@@ -6130,7 +6130,7 @@
     "key": "KRA||Wolverine (2020) #15",
     "arc": "KRA||Wolverine v7"
    },
-   "seq": 70
+   "seq": 700
   },
   {
    "issueId": "new-mutants-2020-21",
@@ -6160,7 +6160,7 @@
     "key": "KRA||New Mutants (2019) #21",
     "arc": "KRA||New Mutants v4"
    },
-   "seq": 20
+   "seq": 200
   },
   {
    "issueId": "x-force-2020-22",
@@ -6187,7 +6187,7 @@
     "key": "KRA||X-Force (2019) #22",
     "arc": "KRA||X-Force v6"
    },
-   "seq": 30
+   "seq": 300
   },
   {
    "issueId": "excalibur-2019-23",
@@ -6214,7 +6214,7 @@
     "key": "KRA||Excalibur (2019) #23",
     "arc": "KRA||Excalibur v4"
    },
-   "seq": 30
+   "seq": 300
   },
   {
    "issueId": "marauders-2019-23",
@@ -6241,7 +6241,7 @@
     "key": "KRA||Marauders #23",
     "arc": "KRA||Marauders"
    },
-   "seq": 50
+   "seq": 500
   },
   {
    "issueId": "excalibur-2019-24",
@@ -6268,7 +6268,7 @@
     "key": "KRA||Excalibur (2019) #24",
     "arc": "KRA||Excalibur v4"
    },
-   "seq": 10
+   "seq": 100
   },
   {
    "issueId": "inferno-2021-2",
@@ -6296,7 +6296,7 @@
     "key": "KRA||Inferno (2021) #2",
     "arc": "KRA||Inferno (2021)"
    },
-   "seq": 70
+   "seq": 700
   },
   {
    "issueId": "x-men-the-trial-of-magneto-2021-2",
@@ -6326,7 +6326,7 @@
     "key": "KRA||The Trial of Magneto #2",
     "arc": "KRA||The Trial of Magneto"
    },
-   "seq": 50
+   "seq": 500
   },
   {
    "issueId": "x-men-the-onslaught-revelation-2021-1",
@@ -6354,7 +6354,7 @@
     "key": "KRA||Way of X Onslaught Revelation #1",
     "arc": "KRA||Way of X"
    },
-   "seq": 70
+   "seq": 700
   },
   {
    "issueId": "x-men-2021-3",
@@ -6381,7 +6381,7 @@
     "key": "KRA||X-Men (2021) #3",
     "arc": "KRA||X-Men v6: Duggan"
    },
-   "seq": 80
+   "seq": 800
   },
   {
    "issueId": "way-of-x-2021-5",
@@ -6408,7 +6408,7 @@
     "key": "KRA||Way of X #5",
     "arc": "KRA||Way of X"
    },
-   "seq": 60
+   "seq": 600
   },
   {
    "issueId": "s-w-o-r-d-2021-9",
@@ -6435,7 +6435,7 @@
     "key": "KRA||S.W.O.R.D. #9",
     "arc": "KRA||S.W.O.R.D."
    },
-   "seq": 80
+   "seq": 800
   },
   {
    "issueId": "s-w-o-r-d-2021-10",
@@ -6462,7 +6462,7 @@
     "key": "KRA||S.W.O.R.D. #10",
     "arc": "KRA||S.W.O.R.D."
    },
-   "seq": 30
+   "seq": 300
   },
   {
    "issueId": "cable-2020-12",
@@ -6492,7 +6492,7 @@
     "key": "KRA||Cable (2020) #12",
     "arc": "KRA||Cable v4"
    },
-   "seq": 100
+   "seq": 1000
   },
   {
    "issueId": "hellions-2020-16",
@@ -6519,7 +6519,7 @@
     "key": "KRA||Hellions #16",
     "arc": "KRA||Hellions"
    },
-   "seq": 20
+   "seq": 200
   },
   {
    "issueId": "wolverine-2020-16",
@@ -6546,7 +6546,7 @@
     "key": "KRA||Wolverine (2020) #16",
     "arc": "KRA||Wolverine v7"
    },
-   "seq": 110
+   "seq": 1100
   },
   {
    "issueId": "hellions-2020-17",
@@ -6573,7 +6573,7 @@
     "key": "KRA||Hellions #17",
     "arc": "KRA||Hellions"
    },
-   "seq": 10
+   "seq": 100
   },
   {
    "issueId": "new-mutants-2020-22",
@@ -6603,7 +6603,7 @@
     "key": "KRA||New Mutants (2019) #22",
     "arc": "KRA||New Mutants v4"
    },
-   "seq": 30
+   "seq": 300
   },
   {
    "issueId": "x-force-2020-23",
@@ -6630,7 +6630,7 @@
     "key": "KRA||X-Force (2019) #23",
     "arc": "KRA||X-Force v6"
    },
-   "seq": 40
+   "seq": 400
   },
   {
    "issueId": "excalibur-2019-25",
@@ -6657,7 +6657,7 @@
     "key": "KRA||Excalibur (2019) #25",
     "arc": "KRA||Excalibur v4"
    },
-   "seq": 20
+   "seq": 200
   },
   {
    "issueId": "x-men-the-trial-of-magneto-2021-3",
@@ -6688,7 +6688,7 @@
     "key": "KRA||The Trial of Magneto #3",
     "arc": "KRA||The Trial of Magneto"
    },
-   "seq": 60
+   "seq": 600
   },
   {
    "issueId": "x-men-2021-4",
@@ -6715,7 +6715,7 @@
     "key": "KRA||X-Men (2021) #4",
     "arc": "KRA||X-Men v6: Duggan"
    },
-   "seq": 40
+   "seq": 400
   },
   {
    "issueId": "s-w-o-r-d-2021-11",
@@ -6742,7 +6742,7 @@
     "key": "KRA||S.W.O.R.D. #11",
     "arc": "KRA||S.W.O.R.D."
    },
-   "seq": 80
+   "seq": 800
   },
   {
    "issueId": "wolverine-2020-17",
@@ -6769,7 +6769,7 @@
     "key": "KRA||Wolverine (2020) #17",
     "arc": "KRA||Wolverine v7"
    },
-   "seq": 90
+   "seq": 900
   },
   {
    "issueId": "hellions-2020-18",
@@ -6797,7 +6797,7 @@
     "key": "KRA||Hellions #18",
     "arc": "KRA||Hellions"
    },
-   "seq": 40
+   "seq": 400
   },
   {
    "issueId": "new-mutants-2020-23",
@@ -6827,7 +6827,7 @@
     "key": "KRA||New Mutants (2019) #23",
     "arc": "KRA||New Mutants v4"
    },
-   "seq": 10
+   "seq": 100
   },
   {
    "issueId": "marauders-2019-24",
@@ -6854,7 +6854,7 @@
     "key": "KRA||Marauders #24",
     "arc": "KRA||Marauders"
    },
-   "seq": 60
+   "seq": 600
   },
   {
    "issueId": "x-force-2020-24",
@@ -6881,7 +6881,7 @@
     "key": "KRA||X-Force (2019) #24",
     "arc": "KRA||X-Force v6"
    },
-   "seq": 50
+   "seq": 500
   },
   {
    "issueId": "excalibur-2019-26",
@@ -6908,7 +6908,7 @@
     "key": "KRA||Excalibur (2019) #26",
     "arc": "KRA||Excalibur v4"
    },
-   "seq": 60
+   "seq": 600
   },
   {
    "issueId": "inferno-2021-3",
@@ -6938,7 +6938,7 @@
     "key": "KRA||Inferno (2021) #3",
     "arc": "KRA||Inferno (2021)"
    },
-   "seq": 50
+   "seq": 500
   },
   {
    "issueId": "x-men-the-trial-of-magneto-2021-4",
@@ -6969,7 +6969,7 @@
     "key": "KRA||The Trial of Magneto #4",
     "arc": "KRA||The Trial of Magneto"
    },
-   "seq": 20
+   "seq": 200
   },
   {
    "issueId": "x-men-2021-5",
@@ -6997,7 +6997,7 @@
     "key": "KRA||X-Men (2021) #5",
     "arc": "KRA||X-Men v6: Duggan"
    },
-   "seq": 60
+   "seq": 600
   },
   {
    "issueId": "wolverine-2020-18",
@@ -7024,7 +7024,7 @@
     "key": "KRA||Wolverine (2020) #18",
     "arc": "KRA||Wolverine v7"
    },
-   "seq": 50
+   "seq": 500
   },
   {
    "issueId": "marauders-2019-25",
@@ -7051,7 +7051,7 @@
     "key": "KRA||Marauders #25",
     "arc": "KRA||Marauders"
    },
-   "seq": 100
+   "seq": 1000
   },
   {
    "issueId": "x-force-2020-25",
@@ -7078,7 +7078,7 @@
     "key": "KRA||X-Force (2019) #25",
     "arc": "KRA||X-Force v6"
    },
-   "seq": 40
+   "seq": 400
   },
   {
    "issueId": "inferno-2021-4",
@@ -7108,7 +7108,7 @@
     "key": "KRA||Inferno (2021) #4",
     "arc": "KRA||Inferno (2021)"
    },
-   "seq": 20
+   "seq": 200
   },
   {
    "issueId": "x-men-the-trial-of-magneto-2021-5",
@@ -7138,7 +7138,7 @@
     "key": "KRA||The Trial of Magneto #5",
     "arc": "KRA||The Trial of Magneto"
    },
-   "seq": 90
+   "seq": 900
   },
   {
    "issueId": "x-men-2021-6",
@@ -7165,7 +7165,7 @@
     "key": "KRA||X-Men (2021) #6",
     "arc": "KRA||X-Men v6: Duggan"
    },
-   "seq": 10
+   "seq": 100
   },
   {
    "issueId": "wolverine-2020-19",
@@ -7192,7 +7192,7 @@
     "key": "KRA||Wolverine (2020) #19",
     "arc": "KRA||Wolverine v7"
    },
-   "seq": 100
+   "seq": 1000
   },
   {
    "issueId": "new-mutants-2020-24",
@@ -7222,7 +7222,7 @@
     "key": "KRA||New Mutants (2019) #24",
     "arc": "KRA||New Mutants v4"
    },
-   "seq": 90
+   "seq": 900
   },
   {
    "issueId": "marauders-2019-26",
@@ -7249,7 +7249,7 @@
     "key": "KRA||Marauders #26",
     "arc": "KRA||Marauders"
    },
-   "seq": 30
+   "seq": 300
   },
   {
    "issueId": "x-force-2020-26",
@@ -7276,7 +7276,7 @@
     "key": "KRA||X-Force (2019) #26",
     "arc": "KRA||X-Force v6"
    },
-   "seq": 70
+   "seq": 700
   },
   {
    "issueId": "x-lives-of-wolverine-2022-1",
@@ -7303,7 +7303,7 @@
     "key": "KRA||X Lives of Wolverine #1",
     "arc": "KRA||X Lives / X Deaths of Wolverine"
    },
-   "seq": 40
+   "seq": 400
   },
   {
    "issueId": "x-deaths-of-wolverine-2022-1",
@@ -7330,7 +7330,7 @@
     "key": "KRA||X Deaths of Wolverine #1",
     "arc": "KRA||X Lives / X Deaths of Wolverine"
    },
-   "seq": 50
+   "seq": 500
   },
   {
    "issueId": "x-lives-of-wolverine-2022-2",
@@ -7357,7 +7357,7 @@
     "key": "KRA||X Lives of Wolverine #2",
     "arc": "KRA||X Lives / X Deaths of Wolverine"
    },
-   "seq": 80
+   "seq": 800
   },
   {
    "issueId": "x-deaths-of-wolverine-2022-2",
@@ -7384,7 +7384,7 @@
     "key": "KRA||X Deaths of Wolverine #2",
     "arc": "KRA||X Lives / X Deaths of Wolverine"
    },
-   "seq": 100
+   "seq": 1000
   },
   {
    "issueId": "x-men-2021-7",
@@ -7411,7 +7411,7 @@
     "key": "KRA||X-Men (2021) #7",
     "arc": "KRA||X-Men v6: Duggan"
    },
-   "seq": 60
+   "seq": 600
   },
   {
    "issueId": "new-mutants-2020-25",
@@ -7442,7 +7442,7 @@
     "key": "KRA||New Mutants (2019) #25",
     "arc": "KRA||New Mutants v4"
    },
-   "seq": 20
+   "seq": 200
   },
   {
    "issueId": "marauders-2019-27",
@@ -7470,7 +7470,7 @@
     "key": "KRA||Marauders #27",
     "arc": "KRA||Marauders"
    },
-   "seq": 30
+   "seq": 300
   },
   {
    "issueId": "marauders-2022-annual-1",
@@ -7501,7 +7501,7 @@
     "key": "KRA||Marauders (2022) Annual #1",
     "arc": "KRA||Marauders v2"
    },
-   "seq": 70
+   "seq": 700
   },
   {
    "issueId": "x-lives-of-wolverine-2022-3",
@@ -7528,7 +7528,7 @@
     "key": "KRA||X Lives of Wolverine #3",
     "arc": "KRA||X Lives / X Deaths of Wolverine"
    },
-   "seq": 20
+   "seq": 200
   },
   {
    "issueId": "x-deaths-of-wolverine-2022-3",
@@ -7555,7 +7555,7 @@
     "key": "KRA||X Deaths of Wolverine #3",
     "arc": "KRA||X Lives / X Deaths of Wolverine"
    },
-   "seq": 40
+   "seq": 400
   },
   {
    "issueId": "x-lives-of-wolverine-2022-4",
@@ -7583,7 +7583,7 @@
     "key": "KRA||X Lives of Wolverine #4",
     "arc": "KRA||X Lives / X Deaths of Wolverine"
    },
-   "seq": 50
+   "seq": 500
   },
   {
    "issueId": "x-deaths-of-wolverine-2022-4",
@@ -7610,7 +7610,7 @@
     "key": "KRA||X Deaths of Wolverine #4",
     "arc": "KRA||X Lives / X Deaths of Wolverine"
    },
-   "seq": 60
+   "seq": 600
   },
   {
    "issueId": "sabretooth-2022-1",
@@ -7637,7 +7637,7 @@
     "key": "KRA||Sabretooth (2022) #1",
     "arc": "KRA||Sabretooth and the Exiles"
    },
-   "seq": 10
+   "seq": 100
   },
   {
    "issueId": "x-men-2021-8",
@@ -7664,7 +7664,33 @@
     "key": "KRA||X-Men (2021) #8",
     "arc": "KRA||X-Men v6: Duggan"
    },
-   "seq": 30
+   "seq": 300
+  },
+  {
+   "issueId": "eternals-2021-10",
+   "series": "Eternals",
+   "vol": "2021",
+   "num": "10",
+   "title": "Eternals (2021) #10",
+   "era": "krakoa-era",
+   "arc": "hail-thanos",
+   "date": {
+    "cover": "2022-04",
+    "onsale": "2022-03-09",
+    "source": "Marvel Database, \"Eternals Vol 5 10\" (rev 11313278, fetched 2026-12-18): cover April 2022; Marvel Database, \"Eternals Vol 5 10\" (rev 11313278, fetched 2026-12-18): release date March 9, 2022; Grand Comics Database, \"Eternals (2021 series) #10\" (https://www.comics.org/issue/2373121/, fetched 2026-12-18): on sale 2022-03-09; on sale 2022-03-09: both sources agree"
+   },
+   "credits": {
+    "writers": [
+     "Kieron Gillen"
+    ],
+    "artists": [
+     "Esad Ribić"
+    ]
+   },
+   "complete": {
+    "source": "John, 18 Dec: \"All 39, Complete only\" and \"Template change T-X9\"; Comic Book Reading Orders, https://comicbookreadingorders.com/marvel/events/x-men-krakoa-era-reading-order/ (fetched 2026-12-18): a tie-in from another line, in no X-Men event"
+   },
+   "seq": 700
   },
   {
    "issueId": "wolverine-2020-20",
@@ -7691,7 +7717,7 @@
     "key": "KRA||Wolverine (2020) #20",
     "arc": "KRA||Wolverine v7"
    },
-   "seq": 50
+   "seq": 600
   },
   {
    "issueId": "new-mutants-2020-26",
@@ -7722,7 +7748,7 @@
     "key": "KRA||New Mutants (2019) #26",
     "arc": "KRA||New Mutants v4"
    },
-   "seq": 50
+   "seq": 500
   },
   {
    "issueId": "x-force-2020-27",
@@ -7750,7 +7776,7 @@
     "key": "KRA||X-Force (2019) #27",
     "arc": "KRA||X-Force v6"
    },
-   "seq": 10
+   "seq": 100
   },
   {
    "issueId": "x-lives-of-wolverine-2022-5",
@@ -7777,7 +7803,7 @@
     "key": "KRA||X Lives of Wolverine #5",
     "arc": "KRA||X Lives / X Deaths of Wolverine"
    },
-   "seq": 30
+   "seq": 300
   },
   {
    "issueId": "x-deaths-of-wolverine-2022-5",
@@ -7805,7 +7831,7 @@
     "key": "KRA||X Deaths of Wolverine #5",
     "arc": "KRA||X Lives / X Deaths of Wolverine"
    },
-   "seq": 40
+   "seq": 400
   },
   {
    "issueId": "sabretooth-2022-2",
@@ -7832,7 +7858,7 @@
     "key": "KRA||Sabretooth (2022) #2",
     "arc": "KRA||Sabretooth and the Exiles"
    },
-   "seq": 20
+   "seq": 200
   },
   {
    "issueId": "immortal-x-men-2022-1",
@@ -7861,7 +7887,7 @@
     "key": "KRA||Immortal X-Men #1",
     "arc": "KRA||Immortal X-Men"
    },
-   "seq": 50
+   "seq": 500
   },
   {
    "issueId": "x-men-2021-9",
@@ -7888,7 +7914,7 @@
     "key": "KRA||X-Men (2021) #9",
     "arc": "KRA||X-Men v6: Duggan"
    },
-   "seq": 10
+   "seq": 100
   },
   {
    "issueId": "wolverine-2020-21",
@@ -7915,7 +7941,7 @@
     "key": "KRA||Wolverine (2020) #21",
     "arc": "KRA||Wolverine v7"
    },
-   "seq": 30
+   "seq": 300
   },
   {
    "issueId": "new-mutants-2020-27",
@@ -7946,7 +7972,7 @@
     "key": "KRA||New Mutants (2019) #27",
     "arc": "KRA||New Mutants v4"
    },
-   "seq": 30
+   "seq": 300
   },
   {
    "issueId": "x-force-2020-28",
@@ -7973,7 +7999,7 @@
     "key": "KRA||X-Force (2019) #28",
     "arc": "KRA||X-Force v6"
    },
-   "seq": 40
+   "seq": 400
   },
   {
    "issueId": "sabretooth-2022-3",
@@ -8000,7 +8026,7 @@
     "key": "KRA||Sabretooth (2022) #3",
     "arc": "KRA||Sabretooth and the Exiles"
    },
-   "seq": 60
+   "seq": 700
   },
   {
    "issueId": "knights-of-x-2022-1",
@@ -8030,7 +8056,7 @@
     "key": "KRA||Knights of X #1",
     "arc": "KRA||Knights of X"
    },
-   "seq": 70
+   "seq": 800
   },
   {
    "issueId": "marauders-2022-1",
@@ -8060,7 +8086,7 @@
     "key": "KRA||Marauders (2022) #1",
     "arc": "KRA||Marauders v2"
    },
-   "seq": 20
+   "seq": 200
   },
   {
    "issueId": "x-men-red-2022-1",
@@ -8088,7 +8114,7 @@
     "key": "KRA||X-Men Red (2022) #1",
     "arc": "KRA||X-Men Red v2"
    },
-   "seq": 30
+   "seq": 300
   },
   {
    "issueId": "immortal-x-men-2022-2",
@@ -8115,7 +8141,7 @@
     "key": "KRA||Immortal X-Men #2",
     "arc": "KRA||Immortal X-Men"
    },
-   "seq": 50
+   "seq": 500
   },
   {
    "issueId": "x-men-2021-10",
@@ -8142,7 +8168,33 @@
     "key": "KRA||X-Men (2021) #10",
     "arc": "KRA||X-Men v6: Duggan"
    },
-   "seq": 40
+   "seq": 400
+  },
+  {
+   "issueId": "eternals-2021-11",
+   "series": "Eternals",
+   "vol": "2021",
+   "num": "11",
+   "title": "Eternals (2021) #11",
+   "era": "krakoa-era",
+   "arc": "hail-thanos",
+   "date": {
+    "cover": "2022-06",
+    "onsale": "2022-04-13",
+    "source": "Marvel Database, \"Eternals Vol 5 11\" (rev 11313280, fetched 2026-12-18): cover June 2022; Marvel Database, \"Eternals Vol 5 11\" (rev 11313280, fetched 2026-12-18): release date April 13, 2022; Grand Comics Database, \"Eternals (2021 series) #11\" (https://www.comics.org/issue/2398826/, fetched 2026-12-18): on sale 2022-04-13; on sale 2022-04-13: both sources agree"
+   },
+   "credits": {
+    "writers": [
+     "Kieron Gillen"
+    ],
+    "artists": [
+     "Guiu Vilanova"
+    ]
+   },
+   "complete": {
+    "source": "John, 18 Dec: \"All 39, Complete only\" and \"Template change T-X9\"; Comic Book Reading Orders, https://comicbookreadingorders.com/marvel/events/x-men-krakoa-era-reading-order/ (fetched 2026-12-18): a tie-in from another line, in no X-Men event"
+   },
+   "seq": 500
   },
   {
    "issueId": "wolverine-2020-22",
@@ -8169,7 +8221,7 @@
     "key": "KRA||Wolverine (2020) #22",
     "arc": "KRA||Wolverine v7"
    },
-   "seq": 30
+   "seq": 300
   },
   {
    "issueId": "new-mutants-2020-28",
@@ -8200,7 +8252,7 @@
     "key": "KRA||New Mutants (2019) #28",
     "arc": "KRA||New Mutants v4"
    },
-   "seq": 50
+   "seq": 500
   },
   {
    "issueId": "x-force-2020-29",
@@ -8227,7 +8279,7 @@
     "key": "KRA||X-Force (2019) #29",
     "arc": "KRA||X-Force v6"
    },
-   "seq": 90
+   "seq": 900
   },
   {
    "issueId": "giant-size-x-men-thunderbird-2022-1",
@@ -8256,7 +8308,7 @@
     "key": "KRA||Giant-Size X-Men: Thunderbird #1",
     "arc": "KRA||Giant-Size specials"
    },
-   "seq": 90
+   "seq": 1000
   },
   {
    "issueId": "sabretooth-2022-4",
@@ -8283,7 +8335,7 @@
     "key": "KRA||Sabretooth (2022) #4",
     "arc": "KRA||Sabretooth and the Exiles"
    },
-   "seq": 70
+   "seq": 800
   },
   {
    "issueId": "legion-of-x-2022-1",
@@ -8313,7 +8365,7 @@
     "key": "KRA||Legion of X #1",
     "arc": "KRA||Legion of X"
    },
-   "seq": 110
+   "seq": 1200
   },
   {
    "issueId": "knights-of-x-2022-2",
@@ -8343,7 +8395,7 @@
     "key": "KRA||Knights of X #2",
     "arc": "KRA||Knights of X"
    },
-   "seq": 60
+   "seq": 700
   },
   {
    "issueId": "marauders-2022-2",
@@ -8373,7 +8425,7 @@
     "key": "KRA||Marauders (2022) #2",
     "arc": "KRA||Marauders v2"
    },
-   "seq": 80
+   "seq": 900
   },
   {
    "issueId": "x-men-red-2022-2",
@@ -8400,7 +8452,7 @@
     "key": "KRA||X-Men Red (2022) #2",
     "arc": "KRA||X-Men Red v2"
    },
-   "seq": 100
+   "seq": 1100
   },
   {
    "issueId": "immortal-x-men-2022-3",
@@ -8427,7 +8479,7 @@
     "key": "KRA||Immortal X-Men #3",
     "arc": "KRA||Immortal X-Men"
    },
-   "seq": 60
+   "seq": 600
   },
   {
    "issueId": "x-men-2021-11",
@@ -8454,7 +8506,33 @@
     "key": "KRA||X-Men (2021) #11",
     "arc": "KRA||X-Men v6: Duggan"
    },
-   "seq": 10
+   "seq": 100
+  },
+  {
+   "issueId": "eternals-2021-12",
+   "series": "Eternals",
+   "vol": "2021",
+   "num": "12",
+   "title": "Eternals (2021) #12",
+   "era": "krakoa-era",
+   "arc": "hail-thanos",
+   "date": {
+    "cover": "2022-07",
+    "onsale": "2022-05-18",
+    "source": "Marvel Database, \"Eternals Vol 5 12\" (rev 11313281, fetched 2026-12-18): cover July 2022; Marvel Database, \"Eternals Vol 5 12\" (rev 11313281, fetched 2026-12-18): release date May 18, 2022; Grand Comics Database, \"Eternals (2021 series) #12\" (https://www.comics.org/issue/2403721/, fetched 2026-12-18): on sale 2022-05-18; on sale 2022-05-18: both sources agree"
+   },
+   "credits": {
+    "writers": [
+     "Kieron Gillen"
+    ],
+    "artists": [
+     "Esad Ribić"
+    ]
+   },
+   "complete": {
+    "source": "John, 18 Dec: \"All 39, Complete only\" and \"Template change T-X9\"; Comic Book Reading Orders, https://comicbookreadingorders.com/marvel/events/x-men-krakoa-era-reading-order/ (fetched 2026-12-18): a tie-in from another line, in no X-Men event"
+   },
+   "seq": 600
   },
   {
    "issueId": "wolverine-2020-23",
@@ -8481,7 +8559,7 @@
     "key": "KRA||Wolverine (2020) #23",
     "arc": "KRA||Wolverine v7"
    },
-   "seq": 110
+   "seq": 1100
   },
   {
    "issueId": "new-mutants-2020-29",
@@ -8511,7 +8589,7 @@
     "key": "KRA||New Mutants (2019) #29",
     "arc": "KRA||New Mutants v4"
    },
-   "seq": 10
+   "seq": 100
   },
   {
    "issueId": "x-force-2020-30",
@@ -8538,7 +8616,7 @@
     "key": "KRA||X-Force (2019) #30",
     "arc": "KRA||X-Force v6"
    },
-   "seq": 60
+   "seq": 600
   },
   {
    "issueId": "sabretooth-2022-5",
@@ -8565,7 +8643,7 @@
     "key": "KRA||Sabretooth (2022) #5",
     "arc": "KRA||Sabretooth and the Exiles"
    },
-   "seq": 10
+   "seq": 100
   },
   {
    "issueId": "legion-of-x-2022-2",
@@ -8595,7 +8673,7 @@
     "key": "KRA||Legion of X #2",
     "arc": "KRA||Legion of X"
    },
-   "seq": 10
+   "seq": 100
   },
   {
    "issueId": "knights-of-x-2022-3",
@@ -8625,7 +8703,7 @@
     "key": "KRA||Knights of X #3",
     "arc": "KRA||Knights of X"
    },
-   "seq": 70
+   "seq": 700
   },
   {
    "issueId": "marauders-2022-3",
@@ -8655,7 +8733,7 @@
     "key": "KRA||Marauders (2022) #3",
     "arc": "KRA||Marauders v2"
    },
-   "seq": 20
+   "seq": 200
   },
   {
    "issueId": "x-men-red-2022-3",
@@ -8682,7 +8760,7 @@
     "key": "KRA||X-Men Red (2022) #3",
     "arc": "KRA||X-Men Red v2"
    },
-   "seq": 40
+   "seq": 400
   },
   {
    "issueId": "x-men-2021-12",
@@ -8709,7 +8787,7 @@
     "key": "KRA||X-Men (2021) #12",
     "arc": "KRA||X-Men v6: Duggan"
    },
-   "seq": 80
+   "seq": 800
   },
   {
    "issueId": "wolverine-2020-24",
@@ -8736,7 +8814,7 @@
     "key": "KRA||Wolverine (2020) #24",
     "arc": "KRA||Wolverine v7"
    },
-   "seq": 140
+   "seq": 1400
   },
   {
    "issueId": "x-force-2020-31",
@@ -8763,7 +8841,7 @@
     "key": "KRA||X-Force (2019) #31",
     "arc": "KRA||X-Force v6"
    },
-   "seq": 110
+   "seq": 1100
   },
   {
    "issueId": "a-x-e-judgment-day-2022-1",
@@ -8791,7 +8869,7 @@
     "key": "KRA||A.X.E.: Judgment Day #1",
     "arc": "KRA||A.X.E.: Judgment Day"
    },
-   "seq": 70
+   "seq": 700
   },
   {
    "issueId": "x-men-hellfire-gala-2022-1",
@@ -8822,7 +8900,7 @@
     "key": "KRA||X-Men: Hellfire Gala (2022) #1",
     "arc": "KRA||Hellfire Gala 2022"
    },
-   "seq": 40
+   "seq": 400
   },
   {
    "issueId": "legion-of-x-2022-3",
@@ -8852,7 +8930,7 @@
     "key": "KRA||Legion of X #3",
     "arc": "KRA||Legion of X"
    },
-   "seq": 20
+   "seq": 200
   },
   {
    "issueId": "immortal-x-men-2022-4",
@@ -8879,7 +8957,7 @@
     "key": "KRA||Immortal X-Men #4",
     "arc": "KRA||Immortal X-Men"
    },
-   "seq": 50
+   "seq": 500
   },
   {
    "issueId": "knights-of-x-2022-4",
@@ -8909,7 +8987,7 @@
     "key": "KRA||Knights of X #4",
     "arc": "KRA||Knights of X"
    },
-   "seq": 80
+   "seq": 800
   },
   {
    "issueId": "marauders-2022-4",
@@ -8939,7 +9017,7 @@
     "key": "KRA||Marauders (2022) #4",
     "arc": "KRA||Marauders v2"
    },
-   "seq": 60
+   "seq": 600
   },
   {
    "issueId": "x-men-red-2022-4",
@@ -8968,7 +9046,7 @@
     "key": "KRA||X-Men Red (2022) #4",
     "arc": "KRA||X-Men Red v2"
    },
-   "seq": 100
+   "seq": 1000
   },
   {
    "issueId": "x-men-2021-13",
@@ -8995,7 +9073,7 @@
     "key": "KRA||X-Men (2021) #13",
     "arc": "KRA||X-Men v6: Duggan"
    },
-   "seq": 70
+   "seq": 700
   },
   {
    "issueId": "wolverine-2020-25",
@@ -9028,7 +9106,7 @@
     "key": "KRA||Wolverine (2020) #25",
     "arc": "KRA||Wolverine v7"
    },
-   "seq": 40
+   "seq": 400
   },
   {
    "issueId": "new-mutants-2020-30",
@@ -9063,7 +9141,7 @@
     "key": "KRA||New Mutants (2019) #30",
     "arc": "KRA||New Mutants v4"
    },
-   "seq": 70
+   "seq": 700
   },
   {
    "issueId": "x-force-2020-32",
@@ -9090,7 +9168,7 @@
     "key": "KRA||X-Force (2019) #32",
     "arc": "KRA||X-Force v6"
    },
-   "seq": 50
+   "seq": 500
   },
   {
    "issueId": "a-x-e-judgment-day-2022-2",
@@ -9117,7 +9195,7 @@
     "key": "KRA||A.X.E.: Judgment Day #2",
     "arc": "KRA||A.X.E.: Judgment Day"
    },
-   "seq": 40
+   "seq": 400
   },
   {
    "issueId": "a-x-e-judgment-day-2022-3",
@@ -9144,7 +9222,7 @@
     "key": "KRA||A.X.E.: Judgment Day #3",
     "arc": "KRA||A.X.E.: Judgment Day"
    },
-   "seq": 90
+   "seq": 900
   },
   {
    "issueId": "a-x-e-death-to-the-mutants-2022-1",
@@ -9157,7 +9235,7 @@
    "date": {
     "cover": "2022-10",
     "onsale": "2022-08-17",
-    "source": "Marvel Database, \"A.X.E.: Death to the Mutants Vol 1 1\" (rev 11302583, fetched 2026-12-17): cover October 2022; Marvel Database, \"A.X.E.: Death to the Mutants Vol 1 1\" (rev 11302583, fetched 2026-12-17): release date August 17, 2022; Grand Comics Database, \"A.X.E.: Death to the Mutants (2022 series) #1\" (https://www.comics.org/issue/2425977/, fetched 2026-12-17): on sale 2022-08-17; on sale 2022-08-17: both sources agree"
+    "source": "Marvel Database, \"A.X.E.: Death to the Mutants Vol 1 1\" (rev 11302583, fetched 2026-12-18): cover October 2022; Marvel Database, \"A.X.E.: Death to the Mutants Vol 1 1\" (rev 11302583, fetched 2026-12-18): release date August 17, 2022; Grand Comics Database, \"A.X.E.: Death to the Mutants (2022 series) #1\" (https://www.comics.org/issue/2425977/, fetched 2026-12-17): on sale 2022-08-17; on sale 2022-08-17: both sources agree"
    },
    "credits": {
     "writers": [
@@ -9171,7 +9249,7 @@
     "key": "KRA||A.X.E. key tie-ins (bundle) (Death to the Mutants + tie-ins)",
     "arc": "KRA||A.X.E.: Judgment Day"
    },
-   "seq": 80
+   "seq": 800
   },
   {
    "issueId": "a-x-e-death-to-the-mutants-2022-2",
@@ -9184,7 +9262,7 @@
    "date": {
     "cover": "2022-11",
     "onsale": "2022-09-07",
-    "source": "Marvel Database, \"A.X.E.: Death to the Mutants Vol 1 2\" (rev 11302584, fetched 2026-12-17): cover November 2022; Marvel Database, \"A.X.E.: Death to the Mutants Vol 1 2\" (rev 11302584, fetched 2026-12-17): release date September 7, 2022; Grand Comics Database, \"A.X.E.: Death to the Mutants (2022 series) #2\" (https://www.comics.org/issue/2432554/, fetched 2026-12-17): on sale 2022-09-07; on sale 2022-09-07: both sources agree"
+    "source": "Marvel Database, \"A.X.E.: Death to the Mutants Vol 1 2\" (rev 11302584, fetched 2026-12-18): cover November 2022; Marvel Database, \"A.X.E.: Death to the Mutants Vol 1 2\" (rev 11302584, fetched 2026-12-18): release date September 7, 2022; Grand Comics Database, \"A.X.E.: Death to the Mutants (2022 series) #2\" (https://www.comics.org/issue/2432554/, fetched 2026-12-17): on sale 2022-09-07; on sale 2022-09-07: both sources agree"
    },
    "credits": {
     "writers": [
@@ -9198,7 +9276,7 @@
     "key": "KRA||A.X.E. key tie-ins (bundle) (Death to the Mutants + tie-ins)",
     "arc": "KRA||A.X.E.: Judgment Day"
    },
-   "seq": 20
+   "seq": 200
   },
   {
    "issueId": "a-x-e-death-to-the-mutants-2022-3",
@@ -9211,7 +9289,7 @@
    "date": {
     "cover": "2022-12",
     "onsale": "2022-10-12",
-    "source": "Marvel Database, \"A.X.E.: Death to the Mutants Vol 1 3\" (rev 11302586, fetched 2026-12-17): cover December 2022; Marvel Database, \"A.X.E.: Death to the Mutants Vol 1 3\" (rev 11302586, fetched 2026-12-17): release date October 12, 2022; Grand Comics Database, \"A.X.E.: Death to the Mutants (2022 series) #3\" (https://www.comics.org/issue/2440301/, fetched 2026-12-17): on sale 2022-10-12; on sale 2022-10-12: both sources agree"
+    "source": "Marvel Database, \"A.X.E.: Death to the Mutants Vol 1 3\" (rev 11302586, fetched 2026-12-18): cover December 2022; Marvel Database, \"A.X.E.: Death to the Mutants Vol 1 3\" (rev 11302586, fetched 2026-12-18): release date October 12, 2022; Grand Comics Database, \"A.X.E.: Death to the Mutants (2022 series) #3\" (https://www.comics.org/issue/2440301/, fetched 2026-12-17): on sale 2022-10-12; on sale 2022-10-12: both sources agree"
    },
    "credits": {
     "writers": [
@@ -9225,7 +9303,7 @@
     "key": "KRA||A.X.E. key tie-ins (bundle) (Death to the Mutants + tie-ins)",
     "arc": "KRA||A.X.E.: Judgment Day"
    },
-   "seq": 60
+   "seq": 600
   },
   {
    "issueId": "a-x-e-x-men-2022-1",
@@ -9238,7 +9316,7 @@
    "date": {
     "cover": "2022-12",
     "onsale": "2022-10-05",
-    "source": "Marvel Database, \"A.X.E.: X-Men Vol 1 1\" (rev 11302598, fetched 2026-12-17): cover December 2022; Marvel Database, \"A.X.E.: X-Men Vol 1 1\" (rev 11302598, fetched 2026-12-17): release date October 5, 2022; Grand Comics Database, \"A.X.E.: X-Men (2022 series) #1\" (https://www.comics.org/issue/2438440/, fetched 2026-12-17): on sale 2022-10-05; on sale 2022-10-05: both sources agree"
+    "source": "Marvel Database, \"A.X.E.: X-Men Vol 1 1\" (rev 11302598, fetched 2026-12-18): cover December 2022; Marvel Database, \"A.X.E.: X-Men Vol 1 1\" (rev 11302598, fetched 2026-12-18): release date October 5, 2022; Grand Comics Database, \"A.X.E.: X-Men (2022 series) #1\" (https://www.comics.org/issue/2438440/, fetched 2026-12-17): on sale 2022-10-05; on sale 2022-10-05: both sources agree"
    },
    "credits": {
     "writers": [
@@ -9252,7 +9330,7 @@
     "key": "KRA||A.X.E. key tie-ins (bundle) (Death to the Mutants + tie-ins)",
     "arc": "KRA||A.X.E.: Judgment Day"
    },
-   "seq": 10
+   "seq": 100
   },
   {
    "issueId": "a-x-e-judgment-day-omega-2023-1",
@@ -9265,7 +9343,7 @@
    "date": {
     "cover": "2023-01",
     "onsale": "2022-11-09",
-    "source": "Marvel Database, \"A.X.E.: Judgment Day Omega Vol 1 1\" (rev 11302590, fetched 2026-12-17): cover January 2023; Marvel Database, \"A.X.E.: Judgment Day Omega Vol 1 1\" (rev 11302590, fetched 2026-12-17): release date November 9, 2022; Grand Comics Database, \"A.X.E.: Judgment Day Omega (2023 series) #1\" (https://www.comics.org/issue/2449890/, fetched 2026-12-17): on sale 2022-11-09; on sale 2022-11-09: both sources agree"
+    "source": "Marvel Database, \"A.X.E.: Judgment Day Omega Vol 1 1\" (rev 11302590, fetched 2026-12-18): cover January 2023; Marvel Database, \"A.X.E.: Judgment Day Omega Vol 1 1\" (rev 11302590, fetched 2026-12-18): release date November 9, 2022; Grand Comics Database, \"A.X.E.: Judgment Day Omega (2023 series) #1\" (https://www.comics.org/issue/2449890/, fetched 2026-12-17): on sale 2022-11-09; on sale 2022-11-09: both sources agree"
    },
    "credits": {
     "writers": [
@@ -9279,7 +9357,7 @@
     "key": "KRA||A.X.E. key tie-ins (bundle) (Death to the Mutants + tie-ins)",
     "arc": "KRA||A.X.E.: Judgment Day"
    },
-   "seq": 30
+   "seq": 400
   },
   {
    "issueId": "legion-of-x-2022-4",
@@ -9309,7 +9387,7 @@
     "key": "KRA||Legion of X #4",
     "arc": "KRA||Legion of X"
    },
-   "seq": 10
+   "seq": 100
   },
   {
    "issueId": "immortal-x-men-2022-5",
@@ -9336,7 +9414,7 @@
     "key": "KRA||Immortal X-Men #5",
     "arc": "KRA||Immortal X-Men"
    },
-   "seq": 20
+   "seq": 200
   },
   {
    "issueId": "knights-of-x-2022-5",
@@ -9366,7 +9444,7 @@
     "key": "KRA||Knights of X #5",
     "arc": "KRA||Knights of X"
    },
-   "seq": 120
+   "seq": 1200
   },
   {
    "issueId": "marauders-2022-5",
@@ -9396,7 +9474,7 @@
     "key": "KRA||Marauders (2022) #5",
     "arc": "KRA||Marauders v2"
    },
-   "seq": 100
+   "seq": 1000
   },
   {
    "issueId": "x-men-red-2022-5",
@@ -9423,7 +9501,7 @@
     "key": "KRA||X-Men Red (2022) #5",
     "arc": "KRA||X-Men Red v2"
    },
-   "seq": 30
+   "seq": 300
   },
   {
    "issueId": "x-men-2021-14",
@@ -9450,7 +9528,7 @@
     "key": "KRA||X-Men (2021) #14",
     "arc": "KRA||X-Men v6: Duggan"
    },
-   "seq": 130
+   "seq": 1300
   },
   {
    "issueId": "wolverine-2020-26",
@@ -9477,7 +9555,7 @@
     "key": "KRA||Wolverine (2020) #26",
     "arc": "KRA||Wolverine v7"
    },
-   "seq": 110
+   "seq": 1100
   },
   {
    "issueId": "new-mutants-2020-31",
@@ -9509,7 +9587,7 @@
     "key": "KRA||New Mutants (2019) #31",
     "arc": "KRA||New Mutants v4"
    },
-   "seq": 120
+   "seq": 1200
   },
   {
    "issueId": "x-force-2020-33",
@@ -9536,7 +9614,7 @@
     "key": "KRA||X-Force (2019) #33",
     "arc": "KRA||X-Force v6"
    },
-   "seq": 90
+   "seq": 900
   },
   {
    "issueId": "a-x-e-judgment-day-2022-4",
@@ -9563,7 +9641,7 @@
     "key": "KRA||A.X.E.: Judgment Day #4",
     "arc": "KRA||A.X.E.: Judgment Day"
    },
-   "seq": 50
+   "seq": 500
   },
   {
    "issueId": "a-x-e-judgment-day-2022-5",
@@ -9590,7 +9668,7 @@
     "key": "KRA||A.X.E.: Judgment Day #5",
     "arc": "KRA||A.X.E.: Judgment Day"
    },
-   "seq": 80
+   "seq": 800
   },
   {
    "issueId": "legion-of-x-2022-5",
@@ -9620,7 +9698,7 @@
     "key": "KRA||Legion of X #5",
     "arc": "KRA||Legion of X"
    },
-   "seq": 90
+   "seq": 900
   },
   {
    "issueId": "immortal-x-men-2022-6",
@@ -9647,7 +9725,7 @@
     "key": "KRA||Immortal X-Men #6",
     "arc": "KRA||Immortal X-Men"
    },
-   "seq": 30
+   "seq": 300
   },
   {
    "issueId": "marauders-2022-6",
@@ -9677,7 +9755,7 @@
     "key": "KRA||Marauders (2022) #6",
     "arc": "KRA||Marauders v2"
    },
-   "seq": 40
+   "seq": 400
   },
   {
    "issueId": "x-men-2021-15",
@@ -9704,7 +9782,7 @@
     "key": "KRA||X-Men (2021) #15",
     "arc": "KRA||X-Men v6: Duggan"
    },
-   "seq": 100
+   "seq": 1000
   },
   {
    "issueId": "wolverine-2020-27",
@@ -9731,7 +9809,7 @@
     "key": "KRA||Wolverine (2020) #27",
     "arc": "KRA||Wolverine v7"
    },
-   "seq": 110
+   "seq": 1200
   },
   {
    "issueId": "new-mutants-2020-32",
@@ -9761,7 +9839,7 @@
     "key": "KRA||New Mutants (2019) #32",
     "arc": "KRA||New Mutants v4"
    },
-   "seq": 100
+   "seq": 1100
   },
   {
    "issueId": "x-force-2020-34",
@@ -9788,7 +9866,7 @@
     "key": "KRA||X-Force (2019) #34",
     "arc": "KRA||X-Force v6"
    },
-   "seq": 80
+   "seq": 900
   },
   {
    "issueId": "a-x-e-judgment-day-2022-6",
@@ -9816,7 +9894,7 @@
     "key": "KRA||A.X.E.: Judgment Day #6",
     "arc": "KRA||A.X.E.: Judgment Day"
    },
-   "seq": 130
+   "seq": 1300
   },
   {
    "issueId": "deadpool-2023-1",
@@ -9844,7 +9922,7 @@
     "key": "KRA||Deadpool (2022) #1",
     "arc": "KRA||Deadpool (2022): Alyssa Wong"
    },
-   "seq": 10
+   "seq": 100
   },
   {
    "issueId": "legion-of-x-2022-6",
@@ -9874,7 +9952,7 @@
     "key": "KRA||Legion of X #6",
     "arc": "KRA||Legion of X"
    },
-   "seq": 70
+   "seq": 700
   },
   {
    "issueId": "x-men-red-2022-6",
@@ -9901,7 +9979,7 @@
     "key": "KRA||X-Men Red (2022) #6",
     "arc": "KRA||X-Men Red v2"
    },
-   "seq": 60
+   "seq": 600
   },
   {
    "issueId": "immortal-x-men-2022-7",
@@ -9928,7 +10006,7 @@
     "key": "KRA||Immortal X-Men #7",
     "arc": "KRA||Immortal X-Men"
    },
-   "seq": 80
+   "seq": 800
   },
   {
    "issueId": "marauders-2022-7",
@@ -9958,7 +10036,7 @@
     "key": "KRA||Marauders (2022) #7",
     "arc": "KRA||Marauders v2"
    },
-   "seq": 20
+   "seq": 200
   },
   {
    "issueId": "x-men-2021-16",
@@ -9985,7 +10063,7 @@
     "key": "KRA||X-Men (2021) #16",
     "arc": "KRA||X-Men v6: Duggan"
    },
-   "seq": 100
+   "seq": 1000
   },
   {
    "issueId": "wolverine-2020-28",
@@ -10012,7 +10090,7 @@
     "key": "KRA||Wolverine (2020) #28",
     "arc": "KRA||Wolverine v7"
    },
-   "seq": 80
+   "seq": 900
   },
   {
    "issueId": "new-mutants-2020-33",
@@ -10044,7 +10122,7 @@
     "key": "KRA||New Mutants (2019) #33",
     "arc": "KRA||New Mutants v4"
    },
-   "seq": 110
+   "seq": 1200
   },
   {
    "issueId": "x-force-2020-35",
@@ -10071,7 +10149,7 @@
     "key": "KRA||X-Force (2019) #35",
     "arc": "KRA||X-Force v6"
    },
-   "seq": 10
+   "seq": 100
   },
   {
    "issueId": "dark-web-x-men-2023-1",
@@ -10084,7 +10162,7 @@
    "date": {
     "cover": "2023-02",
     "onsale": "2022-12-14",
-    "source": "Marvel Database, \"Dark Web: X-Men Vol 1 1\" (rev 11311191, fetched 2026-12-17): cover February 2023; Marvel Database, \"Dark Web: X-Men Vol 1 1\" (rev 11311191, fetched 2026-12-17): release date December 14, 2022; Grand Comics Database, \"Dark Web: X-Men (2023 series) #1\" (https://www.comics.org/issue/2466065/, fetched 2026-12-17): on sale 2022-12-14; on sale 2022-12-14: both sources agree"
+    "source": "Marvel Database, \"Dark Web: X-Men Vol 1 1\" (rev 11311191, fetched 2026-12-18): cover February 2023; Marvel Database, \"Dark Web: X-Men Vol 1 1\" (rev 11311191, fetched 2026-12-18): release date December 14, 2022; Grand Comics Database, \"Dark Web: X-Men (2023 series) #1\" (https://www.comics.org/issue/2466065/, fetched 2026-12-17): on sale 2022-12-14; on sale 2022-12-14: both sources agree"
    },
    "credits": {
     "writers": [
@@ -10101,7 +10179,7 @@
     "key": "KRA||Dark Web X-Men tie-ins (bundle) (Dark Web: X-Men #1-3 + crossover issues)",
     "arc": "KRA||Dark Web"
    },
-   "seq": 50
+   "seq": 600
   },
   {
    "issueId": "dark-web-x-men-2023-2",
@@ -10114,7 +10192,7 @@
    "date": {
     "cover": "2023-02",
     "onsale": "2022-12-28",
-    "source": "Marvel Database, \"Dark Web: X-Men Vol 1 2\" (rev 11311192, fetched 2026-12-17): cover February 2023; Marvel Database, \"Dark Web: X-Men Vol 1 2\" (rev 11311192, fetched 2026-12-17): release date December 28, 2022; Grand Comics Database, \"Dark Web: X-Men (2023 series) #2\" (https://www.comics.org/issue/2470998/, fetched 2026-12-17): on sale 2022-12-28; on sale 2022-12-28: both sources agree"
+    "source": "Marvel Database, \"Dark Web: X-Men Vol 1 2\" (rev 11311192, fetched 2026-12-18): cover February 2023; Marvel Database, \"Dark Web: X-Men Vol 1 2\" (rev 11311192, fetched 2026-12-18): release date December 28, 2022; Grand Comics Database, \"Dark Web: X-Men (2023 series) #2\" (https://www.comics.org/issue/2470998/, fetched 2026-12-17): on sale 2022-12-28; on sale 2022-12-28: both sources agree"
    },
    "credits": {
     "writers": [
@@ -10132,7 +10210,7 @@
     "key": "KRA||Dark Web X-Men tie-ins (bundle) (Dark Web: X-Men #1-3 + crossover issues)",
     "arc": "KRA||Dark Web"
    },
-   "seq": 120
+   "seq": 1300
   },
   {
    "issueId": "dark-web-x-men-2023-3",
@@ -10145,7 +10223,7 @@
    "date": {
     "cover": "2023-03",
     "onsale": "2023-01-18",
-    "source": "Marvel Database, \"Dark Web: X-Men Vol 1 3\" (rev 11311193, fetched 2026-12-17): cover March 2023; Marvel Database, \"Dark Web: X-Men Vol 1 3\" (rev 11311193, fetched 2026-12-17): release date January 18, 2023; Grand Comics Database, \"Dark Web: X-Men (2023 series) #3\" (https://www.comics.org/issue/2482263/, fetched 2026-12-17): on sale 2023-01-18; on sale 2023-01-18: both sources agree"
+    "source": "Marvel Database, \"Dark Web: X-Men Vol 1 3\" (rev 11311193, fetched 2026-12-18): cover March 2023; Marvel Database, \"Dark Web: X-Men Vol 1 3\" (rev 11311193, fetched 2026-12-18): release date January 18, 2023; Grand Comics Database, \"Dark Web: X-Men (2023 series) #3\" (https://www.comics.org/issue/2482263/, fetched 2026-12-17): on sale 2023-01-18; on sale 2023-01-18: both sources agree"
    },
    "credits": {
     "writers": [
@@ -10163,7 +10241,7 @@
     "key": "KRA||Dark Web X-Men tie-ins (bundle) (Dark Web: X-Men #1-3 + crossover issues)",
     "arc": "KRA||Dark Web"
    },
-   "seq": 70
+   "seq": 800
   },
   {
    "issueId": "dark-web-2023-1",
@@ -10176,7 +10254,7 @@
    "date": {
     "cover": "2023-02",
     "onsale": "2022-12-07",
-    "source": "Marvel Database, \"Dark Web Vol 1 1\" (rev 11363315, fetched 2026-12-17): cover February 2023; Marvel Database, \"Dark Web Vol 1 1\" (rev 11363315, fetched 2026-12-17): release date December 7, 2022; Grand Comics Database, \"Dark Web (2023 series) #1\" (https://www.comics.org/issue/2465552/, fetched 2026-12-17): on sale 2022-12-07; on sale 2022-12-07: both sources agree"
+    "source": "Marvel Database, \"Dark Web Vol 1 1\" (rev 11363315, fetched 2026-12-18): cover February 2023; Marvel Database, \"Dark Web Vol 1 1\" (rev 11363315, fetched 2026-12-18): release date December 7, 2022; Grand Comics Database, \"Dark Web (2023 series) #1\" (https://www.comics.org/issue/2465552/, fetched 2026-12-17): on sale 2022-12-07; on sale 2022-12-07: both sources agree"
    },
    "credits": {
     "writers": [
@@ -10193,7 +10271,7 @@
     "key": "KRA||Dark Web X-Men tie-ins (bundle) (Dark Web: X-Men #1-3 + crossover issues)",
     "arc": "KRA||Dark Web"
    },
-   "seq": 130
+   "seq": 1400
   },
   {
    "issueId": "dark-web-finale-2023-1",
@@ -10206,7 +10284,7 @@
    "date": {
     "cover": "2023-04",
     "onsale": "2023-02-01",
-    "source": "Marvel Database, \"Dark Web Finale Vol 1 1\" (rev 11363314, fetched 2026-12-17): cover April 2023; Marvel Database, \"Dark Web Finale Vol 1 1\" (rev 11363314, fetched 2026-12-17): release date February 1, 2023; Grand Comics Database, \"Dark Web Finale (2023 series) #1\" (https://www.comics.org/issue/2488487/, fetched 2026-12-17): on sale 2023-02-01; on sale 2023-02-01: both sources agree"
+    "source": "Marvel Database, \"Dark Web Finale Vol 1 1\" (rev 11363314, fetched 2026-12-18): cover April 2023; Marvel Database, \"Dark Web Finale Vol 1 1\" (rev 11363314, fetched 2026-12-18): release date February 1, 2023; Grand Comics Database, \"Dark Web Finale (2023 series) #1\" (https://www.comics.org/issue/2488487/, fetched 2026-12-17): on sale 2023-02-01; on sale 2023-02-01: both sources agree"
    },
    "credits": {
     "writers": [
@@ -10224,7 +10302,7 @@
     "key": "KRA||Dark Web X-Men tie-ins (bundle) (Dark Web: X-Men #1-3 + crossover issues)",
     "arc": "KRA||Dark Web"
    },
-   "seq": 10
+   "seq": 100
   },
   {
    "issueId": "sabretooth-and-the-exiles-2023-1",
@@ -10251,7 +10329,7 @@
     "key": "KRA||Sabretooth and the Exiles #1",
     "arc": "KRA||Sabretooth and the Exiles"
    },
-   "seq": 40
+   "seq": 500
   },
   {
    "issueId": "deadpool-2023-2",
@@ -10278,7 +10356,7 @@
     "key": "KRA||Deadpool (2022) #2",
     "arc": "KRA||Deadpool (2022): Alyssa Wong"
    },
-   "seq": 60
+   "seq": 700
   },
   {
    "issueId": "legion-of-x-2022-7",
@@ -10308,7 +10386,7 @@
     "key": "KRA||Legion of X #7",
     "arc": "KRA||Legion of X"
    },
-   "seq": 50
+   "seq": 600
   },
   {
    "issueId": "x-men-red-2022-7",
@@ -10337,7 +10415,7 @@
     "key": "KRA||X-Men Red (2022) #7",
     "arc": "KRA||X-Men Red v2"
    },
-   "seq": 30
+   "seq": 300
   },
   {
    "issueId": "immortal-x-men-2022-8",
@@ -10364,7 +10442,7 @@
     "key": "KRA||Immortal X-Men #8",
     "arc": "KRA||Immortal X-Men"
    },
-   "seq": 70
+   "seq": 800
   },
   {
    "issueId": "marauders-2022-8",
@@ -10394,7 +10472,7 @@
     "key": "KRA||Marauders (2022) #8",
     "arc": "KRA||Marauders v2"
    },
-   "seq": 60
+   "seq": 700
   },
   {
    "issueId": "x-men-2021-17",
@@ -10421,7 +10499,7 @@
     "key": "KRA||X-Men (2021) #17",
     "arc": "KRA||X-Men v6: Duggan"
    },
-   "seq": 90
+   "seq": 1000
   },
   {
    "issueId": "wolverine-2020-29",
@@ -10448,7 +10526,7 @@
     "key": "KRA||Wolverine (2020) #29",
     "arc": "KRA||Wolverine v7"
    },
-   "seq": 40
+   "seq": 500
   },
   {
    "issueId": "x-force-2020-36",
@@ -10475,7 +10553,7 @@
     "key": "KRA||X-Force (2019) #36",
     "arc": "KRA||X-Force v6"
    },
-   "seq": 10
+   "seq": 100
   },
   {
    "issueId": "sabretooth-and-the-exiles-2023-2",
@@ -10502,7 +10580,7 @@
     "key": "KRA||Sabretooth and the Exiles #2",
     "arc": "KRA||Sabretooth and the Exiles"
    },
-   "seq": 90
+   "seq": 1000
   },
   {
    "issueId": "x-men-2021-annual-1",
@@ -10530,7 +10608,7 @@
     "arc": "KRA||X-Men v6: Duggan"
    },
    "mo": "O",
-   "seq": 100
+   "seq": 1100
   },
   {
    "issueId": "deadpool-2023-3",
@@ -10557,7 +10635,7 @@
     "key": "KRA||Deadpool (2022) #3",
     "arc": "KRA||Deadpool (2022): Alyssa Wong"
    },
-   "seq": 80
+   "seq": 900
   },
   {
    "issueId": "legion-of-x-2022-8",
@@ -10587,7 +10665,7 @@
     "key": "KRA||Legion of X #8",
     "arc": "KRA||Legion of X"
    },
-   "seq": 70
+   "seq": 800
   },
   {
    "issueId": "x-men-red-2022-8",
@@ -10614,7 +10692,33 @@
     "key": "KRA||X-Men Red (2022) #8",
     "arc": "KRA||X-Men Red v2"
    },
-   "seq": 20
+   "seq": 200
+  },
+  {
+   "issueId": "captain-marvel-2019-43",
+   "series": "Captain Marvel",
+   "vol": "2019",
+   "num": "43",
+   "title": "Captain Marvel (2019) #43",
+   "era": "krakoa-era",
+   "arc": "revenge-of-the-brood",
+   "date": {
+    "cover": "2023-01",
+    "onsale": "2022-11-02",
+    "source": "Marvel Database, \"Captain Marvel Vol 11 43\" (rev 11309429, fetched 2026-12-18): cover January 2023; Marvel Database, \"Captain Marvel Vol 11 43\" (rev 11309429, fetched 2026-12-18): release date November 2, 2022; Grand Comics Database, \"Captain Marvel (2019 series) #43 (177)\" (https://www.comics.org/issue/2446757/, fetched 2026-12-18): on sale 2022-11-02; on sale 2022-11-02: both sources agree"
+   },
+   "credits": {
+    "writers": [
+     "Kelly Thompson"
+    ],
+    "artists": [
+     "Sergio Dávila"
+    ]
+   },
+   "complete": {
+    "source": "John, 18 Dec: \"All 39, Complete only\" and \"Template change T-X9\"; Comic Book Reading Orders, https://comicbookreadingorders.com/marvel/events/x-men-krakoa-era-reading-order/ (fetched 2026-12-18): a tie-in from another line, in no X-Men event"
+   },
+   "seq": 300
   },
   {
    "issueId": "immortal-x-men-2022-9",
@@ -10641,7 +10745,7 @@
     "key": "KRA||Immortal X-Men #9",
     "arc": "KRA||Immortal X-Men"
    },
-   "seq": 20
+   "seq": 200
   },
   {
    "issueId": "marauders-2022-9",
@@ -10671,7 +10775,7 @@
     "key": "KRA||Marauders (2022) #9",
     "arc": "KRA||Marauders v2"
    },
-   "seq": 30
+   "seq": 300
   },
   {
    "issueId": "x-men-2021-18",
@@ -10698,7 +10802,7 @@
     "key": "KRA||X-Men (2021) #18",
     "arc": "KRA||X-Men v6: Duggan"
    },
-   "seq": 50
+   "seq": 600
   },
   {
    "issueId": "wolverine-2020-30",
@@ -10725,7 +10829,7 @@
     "key": "KRA||Wolverine (2020) #30",
     "arc": "KRA||Wolverine v7"
    },
-   "seq": 40
+   "seq": 400
   },
   {
    "issueId": "x-force-2020-37",
@@ -10752,7 +10856,7 @@
     "key": "KRA||X-Force (2019) #37",
     "arc": "KRA||X-Force v6"
    },
-   "seq": 20
+   "seq": 200
   },
   {
    "issueId": "sins-of-sinister-2023-1",
@@ -10790,7 +10894,7 @@
     "key": "KRA||Sins of Sinister #1",
     "arc": "KRA||Sins of Sinister"
    },
-   "seq": 100
+   "seq": 1100
   },
   {
    "issueId": "immoral-x-men-2023-1",
@@ -10817,7 +10921,7 @@
     "key": "KRA||Immoral X-Men #1",
     "arc": "KRA||Sins of Sinister"
    },
-   "seq": 70
+   "seq": 800
   },
   {
    "issueId": "storm-and-the-brotherhood-of-mutants-2023-1",
@@ -10844,7 +10948,7 @@
     "key": "KRA||Storm and the Brotherhood of Mutants #1",
     "arc": "KRA||Sins of Sinister"
    },
-   "seq": 80
+   "seq": 900
   },
   {
    "issueId": "nightcrawlers-2023-1",
@@ -10871,7 +10975,7 @@
     "key": "KRA||Nightcrawlers #1",
     "arc": "KRA||Sins of Sinister"
    },
-   "seq": 90
+   "seq": 1000
   },
   {
    "issueId": "sabretooth-and-the-exiles-2023-3",
@@ -10898,7 +11002,7 @@
     "key": "KRA||Sabretooth and the Exiles #3",
     "arc": "KRA||Sabretooth and the Exiles"
    },
-   "seq": 110
+   "seq": 1200
   },
   {
    "issueId": "deadpool-2023-4",
@@ -10925,7 +11029,7 @@
     "key": "KRA||Deadpool (2022) #4",
     "arc": "KRA||Deadpool (2022): Alyssa Wong"
    },
-   "seq": 100
+   "seq": 1100
   },
   {
    "issueId": "legion-of-x-2022-9",
@@ -10955,7 +11059,7 @@
     "key": "KRA||Legion of X #9",
     "arc": "KRA||Legion of X"
    },
-   "seq": 60
+   "seq": 700
   },
   {
    "issueId": "x-men-red-2022-9",
@@ -10982,7 +11086,33 @@
     "key": "KRA||X-Men Red (2022) #9",
     "arc": "KRA||X-Men Red v2"
    },
-   "seq": 40
+   "seq": 400
+  },
+  {
+   "issueId": "captain-marvel-2019-44",
+   "series": "Captain Marvel",
+   "vol": "2019",
+   "num": "44",
+   "title": "Captain Marvel (2019) #44",
+   "era": "krakoa-era",
+   "arc": "revenge-of-the-brood",
+   "date": {
+    "cover": "2023-02",
+    "onsale": "2022-12-07",
+    "source": "Marvel Database, \"Captain Marvel Vol 11 44\" (rev 11309430, fetched 2026-12-18): cover February 2023; Marvel Database, \"Captain Marvel Vol 11 44\" (rev 11309430, fetched 2026-12-18): release date December 7, 2022; Grand Comics Database, \"Captain Marvel (2019 series) #44 (178)\" (https://www.comics.org/issue/2465290/, fetched 2026-12-18): on sale 2022-12-07; on sale 2022-12-07: both sources agree"
+   },
+   "credits": {
+    "writers": [
+     "Kelly Thompson"
+    ],
+    "artists": [
+     "Sergio Dávila"
+    ]
+   },
+   "complete": {
+    "source": "John, 18 Dec: \"All 39, Complete only\" and \"Template change T-X9\"; Comic Book Reading Orders, https://comicbookreadingorders.com/marvel/events/x-men-krakoa-era-reading-order/ (fetched 2026-12-18): a tie-in from another line, in no X-Men event"
+   },
+   "seq": 500
   },
   {
    "issueId": "immortal-x-men-2022-10",
@@ -11009,7 +11139,7 @@
     "key": "KRA||Immortal X-Men #10",
     "arc": "KRA||Immortal X-Men"
    },
-   "seq": 90
+   "seq": 1000
   },
   {
    "issueId": "marauders-2022-10",
@@ -11039,7 +11169,7 @@
     "key": "KRA||Marauders (2022) #10",
     "arc": "KRA||Marauders v2"
    },
-   "seq": 20
+   "seq": 200
   },
   {
    "issueId": "x-men-2021-19",
@@ -11066,7 +11196,7 @@
     "key": "KRA||X-Men (2021) #19",
     "arc": "KRA||X-Men v6: Duggan"
    },
-   "seq": 50
+   "seq": 500
   },
   {
    "issueId": "nightcrawlers-2023-2",
@@ -11093,7 +11223,7 @@
     "key": "KRA||Nightcrawlers #2",
     "arc": "KRA||Sins of Sinister"
    },
-   "seq": 20
+   "seq": 200
   },
   {
    "issueId": "immoral-x-men-2023-2",
@@ -11120,7 +11250,7 @@
     "key": "KRA||Immoral X-Men #2",
     "arc": "KRA||Sins of Sinister"
    },
-   "seq": 40
+   "seq": 400
   },
   {
    "issueId": "storm-and-the-brotherhood-of-mutants-2023-2",
@@ -11147,7 +11277,7 @@
     "key": "KRA||Storm and the Brotherhood of Mutants #2",
     "arc": "KRA||Sins of Sinister"
    },
-   "seq": 60
+   "seq": 700
   },
   {
    "issueId": "sabretooth-and-the-exiles-2023-4",
@@ -11174,7 +11304,7 @@
     "key": "KRA||Sabretooth and the Exiles #4",
     "arc": "KRA||Sabretooth and the Exiles"
    },
-   "seq": 110
+   "seq": 1200
   },
   {
    "issueId": "deadpool-2023-5",
@@ -11201,7 +11331,7 @@
     "key": "KRA||Deadpool (2022) #5",
     "arc": "KRA||Deadpool (2022): Alyssa Wong"
    },
-   "seq": 80
+   "seq": 900
   },
   {
    "issueId": "legion-of-x-2022-10",
@@ -11231,7 +11361,7 @@
     "key": "KRA||Legion of X #10",
     "arc": "KRA||Legion of X"
    },
-   "seq": 30
+   "seq": 300
   },
   {
    "issueId": "x-men-red-2022-10",
@@ -11259,7 +11389,33 @@
     "key": "KRA||X-Men Red (2022) #10",
     "arc": "KRA||X-Men Red v2"
    },
-   "seq": 30
+   "seq": 300
+  },
+  {
+   "issueId": "captain-marvel-2019-45",
+   "series": "Captain Marvel",
+   "vol": "2019",
+   "num": "45",
+   "title": "Captain Marvel (2019) #45",
+   "era": "krakoa-era",
+   "arc": "revenge-of-the-brood",
+   "date": {
+    "cover": "2023-03",
+    "onsale": "2023-01-04",
+    "source": "Marvel Database, \"Captain Marvel Vol 11 45\" (rev 11309431, fetched 2026-12-18): cover March 2023; Marvel Database, \"Captain Marvel Vol 11 45\" (rev 11309431, fetched 2026-12-18): release date January 4, 2023; Grand Comics Database, \"Captain Marvel (2019 series) #45 (179)\" (https://www.comics.org/issue/2474057/, fetched 2026-12-18): on sale 2023-01-04; on sale 2023-01-04: both sources agree"
+   },
+   "credits": {
+    "writers": [
+     "Kelly Thompson"
+    ],
+    "artists": [
+     "Sergio Dávila"
+    ]
+   },
+   "complete": {
+    "source": "John, 18 Dec: \"All 39, Complete only\" and \"Template change T-X9\"; Comic Book Reading Orders, https://comicbookreadingorders.com/marvel/events/x-men-krakoa-era-reading-order/ (fetched 2026-12-18): a tie-in from another line, in no X-Men event"
+   },
+   "seq": 400
   },
   {
    "issueId": "marauders-2022-11",
@@ -11289,7 +11445,33 @@
     "key": "KRA||Marauders (2022) #11",
     "arc": "KRA||Marauders v2"
    },
-   "seq": 60
+   "seq": 600
+  },
+  {
+   "issueId": "captain-marvel-2019-46",
+   "series": "Captain Marvel",
+   "vol": "2019",
+   "num": "46",
+   "title": "Captain Marvel (2019) #46",
+   "era": "krakoa-era",
+   "arc": "revenge-of-the-brood",
+   "date": {
+    "cover": "2023-04",
+    "onsale": "2023-02-15",
+    "source": "Marvel Database, \"Captain Marvel Vol 11 46\" (rev 11309432, fetched 2026-12-18): cover April 2023; Marvel Database, \"Captain Marvel Vol 11 46\" (rev 11309432, fetched 2026-12-18): release date February 15, 2023; Grand Comics Database, \"Captain Marvel (2019 series) #46 (180)\" (https://www.comics.org/issue/2494277/, fetched 2026-12-18): on sale 2023-02-15; on sale 2023-02-15: both sources agree"
+   },
+   "credits": {
+    "writers": [
+     "Kelly Thompson"
+    ],
+    "artists": [
+     "Javier Pina"
+    ]
+   },
+   "complete": {
+    "source": "John, 18 Dec: \"All 39, Complete only\" and \"Template change T-X9\"; Comic Book Reading Orders, https://comicbookreadingorders.com/marvel/events/x-men-krakoa-era-reading-order/ (fetched 2026-12-18): a tie-in from another line, in no X-Men event"
+   },
+   "seq": 700
   },
   {
    "issueId": "x-men-2021-20",
@@ -11316,7 +11498,7 @@
     "key": "KRA||X-Men (2021) #20",
     "arc": "KRA||X-Men v6: Duggan"
    },
-   "seq": 30
+   "seq": 300
   },
   {
    "issueId": "wolverine-2020-31",
@@ -11343,7 +11525,7 @@
     "key": "KRA||Wolverine (2020) #31",
     "arc": "KRA||Wolverine v7"
    },
-   "seq": 50
+   "seq": 500
   },
   {
    "issueId": "x-force-2020-38",
@@ -11370,7 +11552,33 @@
     "key": "KRA||X-Force (2019) #38",
     "arc": "KRA||X-Force v6"
    },
-   "seq": 10
+   "seq": 100
+  },
+  {
+   "issueId": "captain-marvel-2019-47",
+   "series": "Captain Marvel",
+   "vol": "2019",
+   "num": "47",
+   "title": "Captain Marvel (2019) #47",
+   "era": "krakoa-era",
+   "arc": "revenge-of-the-brood",
+   "date": {
+    "cover": "2023-05",
+    "onsale": "2023-03-15",
+    "source": "Marvel Database, \"Captain Marvel Vol 11 47\" (rev 11309433, fetched 2026-12-18): cover May 2023; Marvel Database, \"Captain Marvel Vol 11 47\" (rev 11309433, fetched 2026-12-18): release date March 15, 2023; Grand Comics Database, \"Captain Marvel (2019 series) #47 (181)\" (https://www.comics.org/issue/2505657/, fetched 2026-12-18): on sale 2023-03-15; on sale 2023-03-15: both sources agree"
+   },
+   "credits": {
+    "writers": [
+     "Kelly Thompson"
+    ],
+    "artists": [
+     "Sergio Dávila"
+    ]
+   },
+   "complete": {
+    "source": "John, 18 Dec: \"All 39, Complete only\" and \"Template change T-X9\"; Comic Book Reading Orders, https://comicbookreadingorders.com/marvel/events/x-men-krakoa-era-reading-order/ (fetched 2026-12-18): a tie-in from another line, in no X-Men event"
+   },
+   "seq": 600
   },
   {
    "issueId": "storm-and-the-brotherhood-of-mutants-2023-3",
@@ -11397,7 +11605,7 @@
     "key": "KRA||Storm and the Brotherhood of Mutants #3",
     "arc": "KRA||Sins of Sinister"
    },
-   "seq": 20
+   "seq": 200
   },
   {
    "issueId": "nightcrawlers-2023-3",
@@ -11425,7 +11633,7 @@
     "key": "KRA||Nightcrawlers #3",
     "arc": "KRA||Sins of Sinister"
    },
-   "seq": 40
+   "seq": 500
   },
   {
    "issueId": "immoral-x-men-2023-3",
@@ -11452,7 +11660,7 @@
     "key": "KRA||Immoral X-Men #3",
     "arc": "KRA||Sins of Sinister"
    },
-   "seq": 50
+   "seq": 600
   },
   {
    "issueId": "sabretooth-and-the-exiles-2023-5",
@@ -11479,7 +11687,7 @@
     "key": "KRA||Sabretooth and the Exiles #5",
     "arc": "KRA||Sabretooth and the Exiles"
    },
-   "seq": 90
+   "seq": 1000
   },
   {
    "issueId": "immortal-x-men-2022-11",
@@ -11506,7 +11714,7 @@
     "key": "KRA||Immortal X-Men #11",
     "arc": "KRA||Immortal X-Men"
    },
-   "seq": 10
+   "seq": 100
   },
   {
    "issueId": "x-men-red-2022-11",
@@ -11534,7 +11742,7 @@
     "key": "KRA||X-Men Red (2022) #11",
     "arc": "KRA||X-Men Red v2"
    },
-   "seq": 20
+   "seq": 200
   },
   {
    "issueId": "marauders-2022-12",
@@ -11564,7 +11772,7 @@
     "key": "KRA||Marauders (2022) #12",
     "arc": "KRA||Marauders v2"
    },
-   "seq": 70
+   "seq": 800
   },
   {
    "issueId": "x-men-2021-21",
@@ -11591,7 +11799,7 @@
     "key": "KRA||X-Men (2021) #21",
     "arc": "KRA||X-Men v6: Duggan"
    },
-   "seq": 30
+   "seq": 300
   },
   {
    "issueId": "wolverine-2020-32",
@@ -11618,7 +11826,33 @@
     "key": "KRA||Wolverine (2020) #32",
     "arc": "KRA||Wolverine v7"
    },
-   "seq": 10
+   "seq": 100
+  },
+  {
+   "issueId": "captain-marvel-2019-48",
+   "series": "Captain Marvel",
+   "vol": "2019",
+   "num": "48",
+   "title": "Captain Marvel (2019) #48",
+   "era": "krakoa-era",
+   "arc": "revenge-of-the-brood",
+   "date": {
+    "cover": "2023-06",
+    "onsale": "2023-04-12",
+    "source": "Marvel Database, \"Captain Marvel Vol 11 48\" (rev 11309434, fetched 2026-12-18): cover June 2023; Marvel Database, \"Captain Marvel Vol 11 48\" (rev 11309434, fetched 2026-12-18): release date April 12, 2023; Grand Comics Database, \"Captain Marvel (2019 series) #48 (182)\" (https://www.comics.org/issue/2518286/, fetched 2026-12-18): on sale 2023-04-12; on sale 2023-04-12: both sources agree"
+   },
+   "credits": {
+    "writers": [
+     "Kelly Thompson"
+    ],
+    "artists": [
+     "Sergio Dávila"
+    ]
+   },
+   "complete": {
+    "source": "John, 18 Dec: \"All 39, Complete only\" and \"Template change T-X9\"; Comic Book Reading Orders, https://comicbookreadingorders.com/marvel/events/x-men-krakoa-era-reading-order/ (fetched 2026-12-18): a tie-in from another line, in no X-Men event"
+   },
+   "seq": 400
   },
   {
    "issueId": "x-force-2020-39",
@@ -11645,7 +11879,7 @@
     "key": "KRA||X-Force (2019) #39",
     "arc": "KRA||X-Force v6"
    },
-   "seq": 60
+   "seq": 700
   },
   {
    "issueId": "sins-of-sinister-dominion-2023-1",
@@ -11674,7 +11908,7 @@
     "key": "KRA||Sins of Sinister: Dominion #1",
     "arc": "KRA||Sins of Sinister"
    },
-   "seq": 70
+   "seq": 800
   },
   {
    "issueId": "deadpool-2023-6",
@@ -11701,7 +11935,7 @@
     "key": "KRA||Deadpool (2022) #6",
     "arc": "KRA||Deadpool (2022): Alyssa Wong"
    },
-   "seq": 80
+   "seq": 900
   },
   {
    "issueId": "immortal-x-men-2022-12",
@@ -11728,7 +11962,7 @@
     "key": "KRA||Immortal X-Men #12",
     "arc": "KRA||Immortal X-Men"
    },
-   "seq": 10
+   "seq": 100
   },
   {
    "issueId": "x-men-red-2022-12",
@@ -11755,7 +11989,7 @@
     "key": "KRA||X-Men Red (2022) #12",
     "arc": "KRA||X-Men Red v2"
    },
-   "seq": 30
+   "seq": 300
   },
   {
    "issueId": "x-men-2021-22",
@@ -11782,7 +12016,7 @@
     "key": "KRA||X-Men (2021) #22",
     "arc": "KRA||X-Men v6: Duggan"
    },
-   "seq": 40
+   "seq": 500
   },
   {
    "issueId": "wolverine-2020-33",
@@ -11811,7 +12045,33 @@
     "key": "KRA||Wolverine (2020) #33",
     "arc": "KRA||Wolverine v7"
    },
-   "seq": 30
+   "seq": 300
+  },
+  {
+   "issueId": "captain-marvel-2019-49",
+   "series": "Captain Marvel",
+   "vol": "2019",
+   "num": "49",
+   "title": "Captain Marvel (2019) #49",
+   "era": "krakoa-era",
+   "arc": "revenge-of-the-brood",
+   "date": {
+    "cover": "2023-07",
+    "onsale": "2023-05-10",
+    "source": "Marvel Database, \"Captain Marvel Vol 11 49\" (rev 11309435, fetched 2026-12-18): cover July 2023; Marvel Database, \"Captain Marvel Vol 11 49\" (rev 11309435, fetched 2026-12-18): release date May 10, 2023; Grand Comics Database, \"Captain Marvel (2019 series) #49 (183)\" (https://www.comics.org/issue/2531434/, fetched 2026-12-18): on sale 2023-05-10; on sale 2023-05-10: both sources agree"
+   },
+   "credits": {
+    "writers": [
+     "Kelly Thompson"
+    ],
+    "artists": [
+     "Sergio Dávila"
+    ]
+   },
+   "complete": {
+    "source": "John, 18 Dec: \"All 39, Complete only\" and \"Template change T-X9\"; Comic Book Reading Orders, https://comicbookreadingorders.com/marvel/events/x-men-krakoa-era-reading-order/ (fetched 2026-12-18): a tie-in from another line, in no X-Men event"
+   },
+   "seq": 400
   },
   {
    "issueId": "x-force-2020-40",
@@ -11839,7 +12099,7 @@
     "key": "KRA||X-Force (2019) #40",
     "arc": "KRA||X-Force v6"
    },
-   "seq": 50
+   "seq": 600
   },
   {
    "issueId": "deadpool-2023-7",
@@ -11866,7 +12126,7 @@
     "key": "KRA||Deadpool (2022) #7",
     "arc": "KRA||Deadpool (2022): Alyssa Wong"
    },
-   "seq": 60
+   "seq": 700
   },
   {
    "issueId": "immortal-x-men-2022-13",
@@ -11893,7 +12153,7 @@
     "key": "KRA||Immortal X-Men #13",
     "arc": "KRA||Immortal X-Men"
    },
-   "seq": 70
+   "seq": 800
   },
   {
    "id": "gap-immortal-x-men-14-gap-note",
@@ -11907,7 +12167,7 @@
    "date": {
     "cover": "2023-08"
    },
-   "seq": 75
+   "seq": 850
   },
   {
    "issueId": "x-men-red-2022-13",
@@ -11934,7 +12194,7 @@
     "key": "KRA||X-Men Red (2022) #13",
     "arc": "KRA||X-Men Red v2"
    },
-   "seq": 30
+   "seq": 400
   },
   {
    "issueId": "x-men-2021-23",
@@ -11961,7 +12221,7 @@
     "key": "KRA||X-Men (2021) #23",
     "arc": "KRA||X-Men v6: Duggan"
    },
-   "seq": 20
+   "seq": 200
   },
   {
    "issueId": "wolverine-2020-34",
@@ -11988,7 +12248,47 @@
     "key": "KRA||Wolverine (2020) #34",
     "arc": "KRA||Wolverine v7"
    },
-   "seq": 40
+   "seq": 400
+  },
+  {
+   "issueId": "marvels-voices-pride-2023-1",
+   "series": "Marvel's Voices: Pride",
+   "vol": "2023",
+   "num": "1",
+   "title": "Marvel's Voices: Pride (2023) #1",
+   "era": "krakoa-era",
+   "arc": "dark-x-men-mercy-crown",
+   "date": {
+    "cover": "2023-08",
+    "onsale": "2023-06-14",
+    "source": "Marvel Database, \"Marvel's Voices: Pride Vol 3 1\" (rev 11322378, fetched 2026-12-18): cover August 2023; Marvel Database, \"Marvel's Voices: Pride Vol 3 1\" (rev 11322378, fetched 2026-12-18): release date June 14, 2023; Grand Comics Database, \"Marvel's Voices: Pride (2023 series) #1\" (https://www.comics.org/issue/2544280/, fetched 2026-12-18): on sale 2023-06-14; on sale 2023-06-14: both sources agree"
+   },
+   "credits": {
+    "writers": [
+     "Marieke Nijkamp",
+     "Stephanie Williams",
+     "Katherine Locke",
+     "Shadi Petosky",
+     "Sarah Gailey",
+     "H.E. Edgmon",
+     "Stephen Byrne",
+     "Steve Foxe"
+    ],
+    "artists": [
+     "Pablo Collar",
+     "Héctor Barros",
+     "Joanna Estep",
+     "Roberta Ingranata",
+     "Bailie Rosenlund",
+     "Lorenzo Susi",
+     "Stephen Byrne",
+     "Rosi Kampe"
+    ]
+   },
+   "complete": {
+    "source": "John, 18 Dec: \"All 39, Complete only\" and \"Template change T-X9\"; Comic Book Reading Orders, https://comicbookreadingorders.com/marvel/events/x-men-krakoa-era-reading-order/ (fetched 2026-12-18): a tie-in from another line, in no X-Men event"
+   },
+   "seq": 500
   },
   {
    "issueId": "x-force-2020-41",
@@ -12015,7 +12315,7 @@
     "key": "KRA||X-Force (2019) #41",
     "arc": "KRA||X-Force v6"
    },
-   "seq": 50
+   "seq": 600
   },
   {
    "issueId": "deadpool-2023-8",
@@ -12042,7 +12342,33 @@
     "key": "KRA||Deadpool (2022) #8",
     "arc": "KRA||Deadpool (2022): Alyssa Wong"
    },
-   "seq": 60
+   "seq": 700
+  },
+  {
+   "issueId": "invincible-iron-man-2023-8",
+   "series": "Invincible Iron Man",
+   "vol": "2023",
+   "num": "8",
+   "title": "Invincible Iron Man (2023) #8",
+   "era": "krakoa-era",
+   "arc": "invincible-iron-man-by-gerry-duggan-the-wedding-of-tony-stark-and-emma-frost",
+   "date": {
+    "cover": "2023-08",
+    "onsale": "2023-07-26",
+    "source": "Marvel Database, \"Invincible Iron Man Vol 5 8\" (rev 11318314, fetched 2026-12-18): cover August 2023; Marvel Database, \"Invincible Iron Man Vol 5 8\" (rev 11318314, fetched 2026-12-18): release date July 26, 2023; Grand Comics Database, \"Invincible Iron Man (2023 series) #8 (658)\" (https://www.comics.org/issue/2559738/, fetched 2026-12-18): on sale 2023-07-26; on sale 2023-07-26: both sources agree"
+   },
+   "credits": {
+    "writers": [
+     "Gerry Duggan"
+    ],
+    "artists": [
+     "Juan Frigeri"
+    ]
+   },
+   "complete": {
+    "source": "John, 18 Dec: \"All 39, Complete only\" and \"Template change T-X9\"; Comic Book Reading Orders, https://comicbookreadingorders.com/marvel/events/x-men-krakoa-era-reading-order/ (fetched 2026-12-18): a tie-in from another line, in no X-Men event"
+   },
+   "seq": 900
   },
   {
    "issueId": "x-men-2021-24",
@@ -12069,7 +12395,7 @@
     "key": "KRA||X-Men (2021) #24",
     "arc": "KRA||X-Men v6: Duggan"
    },
-   "seq": 10
+   "seq": 100
   },
   {
    "issueId": "wolverine-2020-35",
@@ -12096,7 +12422,7 @@
     "key": "KRA||Wolverine (2020) #35",
     "arc": "KRA||Wolverine v7"
    },
-   "seq": 40
+   "seq": 500
   },
   {
    "issueId": "x-force-2020-42",
@@ -12123,7 +12449,37 @@
     "key": "KRA||X-Force (2019) #42",
     "arc": "KRA||X-Force v6"
    },
-   "seq": 20
+   "seq": 200
+  },
+  {
+   "issueId": "fallen-friend-the-death-of-ms-marvel-2023-1",
+   "series": "Fallen Friend: The Death of Ms. Marvel",
+   "vol": "2023",
+   "num": "1",
+   "title": "Fallen Friend: The Death of Ms. Marvel #1",
+   "era": "krakoa-era",
+   "arc": "fallen-friend-the-death-of-ms-marvel",
+   "date": {
+    "cover": "2023-09",
+    "onsale": "2023-07-12",
+    "source": "Marvel Database, \"Fallen Friend: The Death of Ms. Marvel Vol 1 1\" (rev 11313808, fetched 2026-12-18): cover September 2023; Marvel Database, \"Fallen Friend: The Death of Ms. Marvel Vol 1 1\" (rev 11313808, fetched 2026-12-18): release date July 12, 2023; Grand Comics Database, \"Fallen Friend (2023 series) #1\" (https://www.comics.org/issue/2555541/, fetched 2026-12-18): on sale 2023-07-12; on sale 2023-07-12: both sources agree"
+   },
+   "credits": {
+    "writers": [
+     "G. Willow Wilson",
+     "Mark Waid",
+     "Saladin Ahmed"
+    ],
+    "artists": [
+     "Takeshi Miyazawa",
+     "Humberto Ramos",
+     "Andrea Di Vito"
+    ]
+   },
+   "complete": {
+    "source": "John, 18 Dec: \"All 39, Complete only\" and \"Template change T-X9\"; Comic Book Reading Orders, https://comicbookreadingorders.com/marvel/events/x-men-krakoa-era-reading-order/ (fetched 2026-12-18): a tie-in from another line, in no X-Men event"
+   },
+   "seq": 300
   },
   {
    "issueId": "x-men-hellfire-gala-2023-2023-1",
@@ -12162,7 +12518,7 @@
     "key": "KRA||X-Men: Hellfire Gala 2023 #1",
     "arc": "KRA||Hellfire Gala 2023 / the Fall begins"
    },
-   "seq": 50
+   "seq": 600
   },
   {
    "issueId": "deadpool-2023-9",
@@ -12189,7 +12545,7 @@
     "key": "KRA||Deadpool (2022) #9",
     "arc": "KRA||Deadpool (2022): Alyssa Wong"
    },
-   "seq": 60
+   "seq": 700
   },
   {
    "issueId": "x-men-red-2022-14",
@@ -12216,7 +12572,7 @@
     "key": "KRA||X-Men Red (2022) #14",
     "arc": "KRA||X-Men Red v2"
    },
-   "seq": 40
+   "seq": 400
   },
   {
    "issueId": "wolverine-2020-36",
@@ -12243,7 +12599,7 @@
     "key": "KRA||Wolverine (2020) #36",
     "arc": "KRA||Wolverine v7"
    },
-   "seq": 100
+   "seq": 1200
   },
   {
    "id": "gap-wolverine-2020-37-gap-note",
@@ -12257,7 +12613,7 @@
    "date": {
     "cover": "2023-10"
    },
-   "seq": 105
+   "seq": 1250
   },
   {
    "issueId": "x-force-2020-43",
@@ -12284,7 +12640,7 @@
     "key": "KRA||X-Force (2019) #43",
     "arc": "KRA||X-Force v6"
    },
-   "seq": 70
+   "seq": 800
   },
   {
    "id": "gap-x-force-2019-44-gap-note",
@@ -12298,7 +12654,7 @@
    "date": {
     "cover": "2023-10"
    },
-   "seq": 75
+   "seq": 850
   },
   {
    "issueId": "x-men-2021-25",
@@ -12325,7 +12681,7 @@
     "key": "KRA||X-Men (2021) #25",
     "arc": "KRA||Fall of X: core"
    },
-   "seq": 10
+   "seq": 100
   },
   {
    "issueId": "immortal-x-men-2022-14",
@@ -12352,7 +12708,7 @@
     "key": "KRA||Immortal X-Men #14",
     "arc": "KRA||Fall of X: core"
    },
-   "seq": 20
+   "seq": 200
   },
   {
    "id": "gap-immortal-x-men-15-gap-note",
@@ -12366,7 +12722,7 @@
    "date": {
     "cover": "2023-10"
    },
-   "seq": 25
+   "seq": 250
   },
   {
    "issueId": "x-force-2020-44",
@@ -12393,7 +12749,7 @@
     "key": "KRA||X-Force (2019) #44",
     "arc": "KRA||Fall of X: core"
    },
-   "seq": 10
+   "seq": 100
   },
   {
    "id": "gap-x-force-2019-45-gap-note",
@@ -12407,7 +12763,7 @@
    "date": {
     "cover": "2023-11"
    },
-   "seq": 15
+   "seq": 150
   },
   {
    "issueId": "wolverine-2020-37",
@@ -12434,7 +12790,7 @@
     "key": "KRA||Wolverine (2020) #37",
     "arc": "KRA||Fall of X: core"
    },
-   "seq": 40
+   "seq": 400
   },
   {
    "id": "gap-wolverine-2020-38-gap-note",
@@ -12448,7 +12804,7 @@
    "date": {
     "cover": "2023-11"
    },
-   "seq": 45
+   "seq": 450
   },
   {
    "issueId": "uncanny-avengers-2023-1",
@@ -12461,7 +12817,7 @@
    "date": {
     "cover": "2023-10",
     "onsale": "2023-08-16",
-    "source": "Marvel Database, \"Uncanny Avengers Vol 4 1\" (rev 11334030, fetched 2026-12-17): cover October 2023; Marvel Database, \"Uncanny Avengers Vol 4 1\" (rev 11334030, fetched 2026-12-17): release date August 16, 2023; Grand Comics Database, \"Uncanny Avengers (2023 series) #1\" (https://www.comics.org/issue/2563953/, fetched 2026-12-17): on sale 2023-08-16; on sale 2023-08-16: both sources agree"
+    "source": "Marvel Database, \"Uncanny Avengers Vol 4 1\" (rev 11334030, fetched 2026-12-18): cover October 2023; Marvel Database, \"Uncanny Avengers Vol 4 1\" (rev 11334030, fetched 2026-12-18): release date August 16, 2023; Grand Comics Database, \"Uncanny Avengers (2023 series) #1\" (https://www.comics.org/issue/2563953/, fetched 2026-12-17): on sale 2023-08-16; on sale 2023-08-16: both sources agree"
    },
    "credits": {
     "writers": [
@@ -12476,7 +12832,7 @@
     "key": "KRA||Fall of X satellites (bundle) Uncanny Avengers + Dark X-Men + Realm of X + Children of the Vault + Ms. Marvel: TNM",
     "arc": "KRA||Fall of X: satellites"
    },
-   "seq": 50
+   "seq": 500
   },
   {
    "issueId": "uncanny-avengers-2023-2",
@@ -12489,7 +12845,7 @@
    "date": {
     "cover": "2023-11",
     "onsale": "2023-09-20",
-    "source": "Marvel Database, \"Uncanny Avengers Vol 4 2\" (rev 11334031, fetched 2026-12-17): cover November 2023; Marvel Database, \"Uncanny Avengers Vol 4 2\" (rev 11334031, fetched 2026-12-17): release date September 20, 2023; Grand Comics Database, \"Uncanny Avengers (2023 series) #2\" (https://www.comics.org/issue/2569718/, fetched 2026-12-17): on sale 2023-09-20; on sale 2023-09-20: both sources agree"
+    "source": "Marvel Database, \"Uncanny Avengers Vol 4 2\" (rev 11334031, fetched 2026-12-18): cover November 2023; Marvel Database, \"Uncanny Avengers Vol 4 2\" (rev 11334031, fetched 2026-12-18): release date September 20, 2023; Grand Comics Database, \"Uncanny Avengers (2023 series) #2\" (https://www.comics.org/issue/2569718/, fetched 2026-12-17): on sale 2023-09-20; on sale 2023-09-20: both sources agree"
    },
    "credits": {
     "writers": [
@@ -12503,7 +12859,7 @@
     "key": "KRA||Fall of X satellites (bundle) Uncanny Avengers + Dark X-Men + Realm of X + Children of the Vault + Ms. Marvel: TNM",
     "arc": "KRA||Fall of X: satellites"
    },
-   "seq": 50
+   "seq": 500
   },
   {
    "issueId": "uncanny-avengers-2023-3",
@@ -12516,7 +12872,7 @@
    "date": {
     "cover": "2023-12",
     "onsale": "2023-10-25",
-    "source": "Marvel Database, \"Uncanny Avengers Vol 4 3\" (rev 11334032, fetched 2026-12-17): cover December 2023; Marvel Database, \"Uncanny Avengers Vol 4 3\" (rev 11334032, fetched 2026-12-17): release date October 25, 2023; Grand Comics Database, \"Uncanny Avengers (2023 series) #3\" (https://www.comics.org/issue/2574702/, fetched 2026-12-17): on sale 2023-10-25; on sale 2023-10-25: both sources agree"
+    "source": "Marvel Database, \"Uncanny Avengers Vol 4 3\" (rev 11334032, fetched 2026-12-18): cover December 2023; Marvel Database, \"Uncanny Avengers Vol 4 3\" (rev 11334032, fetched 2026-12-18): release date October 25, 2023; Grand Comics Database, \"Uncanny Avengers (2023 series) #3\" (https://www.comics.org/issue/2574702/, fetched 2026-12-17): on sale 2023-10-25; on sale 2023-10-25: both sources agree"
    },
    "credits": {
     "writers": [
@@ -12530,7 +12886,7 @@
     "key": "KRA||Fall of X satellites (bundle) Uncanny Avengers + Dark X-Men + Realm of X + Children of the Vault + Ms. Marvel: TNM",
     "arc": "KRA||Fall of X: satellites"
    },
-   "seq": 70
+   "seq": 700
   },
   {
    "issueId": "uncanny-avengers-2023-4",
@@ -12543,7 +12899,7 @@
    "date": {
     "cover": "2024-01",
     "onsale": "2023-11-15",
-    "source": "Marvel Database, \"Uncanny Avengers Vol 4 4\" (rev 11334033, fetched 2026-12-17): cover January 2024; Marvel Database, \"Uncanny Avengers Vol 4 4\" (rev 11334033, fetched 2026-12-17): release date November 15, 2023; Grand Comics Database, \"Uncanny Avengers (2023 series) #4\" (https://www.comics.org/issue/2580055/, fetched 2026-12-17): on sale 2023-11-15; on sale 2023-11-15: both sources agree"
+    "source": "Marvel Database, \"Uncanny Avengers Vol 4 4\" (rev 11334033, fetched 2026-12-18): cover January 2024; Marvel Database, \"Uncanny Avengers Vol 4 4\" (rev 11334033, fetched 2026-12-18): release date November 15, 2023; Grand Comics Database, \"Uncanny Avengers (2023 series) #4\" (https://www.comics.org/issue/2580055/, fetched 2026-12-17): on sale 2023-11-15; on sale 2023-11-15: both sources agree"
    },
    "credits": {
     "writers": [
@@ -12557,7 +12913,7 @@
     "key": "KRA||Fall of X satellites (bundle) Uncanny Avengers + Dark X-Men + Realm of X + Children of the Vault + Ms. Marvel: TNM",
     "arc": "KRA||Fall of X: satellites"
    },
-   "seq": 30
+   "seq": 300
   },
   {
    "issueId": "uncanny-avengers-2023-5",
@@ -12570,7 +12926,7 @@
    "date": {
     "cover": "2024-02",
     "onsale": "2023-12-20",
-    "source": "Marvel Database, \"Uncanny Avengers Vol 4 5\" (rev 11334034, fetched 2026-12-17): cover February 2024; Marvel Database, \"Uncanny Avengers Vol 4 5\" (rev 11334034, fetched 2026-12-17): release date December 20, 2023; Grand Comics Database, \"Uncanny Avengers (2023 series) #5\" (https://www.comics.org/issue/2590812/, fetched 2026-12-17): on sale 2023-12-20; on sale 2023-12-20: both sources agree"
+    "source": "Marvel Database, \"Uncanny Avengers Vol 4 5\" (rev 11334034, fetched 2026-12-18): cover February 2024; Marvel Database, \"Uncanny Avengers Vol 4 5\" (rev 11334034, fetched 2026-12-18): release date December 20, 2023; Grand Comics Database, \"Uncanny Avengers (2023 series) #5\" (https://www.comics.org/issue/2590812/, fetched 2026-12-17): on sale 2023-12-20; on sale 2023-12-20: both sources agree"
    },
    "credits": {
     "writers": [
@@ -12584,7 +12940,7 @@
     "key": "KRA||Fall of X satellites (bundle) Uncanny Avengers + Dark X-Men + Realm of X + Children of the Vault + Ms. Marvel: TNM",
     "arc": "KRA||Fall of X: satellites"
    },
-   "seq": 30
+   "seq": 300
   },
   {
    "issueId": "dark-x-men-2023-1",
@@ -12597,7 +12953,7 @@
    "date": {
     "cover": "2023-10",
     "onsale": "2023-08-16",
-    "source": "Marvel Database, \"Dark X-Men Vol 2 1\" (rev 11311216, fetched 2026-12-17): cover October 2023; Marvel Database, \"Dark X-Men Vol 2 1\" (rev 11311216, fetched 2026-12-17): release date August 16, 2023; Grand Comics Database, \"Dark X-Men (2023 series) #1\" (https://www.comics.org/issue/2563957/, fetched 2026-12-17): on sale 2023-08-16; on sale 2023-08-16: both sources agree"
+    "source": "Marvel Database, \"Dark X-Men Vol 2 1\" (rev 11311216, fetched 2026-12-18): cover October 2023; Marvel Database, \"Dark X-Men Vol 2 1\" (rev 11311216, fetched 2026-12-18): release date August 16, 2023; Grand Comics Database, \"Dark X-Men (2023 series) #1\" (https://www.comics.org/issue/2563957/, fetched 2026-12-17): on sale 2023-08-16; on sale 2023-08-16: both sources agree"
    },
    "credits": {
     "writers": [
@@ -12612,7 +12968,7 @@
     "key": "KRA||Fall of X satellites (bundle) Uncanny Avengers + Dark X-Men + Realm of X + Children of the Vault + Ms. Marvel: TNM",
     "arc": "KRA||Fall of X: satellites"
    },
-   "seq": 60
+   "seq": 600
   },
   {
    "issueId": "dark-x-men-2023-2",
@@ -12625,7 +12981,7 @@
    "date": {
     "cover": "2023-11",
     "onsale": "2023-09-20",
-    "source": "Marvel Database, \"Dark X-Men Vol 2 2\" (rev 11311217, fetched 2026-12-17): cover November 2023; Marvel Database, \"Dark X-Men Vol 2 2\" (rev 11311217, fetched 2026-12-17): release date September 20, 2023; Grand Comics Database, \"Dark X-Men (2023 series) #2\" (https://www.comics.org/issue/2569712/, fetched 2026-12-17): on sale 2023-09-20; on sale 2023-09-20: both sources agree"
+    "source": "Marvel Database, \"Dark X-Men Vol 2 2\" (rev 11311217, fetched 2026-12-18): cover November 2023; Marvel Database, \"Dark X-Men Vol 2 2\" (rev 11311217, fetched 2026-12-18): release date September 20, 2023; Grand Comics Database, \"Dark X-Men (2023 series) #2\" (https://www.comics.org/issue/2569712/, fetched 2026-12-17): on sale 2023-09-20; on sale 2023-09-20: both sources agree"
    },
    "credits": {
     "writers": [
@@ -12639,7 +12995,7 @@
     "key": "KRA||Fall of X satellites (bundle) Uncanny Avengers + Dark X-Men + Realm of X + Children of the Vault + Ms. Marvel: TNM",
     "arc": "KRA||Fall of X: satellites"
    },
-   "seq": 60
+   "seq": 600
   },
   {
    "issueId": "dark-x-men-2023-3",
@@ -12652,7 +13008,7 @@
    "date": {
     "cover": "2023-12",
     "onsale": "2023-10-25",
-    "source": "Marvel Database, \"Dark X-Men Vol 2 3\" (rev 11311218, fetched 2026-12-17): cover December 2023; Marvel Database, \"Dark X-Men Vol 2 3\" (rev 11311218, fetched 2026-12-17): release date October 25, 2023; Grand Comics Database, \"Dark X-Men (2023 series) #3\" (https://www.comics.org/issue/2574692/, fetched 2026-12-17): on sale 2023-10-25; on sale 2023-10-25: both sources agree"
+    "source": "Marvel Database, \"Dark X-Men Vol 2 3\" (rev 11311218, fetched 2026-12-18): cover December 2023; Marvel Database, \"Dark X-Men Vol 2 3\" (rev 11311218, fetched 2026-12-18): release date October 25, 2023; Grand Comics Database, \"Dark X-Men (2023 series) #3\" (https://www.comics.org/issue/2574692/, fetched 2026-12-17): on sale 2023-10-25; on sale 2023-10-25: both sources agree"
    },
    "credits": {
     "writers": [
@@ -12666,7 +13022,7 @@
     "key": "KRA||Fall of X satellites (bundle) Uncanny Avengers + Dark X-Men + Realm of X + Children of the Vault + Ms. Marvel: TNM",
     "arc": "KRA||Fall of X: satellites"
    },
-   "seq": 80
+   "seq": 800
   },
   {
    "issueId": "dark-x-men-2023-4",
@@ -12679,7 +13035,7 @@
    "date": {
     "cover": "2024-01",
     "onsale": "2023-11-15",
-    "source": "Marvel Database, \"Dark X-Men Vol 2 4\" (rev 11311220, fetched 2026-12-17): cover January 2024; Marvel Database, \"Dark X-Men Vol 2 4\" (rev 11311220, fetched 2026-12-17): release date November 15, 2023; Grand Comics Database, \"Dark X-Men (2023 series) #4\" (https://www.comics.org/issue/2580046/, fetched 2026-12-17): on sale 2023-11-15; on sale 2023-11-15: both sources agree"
+    "source": "Marvel Database, \"Dark X-Men Vol 2 4\" (rev 11311220, fetched 2026-12-18): cover January 2024; Marvel Database, \"Dark X-Men Vol 2 4\" (rev 11311220, fetched 2026-12-18): release date November 15, 2023; Grand Comics Database, \"Dark X-Men (2023 series) #4\" (https://www.comics.org/issue/2580046/, fetched 2026-12-17): on sale 2023-11-15; on sale 2023-11-15: both sources agree"
    },
    "credits": {
     "writers": [
@@ -12693,7 +13049,7 @@
     "key": "KRA||Fall of X satellites (bundle) Uncanny Avengers + Dark X-Men + Realm of X + Children of the Vault + Ms. Marvel: TNM",
     "arc": "KRA||Fall of X: satellites"
    },
-   "seq": 40
+   "seq": 400
   },
   {
    "issueId": "dark-x-men-2023-5",
@@ -12706,7 +13062,7 @@
    "date": {
     "cover": "2024-02",
     "onsale": "2023-12-13",
-    "source": "Marvel Database, \"Dark X-Men Vol 2 5\" (rev 11311221, fetched 2026-12-17): cover February 2024; Marvel Database, \"Dark X-Men Vol 2 5\" (rev 11311221, fetched 2026-12-17): release date December 13, 2023; Grand Comics Database, \"Dark X-Men (2023 series) #5\" (https://www.comics.org/issue/2589135/, fetched 2026-12-17): on sale 2023-12-13; on sale 2023-12-13: both sources agree"
+    "source": "Marvel Database, \"Dark X-Men Vol 2 5\" (rev 11311221, fetched 2026-12-18): cover February 2024; Marvel Database, \"Dark X-Men Vol 2 5\" (rev 11311221, fetched 2026-12-18): release date December 13, 2023; Grand Comics Database, \"Dark X-Men (2023 series) #5\" (https://www.comics.org/issue/2589135/, fetched 2026-12-17): on sale 2023-12-13; on sale 2023-12-13: both sources agree"
    },
    "credits": {
     "writers": [
@@ -12720,7 +13076,7 @@
     "key": "KRA||Fall of X satellites (bundle) Uncanny Avengers + Dark X-Men + Realm of X + Children of the Vault + Ms. Marvel: TNM",
     "arc": "KRA||Fall of X: satellites"
    },
-   "seq": 10
+   "seq": 100
   },
   {
    "issueId": "realm-of-x-2023-1",
@@ -12733,7 +13089,7 @@
    "date": {
     "cover": "2023-10",
     "onsale": "2023-08-23",
-    "source": "Marvel Database, \"Realm of X Vol 1 1\" (rev 11326257, fetched 2026-12-17): cover October 2023; Marvel Database, \"Realm of X Vol 1 1\" (rev 11326257, fetched 2026-12-17): release date August 23, 2023; Grand Comics Database, \"Realm of X (2023 series) #1\" (https://www.comics.org/issue/2564970/, fetched 2026-12-17): on sale 2023-08-23; on sale 2023-08-23: both sources agree"
+    "source": "Marvel Database, \"Realm of X Vol 1 1\" (rev 11326257, fetched 2026-12-18): cover October 2023; Marvel Database, \"Realm of X Vol 1 1\" (rev 11326257, fetched 2026-12-18): release date August 23, 2023; Grand Comics Database, \"Realm of X (2023 series) #1\" (https://www.comics.org/issue/2564970/, fetched 2026-12-17): on sale 2023-08-23; on sale 2023-08-23: both sources agree"
    },
    "credits": {
     "writers": [
@@ -12747,7 +13103,7 @@
     "key": "KRA||Fall of X satellites (bundle) Uncanny Avengers + Dark X-Men + Realm of X + Children of the Vault + Ms. Marvel: TNM",
     "arc": "KRA||Fall of X: satellites"
    },
-   "seq": 80
+   "seq": 900
   },
   {
    "issueId": "realm-of-x-2023-2",
@@ -12760,7 +13116,7 @@
    "date": {
     "cover": "2023-11",
     "onsale": "2023-09-27",
-    "source": "Marvel Database, \"Realm of X Vol 1 2\" (rev 11326258, fetched 2026-12-17): cover November 2023; Marvel Database, \"Realm of X Vol 1 2\" (rev 11326258, fetched 2026-12-17): release date September 27, 2023; Grand Comics Database, \"Realm of X (2023 series) #2\" (https://www.comics.org/issue/2571178/, fetched 2026-12-17): on sale 2023-09-27; on sale 2023-09-27: both sources agree"
+    "source": "Marvel Database, \"Realm of X Vol 1 2\" (rev 11326258, fetched 2026-12-18): cover November 2023; Marvel Database, \"Realm of X Vol 1 2\" (rev 11326258, fetched 2026-12-18): release date September 27, 2023; Grand Comics Database, \"Realm of X (2023 series) #2\" (https://www.comics.org/issue/2571178/, fetched 2026-12-17): on sale 2023-09-27; on sale 2023-09-27: both sources agree"
    },
    "credits": {
     "writers": [
@@ -12774,7 +13130,7 @@
     "key": "KRA||Fall of X satellites (bundle) Uncanny Avengers + Dark X-Men + Realm of X + Children of the Vault + Ms. Marvel: TNM",
     "arc": "KRA||Fall of X: satellites"
    },
-   "seq": 90
+   "seq": 900
   },
   {
    "issueId": "realm-of-x-2023-3",
@@ -12787,7 +13143,7 @@
    "date": {
     "cover": "2023-12",
     "onsale": "2023-10-25",
-    "source": "Marvel Database, \"Realm of X Vol 1 3\" (rev 11326259, fetched 2026-12-17): cover December 2023; Marvel Database, \"Realm of X Vol 1 3\" (rev 11326259, fetched 2026-12-17): release date October 25, 2023; Grand Comics Database, \"Realm of X (2023 series) #3\" (https://www.comics.org/issue/2574700/, fetched 2026-12-17): on sale 2023-10-25; on sale 2023-10-25: both sources agree"
+    "source": "Marvel Database, \"Realm of X Vol 1 3\" (rev 11326259, fetched 2026-12-18): cover December 2023; Marvel Database, \"Realm of X Vol 1 3\" (rev 11326259, fetched 2026-12-18): release date October 25, 2023; Grand Comics Database, \"Realm of X (2023 series) #3\" (https://www.comics.org/issue/2574700/, fetched 2026-12-17): on sale 2023-10-25; on sale 2023-10-25: both sources agree"
    },
    "credits": {
     "writers": [
@@ -12801,7 +13157,7 @@
     "key": "KRA||Fall of X satellites (bundle) Uncanny Avengers + Dark X-Men + Realm of X + Children of the Vault + Ms. Marvel: TNM",
     "arc": "KRA||Fall of X: satellites"
    },
-   "seq": 90
+   "seq": 900
   },
   {
    "issueId": "realm-of-x-2023-4",
@@ -12814,7 +13170,7 @@
    "date": {
     "cover": "2024-01",
     "onsale": "2023-11-29",
-    "source": "Marvel Database, \"Realm of X Vol 1 4\" (rev 11326260, fetched 2026-12-17): cover January 2024; Marvel Database, \"Realm of X Vol 1 4\" (rev 11326260, fetched 2026-12-17): release date November 29, 2023; Grand Comics Database, \"Realm of X (2023 series) #4\" (https://www.comics.org/issue/2585394/, fetched 2026-12-17): on sale 2023-11-29; on sale 2023-11-29: both sources agree"
+    "source": "Marvel Database, \"Realm of X Vol 1 4\" (rev 11326260, fetched 2026-12-18): cover January 2024; Marvel Database, \"Realm of X Vol 1 4\" (rev 11326260, fetched 2026-12-18): release date November 29, 2023; Grand Comics Database, \"Realm of X (2023 series) #4\" (https://www.comics.org/issue/2585394/, fetched 2026-12-17): on sale 2023-11-29; on sale 2023-11-29: both sources agree"
    },
    "credits": {
     "writers": [
@@ -12829,7 +13185,7 @@
     "key": "KRA||Fall of X satellites (bundle) Uncanny Avengers + Dark X-Men + Realm of X + Children of the Vault + Ms. Marvel: TNM",
     "arc": "KRA||Fall of X: satellites"
    },
-   "seq": 90
+   "seq": 900
   },
   {
    "issueId": "children-of-the-vault-2023-1",
@@ -12842,7 +13198,7 @@
    "date": {
     "cover": "2023-10",
     "onsale": "2023-08-09",
-    "source": "Marvel Database, \"Children of the Vault Vol 1 1\" (rev 11309802, fetched 2026-12-17): cover October 2023; Marvel Database, \"Children of the Vault Vol 1 1\" (rev 11309802, fetched 2026-12-17): release date August 9, 2023; Grand Comics Database, \"Children of the Vault (2023 series) #1\" (https://www.comics.org/issue/2562527/, fetched 2026-12-17): on sale 2023-08-09; on sale 2023-08-09: both sources agree"
+    "source": "Marvel Database, \"Children of the Vault Vol 1 1\" (rev 11309802, fetched 2026-12-18): cover October 2023; Marvel Database, \"Children of the Vault Vol 1 1\" (rev 11309802, fetched 2026-12-18): release date August 9, 2023; Grand Comics Database, \"Children of the Vault (2023 series) #1\" (https://www.comics.org/issue/2562527/, fetched 2026-12-17): on sale 2023-08-09; on sale 2023-08-09: both sources agree"
    },
    "credits": {
     "writers": [
@@ -12856,7 +13212,7 @@
     "key": "KRA||Fall of X satellites (bundle) Uncanny Avengers + Dark X-Men + Realm of X + Children of the Vault + Ms. Marvel: TNM",
     "arc": "KRA||Fall of X: satellites"
    },
-   "seq": 30
+   "seq": 300
   },
   {
    "issueId": "children-of-the-vault-2023-2",
@@ -12869,7 +13225,7 @@
    "date": {
     "cover": "2023-11",
     "onsale": "2023-09-13",
-    "source": "Marvel Database, \"Children of the Vault Vol 1 2\" (rev 11309803, fetched 2026-12-17): cover November 2023; Marvel Database, \"Children of the Vault Vol 1 2\" (rev 11309803, fetched 2026-12-17): release date September 13, 2023; Grand Comics Database, \"Children of the Vault (2023 series) #2\" (https://www.comics.org/issue/2568496/, fetched 2026-12-17): on sale 2023-09-13; on sale 2023-09-13: both sources agree"
+    "source": "Marvel Database, \"Children of the Vault Vol 1 2\" (rev 11309803, fetched 2026-12-18): cover November 2023; Marvel Database, \"Children of the Vault Vol 1 2\" (rev 11309803, fetched 2026-12-18): release date September 13, 2023; Grand Comics Database, \"Children of the Vault (2023 series) #2\" (https://www.comics.org/issue/2568496/, fetched 2026-12-17): on sale 2023-09-13; on sale 2023-09-13: both sources agree"
    },
    "credits": {
     "writers": [
@@ -12883,7 +13239,33 @@
     "key": "KRA||Fall of X satellites (bundle) Uncanny Avengers + Dark X-Men + Realm of X + Children of the Vault + Ms. Marvel: TNM",
     "arc": "KRA||Fall of X: satellites"
    },
-   "seq": 20
+   "seq": 200
+  },
+  {
+   "issueId": "ghost-rider-2022-17",
+   "series": "Ghost Rider",
+   "vol": "2022",
+   "num": "17",
+   "title": "Ghost Rider (2022) #17",
+   "era": "krakoa-era",
+   "arc": "ghost-rider-wolverine-weapons-of-vengeance",
+   "date": {
+    "cover": "2023-10",
+    "onsale": "2023-08-16",
+    "source": "Marvel Database, \"Ghost Rider Vol 10 17\" (rev 11363338, fetched 2026-12-18): cover October 2023; Marvel Database, \"Ghost Rider Vol 10 17\" (rev 11363338, fetched 2026-12-18): release date August 16, 2023; Grand Comics Database, \"Ghost Rider (2022 series) #17 (260)\" (https://www.comics.org/issue/2564379/, fetched 2026-12-18): on sale 2023-08-16; on sale 2023-08-16: both sources agree"
+   },
+   "credits": {
+    "writers": [
+     "Benjamin Percy"
+    ],
+    "artists": [
+     "Geoff Shaw"
+    ]
+   },
+   "complete": {
+    "source": "John, 18 Dec: \"All 39, Complete only\" and \"Template change T-X9\"; Comic Book Reading Orders, https://comicbookreadingorders.com/marvel/events/x-men-krakoa-era-reading-order/ (fetched 2026-12-18): a tie-in from another line, in no X-Men event"
+   },
+   "seq": 700
   },
   {
    "issueId": "children-of-the-vault-2023-3",
@@ -12896,7 +13278,7 @@
    "date": {
     "cover": "2023-12",
     "onsale": "2023-10-18",
-    "source": "Marvel Database, \"Children of the Vault Vol 1 3\" (rev 11309804, fetched 2026-12-17): cover December 2023; Marvel Database, \"Children of the Vault Vol 1 3\" (rev 11309804, fetched 2026-12-17): release date October 18, 2023; Grand Comics Database, \"Children of the Vault (2023 series) #3\" (https://www.comics.org/issue/2574277/, fetched 2026-12-17): on sale 2023-10-18; on sale 2023-10-18: both sources agree"
+    "source": "Marvel Database, \"Children of the Vault Vol 1 3\" (rev 11309804, fetched 2026-12-18): cover December 2023; Marvel Database, \"Children of the Vault Vol 1 3\" (rev 11309804, fetched 2026-12-18): release date October 18, 2023; Grand Comics Database, \"Children of the Vault (2023 series) #3\" (https://www.comics.org/issue/2574277/, fetched 2026-12-17): on sale 2023-10-18; on sale 2023-10-18: both sources agree"
    },
    "credits": {
     "writers": [
@@ -12910,7 +13292,7 @@
     "key": "KRA||Fall of X satellites (bundle) Uncanny Avengers + Dark X-Men + Realm of X + Children of the Vault + Ms. Marvel: TNM",
     "arc": "KRA||Fall of X: satellites"
    },
-   "seq": 60
+   "seq": 600
   },
   {
    "issueId": "children-of-the-vault-2023-4",
@@ -12923,7 +13305,7 @@
    "date": {
     "cover": "2024-01",
     "onsale": "2023-11-15",
-    "source": "Marvel Database, \"Children of the Vault Vol 1 4\" (rev 11309805, fetched 2026-12-17): cover January 2024; Marvel Database, \"Children of the Vault Vol 1 4\" (rev 11309805, fetched 2026-12-17): release date November 15, 2023; Grand Comics Database, \"Children of the Vault (2023 series) #4\" (https://www.comics.org/issue/2583526/, fetched 2026-12-17): on sale 2023-11-15; on sale 2023-11-15: both sources agree"
+    "source": "Marvel Database, \"Children of the Vault Vol 1 4\" (rev 11309805, fetched 2026-12-18): cover January 2024; Marvel Database, \"Children of the Vault Vol 1 4\" (rev 11309805, fetched 2026-12-18): release date November 15, 2023; Grand Comics Database, \"Children of the Vault (2023 series) #4\" (https://www.comics.org/issue/2583526/, fetched 2026-12-17): on sale 2023-11-15; on sale 2023-11-15: both sources agree"
    },
    "credits": {
     "writers": [
@@ -12937,7 +13319,7 @@
     "key": "KRA||Fall of X satellites (bundle) Uncanny Avengers + Dark X-Men + Realm of X + Children of the Vault + Ms. Marvel: TNM",
     "arc": "KRA||Fall of X: satellites"
    },
-   "seq": 50
+   "seq": 500
   },
   {
    "issueId": "ms-marvel-the-new-mutant-2023-1",
@@ -12950,7 +13332,7 @@
    "date": {
     "cover": "2023-10",
     "onsale": "2023-08-30",
-    "source": "Marvel Database, \"Ms. Marvel: The New Mutant Vol 1 1\" (rev 11323374, fetched 2026-12-17): cover October 2023; Marvel Database, \"Ms. Marvel: The New Mutant Vol 1 1\" (rev 11323374, fetched 2026-12-17): release date August 30, 2023; Grand Comics Database, \"Ms. Marvel: The New Mutant (2023 series) #1\" (https://www.comics.org/issue/2565934/, fetched 2026-12-17): on sale 2023-08-30; on sale 2023-08-30: both sources agree"
+    "source": "Marvel Database, \"Ms. Marvel: The New Mutant Vol 1 1\" (rev 11323374, fetched 2026-12-18): cover October 2023; Marvel Database, \"Ms. Marvel: The New Mutant Vol 1 1\" (rev 11323374, fetched 2026-12-18): release date August 30, 2023; Grand Comics Database, \"Ms. Marvel: The New Mutant (2023 series) #1\" (https://www.comics.org/issue/2565934/, fetched 2026-12-17): on sale 2023-08-30; on sale 2023-08-30: both sources agree"
    },
    "credits": {
     "writers": [
@@ -12966,7 +13348,7 @@
     "key": "KRA||Fall of X satellites (bundle) Uncanny Avengers + Dark X-Men + Realm of X + Children of the Vault + Ms. Marvel: TNM",
     "arc": "KRA||Fall of X: satellites"
    },
-   "seq": 110
+   "seq": 1300
   },
   {
    "issueId": "ms-marvel-the-new-mutant-2023-2",
@@ -12979,7 +13361,7 @@
    "date": {
     "cover": "2023-11",
     "onsale": "2023-09-27",
-    "source": "Marvel Database, \"Ms. Marvel: The New Mutant Vol 1 2\" (rev 11323375, fetched 2026-12-17): cover November 2023; Marvel Database, \"Ms. Marvel: The New Mutant Vol 1 2\" (rev 11323375, fetched 2026-12-17): release date September 27, 2023; Grand Comics Database, \"Ms. Marvel: The New Mutant (2023 series) #2\" (https://www.comics.org/issue/2570906/, fetched 2026-12-17): on sale 2023-09-27; on sale 2023-09-27: both sources agree"
+    "source": "Marvel Database, \"Ms. Marvel: The New Mutant Vol 1 2\" (rev 11323375, fetched 2026-12-18): cover November 2023; Marvel Database, \"Ms. Marvel: The New Mutant Vol 1 2\" (rev 11323375, fetched 2026-12-18): release date September 27, 2023; Grand Comics Database, \"Ms. Marvel: The New Mutant (2023 series) #2\" (https://www.comics.org/issue/2570906/, fetched 2026-12-17): on sale 2023-09-27; on sale 2023-09-27: both sources agree"
    },
    "credits": {
     "writers": [
@@ -12995,7 +13377,7 @@
     "key": "KRA||Fall of X satellites (bundle) Uncanny Avengers + Dark X-Men + Realm of X + Children of the Vault + Ms. Marvel: TNM",
     "arc": "KRA||Fall of X: satellites"
    },
-   "seq": 100
+   "seq": 1000
   },
   {
    "issueId": "ms-marvel-the-new-mutant-2023-3",
@@ -13008,7 +13390,7 @@
    "date": {
     "cover": "2023-12",
     "onsale": "2023-10-25",
-    "source": "Marvel Database, \"Ms. Marvel: The New Mutant Vol 1 3\" (rev 11323376, fetched 2026-12-17): cover December 2023; Marvel Database, \"Ms. Marvel: The New Mutant Vol 1 3\" (rev 11323376, fetched 2026-12-17): release date October 25, 2023; Grand Comics Database, \"Ms. Marvel: The New Mutant (2023 series) #3\" (https://www.comics.org/issue/2575009/, fetched 2026-12-17): on sale 2023-10-25; on sale 2023-10-25: both sources agree"
+    "source": "Marvel Database, \"Ms. Marvel: The New Mutant Vol 1 3\" (rev 11323376, fetched 2026-12-18): cover December 2023; Marvel Database, \"Ms. Marvel: The New Mutant Vol 1 3\" (rev 11323376, fetched 2026-12-18): release date October 25, 2023; Grand Comics Database, \"Ms. Marvel: The New Mutant (2023 series) #3\" (https://www.comics.org/issue/2575009/, fetched 2026-12-17): on sale 2023-10-25; on sale 2023-10-25: both sources agree"
    },
    "credits": {
     "writers": [
@@ -13024,7 +13406,7 @@
     "key": "KRA||Fall of X satellites (bundle) Uncanny Avengers + Dark X-Men + Realm of X + Children of the Vault + Ms. Marvel: TNM",
     "arc": "KRA||Fall of X: satellites"
    },
-   "seq": 100
+   "seq": 1000
   },
   {
    "issueId": "ms-marvel-the-new-mutant-2023-4",
@@ -13037,7 +13419,7 @@
    "date": {
     "cover": "2024-01",
     "onsale": "2023-11-29",
-    "source": "Marvel Database, \"Ms. Marvel: The New Mutant Vol 1 4\" (rev 11323377, fetched 2026-12-17): cover January 2024; Marvel Database, \"Ms. Marvel: The New Mutant Vol 1 4\" (rev 11323377, fetched 2026-12-17): release date November 29, 2023; Grand Comics Database, \"Ms. Marvel: The New Mutant (2023 series) #4\" (https://www.comics.org/issue/2585585/, fetched 2026-12-17): on sale 2023-11-29; on sale 2023-11-29: both sources agree"
+    "source": "Marvel Database, \"Ms. Marvel: The New Mutant Vol 1 4\" (rev 11323377, fetched 2026-12-18): cover January 2024; Marvel Database, \"Ms. Marvel: The New Mutant Vol 1 4\" (rev 11323377, fetched 2026-12-18): release date November 29, 2023; Grand Comics Database, \"Ms. Marvel: The New Mutant (2023 series) #4\" (https://www.comics.org/issue/2585585/, fetched 2026-12-17): on sale 2023-11-29; on sale 2023-11-29: both sources agree"
    },
    "credits": {
     "writers": [
@@ -13053,7 +13435,7 @@
     "key": "KRA||Fall of X satellites (bundle) Uncanny Avengers + Dark X-Men + Realm of X + Children of the Vault + Ms. Marvel: TNM",
     "arc": "KRA||Fall of X: satellites"
    },
-   "seq": 100
+   "seq": 1000
   },
   {
    "issueId": "deadpool-2023-10",
@@ -13080,7 +13462,33 @@
     "key": "KRA||Deadpool (2022) #10",
     "arc": "KRA||Deadpool (2022): Alyssa Wong"
    },
-   "seq": 90
+   "seq": 1000
+  },
+  {
+   "issueId": "invincible-iron-man-2023-9",
+   "series": "Invincible Iron Man",
+   "vol": "2023",
+   "num": "9",
+   "title": "Invincible Iron Man (2023) #9",
+   "era": "krakoa-era",
+   "arc": "invincible-iron-man-by-gerry-duggan-the-wedding-of-tony-stark-and-emma-frost",
+   "date": {
+    "cover": "2023-10",
+    "onsale": "2023-08-23",
+    "source": "Marvel Database, \"Invincible Iron Man Vol 5 9\" (rev 11318315, fetched 2026-12-18): cover October 2023; Marvel Database, \"Invincible Iron Man Vol 5 9\" (rev 11318315, fetched 2026-12-18): release date August 23, 2023; Grand Comics Database, \"Invincible Iron Man (2023 series) #9 (659)\" (https://www.comics.org/issue/2564995/, fetched 2026-12-18): on sale 2023-08-23; on sale 2023-08-23: both sources agree"
+   },
+   "credits": {
+    "writers": [
+     "Gerry Duggan"
+    ],
+    "artists": [
+     "Juan Frigeri"
+    ]
+   },
+   "complete": {
+    "source": "John, 18 Dec: \"All 39, Complete only\" and \"Template change T-X9\"; Comic Book Reading Orders, https://comicbookreadingorders.com/marvel/events/x-men-krakoa-era-reading-order/ (fetched 2026-12-18): a tie-in from another line, in no X-Men event"
+   },
+   "seq": 1100
   },
   {
    "issueId": "x-men-red-2022-15",
@@ -13107,7 +13515,7 @@
     "key": "KRA||X-Men Red (2022) #15",
     "arc": "KRA||X-Men Red v2"
    },
-   "seq": 30
+   "seq": 300
   },
   {
    "issueId": "x-men-2021-26",
@@ -13135,7 +13543,7 @@
     "key": "KRA||X-Men (2021) #26",
     "arc": "KRA||Fall of X: core"
    },
-   "seq": 70
+   "seq": 700
   },
   {
    "issueId": "immortal-x-men-2022-15",
@@ -13162,7 +13570,33 @@
     "key": "KRA||Immortal X-Men #15",
     "arc": "KRA||Fall of X: core"
    },
-   "seq": 80
+   "seq": 800
+  },
+  {
+   "issueId": "invincible-iron-man-2023-10",
+   "series": "Invincible Iron Man",
+   "vol": "2023",
+   "num": "10",
+   "title": "Invincible Iron Man (2023) #10",
+   "era": "krakoa-era",
+   "arc": "invincible-iron-man-by-gerry-duggan-the-wedding-of-tony-stark-and-emma-frost",
+   "date": {
+    "cover": "2023-11",
+    "onsale": "2023-09-27",
+    "source": "Marvel Database, \"Invincible Iron Man Vol 5 10\" (rev 11318296, fetched 2026-12-18): cover November 2023; Marvel Database, \"Invincible Iron Man Vol 5 10\" (rev 11318296, fetched 2026-12-18): release date September 27, 2023; Grand Comics Database, \"Invincible Iron Man (2023 series) #10 (660)\" (https://www.comics.org/issue/2571176/, fetched 2026-12-18): on sale 2023-09-27; on sale 2023-09-27: both sources agree"
+   },
+   "credits": {
+    "writers": [
+     "Gerry Duggan"
+    ],
+    "artists": [
+     "Juan Frigeri"
+    ]
+   },
+   "complete": {
+    "source": "John, 18 Dec: \"All 39, Complete only\" and \"Template change T-X9\"; Comic Book Reading Orders, https://comicbookreadingorders.com/marvel/events/x-men-krakoa-era-reading-order/ (fetched 2026-12-18): a tie-in from another line, in no X-Men event"
+   },
+   "seq": 1100
   },
   {
    "id": "gap-immortal-x-men-16-gap-note",
@@ -13176,7 +13610,7 @@
    "date": {
     "cover": "2023-11"
    },
-   "seq": 85
+   "seq": 850
   },
   {
    "issueId": "x-force-2020-45",
@@ -13203,7 +13637,7 @@
     "key": "KRA||X-Force (2019) #45",
     "arc": "KRA||Fall of X: core"
    },
-   "seq": 10
+   "seq": 100
   },
   {
    "id": "gap-x-force-2019-46-gap-note",
@@ -13217,7 +13651,7 @@
    "date": {
     "cover": "2023-12"
    },
-   "seq": 15
+   "seq": 150
   },
   {
    "issueId": "wolverine-2020-38",
@@ -13244,7 +13678,7 @@
     "key": "KRA||Wolverine (2020) #38",
     "arc": "KRA||Fall of X: core"
    },
-   "seq": 20
+   "seq": 200
   },
   {
    "id": "gap-wolverine-2020-39-gap-note",
@@ -13258,7 +13692,7 @@
    "date": {
     "cover": "2023-12"
    },
-   "seq": 25
+   "seq": 250
   },
   {
    "issueId": "x-men-red-2022-16",
@@ -13288,7 +13722,7 @@
     "key": "KRA||X-Men Red (2022) #16",
     "arc": "KRA||X-Men Red v2"
    },
-   "seq": 30
+   "seq": 300
   },
   {
    "issueId": "x-men-2021-27",
@@ -13315,7 +13749,7 @@
     "key": "KRA||X-Men (2021) #27",
     "arc": "KRA||Fall of X: core"
    },
-   "seq": 40
+   "seq": 400
   },
   {
    "issueId": "immortal-x-men-2022-16",
@@ -13342,7 +13776,7 @@
     "key": "KRA||Immortal X-Men #16",
     "arc": "KRA||Fall of X: core"
    },
-   "seq": 50
+   "seq": 500
   },
   {
    "id": "gap-immortal-x-men-17-gap-note",
@@ -13356,7 +13790,7 @@
    "date": {
     "cover": "2023-12"
    },
-   "seq": 55
+   "seq": 550
   },
   {
    "issueId": "x-force-2020-46",
@@ -13383,7 +13817,7 @@
     "key": "KRA||X-Force (2019) #46",
     "arc": "KRA||Fall of X: core"
    },
-   "seq": 10
+   "seq": 100
   },
   {
    "id": "gap-x-force-2019-47-gap-note",
@@ -13397,7 +13831,7 @@
    "date": {
     "cover": "2024-01"
    },
-   "seq": 15
+   "seq": 150
   },
   {
    "issueId": "wolverine-2020-39",
@@ -13424,7 +13858,7 @@
     "key": "KRA||Wolverine (2020) #39",
     "arc": "KRA||Fall of X: core"
    },
-   "seq": 60
+   "seq": 600
   },
   {
    "id": "gap-wolverine-2020-40-gap-note",
@@ -13438,7 +13872,7 @@
    "date": {
     "cover": "2024-01"
    },
-   "seq": 65
+   "seq": 650
   },
   {
    "issueId": "x-men-red-2022-17",
@@ -13465,7 +13899,7 @@
     "key": "KRA||X-Men Red (2022) #17",
     "arc": "KRA||X-Men Red v2"
    },
-   "seq": 20
+   "seq": 200
   },
   {
    "issueId": "fall-of-the-house-of-x-2024-1",
@@ -13494,7 +13928,7 @@
     "key": "KRA||Fall of the House of X #1",
     "arc": "KRA||Fall of the House of X / Rise of the Powers of X"
    },
-   "seq": 10
+   "seq": 100
   },
   {
    "issueId": "x-men-2021-28",
@@ -13521,7 +13955,7 @@
     "key": "KRA||X-Men (2021) #28",
     "arc": "KRA||Fall of X: core"
    },
-   "seq": 70
+   "seq": 700
   },
   {
    "issueId": "immortal-x-men-2022-17",
@@ -13548,7 +13982,7 @@
     "key": "KRA||Immortal X-Men #17",
     "arc": "KRA||Fall of X: core"
    },
-   "seq": 80
+   "seq": 800
   },
   {
    "id": "gap-immortal-x-men-18-gap-note",
@@ -13562,7 +13996,7 @@
    "date": {
     "cover": "2024-01"
    },
-   "seq": 85
+   "seq": 850
   },
   {
    "issueId": "rise-of-the-powers-of-x-2024-1",
@@ -13589,7 +14023,7 @@
     "key": "KRA||Rise of the Powers of X #1",
     "arc": "KRA||Fall of the House of X / Rise of the Powers of X"
    },
-   "seq": 20
+   "seq": 200
   },
   {
    "issueId": "x-force-2020-47",
@@ -13616,7 +14050,7 @@
     "key": "KRA||X-Force (2019) #47",
     "arc": "KRA||Fall of X: core"
    },
-   "seq": 40
+   "seq": 400
   },
   {
    "id": "gap-x-force-2019-48-gap-note",
@@ -13630,7 +14064,7 @@
    "date": {
     "cover": "2024-02"
    },
-   "seq": 45
+   "seq": 450
   },
   {
    "issueId": "wolverine-2020-40",
@@ -13657,7 +14091,7 @@
     "key": "KRA||Wolverine (2020) #40",
     "arc": "KRA||Fall of X: core"
    },
-   "seq": 50
+   "seq": 500
   },
   {
    "id": "gap-wolverine-2020-41-gap-note",
@@ -13671,7 +14105,7 @@
    "date": {
     "cover": "2024-02"
    },
-   "seq": 55
+   "seq": 550
   },
   {
    "issueId": "wolverine-2020-41",
@@ -13701,7 +14135,7 @@
     "key": "KRA||Wolverine (2020) #41",
     "arc": "KRA||Fall of X: core"
    },
-   "seq": 30
+   "seq": 300
   },
   {
    "id": "gap-wolverine-2020-42-gap-note",
@@ -13715,7 +14149,7 @@
    "date": {
     "cover": "2024-03"
    },
-   "seq": 35
+   "seq": 350
   },
   {
    "issueId": "x-men-red-2022-18",
@@ -13742,7 +14176,7 @@
     "key": "KRA||X-Men Red (2022) #18",
     "arc": "KRA||X-Men Red v2"
    },
-   "seq": 20
+   "seq": 200
   },
   {
    "issueId": "fall-of-the-house-of-x-2024-2",
@@ -13769,7 +14203,7 @@
     "key": "KRA||Fall of the House of X #2",
     "arc": "KRA||Fall of the House of X / Rise of the Powers of X"
    },
-   "seq": 10
+   "seq": 100
   },
   {
    "issueId": "x-men-2021-29",
@@ -13796,7 +14230,7 @@
     "key": "KRA||X-Men (2021) #29",
     "arc": "KRA||Fall of X: core"
    },
-   "seq": 60
+   "seq": 600
   },
   {
    "issueId": "immortal-x-men-2022-18",
@@ -13823,7 +14257,7 @@
     "key": "KRA||Immortal X-Men #18",
     "arc": "KRA||Fall of X: core"
    },
-   "seq": 70
+   "seq": 700
   },
   {
    "issueId": "rise-of-the-powers-of-x-2024-2",
@@ -13850,7 +14284,7 @@
     "key": "KRA||Rise of the Powers of X #2",
     "arc": "KRA||Fall of the House of X / Rise of the Powers of X"
    },
-   "seq": 20
+   "seq": 200
   },
   {
    "issueId": "x-force-2020-48",
@@ -13877,7 +14311,7 @@
     "key": "KRA||X-Force (2019) #48",
     "arc": "KRA||Fall of X: core"
    },
-   "seq": 40
+   "seq": 400
   },
   {
    "id": "gap-x-force-2019-49-gap-note",
@@ -13891,7 +14325,7 @@
    "date": {
     "cover": "2024-03"
    },
-   "seq": 45
+   "seq": 450
   },
   {
    "issueId": "x-force-2020-49",
@@ -13918,7 +14352,7 @@
     "key": "KRA||X-Force (2019) #49",
     "arc": "KRA||Fall of X: core"
    },
-   "seq": 30
+   "seq": 300
   },
   {
    "id": "gap-x-force-2019-50-gap-note",
@@ -13932,7 +14366,7 @@
    "date": {
     "cover": "2024-04"
    },
-   "seq": 35
+   "seq": 350
   },
   {
    "issueId": "wolverine-2020-42",
@@ -13960,7 +14394,7 @@
     "key": "KRA||Wolverine (2020) #42",
     "arc": "KRA||Fall of X: core"
    },
-   "seq": 50
+   "seq": 500
   },
   {
    "id": "gap-wolverine-2020-43-gap-note",
@@ -13974,7 +14408,7 @@
    "date": {
     "cover": "2024-03"
    },
-   "seq": 55
+   "seq": 550
   },
   {
    "issueId": "wolverine-2020-43",
@@ -14002,7 +14436,7 @@
     "key": "KRA||Wolverine (2020) #43",
     "arc": "KRA||Fall of X: core"
    },
-   "seq": 40
+   "seq": 400
   },
   {
    "id": "gap-wolverine-2020-44-gap-note",
@@ -14016,7 +14450,7 @@
    "date": {
     "cover": "2024-04"
    },
-   "seq": 45
+   "seq": 450
   },
   {
    "issueId": "fall-of-the-house-of-x-2024-3",
@@ -14044,7 +14478,7 @@
     "key": "KRA||Fall of the House of X #3",
     "arc": "KRA||Fall of the House of X / Rise of the Powers of X"
    },
-   "seq": 10
+   "seq": 100
   },
   {
    "issueId": "x-men-2021-30",
@@ -14071,7 +14505,7 @@
     "key": "KRA||X-Men (2021) #30",
     "arc": "KRA||Fall of X: core"
    },
-   "seq": 60
+   "seq": 600
   },
   {
    "issueId": "rise-of-the-powers-of-x-2024-3",
@@ -14098,7 +14532,7 @@
     "key": "KRA||Rise of the Powers of X #3",
     "arc": "KRA||Fall of the House of X / Rise of the Powers of X"
    },
-   "seq": 30
+   "seq": 300
   },
   {
    "issueId": "x-force-2020-50",
@@ -14125,7 +14559,7 @@
     "key": "KRA||X-Force (2019) #50",
     "arc": "KRA||Fall of X: core"
    },
-   "seq": 40
+   "seq": 400
   },
   {
    "issueId": "wolverine-2020-44",
@@ -14153,7 +14587,7 @@
     "key": "KRA||Wolverine (2020) #44",
     "arc": "KRA||Fall of X: core"
    },
-   "seq": 50
+   "seq": 500
   },
   {
    "id": "gap-wolverine-2020-45-gap-note",
@@ -14167,7 +14601,7 @@
    "date": {
     "cover": "2024-04"
    },
-   "seq": 55
+   "seq": 550
   },
   {
    "issueId": "wolverine-2020-45",
@@ -14195,7 +14629,7 @@
     "key": "KRA||Wolverine (2020) #45",
     "arc": "KRA||Fall of X: core"
    },
-   "seq": 50
+   "seq": 500
   },
   {
    "id": "gap-wolverine-2020-46-gap-note",
@@ -14209,7 +14643,7 @@
    "date": {
     "cover": "2024-05"
    },
-   "seq": 55
+   "seq": 550
   },
   {
    "issueId": "x-men-forever-2024-1",
@@ -14236,7 +14670,7 @@
     "key": "KRA||X-Men Forever (2024) #1",
     "arc": "KRA||X-Men Forever (2024)"
    },
-   "seq": 20
+   "seq": 200
   },
   {
    "issueId": "fall-of-the-house-of-x-2024-4",
@@ -14264,7 +14698,7 @@
     "key": "KRA||Fall of the House of X #4",
     "arc": "KRA||Fall of the House of X / Rise of the Powers of X"
    },
-   "seq": 40
+   "seq": 400
   },
   {
    "issueId": "x-men-2021-31",
@@ -14291,7 +14725,7 @@
     "key": "KRA||X-Men (2021) #31",
     "arc": "KRA||Fall of X: core"
    },
-   "seq": 60
+   "seq": 600
   },
   {
    "issueId": "rise-of-the-powers-of-x-2024-4",
@@ -14318,7 +14752,7 @@
     "key": "KRA||Rise of the Powers of X #4",
     "arc": "KRA||Fall of the House of X / Rise of the Powers of X"
    },
-   "seq": 50
+   "seq": 500
   },
   {
    "issueId": "x-men-2021-32",
@@ -14345,7 +14779,7 @@
     "key": "KRA||X-Men (2021) #32",
     "arc": "KRA||Fall of X: core"
    },
-   "seq": 60
+   "seq": 600
   },
   {
    "issueId": "wolverine-2020-46",
@@ -14373,7 +14807,7 @@
     "key": "KRA||Wolverine (2020) #46",
     "arc": "KRA||Fall of X: core"
    },
-   "seq": 70
+   "seq": 700
   },
   {
    "id": "gap-wolverine-2020-47-gap-note",
@@ -14387,7 +14821,7 @@
    "date": {
     "cover": "2024-05"
    },
-   "seq": 75
+   "seq": 750
   },
   {
    "issueId": "wolverine-2020-47",
@@ -14415,7 +14849,7 @@
     "key": "KRA||Wolverine (2020) #47",
     "arc": "KRA||Fall of X: core"
    },
-   "seq": 20
+   "seq": 200
   },
   {
    "id": "gap-wolverine-2020-48-gap-note",
@@ -14429,7 +14863,7 @@
    "date": {
     "cover": "2024-06"
    },
-   "seq": 25
+   "seq": 250
   },
   {
    "issueId": "x-men-forever-2024-2",
@@ -14456,7 +14890,7 @@
     "key": "KRA||X-Men Forever (2024) #2",
     "arc": "KRA||X-Men Forever (2024)"
    },
-   "seq": 60
+   "seq": 600
   },
   {
    "issueId": "fall-of-the-house-of-x-2024-5",
@@ -14484,7 +14918,7 @@
     "key": "KRA||Fall of the House of X #5",
     "arc": "KRA||Fall of the House of X / Rise of the Powers of X"
    },
-   "seq": 50
+   "seq": 500
   },
   {
    "issueId": "x-men-2021-33",
@@ -14511,7 +14945,7 @@
     "key": "KRA||X-Men (2021) #33",
     "arc": "KRA||Fall of X: core"
    },
-   "seq": 30
+   "seq": 300
   },
   {
    "issueId": "rise-of-the-powers-of-x-2024-5",
@@ -14540,7 +14974,7 @@
     "key": "KRA||Rise of the Powers of X #5",
     "arc": "KRA||Fall of the House of X / Rise of the Powers of X"
    },
-   "seq": 60
+   "seq": 600
   },
   {
    "issueId": "x-men-2021-34",
@@ -14567,7 +15001,7 @@
     "key": "KRA||X-Men (2021) #34",
     "arc": "KRA||Fall of X: core"
    },
-   "seq": 10
+   "seq": 100
   },
   {
    "issueId": "wolverine-2020-48",
@@ -14595,7 +15029,7 @@
     "key": "KRA||Wolverine (2020) #48",
     "arc": "KRA||Fall of X: core"
    },
-   "seq": 70
+   "seq": 700
   },
   {
    "id": "gap-wolverine-2020-49-gap-note",
@@ -14609,7 +15043,7 @@
    "date": {
     "cover": "2024-06"
    },
-   "seq": 75
+   "seq": 750
   },
   {
    "issueId": "wolverine-2020-49",
@@ -14637,7 +15071,7 @@
     "key": "KRA||Wolverine (2020) #49",
     "arc": "KRA||Fall of X: core"
    },
-   "seq": 20
+   "seq": 200
   },
   {
    "id": "gap-wolverine-2020-50-gap-note",
@@ -14651,7 +15085,7 @@
    "date": {
     "cover": "2024-07"
    },
-   "seq": 25
+   "seq": 250
   },
   {
    "issueId": "wolverine-2020-50",
@@ -14684,7 +15118,7 @@
     "key": "KRA||Wolverine (2020) #50",
     "arc": "KRA||Fall of X: core"
    },
-   "seq": 70
+   "seq": 700
   },
   {
    "issueId": "x-men-forever-2024-3",
@@ -14711,7 +15145,7 @@
     "key": "KRA||X-Men Forever (2024) #3",
     "arc": "KRA||X-Men Forever (2024)"
    },
-   "seq": 30
+   "seq": 300
   },
   {
    "issueId": "x-men-forever-2024-4",
@@ -14738,7 +15172,7 @@
     "key": "KRA||X-Men Forever (2024) #4",
     "arc": "KRA||X-Men Forever (2024)"
    },
-   "seq": 40
+   "seq": 400
   },
   {
    "issueId": "deadpool-2024-1",
@@ -14766,7 +15200,7 @@
     "key": "KRA||Deadpool (2024) #1",
     "arc": "KRA||Deadpool (2024): Cody Ziglar"
    },
-   "seq": 10
+   "seq": 100
   },
   {
    "issueId": "x-men-2021-35",
@@ -14813,7 +15247,7 @@
     "key": "KRA||X-Men (2021) #35",
     "arc": "KRA||Krakoa finale"
    },
-   "seq": 10
+   "seq": 100
   }
  ]
 }

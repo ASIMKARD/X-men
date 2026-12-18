@@ -37,7 +37,7 @@
     "before": "x-men-1963-1",
     "source": "X-Men v1 (ASIMKARD/X-men tag v1, 663fe46): Wolverine: The Origin #1 reads before X-Men #1, at its story time (flashback; John, 16 Dec: both orders)"
    },
-   "seq": 10
+   "seq": 100
   },
   {
    "issueId": "wolverine-the-origin-2001-2",
@@ -73,7 +73,7 @@
     "after": "wolverine-the-origin-2001-1",
     "source": "X-Men v1 (ASIMKARD/X-men tag v1, 663fe46): Wolverine: The Origin #2 reads after Wolverine: The Origin #1, at its story time (flashback; John, 16 Dec: both orders)"
    },
-   "seq": 10
+   "seq": 100
   },
   {
    "issueId": "wolverine-the-origin-2001-3",
@@ -109,7 +109,7 @@
     "after": "wolverine-the-origin-2001-2",
     "source": "X-Men v1 (ASIMKARD/X-men tag v1, 663fe46): Wolverine: The Origin #3 reads after Wolverine: The Origin #2, at its story time (flashback; John, 16 Dec: both orders)"
    },
-   "seq": 10
+   "seq": 100
   },
   {
    "issueId": "wolverine-the-origin-2001-4",
@@ -145,7 +145,7 @@
     "after": "wolverine-the-origin-2001-3",
     "source": "X-Men v1 (ASIMKARD/X-men tag v1, 663fe46): Wolverine: The Origin #4 reads after Wolverine: The Origin #3, at its story time (flashback; John, 16 Dec: both orders)"
    },
-   "seq": 10
+   "seq": 100
   },
   {
    "issueId": "wolverine-the-origin-2001-5",
@@ -181,7 +181,7 @@
     "after": "wolverine-the-origin-2001-4",
     "source": "X-Men v1 (ASIMKARD/X-men tag v1, 663fe46): Wolverine: The Origin #5 reads after Wolverine: The Origin #4, at its story time (flashback; John, 16 Dec: both orders)"
    },
-   "seq": 10
+   "seq": 100
   },
   {
    "issueId": "wolverine-the-origin-2001-6",
@@ -217,7 +217,7 @@
     "after": "wolverine-the-origin-2001-5",
     "source": "X-Men v1 (ASIMKARD/X-men tag v1, 663fe46): Wolverine: The Origin #6 reads after Wolverine: The Origin #5, at its story time (flashback; John, 16 Dec: both orders)"
    },
-   "seq": 10
+   "seq": 100
   },
   {
    "issueId": "x-men-1963-1",
@@ -249,7 +249,7 @@
     "key": "FND||X-Men #1",
     "arc": "FND||Silver Age debut"
    },
-   "seq": 10
+   "seq": 100
   },
   {
    "issueId": "x-men-1963-2",
@@ -279,7 +279,7 @@
     "key": "FND||X-Men #2",
     "arc": "FND||Silver Age debut"
    },
-   "seq": 10
+   "seq": 100
   },
   {
    "issueId": "x-men-1963-3",
@@ -309,7 +309,7 @@
     "key": "FND||X-Men #3",
     "arc": "FND||Silver Age debut"
    },
-   "seq": 10
+   "seq": 100
   },
   {
    "issueId": "x-men-1963-4",
@@ -340,7 +340,7 @@
     "key": "FND||X-Men #4",
     "arc": "FND||Silver Age debut"
    },
-   "seq": 10
+   "seq": 100
   },
   {
    "issueId": "x-men-1963-5",
@@ -370,7 +370,7 @@
     "key": "FND||X-Men #5",
     "arc": "FND||Silver Age debut"
    },
-   "seq": 10
+   "seq": 100
   },
   {
    "issueId": "x-men-1963-6",
@@ -400,7 +400,7 @@
     "key": "FND||X-Men #6",
     "arc": "FND||Silver Age debut"
    },
-   "seq": 10
+   "seq": 100
   },
   {
    "issueId": "x-men-1963-7",
@@ -430,7 +430,7 @@
     "key": "FND||X-Men #7",
     "arc": "FND||Silver Age debut"
    },
-   "seq": 10
+   "seq": 100
   },
   {
    "issueId": "x-men-1963-8",
@@ -460,7 +460,7 @@
     "key": "FND||X-Men #8",
     "arc": "FND||Silver Age debut"
    },
-   "seq": 10
+   "seq": 100
   },
   {
    "issueId": "x-men-1963-9",
@@ -490,7 +490,7 @@
     "key": "FND||X-Men #9",
     "arc": "FND||Silver Age debut"
    },
-   "seq": 10
+   "seq": 100
   },
   {
    "issueId": "x-men-1963-10",
@@ -520,7 +520,7 @@
     "key": "FND||X-Men #10",
     "arc": "FND||Silver Age debut"
    },
-   "seq": 10
+   "seq": 100
   },
   {
    "issueId": "x-men-1963-11",
@@ -550,7 +550,7 @@
     "key": "FND||X-Men #11",
     "arc": "FND||Silver Age debut"
    },
-   "seq": 10
+   "seq": 100
   },
   {
    "issueId": "x-men-1963-12",
@@ -582,7 +582,7 @@
     "key": "FND||X-Men #12",
     "arc": "FND||Silver Age debut"
    },
-   "seq": 10
+   "seq": 100
   },
   {
    "issueId": "x-men-1963-13",
@@ -613,7 +613,7 @@
     "key": "FND||X-Men #13",
     "arc": "FND||Silver Age debut"
    },
-   "seq": 10
+   "seq": 100
   },
   {
    "issueId": "x-men-1963-14",
@@ -645,7 +645,7 @@
     "key": "FND||X-Men #14",
     "arc": "FND||Silver Age debut"
    },
-   "seq": 10
+   "seq": 100
   },
   {
    "issueId": "x-men-1963-15",
@@ -676,7 +676,7 @@
     "key": "FND||X-Men #15",
     "arc": "FND||Silver Age debut"
    },
-   "seq": 10
+   "seq": 100
   },
   {
    "issueId": "x-men-1963-16",
@@ -707,7 +707,7 @@
     "key": "FND||X-Men #16",
     "arc": "FND||Silver Age debut"
    },
-   "seq": 10
+   "seq": 100
   },
   {
    "issueId": "x-men-1963-17",
@@ -738,7 +738,7 @@
     "key": "FND||X-Men #17",
     "arc": "FND||Silver Age debut"
    },
-   "seq": 10
+   "seq": 100
   },
   {
    "issueId": "x-men-1963-18",
@@ -768,7 +768,7 @@
     "key": "FND||X-Men #18",
     "arc": "FND||Silver Age debut"
    },
-   "seq": 10
+   "seq": 100
   },
   {
    "issueId": "x-men-1963-19",
@@ -799,7 +799,7 @@
     "key": "FND||X-Men #19",
     "arc": "FND||Silver Age debut"
    },
-   "seq": 10
+   "seq": 100
   },
   {
    "issueId": "x-men-1963-20",
@@ -829,7 +829,7 @@
     "key": "FND||X-Men #20",
     "arc": "FND||Silver Age growth"
    },
-   "seq": 10
+   "seq": 100
   },
   {
    "issueId": "x-men-1963-21",
@@ -859,7 +859,7 @@
     "key": "FND||X-Men #21",
     "arc": "FND||Silver Age growth"
    },
-   "seq": 10
+   "seq": 100
   },
   {
    "issueId": "x-men-1963-22",
@@ -889,7 +889,7 @@
     "key": "FND||X-Men #22",
     "arc": "FND||Silver Age growth"
    },
-   "seq": 10
+   "seq": 100
   },
   {
    "issueId": "x-men-1963-23",
@@ -919,7 +919,7 @@
     "key": "FND||X-Men #23",
     "arc": "FND||Silver Age growth"
    },
-   "seq": 10
+   "seq": 100
   },
   {
    "issueId": "x-men-1963-24",
@@ -949,7 +949,7 @@
     "key": "FND||X-Men #24",
     "arc": "FND||Silver Age growth"
    },
-   "seq": 10
+   "seq": 100
   },
   {
    "issueId": "x-men-1963-25",
@@ -979,7 +979,7 @@
     "key": "FND||X-Men #25",
     "arc": "FND||Silver Age growth"
    },
-   "seq": 10
+   "seq": 100
   },
   {
    "issueId": "x-men-1963-26",
@@ -1009,7 +1009,7 @@
     "key": "FND||X-Men #26",
     "arc": "FND||Silver Age growth"
    },
-   "seq": 10
+   "seq": 100
   },
   {
    "issueId": "x-men-1963-27",
@@ -1039,7 +1039,7 @@
     "key": "FND||X-Men #27",
     "arc": "FND||Silver Age growth"
    },
-   "seq": 10
+   "seq": 100
   },
   {
    "issueId": "x-men-1963-28",
@@ -1070,7 +1070,7 @@
     "key": "FND||X-Men #28",
     "arc": "FND||Silver Age growth"
    },
-   "seq": 10
+   "seq": 100
   },
   {
    "issueId": "x-men-1963-29",
@@ -1100,7 +1100,7 @@
     "key": "FND||X-Men #29",
     "arc": "FND||Silver Age growth"
    },
-   "seq": 10
+   "seq": 100
   },
   {
    "issueId": "x-men-1963-30",
@@ -1130,7 +1130,7 @@
     "key": "FND||X-Men #30",
     "arc": "FND||Silver Age growth"
    },
-   "seq": 10
+   "seq": 100
   },
   {
    "issueId": "x-men-1963-31",
@@ -1160,7 +1160,7 @@
     "key": "FND||X-Men #31",
     "arc": "FND||Silver Age growth"
    },
-   "seq": 10
+   "seq": 100
   },
   {
    "issueId": "x-men-1963-32",
@@ -1190,7 +1190,7 @@
     "key": "FND||X-Men #32",
     "arc": "FND||Silver Age growth"
    },
-   "seq": 10
+   "seq": 100
   },
   {
    "issueId": "x-men-1963-33",
@@ -1220,7 +1220,7 @@
     "key": "FND||X-Men #33",
     "arc": "FND||Silver Age growth"
    },
-   "seq": 10
+   "seq": 100
   },
   {
    "issueId": "x-men-1963-34",
@@ -1250,7 +1250,7 @@
     "key": "FND||X-Men #34",
     "arc": "FND||Silver Age growth"
    },
-   "seq": 10
+   "seq": 100
   },
   {
    "issueId": "x-men-1963-35",
@@ -1280,7 +1280,7 @@
     "key": "FND||X-Men #35",
     "arc": "FND||Silver Age growth"
    },
-   "seq": 10
+   "seq": 100
   },
   {
    "issueId": "x-men-1963-36",
@@ -1310,7 +1310,7 @@
     "key": "FND||X-Men #36",
     "arc": "FND||Silver Age growth"
    },
-   "seq": 10
+   "seq": 100
   },
   {
    "issueId": "x-men-1963-37",
@@ -1340,7 +1340,7 @@
     "key": "FND||X-Men #37",
     "arc": "FND||Silver Age growth"
    },
-   "seq": 10
+   "seq": 100
   },
   {
    "issueId": "x-men-1963-38",
@@ -1371,7 +1371,7 @@
     "key": "FND||X-Men #38",
     "arc": "FND||Silver Age growth"
    },
-   "seq": 10
+   "seq": 100
   },
   {
    "issueId": "x-men-1963-39",
@@ -1402,7 +1402,7 @@
     "key": "FND||X-Men #39",
     "arc": "FND||Silver Age growth"
    },
-   "seq": 10
+   "seq": 100
   },
   {
    "issueId": "x-men-1963-40",
@@ -1433,7 +1433,7 @@
     "key": "FND||X-Men #40",
     "arc": "FND||Silver Age growth"
    },
-   "seq": 10
+   "seq": 100
   },
   {
    "issueId": "x-men-1963-41",
@@ -1464,7 +1464,7 @@
     "key": "FND||X-Men #41",
     "arc": "FND||Silver Age growth"
    },
-   "seq": 10
+   "seq": 100
   },
   {
    "issueId": "x-men-1963-42",
@@ -1495,7 +1495,7 @@
     "key": "FND||X-Men #42",
     "arc": "FND||Silver Age growth"
    },
-   "seq": 10
+   "seq": 100
   },
   {
    "issueId": "x-men-1963-43",
@@ -1526,7 +1526,7 @@
     "key": "FND||X-Men #43",
     "arc": "FND||Silver Age growth"
    },
-   "seq": 10
+   "seq": 100
   },
   {
    "issueId": "x-men-1963-44",
@@ -1559,7 +1559,7 @@
     "key": "FND||X-Men #44",
     "arc": "FND||Silver Age growth"
    },
-   "seq": 10
+   "seq": 100
   },
   {
    "issueId": "x-men-1963-45",
@@ -1591,7 +1591,7 @@
     "key": "FND||X-Men #45",
     "arc": "FND||Silver Age growth"
    },
-   "seq": 10
+   "seq": 100
   },
   {
    "issueId": "x-men-1963-46",
@@ -1623,7 +1623,7 @@
     "key": "FND||X-Men #46",
     "arc": "FND||Silver Age growth"
    },
-   "seq": 10
+   "seq": 100
   },
   {
    "issueId": "x-men-1963-47",
@@ -1655,7 +1655,7 @@
     "key": "FND||X-Men #47",
     "arc": "FND||Silver Age growth"
    },
-   "seq": 10
+   "seq": 100
   },
   {
    "issueId": "x-men-1963-48",
@@ -1686,7 +1686,7 @@
     "key": "FND||X-Men #48",
     "arc": "FND||Silver Age growth"
    },
-   "seq": 10
+   "seq": 100
   },
   {
    "issueId": "x-men-1963-49",
@@ -1718,7 +1718,7 @@
     "key": "FND||X-Men #49",
     "arc": "FND||Silver Age growth"
    },
-   "seq": 10
+   "seq": 100
   },
   {
    "issueId": "x-men-1963-50",
@@ -1749,7 +1749,7 @@
     "key": "FND||X-Men #50",
     "arc": "FND||Thomas-Adams peak"
    },
-   "seq": 10
+   "seq": 100
   },
   {
    "issueId": "x-men-1963-51",
@@ -1780,7 +1780,7 @@
     "key": "FND||X-Men #51",
     "arc": "FND||Thomas-Adams peak"
    },
-   "seq": 10
+   "seq": 100
   },
   {
    "issueId": "x-men-1963-52",
@@ -1811,7 +1811,7 @@
     "key": "FND||X-Men #52",
     "arc": "FND||Thomas-Adams peak"
    },
-   "seq": 10
+   "seq": 100
   },
   {
    "issueId": "x-men-1963-53",
@@ -1842,7 +1842,7 @@
     "key": "FND||X-Men #53",
     "arc": "FND||Thomas-Adams peak"
    },
-   "seq": 10
+   "seq": 100
   },
   {
    "issueId": "x-men-1963-54",
@@ -1874,7 +1874,7 @@
     "key": "FND||X-Men #54",
     "arc": "FND||Thomas-Adams peak"
    },
-   "seq": 10
+   "seq": 100
   },
   {
    "issueId": "x-men-1963-55",
@@ -1905,7 +1905,7 @@
     "key": "FND||X-Men #55",
     "arc": "FND||Thomas-Adams peak"
    },
-   "seq": 10
+   "seq": 100
   },
   {
    "issueId": "x-men-1963-56",
@@ -1936,7 +1936,7 @@
     "key": "FND||X-Men #56",
     "arc": "FND||Thomas-Adams peak"
    },
-   "seq": 10
+   "seq": 100
   },
   {
    "issueId": "x-men-1963-57",
@@ -1968,7 +1968,7 @@
     "key": "FND||X-Men #57",
     "arc": "FND||Thomas-Adams peak"
    },
-   "seq": 10
+   "seq": 100
   },
   {
    "issueId": "x-men-1963-58",
@@ -1998,7 +1998,7 @@
     "key": "FND||X-Men #58",
     "arc": "FND||Thomas-Adams peak"
    },
-   "seq": 10
+   "seq": 100
   },
   {
    "issueId": "x-men-1963-59",
@@ -2029,7 +2029,7 @@
     "key": "FND||X-Men #59",
     "arc": "FND||Thomas-Adams peak"
    },
-   "seq": 10
+   "seq": 100
   },
   {
    "issueId": "x-men-1963-60",
@@ -2059,7 +2059,7 @@
     "key": "FND||X-Men #60",
     "arc": "FND||Thomas-Adams peak"
    },
-   "seq": 10
+   "seq": 100
   },
   {
    "issueId": "x-men-1963-61",
@@ -2089,7 +2089,7 @@
     "key": "FND||X-Men #61",
     "arc": "FND||Thomas-Adams peak"
    },
-   "seq": 10
+   "seq": 100
   },
   {
    "issueId": "x-men-1963-62",
@@ -2119,7 +2119,7 @@
     "key": "FND||X-Men #62",
     "arc": "FND||Thomas-Adams peak"
    },
-   "seq": 10
+   "seq": 100
   },
   {
    "issueId": "x-men-1963-63",
@@ -2149,7 +2149,7 @@
     "key": "FND||X-Men #63",
     "arc": "FND||Thomas-Adams peak"
    },
-   "seq": 10
+   "seq": 100
   },
   {
    "issueId": "x-men-1963-64",
@@ -2179,7 +2179,7 @@
     "key": "FND||X-Men #64",
     "arc": "FND||Thomas-Adams peak"
    },
-   "seq": 10
+   "seq": 100
   },
   {
    "issueId": "x-men-1963-65",
@@ -2209,7 +2209,7 @@
     "key": "FND||X-Men #65",
     "arc": "FND||Thomas-Adams peak"
    },
-   "seq": 10
+   "seq": 100
   },
   {
    "issueId": "x-men-1963-66",
@@ -2239,7 +2239,7 @@
     "key": "FND||X-Men #66",
     "arc": "FND||Thomas-Adams peak"
    },
-   "seq": 10
+   "seq": 100
   },
   {
    "issueId": "x-men-1963-annual-1",
@@ -2261,7 +2261,7 @@
     "key": "FND||X-Men King-Size Special #1",
     "arc": "FND||Silver Age annuals"
    },
-   "seq": 10
+   "seq": 100
   },
   {
    "issueId": "x-men-1963-67",
@@ -2284,7 +2284,7 @@
     "key": "FND||X-Men #67",
     "arc": "FND||Reprint years"
    },
-   "seq": 20
+   "seq": 200
   },
   {
    "issueId": "x-men-the-hidden-years-1999-1",
@@ -2320,7 +2320,7 @@
     "after": "x-men-1963-67",
     "source": "X-Men v1 (ASIMKARD/X-men tag v1, 663fe46): X-Men: The Hidden Years #1 reads after X-Men #67, at its story time (flashback; John, 16 Dec: both orders)"
    },
-   "seq": 10
+   "seq": 100
   },
   {
    "issueId": "x-men-the-hidden-years-1999-2",
@@ -2355,7 +2355,7 @@
     "after": "x-men-the-hidden-years-1999-1",
     "source": "X-Men v1 (ASIMKARD/X-men tag v1, 663fe46): X-Men: The Hidden Years #2 reads after X-Men: The Hidden Years #1, at its story time (flashback; John, 16 Dec: both orders)"
    },
-   "seq": 10
+   "seq": 100
   },
   {
    "issueId": "x-men-1963-68",
@@ -2377,7 +2377,7 @@
     "key": "FND||X-Men #68",
     "arc": "FND||Reprint years"
    },
-   "seq": 10
+   "seq": 100
   },
   {
    "issueId": "x-men-the-hidden-years-1999-3",
@@ -2412,7 +2412,7 @@
     "after": "x-men-1963-68",
     "source": "X-Men v1 (ASIMKARD/X-men tag v1, 663fe46): X-Men: The Hidden Years #3 reads after X-Men #68, at its story time (flashback; John, 16 Dec: both orders)"
    },
-   "seq": 10
+   "seq": 100
   },
   {
    "issueId": "x-men-the-hidden-years-1999-4",
@@ -2447,7 +2447,7 @@
     "after": "x-men-the-hidden-years-1999-3",
     "source": "X-Men v1 (ASIMKARD/X-men tag v1, 663fe46): X-Men: The Hidden Years #4 reads after X-Men: The Hidden Years #3, at its story time (flashback; John, 16 Dec: both orders)"
    },
-   "seq": 10
+   "seq": 100
   },
   {
    "issueId": "x-men-1963-69",
@@ -2469,7 +2469,7 @@
     "key": "FND||X-Men #69",
     "arc": "FND||Reprint years"
    },
-   "seq": 10
+   "seq": 100
   },
   {
    "issueId": "x-men-the-hidden-years-1999-5",
@@ -2504,7 +2504,7 @@
     "after": "x-men-1963-69",
     "source": "X-Men v1 (ASIMKARD/X-men tag v1, 663fe46): X-Men: The Hidden Years #5 reads after X-Men #69, at its story time (flashback; John, 16 Dec: both orders)"
    },
-   "seq": 10
+   "seq": 100
   },
   {
    "issueId": "x-men-the-hidden-years-1999-6",
@@ -2539,7 +2539,7 @@
     "after": "x-men-the-hidden-years-1999-5",
     "source": "X-Men v1 (ASIMKARD/X-men tag v1, 663fe46): X-Men: The Hidden Years #6 reads after X-Men: The Hidden Years #5, at its story time (flashback; John, 16 Dec: both orders)"
    },
-   "seq": 10
+   "seq": 100
   },
   {
    "issueId": "x-men-1963-70",
@@ -2561,7 +2561,7 @@
     "key": "FND||X-Men #70",
     "arc": "FND||Reprint years"
    },
-   "seq": 10
+   "seq": 100
   },
   {
    "issueId": "x-men-the-hidden-years-1999-7",
@@ -2596,7 +2596,7 @@
     "after": "x-men-1963-70",
     "source": "X-Men v1 (ASIMKARD/X-men tag v1, 663fe46): X-Men: The Hidden Years #7 reads after X-Men #70, at its story time (flashback; John, 16 Dec: both orders)"
    },
-   "seq": 10
+   "seq": 100
   },
   {
    "issueId": "x-men-the-hidden-years-1999-8",
@@ -2631,7 +2631,7 @@
     "after": "x-men-the-hidden-years-1999-7",
     "source": "X-Men v1 (ASIMKARD/X-men tag v1, 663fe46): X-Men: The Hidden Years #8 reads after X-Men: The Hidden Years #7, at its story time (flashback; John, 16 Dec: both orders)"
    },
-   "seq": 10
+   "seq": 100
   },
   {
    "issueId": "x-men-1963-71",
@@ -2653,7 +2653,7 @@
     "key": "FND||X-Men #71",
     "arc": "FND||Reprint years"
    },
-   "seq": 10
+   "seq": 100
   },
   {
    "issueId": "x-men-the-hidden-years-1999-9",
@@ -2688,7 +2688,7 @@
     "after": "x-men-1963-71",
     "source": "X-Men v1 (ASIMKARD/X-men tag v1, 663fe46): X-Men: The Hidden Years #9 reads after X-Men #71, at its story time (flashback; John, 16 Dec: both orders)"
    },
-   "seq": 10
+   "seq": 100
   },
   {
    "issueId": "x-men-the-hidden-years-1999-10",
@@ -2723,7 +2723,7 @@
     "after": "x-men-the-hidden-years-1999-9",
     "source": "X-Men v1 (ASIMKARD/X-men tag v1, 663fe46): X-Men: The Hidden Years #10 reads after X-Men: The Hidden Years #9, at its story time (flashback; John, 16 Dec: both orders)"
    },
-   "seq": 10
+   "seq": 100
   },
   {
    "issueId": "x-men-1963-72",
@@ -2745,7 +2745,7 @@
     "key": "FND||X-Men #72",
     "arc": "FND||Reprint years"
    },
-   "seq": 10
+   "seq": 100
   },
   {
    "issueId": "x-men-1963-annual-2",
@@ -2767,7 +2767,7 @@
     "key": "FND||X-Men King-Size Special #2",
     "arc": "FND||Silver Age annuals"
    },
-   "seq": 10
+   "seq": 100
   },
   {
    "issueId": "x-men-the-hidden-years-1999-11",
@@ -2802,7 +2802,7 @@
     "after": "x-men-1963-annual-2",
     "source": "X-Men v1 (ASIMKARD/X-men tag v1, 663fe46): X-Men: The Hidden Years #11 reads after X-Men King-Size Special #2, at its story time (flashback; John, 16 Dec: both orders)"
    },
-   "seq": 10
+   "seq": 100
   },
   {
    "issueId": "x-men-the-hidden-years-1999-12",
@@ -2837,7 +2837,7 @@
     "after": "x-men-the-hidden-years-1999-11",
     "source": "X-Men v1 (ASIMKARD/X-men tag v1, 663fe46): X-Men: The Hidden Years #12 reads after X-Men: The Hidden Years #11, at its story time (flashback; John, 16 Dec: both orders)"
    },
-   "seq": 10
+   "seq": 100
   },
   {
    "issueId": "x-men-1963-73",
@@ -2859,7 +2859,7 @@
     "key": "FND||X-Men #73",
     "arc": "FND||Reprint years"
    },
-   "seq": 10
+   "seq": 100
   },
   {
    "issueId": "x-men-the-hidden-years-1999-13",
@@ -2894,7 +2894,7 @@
     "after": "x-men-1963-73",
     "source": "X-Men v1 (ASIMKARD/X-men tag v1, 663fe46): X-Men: The Hidden Years #13 reads after X-Men #73, at its story time (flashback; John, 16 Dec: both orders)"
    },
-   "seq": 10
+   "seq": 100
   },
   {
    "issueId": "x-men-the-hidden-years-1999-14",
@@ -2929,7 +2929,7 @@
     "after": "x-men-the-hidden-years-1999-13",
     "source": "X-Men v1 (ASIMKARD/X-men tag v1, 663fe46): X-Men: The Hidden Years #14 reads after X-Men: The Hidden Years #13, at its story time (flashback; John, 16 Dec: both orders)"
    },
-   "seq": 10
+   "seq": 100
   },
   {
    "issueId": "x-men-1963-74",
@@ -2951,7 +2951,7 @@
     "key": "FND||X-Men #74",
     "arc": "FND||Reprint years"
    },
-   "seq": 10
+   "seq": 100
   },
   {
    "issueId": "x-men-the-hidden-years-1999-15",
@@ -2986,7 +2986,7 @@
     "after": "x-men-1963-74",
     "source": "X-Men v1 (ASIMKARD/X-men tag v1, 663fe46): X-Men: The Hidden Years #15 reads after X-Men #74, at its story time (flashback; John, 16 Dec: both orders)"
    },
-   "seq": 10
+   "seq": 100
   },
   {
    "issueId": "x-men-the-hidden-years-1999-16",
@@ -3021,7 +3021,7 @@
     "after": "x-men-the-hidden-years-1999-15",
     "source": "X-Men v1 (ASIMKARD/X-men tag v1, 663fe46): X-Men: The Hidden Years #16 reads after X-Men: The Hidden Years #15, at its story time (flashback; John, 16 Dec: both orders)"
    },
-   "seq": 10
+   "seq": 100
   },
   {
    "issueId": "x-men-1963-75",
@@ -3043,7 +3043,7 @@
     "key": "FND||X-Men #75",
     "arc": "FND||Reprint years"
    },
-   "seq": 10
+   "seq": 100
   },
   {
    "issueId": "x-men-the-hidden-years-1999-17",
@@ -3078,7 +3078,7 @@
     "after": "x-men-1963-75",
     "source": "X-Men v1 (ASIMKARD/X-men tag v1, 663fe46): X-Men: The Hidden Years #17 reads after X-Men #75, at its story time (flashback; John, 16 Dec: both orders)"
    },
-   "seq": 10
+   "seq": 100
   },
   {
    "issueId": "x-men-the-hidden-years-1999-18",
@@ -3113,7 +3113,7 @@
     "after": "x-men-the-hidden-years-1999-17",
     "source": "X-Men v1 (ASIMKARD/X-men tag v1, 663fe46): X-Men: The Hidden Years #18 reads after X-Men: The Hidden Years #17, at its story time (flashback; John, 16 Dec: both orders)"
    },
-   "seq": 10
+   "seq": 100
   },
   {
    "issueId": "x-men-1963-76",
@@ -3135,7 +3135,7 @@
     "key": "FND||X-Men #76",
     "arc": "FND||Reprint years"
    },
-   "seq": 10
+   "seq": 100
   },
   {
    "issueId": "x-men-the-hidden-years-1999-19",
@@ -3170,7 +3170,7 @@
     "after": "x-men-1963-76",
     "source": "X-Men v1 (ASIMKARD/X-men tag v1, 663fe46): X-Men: The Hidden Years #19 reads after X-Men #76, at its story time (flashback; John, 16 Dec: both orders)"
    },
-   "seq": 10
+   "seq": 100
   },
   {
    "issueId": "x-men-the-hidden-years-1999-20",
@@ -3205,7 +3205,7 @@
     "after": "x-men-the-hidden-years-1999-19",
     "source": "X-Men v1 (ASIMKARD/X-men tag v1, 663fe46): X-Men: The Hidden Years #20 reads after X-Men: The Hidden Years #19, at its story time (flashback; John, 16 Dec: both orders)"
    },
-   "seq": 10
+   "seq": 100
   },
   {
    "issueId": "x-men-1963-77",
@@ -3227,7 +3227,7 @@
     "key": "FND||X-Men #77",
     "arc": "FND||Reprint years"
    },
-   "seq": 10
+   "seq": 100
   },
   {
    "issueId": "x-men-the-hidden-years-1999-21",
@@ -3262,7 +3262,7 @@
     "after": "x-men-1963-77",
     "source": "X-Men v1 (ASIMKARD/X-men tag v1, 663fe46): X-Men: The Hidden Years #21 reads after X-Men #77, at its story time (flashback; John, 16 Dec: both orders)"
    },
-   "seq": 10
+   "seq": 100
   },
   {
    "issueId": "x-men-the-hidden-years-1999-22",
@@ -3297,7 +3297,7 @@
     "after": "x-men-the-hidden-years-1999-21",
     "source": "X-Men v1 (ASIMKARD/X-men tag v1, 663fe46): X-Men: The Hidden Years #22 reads after X-Men: The Hidden Years #21, at its story time (flashback; John, 16 Dec: both orders)"
    },
-   "seq": 10
+   "seq": 100
   },
   {
    "issueId": "x-men-1963-78",
@@ -3319,7 +3319,7 @@
     "key": "FND||X-Men #78",
     "arc": "FND||Reprint years"
    },
-   "seq": 10
+   "seq": 100
   },
   {
    "issueId": "x-men-1963-79",
@@ -3341,7 +3341,7 @@
     "key": "FND||X-Men #79",
     "arc": "FND||Reprint years"
    },
-   "seq": 10
+   "seq": 100
   },
   {
    "issueId": "x-men-1963-80",
@@ -3363,7 +3363,7 @@
     "key": "FND||X-Men #80",
     "arc": "FND||Reprint years"
    },
-   "seq": 10
+   "seq": 100
   },
   {
    "issueId": "x-men-1963-81",
@@ -3385,7 +3385,7 @@
     "key": "FND||X-Men #81",
     "arc": "FND||Reprint years"
    },
-   "seq": 10
+   "seq": 100
   },
   {
    "issueId": "x-men-1963-82",
@@ -3407,7 +3407,7 @@
     "key": "FND||X-Men #82",
     "arc": "FND||Reprint years"
    },
-   "seq": 10
+   "seq": 100
   },
   {
    "issueId": "x-men-1963-83",
@@ -3429,7 +3429,7 @@
     "key": "FND||X-Men #83",
     "arc": "FND||Reprint years"
    },
-   "seq": 10
+   "seq": 100
   },
   {
    "issueId": "x-men-1963-84",
@@ -3451,7 +3451,7 @@
     "key": "FND||X-Men #84",
     "arc": "FND||Reprint years"
    },
-   "seq": 10
+   "seq": 100
   },
   {
    "issueId": "x-men-1963-85",
@@ -3473,7 +3473,7 @@
     "key": "FND||X-Men #85",
     "arc": "FND||Reprint years"
    },
-   "seq": 10
+   "seq": 100
   },
   {
    "issueId": "x-men-1963-86",
@@ -3495,7 +3495,7 @@
     "key": "FND||X-Men #86",
     "arc": "FND||Reprint years"
    },
-   "seq": 10
+   "seq": 100
   },
   {
    "issueId": "x-men-1963-87",
@@ -3517,7 +3517,7 @@
     "key": "FND||X-Men #87",
     "arc": "FND||Reprint years"
    },
-   "seq": 10
+   "seq": 100
   },
   {
    "issueId": "x-men-1963-88",
@@ -3539,7 +3539,7 @@
     "key": "FND||X-Men #88",
     "arc": "FND||Reprint years"
    },
-   "seq": 10
+   "seq": 100
   },
   {
    "issueId": "x-men-1963-89",
@@ -3561,7 +3561,7 @@
     "key": "FND||X-Men #89",
     "arc": "FND||Reprint years"
    },
-   "seq": 10
+   "seq": 100
   },
   {
    "issueId": "x-men-1963-90",
@@ -3583,7 +3583,7 @@
     "key": "FND||X-Men #90",
     "arc": "FND||Reprint years"
    },
-   "seq": 10
+   "seq": 100
   },
   {
    "issueId": "x-men-1963-91",
@@ -3605,7 +3605,7 @@
     "key": "FND||X-Men #91",
     "arc": "FND||Reprint years"
    },
-   "seq": 10
+   "seq": 100
   },
   {
    "issueId": "x-men-1963-92",
@@ -3627,7 +3627,7 @@
     "key": "FND||X-Men #92",
     "arc": "FND||Reprint years"
    },
-   "seq": 10
+   "seq": 100
   },
   {
    "issueId": "x-men-1963-93",
@@ -3649,7 +3649,7 @@
     "key": "FND||X-Men #93",
     "arc": "FND||Reprint years"
    },
-   "seq": 10
+   "seq": 100
   },
   {
    "issueId": "giant-size-x-men-1975-1",
@@ -3678,7 +3678,7 @@
     "key": "FND||Giant-Size X-Men #1",
     "arc": "FND||All-New All-Different"
    },
-   "seq": 10
+   "seq": 100
   }
  ]
 }

@@ -1712,18 +1712,6 @@
    "blurb": "The flagship's annual tradition rolls into the new century, still chasing bigger stakes than a regular month allows."
   },
   {
-   "id": "x-men-1991-annuals-morrison-and-the-2000s",
-   "name": "X-Men (1991) annuals",
-   "era": "morrison-and-the-2000s",
-   "strands": [
-    "X-Men"
-   ],
-   "type": "MAIN",
-   "mo": "O",
-   "tier": "Everything",
-   "blurb": "One last extra-sized outing closes the book on this title's annual run."
-  },
-  {
    "id": "x-treme-x-men-annuals",
    "name": "X-Treme X-Men annuals",
    "era": "morrison-and-the-2000s",
@@ -4318,6 +4306,150 @@
    "blurb": "A new hub called Graymatter Lane brings the scattered mutant line back under one roof for the current moment."
   },
   {
+   "id": "x-men-the-magneto-war",
+   "name": "X-Men: The Magneto War",
+   "era": "the-90s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "MAIN",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "1999"
+  },
+  {
+   "id": "deathlok-rage-against-the-machine",
+   "name": "Deathlok: Rage Against the Machine",
+   "era": "the-90s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "MAIN",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "1999"
+  },
+  {
+   "id": "beauty-and-the-beast",
+   "name": "Beauty & the Beast",
+   "era": "the-90s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "MAIN",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "1999"
+  },
+  {
+   "id": "astonishing-x-men-death-wish",
+   "name": "Astonishing X-Men: Death Wish",
+   "era": "the-90s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "1999"
+  },
+  {
+   "id": "first-and-last",
+   "name": "First & Last",
+   "era": "the-90s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "MAIN",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2000"
+  },
+  {
+   "id": "dreams-end",
+   "name": "Dream's End",
+   "era": "the-90s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "MAIN",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "1999"
+  },
+  {
+   "id": "hidden-lives",
+   "name": "Hidden Lives",
+   "era": "the-90s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "MAIN",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "1999"
+  },
+  {
+   "id": "x-men-gambit-the-complete-collection",
+   "name": "X-Men: Gambit - The Complete Collection",
+   "era": "the-90s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "1999"
+  },
+  {
+   "id": "x-men-unlimited",
+   "name": "X-Men Unlimited",
+   "era": "the-90s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "1999"
+  },
+  {
+   "id": "x-men-vs-apocalypse-the-ages-of-apocalypse",
+   "name": "X-Men vs. Apocalypse: The Ages of Apocalypse",
+   "era": "the-90s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2000"
+  },
+  {
+   "id": "bishop-the-last-x-man",
+   "name": "Bishop the Last X-Man",
+   "era": "the-90s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "1999"
+  },
+  {
+   "id": "hulk-by-john-byrne-and-ron-garney",
+   "name": "Hulk by John Byrne and Ron Garney",
+   "era": "the-90s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "1999"
+  },
+  {
    "id": "x-men-the-198",
    "name": "X-Men: The 198",
    "era": "morrison-and-the-2000s",
@@ -5020,6 +5152,78 @@
    "tier": "Everything",
    "year": "2024",
    "blurb": "The screen's most famous mutant buddy duo gets a comics tie-in all their own, chaos and healing factors both fully intact."
+  },
+  {
+   "id": "hail-thanos",
+   "name": "Hail Thanos",
+   "era": "krakoa-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2022"
+  },
+  {
+   "id": "revenge-of-the-brood",
+   "name": "Revenge of the Brood",
+   "era": "krakoa-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2023"
+  },
+  {
+   "id": "invincible-iron-man-by-gerry-duggan-the-wedding-of-tony-stark-and-emma-frost",
+   "name": "Invincible Iron Man by Gerry Duggan: The Wedding of Tony Stark and Emma Frost",
+   "era": "krakoa-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2023"
+  },
+  {
+   "id": "fallen-friend-the-death-of-ms-marvel",
+   "name": "Fallen Friend: The Death of Ms. Marvel",
+   "era": "krakoa-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2023"
+  },
+  {
+   "id": "ghost-rider-wolverine-weapons-of-vengeance",
+   "name": "Ghost Rider/Wolverine: Weapons of Vengeance",
+   "era": "krakoa-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2023"
+  },
+  {
+   "id": "avengers-academy-second-semester",
+   "name": "Avengers Academy: Second Semester",
+   "era": "utopia-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2012"
   },
   {
    "id": "secret-wars-1984-tie-ins",

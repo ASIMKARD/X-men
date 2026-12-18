@@ -12,13 +12,14 @@
    "date": {
     "cover": "1994-12",
     "onsale": "1994-10-11",
-    "source": "Marvel Database, \"X-Factor Vol 1 109\" (rev 11337401, fetched 2026-12-17): cover December 1994; Marvel Database, \"X-Factor Vol 1 109\" (rev 11337401, fetched 2026-12-17): release date October 11, 1994; Grand Comics Database, \"X-Factor (1986 series) #109\" (https://www.comics.org/issue/84727/, fetched 2026-12-18): on sale 1994-10-11; on sale 1994-10-11: both sources agree"
+    "source": "Marvel Database, \"X-Factor Vol 1 109\" (rev 11337401, fetched 2026-12-18): cover December 1994; Marvel Database, \"X-Factor Vol 1 109\" (rev 11337401, fetched 2026-12-18): release date October 11, 1994; Grand Comics Database, \"X-Factor (1986 series) #109\" (https://www.comics.org/issue/84727/, fetched 2026-12-18): on sale 1994-10-11; on sale 1994-10-11: both sources agree"
    },
    "order": 1,
    "role": "core",
    "relevant": [
     "x-men"
    ],
+   "seq": 301,
    "credits": {
     "writers": [
      "Todd DeZago",

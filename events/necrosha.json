@@ -146,11 +146,12 @@
    "date": {
     "cover": "2010-02",
     "onsale": "2009-12-09",
-    "source": "Marvel Database, \"X Necrosha: The Gathering Vol 1 1\" (rev 11337280, fetched 2026-12-17): cover February 2010; Marvel Database, \"X Necrosha: The Gathering Vol 1 1\" (rev 11337280, fetched 2026-12-17): release date December 9, 2009; Grand Comics Database, \"X Necrosha: The Gathering (2010 series) #1\" (https://www.comics.org/issue/687537/, fetched 2026-12-18): on sale 2009-12-09; on sale 2009-12-09: both sources agree"
+    "source": "Marvel Database, \"X Necrosha: The Gathering Vol 1 1\" (rev 11337280, fetched 2026-12-18): cover February 2010; Marvel Database, \"X Necrosha: The Gathering Vol 1 1\" (rev 11337280, fetched 2026-12-18): release date December 9, 2009; Grand Comics Database, \"X Necrosha: The Gathering (2010 series) #1\" (https://www.comics.org/issue/687537/, fetched 2026-12-18): on sale 2009-12-09; on sale 2009-12-09: both sources agree"
    },
    "order": 6,
    "role": "core",
    "relevant": [],
+   "seq": 101,
    "credits": {
     "writers": [
      "Craig Kyle",
@@ -405,13 +406,14 @@
    "date": {
     "cover": "2010-07",
     "onsale": "2010-05-26",
-    "source": "Marvel Database, \"Dazzler Vol 2 1\" (rev 11311405, fetched 2026-12-17): cover July 2010; Marvel Database, \"Dazzler Vol 2 1\" (rev 11311405, fetched 2026-12-17): release date May 26, 2010; Grand Comics Database, \"Dazzler (2010 series) #1\" (https://www.comics.org/issue/759186/, fetched 2026-12-17): on sale 2010-05-26; on sale 2010-05-26: both sources agree"
+    "source": "Marvel Database, \"Dazzler Vol 2 1\" (rev 11311405, fetched 2026-12-18): cover July 2010; Marvel Database, \"Dazzler Vol 2 1\" (rev 11311405, fetched 2026-12-18): release date May 26, 2010; Grand Comics Database, \"Dazzler (2010 series) #1\" (https://www.comics.org/issue/759186/, fetched 2026-12-17): on sale 2010-05-26; on sale 2010-05-26: both sources agree"
    },
    "order": 16,
    "role": "tie-in",
    "relevant": [
     "x-men"
    ],
+   "seq": 1,
    "credits": {
     "writers": [
      "Jim McCann"

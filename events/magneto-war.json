@@ -64,11 +64,12 @@
    "date": {
     "cover": "1999-03",
     "onsale": "1999-01-06",
-    "source": "Marvel Database, \"X-Men: Magneto War Vol 1 1\" (rev 11339348, fetched 2026-12-17): cover March 1999; Marvel Database, \"X-Men: Magneto War Vol 1 1\" (rev 11339348, fetched 2026-12-17): release date January 6, 1999; Grand Comics Database, \"X-Men: Magneto War (1999 series) #1\" (https://www.comics.org/issue/89873/, fetched 2026-12-18): on sale 1999-01-06; on sale 1999-01-06: both sources agree"
+    "source": "Marvel Database, \"X-Men: Magneto War Vol 1 1\" (rev 11339348, fetched 2026-12-18): cover March 1999; Marvel Database, \"X-Men: Magneto War Vol 1 1\" (rev 11339348, fetched 2026-12-18): release date January 6, 1999; Grand Comics Database, \"X-Men: Magneto War (1999 series) #1\" (https://www.comics.org/issue/89873/, fetched 2026-12-18): on sale 1999-01-06; on sale 1999-01-06: both sources agree"
    },
    "order": 3,
    "role": "core",
    "relevant": [],
+   "seq": 401,
    "credits": {
     "writers": [
      "Alan Davis",

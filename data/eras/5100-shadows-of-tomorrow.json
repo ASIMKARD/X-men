@@ -28,7 +28,7 @@
     "key": "SOT||Wolverine (2024) #14",
     "arc": "SOT||Wolverine v8 continues"
    },
-   "seq": 10
+   "seq": 100
   },
   {
    "issueId": "uncanny-x-men-2024-22",
@@ -57,7 +57,7 @@
     "key": "SOT||Uncanny X-Men (2024) #22",
     "arc": "SOT||Uncanny X-Men v6 continues"
    },
-   "seq": 30
+   "seq": 300
   },
   {
    "issueId": "x-men-2024-23",
@@ -86,7 +86,7 @@
     "key": "SOT||X-Men (2024) #23",
     "arc": "SOT||X-Men v7 continues"
    },
-   "seq": 20
+   "seq": 200
   },
   {
    "issueId": "cyclops-2026-1",
@@ -114,7 +114,7 @@
     "key": "SOT||Cyclops (2026) #1",
     "arc": "SOT||Cyclops solo"
    },
-   "seq": 40
+   "seq": 400
   },
   {
    "issueId": "magik-and-colossus-2026-1",
@@ -142,7 +142,7 @@
     "key": "SOT||Magik and Colossus #1",
     "arc": "SOT||Magik and Colossus"
    },
-   "seq": 10
+   "seq": 100
   },
   {
    "issueId": "wade-wilson-deadpool-2026-1",
@@ -169,7 +169,7 @@
     "key": "SOT||Wade Wilson: Deadpool #1",
     "arc": "SOT||Wade Wilson: Deadpool"
    },
-   "seq": 50
+   "seq": 500
   },
   {
    "issueId": "generation-x-23-2026-1",
@@ -197,7 +197,7 @@
     "key": "SOT||Generation X-23 #1",
     "arc": "SOT||Generation X-23"
    },
-   "seq": 60
+   "seq": 600
   },
   {
    "issueId": "inglorious-x-force-2026-1",
@@ -225,7 +225,7 @@
     "key": "SOT||Inglorious X-Force #1",
     "arc": "SOT||Inglorious X-Force"
    },
-   "seq": 40
+   "seq": 400
   },
   {
    "issueId": "wolverine-2024-15",
@@ -252,7 +252,7 @@
     "key": "SOT||Wolverine (2024) #15",
     "arc": "SOT||Wolverine v8 continues"
    },
-   "seq": 20
+   "seq": 200
   },
   {
    "issueId": "wolverine-2024-16",
@@ -279,7 +279,7 @@
     "key": "SOT||Wolverine (2024) #16",
     "arc": "SOT||Wolverine v8 continues"
    },
-   "seq": 70
+   "seq": 700
   },
   {
    "issueId": "uncanny-x-men-2024-23",
@@ -306,7 +306,7 @@
     "key": "SOT||Uncanny X-Men (2024) #23",
     "arc": "SOT||Uncanny X-Men v6 continues"
    },
-   "seq": 30
+   "seq": 300
   },
   {
    "issueId": "uncanny-x-men-2024-24",
@@ -333,7 +333,7 @@
     "key": "SOT||Uncanny X-Men (2024) #24",
     "arc": "SOT||Uncanny X-Men v6 continues"
    },
-   "seq": 80
+   "seq": 800
   },
   {
    "issueId": "x-men-2024-24",
@@ -360,7 +360,7 @@
     "key": "SOT||X-Men (2024) #24",
     "arc": "SOT||X-Men v7 continues"
    },
-   "seq": 50
+   "seq": 500
   },
   {
    "issueId": "x-men-2024-25",
@@ -388,7 +388,7 @@
     "key": "SOT||X-Men (2024) #25",
     "arc": "SOT||X-Men v7 continues"
    },
-   "seq": 90
+   "seq": 900
   },
   {
    "issueId": "cyclops-2026-2",
@@ -415,7 +415,7 @@
     "key": "SOT||Cyclops (2026) #2",
     "arc": "SOT||Cyclops solo"
    },
-   "seq": 60
+   "seq": 600
   },
   {
    "issueId": "magik-and-colossus-2026-2",
@@ -442,7 +442,7 @@
     "key": "SOT||Magik and Colossus #2",
     "arc": "SOT||Magik and Colossus"
    },
-   "seq": 40
+   "seq": 400
   },
   {
    "issueId": "wade-wilson-deadpool-2026-2",
@@ -469,7 +469,7 @@
     "key": "SOT||Wade Wilson: Deadpool #2",
     "arc": "SOT||Wade Wilson: Deadpool"
    },
-   "seq": 70
+   "seq": 700
   },
   {
    "issueId": "x-men-2024-annual-1",
@@ -500,7 +500,7 @@
     "arc": "SOT||X-Men v7 continues"
    },
    "mo": "O",
-   "seq": 10
+   "seq": 100
   },
   {
    "issueId": "x-men-united-2026-1",
@@ -528,7 +528,7 @@
     "key": "SOT||X-Men United #1",
     "arc": "SOT||X-Men United"
    },
-   "seq": 50
+   "seq": 500
   },
   {
    "issueId": "generation-x-23-2026-2",
@@ -555,7 +555,7 @@
     "key": "SOT||Generation X-23 #2",
     "arc": "SOT||Generation X-23"
    },
-   "seq": 90
+   "seq": 900
   },
   {
    "issueId": "inglorious-x-force-2026-2",
@@ -582,7 +582,7 @@
     "key": "SOT||Inglorious X-Force #2",
     "arc": "SOT||Inglorious X-Force"
    },
-   "seq": 100
+   "seq": 1000
   },
   {
    "issueId": "wolverine-2024-17",
@@ -609,7 +609,7 @@
     "key": "SOT||Wolverine (2024) #17",
     "arc": "SOT||Wolverine v8 continues"
    },
-   "seq": 20
+   "seq": 200
   },
   {
    "issueId": "wolverine-2024-18",
@@ -636,7 +636,7 @@
     "key": "SOT||Wolverine (2024) #18",
     "arc": "SOT||Wolverine v8 continues"
    },
-   "seq": 20
+   "seq": 200
   },
   {
    "issueId": "uncanny-x-men-2024-25",
@@ -666,7 +666,7 @@
     "key": "SOT||Uncanny X-Men (2024) #25",
     "arc": "SOT||Uncanny X-Men v6 continues"
    },
-   "seq": 100
+   "seq": 1000
   },
   {
    "issueId": "uncanny-x-men-2024-26",
@@ -693,7 +693,7 @@
     "key": "SOT||Uncanny X-Men (2024) #26",
     "arc": "SOT||Uncanny X-Men v6 continues"
    },
-   "seq": 30
+   "seq": 300
   },
   {
    "issueId": "x-men-2024-26",
@@ -720,7 +720,7 @@
     "key": "SOT||X-Men (2024) #26",
     "arc": "SOT||X-Men v7 continues"
    },
-   "seq": 30
+   "seq": 300
   },
   {
    "issueId": "x-men-2024-27",
@@ -747,7 +747,7 @@
     "key": "SOT||X-Men (2024) #27",
     "arc": "SOT||X-Men v7 continues"
    },
-   "seq": 80
+   "seq": 800
   },
   {
    "issueId": "cyclops-2026-3",
@@ -774,7 +774,7 @@
     "key": "SOT||Cyclops (2026) #3",
     "arc": "SOT||Cyclops solo"
    },
-   "seq": 80
+   "seq": 800
   },
   {
    "issueId": "magik-and-colossus-2026-3",
@@ -801,7 +801,7 @@
     "key": "SOT||Magik and Colossus #3",
     "arc": "SOT||Magik and Colossus"
    },
-   "seq": 50
+   "seq": 500
   },
   {
    "issueId": "uncanny-x-men-2024-annual-1",
@@ -831,7 +831,7 @@
     "arc": "SOT||Uncanny X-Men v6 continues"
    },
    "mo": "O",
-   "seq": 40
+   "seq": 400
   },
   {
    "issueId": "wade-wilson-deadpool-2026-3",
@@ -858,7 +858,7 @@
     "key": "SOT||Wade Wilson: Deadpool #3",
     "arc": "SOT||Wade Wilson: Deadpool"
    },
-   "seq": 90
+   "seq": 900
   },
   {
    "issueId": "x-men-united-2026-2",
@@ -885,7 +885,7 @@
     "key": "SOT||X-Men United #2",
     "arc": "SOT||X-Men United"
    },
-   "seq": 60
+   "seq": 600
   },
   {
    "issueId": "generation-x-23-2026-3",
@@ -913,7 +913,7 @@
     "key": "SOT||Generation X-23 #3",
     "arc": "SOT||Generation X-23"
    },
-   "seq": 110
+   "seq": 1100
   },
   {
    "issueId": "inglorious-x-force-2026-3",
@@ -940,7 +940,7 @@
     "key": "SOT||Inglorious X-Force #3",
     "arc": "SOT||Inglorious X-Force"
    },
-   "seq": 110
+   "seq": 1100
   },
   {
    "issueId": "inglorious-x-force-2026-4",
@@ -967,7 +967,7 @@
     "key": "SOT||Inglorious X-Force #4",
     "arc": "SOT||Inglorious X-Force"
    },
-   "seq": 70
+   "seq": 700
   },
   {
    "issueId": "wolverine-2024-19",
@@ -994,7 +994,7 @@
     "key": "SOT||Wolverine (2024) #19",
     "arc": "SOT||Wolverine v8 continues"
    },
-   "seq": 100
+   "seq": 1000
   },
   {
    "issueId": "uncanny-x-men-2024-27",
@@ -1021,7 +1021,7 @@
     "key": "SOT||Uncanny X-Men (2024) #27",
     "arc": "SOT||Uncanny X-Men v6 continues"
    },
-   "seq": 120
+   "seq": 1200
   },
   {
    "issueId": "x-men-2024-28",
@@ -1048,7 +1048,7 @@
     "key": "SOT||X-Men (2024) #28",
     "arc": "SOT||X-Men v7 continues"
    },
-   "seq": 10
+   "seq": 100
   },
   {
    "issueId": "x-men-2024-29",
@@ -1075,7 +1075,7 @@
     "key": "SOT||X-Men (2024) #29",
     "arc": "SOT||X-Men v7 continues"
    },
-   "seq": 10
+   "seq": 100
   },
   {
    "issueId": "cyclops-2026-4",
@@ -1102,7 +1102,7 @@
     "key": "SOT||Cyclops (2026) #4",
     "arc": "SOT||Cyclops solo"
    },
-   "seq": 20
+   "seq": 200
   },
   {
    "issueId": "magik-and-colossus-2026-4",
@@ -1129,7 +1129,7 @@
     "key": "SOT||Magik and Colossus #4",
     "arc": "SOT||Magik and Colossus"
    },
-   "seq": 40
+   "seq": 400
   },
   {
    "issueId": "wade-wilson-deadpool-2026-4",
@@ -1156,7 +1156,7 @@
     "key": "SOT||Wade Wilson: Deadpool #4",
     "arc": "SOT||Wade Wilson: Deadpool"
    },
-   "seq": 30
+   "seq": 300
   },
   {
    "issueId": "x-men-united-2026-3",
@@ -1183,7 +1183,7 @@
     "key": "SOT||X-Men United #3",
     "arc": "SOT||X-Men United"
    },
-   "seq": 70
+   "seq": 700
   },
   {
    "issueId": "generation-x-23-2026-4",
@@ -1210,7 +1210,7 @@
     "key": "SOT||Generation X-23 #4",
     "arc": "SOT||Generation X-23"
    },
-   "seq": 90
+   "seq": 900
   },
   {
    "issueId": "inglorious-x-force-2026-5",
@@ -1238,7 +1238,7 @@
     "key": "SOT||Inglorious X-Force #5",
     "arc": "SOT||Inglorious X-Force"
    },
-   "seq": 80
+   "seq": 800
   },
   {
    "issueId": "wolverine-2024-20",
@@ -1265,7 +1265,7 @@
     "key": "SOT||Wolverine (2024) #20",
     "arc": "SOT||Wolverine v8 continues"
    },
-   "seq": 50
+   "seq": 500
   },
   {
    "issueId": "wolverine-2024-21",
@@ -1292,7 +1292,7 @@
     "key": "SOT||Wolverine (2024) #21",
     "arc": "SOT||Wolverine v8 continues"
    },
-   "seq": 40
+   "seq": 400
   },
   {
    "issueId": "uncanny-x-men-2024-28",
@@ -1319,7 +1319,7 @@
     "key": "SOT||Uncanny X-Men (2024) #28",
     "arc": "SOT||Uncanny X-Men v6 continues"
    },
-   "seq": 60
+   "seq": 600
   },
   {
    "issueId": "uncanny-x-men-2024-29",
@@ -1346,7 +1346,7 @@
     "key": "SOT||Uncanny X-Men (2024) #29",
     "arc": "SOT||Uncanny X-Men v6 continues"
    },
-   "seq": 10
+   "seq": 100
   },
   {
    "issueId": "x-men-2024-30",
@@ -1373,7 +1373,7 @@
     "key": "SOT||X-Men (2024) #30",
     "arc": "SOT||X-Men v7 continues"
    },
-   "seq": 100
+   "seq": 1000
   },
   {
    "issueId": "x-men-2024-31",
@@ -1400,7 +1400,7 @@
     "key": "SOT||X-Men (2024) #31",
     "arc": "SOT||X-Men v7 continues"
    },
-   "seq": 50
+   "seq": 500
   },
   {
    "issueId": "cyclops-2026-5",
@@ -1427,7 +1427,7 @@
     "key": "SOT||Cyclops (2026) #5",
     "arc": "SOT||Cyclops solo"
    },
-   "seq": 20
+   "seq": 200
   },
   {
    "issueId": "magik-and-colossus-2026-5",
@@ -1454,7 +1454,7 @@
     "key": "SOT||Magik and Colossus #5",
     "arc": "SOT||Magik and Colossus"
    },
-   "seq": 60
+   "seq": 600
   },
   {
    "issueId": "wade-wilson-deadpool-2026-5",
@@ -1482,7 +1482,7 @@
     "key": "SOT||Wade Wilson: Deadpool #5",
     "arc": "SOT||Wade Wilson: Deadpool"
    },
-   "seq": 30
+   "seq": 300
   },
   {
    "issueId": "x-men-united-2026-4",
@@ -1509,7 +1509,7 @@
     "key": "SOT||X-Men United #4",
     "arc": "SOT||X-Men United"
    },
-   "seq": 70
+   "seq": 700
   },
   {
    "issueId": "generation-x-23-2026-5",
@@ -1536,7 +1536,7 @@
     "key": "SOT||Generation X-23 #5",
     "arc": "SOT||Generation X-23"
    },
-   "seq": 100
+   "seq": 1000
   },
   {
    "issueId": "inglorious-x-force-2026-6",
@@ -1563,7 +1563,7 @@
     "key": "SOT||Inglorious X-Force #6",
     "arc": "SOT||Inglorious X-Force"
    },
-   "seq": 80
+   "seq": 800
   },
   {
    "issueId": "wolverine-2024-22",
@@ -1590,7 +1590,7 @@
     "key": "SOT||Wolverine (2024) #22",
     "arc": "SOT||Wolverine v8 continues"
    },
-   "seq": 110
+   "seq": 1100
   },
   {
    "issueId": "uncanny-x-men-2024-30",
@@ -1617,7 +1617,7 @@
     "key": "SOT||Uncanny X-Men (2024) #30",
     "arc": "SOT||Uncanny X-Men v6 continues"
    },
-   "seq": 90
+   "seq": 900
   },
   {
    "issueId": "x-men-2024-32",
@@ -1644,7 +1644,7 @@
     "key": "SOT||X-Men (2024) #32",
     "arc": "SOT||X-Men v7 continues"
    },
-   "seq": 120
+   "seq": 1200
   }
  ]
 }
