@@ -156,7 +156,9 @@
  "creatorMononyms": [
   "ACO",
   "CAFU",
-  "ChrisCross"
+  "ChrisCross",
+  "Gurihiru",
+  "Jock"
  ],
  "arcs": [
   {
@@ -5018,6 +5020,294 @@
    "tier": "Everything",
    "year": "2024",
    "blurb": "The screen's most famous mutant buddy duo gets a comics tie-in all their own, chaos and healing factors both fully intact."
+  },
+  {
+   "id": "secret-wars-1984-tie-ins",
+   "name": "Secret Wars (1984): the tie-ins",
+   "era": "claremont-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2015"
+  },
+  {
+   "id": "mutant-massacre-tie-ins",
+   "name": "Mutant Massacre: the tie-ins",
+   "era": "claremont-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "M",
+   "tier": "Everything",
+   "year": "1986"
+  },
+  {
+   "id": "fall-of-the-mutants-tie-ins",
+   "name": "Fall of the Mutants: the tie-ins",
+   "era": "claremont-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "M",
+   "tier": "Everything",
+   "year": "1988"
+  },
+  {
+   "id": "inferno-1988-tie-ins",
+   "name": "Inferno (1988): the tie-ins",
+   "era": "claremont-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "M",
+   "tier": "Everything",
+   "year": "1988"
+  },
+  {
+   "id": "x-cutioners-song-tie-ins",
+   "name": "X-Cutioner's Song: the tie-ins",
+   "era": "the-90s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "1993"
+  },
+  {
+   "id": "legion-quest-tie-ins",
+   "name": "Legion Quest: the tie-ins",
+   "era": "the-90s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "M",
+   "tier": "Everything",
+   "year": "1994"
+  },
+  {
+   "id": "age-of-apocalypse-tie-ins",
+   "name": "Age of Apocalypse: the tie-ins",
+   "era": "alt",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "1994"
+  },
+  {
+   "id": "onslaught-tie-ins",
+   "name": "Onslaught: the tie-ins",
+   "era": "the-90s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "1996"
+  },
+  {
+   "id": "magneto-war-tie-ins",
+   "name": "Magneto War: the tie-ins",
+   "era": "the-90s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "1999"
+  },
+  {
+   "id": "apocalypse-the-twelve-tie-ins",
+   "name": "Apocalypse: The Twelve: the tie-ins",
+   "era": "the-90s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2000"
+  },
+  {
+   "id": "house-of-m-tie-ins",
+   "name": "House of M: the tie-ins",
+   "era": "morrison-and-the-2000s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "M",
+   "tier": "Everything",
+   "year": "2005"
+  },
+  {
+   "id": "decimation-tie-ins",
+   "name": "Decimation: the tie-ins",
+   "era": "morrison-and-the-2000s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2006"
+  },
+  {
+   "id": "messiah-war-tie-ins",
+   "name": "Messiah War: the tie-ins",
+   "era": "utopia-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2009"
+  },
+  {
+   "id": "utopia-tie-ins",
+   "name": "Utopia: the tie-ins",
+   "era": "utopia-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2009"
+  },
+  {
+   "id": "necrosha-tie-ins",
+   "name": "Necrosha: the tie-ins",
+   "era": "utopia-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2010"
+  },
+  {
+   "id": "second-coming-tie-ins",
+   "name": "Second Coming: the tie-ins",
+   "era": "utopia-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "M",
+   "tier": "Everything",
+   "year": "2010"
+  },
+  {
+   "id": "avengers-vs-x-men-tie-ins",
+   "name": "Avengers vs. X-Men: the tie-ins",
+   "era": "utopia-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2012"
+  },
+  {
+   "id": "inhumans-vs-x-men-tie-ins",
+   "name": "Inhumans vs. X-Men: the tie-ins",
+   "era": "bendis-to-ivx",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2017"
+  },
+  {
+   "id": "hellfire-gala-tie-ins",
+   "name": "Hellfire Gala: the tie-ins",
+   "era": "krakoa-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "M",
+   "tier": "Everything",
+   "year": "2021"
+  },
+  {
+   "id": "a-x-e-judgment-day-tie-ins",
+   "name": "A.X.E.: Judgment Day: the tie-ins",
+   "era": "krakoa-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2018"
+  },
+  {
+   "id": "dark-web-tie-ins",
+   "name": "Dark Web: the tie-ins",
+   "era": "krakoa-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2023"
+  },
+  {
+   "id": "fall-of-x-tie-ins",
+   "name": "Fall of X: the tie-ins",
+   "era": "krakoa-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2023"
+  },
+  {
+   "id": "fall-of-the-house-of-x-tie-ins",
+   "name": "Fall of the House of X: the tie-ins",
+   "era": "krakoa-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "M",
+   "tier": "Everything",
+   "year": "2024"
+  },
+  {
+   "id": "secret-wars-2015-tie-ins",
+   "name": "Secret Wars (2015): the tie-ins",
+   "era": "alt",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2015"
   }
  ],
  "sources": [
@@ -5034,7 +5324,207 @@
   "data/eras/5100-shadows-of-tomorrow.json",
   "data/eras/5110-alt.json"
  ],
- "events": [],
+ "events": [
+  {
+   "id": "secret-wars-1984",
+   "era": "claremont-era",
+   "arc": "secret-wars-1984-tie-ins"
+  },
+  {
+   "id": "secret-wars-ii",
+   "era": "claremont-era",
+   "arc": "secret-wars-ii-tie-ins"
+  },
+  {
+   "id": "mutant-massacre",
+   "era": "claremont-era",
+   "arc": "mutant-massacre-tie-ins"
+  },
+  {
+   "id": "fall-of-the-mutants",
+   "era": "claremont-era",
+   "arc": "fall-of-the-mutants-tie-ins"
+  },
+  {
+   "id": "inferno-1988",
+   "era": "claremont-era",
+   "arc": "inferno-1988-tie-ins"
+  },
+  {
+   "id": "x-tinction-agenda",
+   "era": "claremont-era"
+  },
+  {
+   "id": "muir-island-saga",
+   "era": "claremont-era"
+  },
+  {
+   "id": "x-cutioners-song",
+   "era": "the-90s",
+   "arc": "x-cutioners-song-tie-ins"
+  },
+  {
+   "id": "fatal-attractions",
+   "era": "the-90s"
+  },
+  {
+   "id": "phalanx-covenant",
+   "era": "the-90s"
+  },
+  {
+   "id": "legion-quest",
+   "era": "the-90s",
+   "arc": "legion-quest-tie-ins"
+  },
+  {
+   "id": "age-of-apocalypse",
+   "era": "alt",
+   "arc": "age-of-apocalypse-tie-ins",
+   "alt": true
+  },
+  {
+   "id": "onslaught",
+   "era": "the-90s",
+   "arc": "onslaught-tie-ins"
+  },
+  {
+   "id": "operation-zero-tolerance",
+   "era": "the-90s"
+  },
+  {
+   "id": "magneto-war",
+   "era": "the-90s",
+   "arc": "magneto-war-tie-ins"
+  },
+  {
+   "id": "apocalypse-the-twelve",
+   "era": "the-90s",
+   "arc": "apocalypse-the-twelve-tie-ins"
+  },
+  {
+   "id": "house-of-m",
+   "era": "morrison-and-the-2000s",
+   "arc": "house-of-m-tie-ins"
+  },
+  {
+   "id": "decimation",
+   "era": "morrison-and-the-2000s",
+   "arc": "decimation-tie-ins"
+  },
+  {
+   "id": "messiah-complex",
+   "era": "morrison-and-the-2000s"
+  },
+  {
+   "id": "messiah-war",
+   "era": "utopia-era",
+   "arc": "messiah-war-tie-ins"
+  },
+  {
+   "id": "utopia",
+   "era": "utopia-era",
+   "arc": "utopia-tie-ins"
+  },
+  {
+   "id": "necrosha",
+   "era": "utopia-era",
+   "arc": "necrosha-tie-ins"
+  },
+  {
+   "id": "second-coming",
+   "era": "utopia-era",
+   "arc": "second-coming-tie-ins"
+  },
+  {
+   "id": "schism",
+   "era": "utopia-era"
+  },
+  {
+   "id": "avengers-vs-x-men",
+   "era": "utopia-era",
+   "arc": "avengers-vs-x-men-tie-ins"
+  },
+  {
+   "id": "battle-of-the-atom",
+   "era": "bendis-to-ivx"
+  },
+  {
+   "id": "the-trial-of-jean-grey",
+   "era": "bendis-to-ivx"
+  },
+  {
+   "id": "inhumans-vs-x-men",
+   "era": "bendis-to-ivx",
+   "arc": "inhumans-vs-x-men-tie-ins"
+  },
+  {
+   "id": "house-of-x-powers-of-x",
+   "era": "krakoa-era"
+  },
+  {
+   "id": "x-of-swords",
+   "era": "krakoa-era"
+  },
+  {
+   "id": "hellfire-gala",
+   "era": "krakoa-era",
+   "arc": "hellfire-gala-tie-ins"
+  },
+  {
+   "id": "inferno-2021",
+   "era": "krakoa-era"
+  },
+  {
+   "id": "a-x-e-judgment-day",
+   "era": "krakoa-era",
+   "arc": "a-x-e-judgment-day-tie-ins"
+  },
+  {
+   "id": "dark-web",
+   "era": "krakoa-era",
+   "arc": "dark-web-tie-ins"
+  },
+  {
+   "id": "sins-of-sinister",
+   "era": "krakoa-era"
+  },
+  {
+   "id": "fall-of-x",
+   "era": "krakoa-era",
+   "arc": "fall-of-x-tie-ins"
+  },
+  {
+   "id": "fall-of-the-house-of-x",
+   "era": "krakoa-era",
+   "arc": "fall-of-the-house-of-x-tie-ins"
+  },
+  {
+   "id": "raid-on-graymalkin",
+   "era": "from-the-ashes"
+  },
+  {
+   "id": "x-manhunt",
+   "era": "from-the-ashes"
+  },
+  {
+   "id": "age-of-revelation",
+   "era": "from-the-ashes"
+  },
+  {
+   "id": "age-of-x-man",
+   "era": "resurrxion"
+  },
+  {
+   "id": "endangered-species",
+   "era": "morrison-and-the-2000s"
+  },
+  {
+   "id": "secret-wars-2015",
+   "era": "alt",
+   "arc": "secret-wars-2015-tie-ins",
+   "alt": true
+  }
+ ],
  "legend": [
   {
    "term": "SKIP",

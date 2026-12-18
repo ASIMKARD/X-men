@@ -1,0 +1,312 @@
+{
+ "$schema": "../schema/event.schema.json",
+ "id": "apocalypse-the-twelve",
+ "name": "Apocalypse: The Twelve",
+ "chapters": [
+  {
+   "issueId": "uncanny-x-men-1981-376",
+   "series": "Uncanny X-Men",
+   "vol": "1981",
+   "num": "376",
+   "title": "Uncanny X-Men #376",
+   "date": {
+    "cover": "2000-01",
+    "onsale": "1999-11-03",
+    "source": "Marvel Database, \"Uncanny X-Men Vol 1 376\" (rev 11334408, fetched 2026-12-16): cover January 2000; Marvel Database, \"Uncanny X-Men Vol 1 376\" (rev 11334408, fetched 2026-12-16): release date November 3, 1999; on sale 1999-11-03: one source (Marvel Database)"
+   },
+   "order": 1,
+   "role": "core",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "Alan Davis",
+     "Terry Kavanagh",
+     "Glenn Herdling"
+    ],
+    "artists": [
+     "Roger Cruz",
+     "Gregg Schigiel"
+    ]
+   }
+  },
+  {
+   "issueId": "x-man-1995-59",
+   "series": "X-Man",
+   "vol": "1995",
+   "num": "59",
+   "title": "X-Man #59",
+   "date": {
+    "cover": "2000-01",
+    "onsale": "1999-11-17",
+    "source": "Marvel Database, \"X-Man Vol 1 59\" (rev 11337971, fetched 2026-12-16): cover January 2000; Marvel Database, \"X-Man Vol 1 59\" (rev 11337971, fetched 2026-12-16): release date December 1, 1999; Grand Comics Database, \"X-Man (1995 series) #59\" (https://www.comics.org/issue/94198/, fetched 2026-12-17): on sale 1999-11-17; on sale 1999-11-17: the sources disagree; a tie goes to GCD"
+   },
+   "order": 2,
+   "role": "core",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "Terry Kavanagh"
+    ],
+    "artists": [
+     "Mike Miller"
+    ]
+   }
+  },
+  {
+   "issueId": "x-men-1991-96",
+   "series": "X-Men",
+   "vol": "1991",
+   "num": "96",
+   "title": "X-Men (1991) #96",
+   "date": {
+    "cover": "2000-01",
+    "onsale": "1999-11-17",
+    "source": "Marvel Database, \"X-Men Vol 2 96\" (rev 11338777, fetched 2026-12-16): cover January 2000; Marvel Database, \"X-Men Vol 2 96\" (rev 11338777, fetched 2026-12-16): release date November 17, 1999; on sale 1999-11-17: one source (Marvel Database)"
+   },
+   "order": 3,
+   "role": "core",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "Alan Davis"
+    ],
+    "artists": [
+     "Alan Davis"
+    ]
+   }
+  },
+  {
+   "issueId": "wolverine-1988-146",
+   "series": "Wolverine",
+   "vol": "1988",
+   "num": "146",
+   "title": "Wolverine #146",
+   "date": {
+    "cover": "2000-01",
+    "onsale": "1999-11-24",
+    "source": "Marvel Database, \"Wolverine Vol 2 146\" (rev 11336517, fetched 2026-12-16): cover January 2000; Marvel Database, \"Wolverine Vol 2 146\" (rev 11336517, fetched 2026-12-16): release date November 24, 1999; Grand Comics Database, \"Wolverine (1988 series) #146\" (https://www.comics.org/issue/68781/, fetched 2026-12-17): on sale 1999-11-24; on sale 1999-11-24: both sources agree"
+   },
+   "order": 4,
+   "role": "core",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "Fabian Nicieza",
+     "Erik Larsen"
+    ],
+    "artists": [
+     "Mike Miller"
+    ]
+   }
+  },
+  {
+   "issueId": "cable-1993-75",
+   "series": "Cable",
+   "vol": "1993",
+   "num": "75",
+   "title": "Cable #75",
+   "date": {
+    "cover": "2000-01",
+    "onsale": "1999-11-24",
+    "source": "Marvel Database, \"Cable Vol 1 75\" (rev 11308105, fetched 2026-12-16): cover January 2000; Marvel Database, \"Cable Vol 1 75\" (rev 11308105, fetched 2026-12-16): release date November 24, 1999; on sale 1999-11-24: one source (Marvel Database)"
+   },
+   "order": 5,
+   "role": "core",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "Joe Pruett"
+    ],
+    "artists": [
+     "Rob Liefeld"
+    ]
+   }
+  },
+  {
+   "issueId": "uncanny-x-men-1981-377",
+   "series": "Uncanny X-Men",
+   "vol": "1981",
+   "num": "377",
+   "title": "Uncanny X-Men #377",
+   "date": {
+    "cover": "2000-02",
+    "onsale": "1999-12-01",
+    "source": "Marvel Database, \"Uncanny X-Men Vol 1 377\" (rev 11334409, fetched 2026-12-16): cover February 2000; Marvel Database, \"Uncanny X-Men Vol 1 377\" (rev 11334409, fetched 2026-12-16): release date December 1, 1999; Grand Comics Database, \"The Uncanny X-Men (1981 series) #377\" (https://www.comics.org/issue/84121/, fetched 2026-12-17): on sale 1999-12-01; on sale 1999-12-01: both sources agree"
+   },
+   "order": 6,
+   "role": "core",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "Alan Davis",
+     "Terry Kavanagh"
+    ],
+    "artists": [
+     "Tom Raney"
+    ]
+   }
+  },
+  {
+   "issueId": "cable-1993-76",
+   "series": "Cable",
+   "vol": "1993",
+   "num": "76",
+   "title": "Cable #76",
+   "date": {
+    "cover": "2000-02",
+    "onsale": "1999-12-01",
+    "source": "Marvel Database, \"Cable Vol 1 76\" (rev 11308106, fetched 2026-12-16): cover February 2000; Marvel Database, \"Cable Vol 1 76\" (rev 11308106, fetched 2026-12-16): release date December 8, 1999; Grand Comics Database, \"Cable (1993 series) #76\" (https://www.comics.org/issue/84691/, fetched 2026-12-16): on sale 1999-12-01; on sale 1999-12-01: the sources disagree; a tie goes to GCD"
+   },
+   "order": 7,
+   "role": "core",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "Joe Pruett"
+    ],
+    "artists": [
+     "Bernard Chang"
+    ]
+   }
+  },
+  {
+   "issueId": "x-man-1995-60",
+   "series": "X-Man",
+   "vol": "1995",
+   "num": "60",
+   "title": "X-Man #60",
+   "date": {
+    "cover": "2000-02",
+    "onsale": "1999-12-15",
+    "source": "Marvel Database, \"X-Man Vol 1 60\" (rev 11337973, fetched 2026-12-16): cover February 2000; Marvel Database, \"X-Man Vol 1 60\" (rev 11337973, fetched 2026-12-16): release date December 15, 1999; on sale 1999-12-15: one source (Marvel Database)"
+   },
+   "order": 8,
+   "role": "core",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "Terry Kavanagh"
+    ],
+    "artists": [
+     "Ben Herrera"
+    ]
+   }
+  },
+  {
+   "issueId": "x-men-1991-97",
+   "series": "X-Men",
+   "vol": "1991",
+   "num": "97",
+   "title": "X-Men (1991) #97",
+   "date": {
+    "cover": "2000-02",
+    "onsale": "1999-12-15",
+    "source": "Marvel Database, \"X-Men Vol 2 97\" (rev 11338778, fetched 2026-12-16): cover February 2000; Marvel Database, \"X-Men Vol 2 97\" (rev 11338778, fetched 2026-12-16): release date December 15, 1999; Grand Comics Database, \"X-Men (1991 series) #97\" (https://www.comics.org/issue/84840/, fetched 2026-12-17): on sale 1999-12-15; on sale 1999-12-15: both sources agree"
+   },
+   "order": 9,
+   "role": "core",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "Alan Davis",
+     "Terry Kavanagh"
+    ],
+    "artists": [
+     "Alan Davis"
+    ]
+   }
+  },
+  {
+   "issueId": "uncanny-x-men-1981-annual-1999",
+   "series": "Uncanny X-Men",
+   "vol": "1981",
+   "num": "Annual 1999",
+   "title": "Uncanny X-Men '99 Annual",
+   "date": {
+    "cover": "2000-02",
+    "onsale": "1999-12-29",
+    "source": "Marvel Database, \"Uncanny X-Men Annual Vol 1 1999\" (rev 11334142, fetched 2026-12-16): cover February 2000; Marvel Database, \"Uncanny X-Men Annual Vol 1 1999\" (rev 11334142, fetched 2026-12-16): release date January 5, 2000; Grand Comics Database, \"Uncanny X-Men 1999 (1999 series) #[nn]\" (https://www.comics.org/issue/128289/, fetched 2026-12-17): on sale 1999-12-29; on sale 1999-12-29: the sources disagree; a tie goes to GCD"
+   },
+   "order": 10,
+   "role": "tie-in",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "Ben Raab"
+    ],
+    "artists": [
+     "Anthony Williams"
+    ]
+   }
+  },
+  {
+   "issueId": "wolverine-1988-147",
+   "series": "Wolverine",
+   "vol": "1988",
+   "num": "147",
+   "title": "Wolverine #147",
+   "date": {
+    "cover": "2000-02",
+    "onsale": "2000-01-05",
+    "source": "Marvel Database, \"Wolverine Vol 2 147\" (rev 11336518, fetched 2026-12-16): cover February 2000; Marvel Database, \"Wolverine Vol 2 147\" (rev 11336518, fetched 2026-12-16): release date January 5, 2000; Grand Comics Database, \"Wolverine (1988 series) #147\" (https://www.comics.org/issue/68782/, fetched 2026-12-17): on sale 2000-01-05; on sale 2000-01-05: both sources agree"
+   },
+   "order": 11,
+   "role": "core",
+   "relevant": [
+    "x-men"
+   ],
+   "credits": {
+    "writers": [
+     "Erik Larsen",
+     "Fabian Nicieza"
+    ],
+    "artists": [
+     "Roger Cruz"
+    ]
+   }
+  },
+  {
+   "issueId": "x-51-1999-8",
+   "series": "X-51",
+   "vol": "1999",
+   "num": "8",
+   "title": "X-51 #8",
+   "date": {
+    "cover": "2000-03",
+    "onsale": "2000-01-19",
+    "source": "Marvel Database, \"X-51 Vol 1 8\" (rev 11337338, fetched 2026-12-17): cover March 2000; Marvel Database, \"X-51 Vol 1 8\" (rev 11337338, fetched 2026-12-17): release date January 19, 2000; on sale 2000-01-19: one source (Marvel Database)"
+   },
+   "order": 12,
+   "role": "tie-in",
+   "relevant": [],
+   "credits": {
+    "writers": [
+     "Karl Bollers"
+    ],
+    "artists": [
+     "Joe Bennett"
+    ]
+   }
+  }
+ ]
+}
