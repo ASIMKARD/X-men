@@ -1,9 +1,9 @@
 # CLAUDE.md — read this before touching anything
 
 This is the **X-Men** tracker, moving onto Pull-List-template v3 in place (John, 16 Dec 2026). The template is copied
-from its `main` at `e226290` (template PR ASIMKARD/Pull-List-template#25, merged 18 Dec: T-X1, T-X2, T-X6, T-X7, T-X8
-and T-X9), plus T-X10 (`fa6a12d`, template PR ASIMKARD/Pull-List-template#26, waiting for John's merge); once merged,
-the merged commit is copied and recorded in `PROGRESS.md`. Where the work
+from its `main` at `0f85c77` (template PRs ASIMKARD/Pull-List-template#25, merged 18 Dec: T-X1, T-X2, T-X6, T-X7, T-X8
+and T-X9; and ASIMKARD/Pull-List-template#26, merged 19 Dec: T-X10). A later template change is copied once merged and
+recorded in `PROGRESS.md`. Where the work
 stands and where the next step begins: `PROGRESS.md`. The approved plan and John's answers: Research-Repo, branch
 `claude/x-men-code-1`, `sessions/2026-12-16-x-men-1/PLAN.md`; the brief: Master-Repo
 `starter/specs/in-progress/X-Men-Fix-Questions.md` (68 answers; never reopen an answer).

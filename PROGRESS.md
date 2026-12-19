@@ -5,16 +5,17 @@ approved plan and John's answers are Research-Repo `sessions/2026-12-16-x-men-1/
 `claude/x-men-code-1`). Session: X-Men Code #1 (16 Dec on), its log in Master-Repo `log/x-men-code-1.md`.
 
 - **The rollback:** the tag `v1` on `663fe46`, the app before v3 (checked 16 Dec: `v1` = `main` = `663fe46`).
-- **The template:** template `main` at `e226290`, plus T-X10.
-  - **`e226290`:** John merged template PR ASIMKARD/Pull-List-template#25 at 12:51 UTC on 18 Dec. It holds T-X1 and
-    T-X2 (`850742f`), T-X6 (`1aceb15`), T-X7 (`88bc428`, CI's limit 90 minutes), T-X8 (`f4d314b`, an event's own rows
-    follow its relevance, and ALT events) and T-X9 (`a7f1337`, a row's own Complete only, and a row with two old
-    keys). Its files are byte for byte the ones copied here.
-  - **T-X10** (`fa6a12d`, the verify gate: one or two issues can't interleave; John, 18 Dec) is in template PR
-    ASIMKARD/Pull-List-template#26, waiting for John's merge. It touches only `tools/verify_gate.py`, `23-verify-gate`
-    and `BUILD-NOTES.md`. Once John merges it, the merged commit is copied in and recorded here.
+- **The template:** template `main` at `0f85c77`. Its files are byte for byte the ones here; X-Men keeps its own
+  `README.md`, and `index.html` carries the build's stamps.
+  - **`e226290`:** John merged template PR ASIMKARD/Pull-List-template#25 at 12:51 UTC on 18 Dec: T-X1 and T-X2
+    (`850742f`), T-X6 (`1aceb15`), T-X7 (`88bc428`, CI's limit 90 minutes), T-X8 (`f4d314b`, an event's own rows
+    follow its relevance, and ALT events) and T-X9 (`a7f1337`, a row's own Complete only, and a row with two old keys).
+  - **`0f85c77`:** John merged template PR ASIMKARD/Pull-List-template#26 at 06:39 UTC on 19 Dec: T-X10 (`fa6a12d`,
+    the verify gate: one or two issues can't interleave).
 
-## Where it stands (18 Dec): stage 1 built with John's 18 Dec answers; every gate passed
+## Where it stands (19 Dec): stage 1 built with John's 18 Dec answers; every gate and CI passed
+
+**19 Dec:** John merged template PR #26 (T-X10) as `0f85c77`; it is recorded above, and no file changed with it.
 
 **Step 11 (this commit):** John's 18 Dec answers are built in, with T-X9 and T-X10 from the template. Every gate passes
 on the new data, and the report, the cross-check, the phone page and the upgrade proof are run again (below, "Step
@@ -209,6 +210,7 @@ reaches `main` only through a pull request John merges.
       and the five lone issues (T-X10).
     - Harness: 2,210 assertions, 0 failed, 44 suites (+39: T-X9's 34 and T-X10's 5).
     - Layout suite (Chromium): 752 checks, 0 failed, 15 suites.
+    - CI on `7ede2ea`: every step passed (run 50304533805, 39 minutes).
 - **John's decisions:**
   - 16 Dec: T-X6 "Approve, add to PR #25"; era colours "Old colours exactly"; T-X7, CI's time limit, "90 minutes".
   - 17 Dec: the GCD fetch "Resume in 2-hour runs"; Endangered Species "Also add the 9 hosts now"; the open-ended
@@ -228,11 +230,9 @@ reaches `main` only through a pull request John merges.
 
 **Stage 1 is complete on the branch.** Nothing is half-made, and no question is open.
 1. **John's check** on the phone page ("X-Men stage 1 order").
-2. **T-X10:** John merges template PR ASIMKARD/Pull-List-template#26. Then the merged commit's three files are
-   compared with X-Men's (they are the same bytes) and recorded here.
-3. **The event files** go to the template's `events/` by a pull request, the same bytes with their hashes checked,
+2. **The event files** go to the template's `events/` by a pull request, the same bytes with their hashes checked,
    once John approves that exact change.
-4. **The stage 1 pull request** to `main`, when John asks for it. After the merge, every live file is checked by
+3. **The stage 1 pull request** to `main`, when John asks for it. After the merge, every live file is checked by
    hash, and the version tag.
 
 Then stage 2 (ROADMAP Phase 2 §5): the era-by-era expansion, the census redone, the extras and appearance data.
