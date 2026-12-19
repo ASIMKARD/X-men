@@ -1,0 +1,5749 @@
+{
+ "$schema": "schema/dataset.schema.json",
+ "schemaVersion": 1,
+ "franchise": {
+  "key": "x-men",
+  "wordmark": "X-Men",
+  "title": "X-Men Reading Tracker",
+  "strapline": "Issue-by-issue X-Men reading order and progress tracker",
+  "span": "1963–2026",
+  "theme": "#1C3A5E",
+  "searchUrl": "https://marvel.fandom.com/wiki/Special:Search?query=",
+  "dualOrder": {
+   "label": "Order",
+   "a": "Story order",
+   "b": "Publication order"
+  },
+  "publicationEras": true,
+  "storage": {
+   "legacy": {
+    "prefix": "xmen_",
+    "format": "keymap-v1",
+    "cache": "pull-list-v2",
+    "skins": {
+     "field": "theme",
+     "map": {
+      "light": "pull",
+      "dark": "night"
+     }
+    }
+   }
+  },
+  "strictCredits": false,
+  "versionStart": 2,
+  "skins": [
+   "pull",
+   "paper",
+   "newsprint",
+   "night"
+  ],
+  "skin": "pull"
+ },
+ "deliverables": {
+  "workbook": false
+ },
+ "eras": [
+  {
+   "id": "foundations",
+   "name": "Foundations",
+   "rank": 5000,
+   "years": "1963–75",
+   "intro": "This time on X-Men: Professor Xavier gathers five gifted youngsters to master their mutant might, the misshapen Master of Magnetism plots his first moves against them, and a startling roster of strangers is about to storm the stage! From uniformed beginnings to a globe-spanning relaunch, the dream of peaceful coexistence between man and mutant takes its very first steps.",
+   "colour": "#A6791E"
+  },
+  {
+   "id": "claremont-era",
+   "name": "Claremont Era",
+   "rank": 5010,
+   "years": "1975–91",
+   "intro": "This time on X-Men: a scrappy international team assembles under Professor X, a cosmic force of fire and fury claims one of their own, and a future gone horribly wrong sends a warning racing back through time! Savage brawlers and secret assassins clash across a sixteen-year saga that turns outcasts into icons — Wolverine, Rogue, Gambit, and more — and redefines what a superhero team can be.",
+   "colour": "#A6303C"
+  },
+  {
+   "id": "the-90s",
+   "name": "The 90s",
+   "rank": 5020,
+   "years": "1991–2000",
+   "intro": "This time on X-Men: the best-selling comic book of all time splits the team in two, a young mercenary outfit trades in secrecy for shoulder pads and big guns, and a single ill-fated trip through time unravels reality itself! Sentinels loom, clones scheme, and an entire timeline turns to Apocalypse's iron rule — but heroes have a way of finding their way home.",
+   "colour": "#7B3F94"
+  },
+  {
+   "id": "morrison-and-the-2000s",
+   "name": "Morrison and the 2000s",
+   "rank": 5030,
+   "years": "2001–08",
+   "intro": "This time on X-Men: a bold new voice tears the team down to its bare essentials, a strange masked visitor changes everything from the shadows, and Xavier's own students turn against him from within! Genosha burns, a phoenix flame flickers back to life, and a single newborn baby becomes the most wanted mutant on Earth.",
+   "colour": "#2C6E8C"
+  },
+  {
+   "id": "utopia-era",
+   "name": "Utopia Era",
+   "rank": 5040,
+   "years": "2008–12",
+   "intro": "This time on X-Men: a rocky island off San Francisco becomes the last refuge of a dying species, a black-ops squad led by Cyclops does the killing nobody else will, and a child messiah holds the fate of every mutant yet to be born! Old friends fall, old wounds reopen, and the team's two greatest minds finally break apart — right before the Avengers come calling.",
+   "colour": "#1F7A5C"
+  },
+  {
+   "id": "bendis-to-ivx",
+   "name": "Bendis to IvX",
+   "rank": 5050,
+   "years": "2012–17",
+   "intro": "This time on X-Men: five teenage time-travelers arrive from the past to judge the adults they'll become, a beloved berserker meets an ending nobody saw coming, and a line-wide split sends the team down two very different paths! Secrets pile up, loyalties fracture, and a mysterious mist starts turning the very air into poison for every mutant on Earth.",
+   "colour": "#B08A1F"
+  },
+  {
+   "id": "resurrxion",
+   "name": "ResurrXion",
+   "rank": 5060,
+   "years": "2017–19",
+   "intro": "This time on X-Men: a rebuilding team splits its roster into gold and blue, old rivals learn to trust each other all over again, and a phoenix long thought lost stirs back to life! Small teams chase big dreams across a fractured line-up — until an entirely new reality, ruled by love and nothing else, swallows the whole cast.",
+   "colour": "#C0622A"
+  },
+  {
+   "id": "krakoa-era",
+   "name": "Krakoa Era",
+   "rank": 5070,
+   "years": "2019–24",
+   "intro": "This time on X-Men: Charles Xavier unveils a living island nation where mutants finally govern themselves, a trio of unbreakable protocols promises an end to death itself, and old enemies are handed seats at the table nobody expected! A golden age rises on Krakoa's shores — but paradise draws powerful enemies, and everything built here will be tested down to its roots.",
+   "colour": "#C21E6D"
+  },
+  {
+   "id": "from-the-ashes",
+   "name": "From the Ashes",
+   "rank": 5080,
+   "years": "2024–25",
+   "intro": "This time on X-Men: the dream of Krakoa lies in ashes, and two very different visions rise to take its place — Cyclops rallying a working-class strike team, and Rogue reopening the doors of a haunted mansion! Old ghosts and older grudges come knocking, and Charles Xavier winds up somewhere he never expected to be.",
+   "colour": "#9C4A3C"
+  },
+  {
+   "id": "age-of-revelation",
+   "name": "Age of Revelation (2025)",
+   "rank": 5090,
+   "intro": "This time on X-Men: gentle, unassuming Cypher accepts a mantle no one imagined he'd wear, a decade-spanning dark future unfolds ten years ahead of schedule, and every corner of mutantkind gets swept into the fight to take it back! Territories fall, rebellions rise, and the line between hero and Horseman blurs like never before.",
+   "colour": "#4A2E5C"
+  },
+  {
+   "id": "shadows-of-tomorrow",
+   "name": "Shadows of Tomorrow",
+   "rank": 5100,
+   "years": "2026–",
+   "intro": "This time on X-Men: the dust from Revelation settles, and a new normal starts to take shape across the line! Old teams find fresh footing, new faces stake their claim, and the long shadow of everything mutantkind has survived stretches over whatever comes next — the ongoing, unfinished story continues, one issue at a time.",
+   "colour": "#1C3A5E"
+  },
+  {
+   "id": "alt",
+   "name": "ALT",
+   "rank": 5110,
+   "colour": "#1C3A5E"
+  }
+ ],
+ "strands": [
+  "X-Men"
+ ],
+ "types": [
+  "MAIN",
+  "SPIN-OFF",
+  "SOLO",
+  "MINI",
+  "EVENT"
+ ],
+ "tiers": [
+  "Everything"
+ ],
+ "media": [
+  "comic"
+ ],
+ "creatorMononyms": [
+  "ACO",
+  "CAFU",
+  "ChrisCross",
+  "Gurihiru",
+  "Jock"
+ ],
+ "arcs": [
+  {
+   "id": "origin",
+   "name": "Origin",
+   "era": "foundations",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SOLO",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2001",
+   "blurb": "Decades before the mansion doors ever open, a feral boy in the Canadian wilderness discovers the claws — and the pain — that will one day make him Wolverine."
+  },
+  {
+   "id": "silver-age-debut",
+   "name": "Silver Age debut",
+   "era": "foundations",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "MAIN",
+   "mo": "O",
+   "tier": "Everything",
+   "importance": 2,
+   "quality": 2,
+   "year": "1963",
+   "blurb": "Professor Xavier's first five students — Cyclops, Marvel Girl, Beast, Angel, and Iceman — learn to master their gifts just as the Master of Magnetism declares war on the world that fears them."
+  },
+  {
+   "id": "silver-age-growth",
+   "name": "Silver Age growth",
+   "era": "foundations",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "MAIN",
+   "mo": "O",
+   "tier": "Everything",
+   "importance": 1,
+   "quality": 2,
+   "year": "1966",
+   "blurb": "New faces and stranger foes keep finding their way to Xavier's mansion, widening the young team's world one Silver Age adventure at a time."
+  },
+  {
+   "id": "thomas-adams-peak",
+   "name": "Thomas-Adams peak",
+   "era": "foundations",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "MAIN",
+   "mo": "O",
+   "tier": "Everything",
+   "importance": 2,
+   "quality": 3,
+   "year": "1968",
+   "blurb": "A bold new creative team pushes the young team's adventures to their moodiest, most ambitious heights yet — right before the lights nearly go out for good."
+  },
+  {
+   "id": "silver-age-annuals",
+   "name": "Silver Age annuals",
+   "era": "foundations",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "MAIN",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "1970",
+   "blurb": "Extra-sized annual outings send the original team up against bigger threats and stranger worlds than their regular issues could hold."
+  },
+  {
+   "id": "reprint-years",
+   "name": "Reprint years",
+   "era": "foundations",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "MAIN",
+   "mo": "O",
+   "tier": "Everything",
+   "importance": 1,
+   "quality": 1,
+   "year": "1970",
+   "blurb": "With new stories on hiatus, these reprint issues keep the original team's early adventures in circulation — safe to skip without missing a beat."
+  },
+  {
+   "id": "the-hidden-years-retro-fill-in",
+   "name": "The Hidden Years (retro fill-in)",
+   "era": "foundations",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "MAIN",
+   "mo": "O",
+   "tier": "Everything",
+   "importance": 1,
+   "quality": 3,
+   "year": "1999",
+   "blurb": "Decades later, a fill-in series finally answers the question every reader had: what were the original X-Men doing between cancellation and their All-New relaunch?"
+  },
+  {
+   "id": "all-new-all-different",
+   "name": "All-New All-Different",
+   "era": "foundations",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "MAIN",
+   "mo": "M",
+   "tier": "Everything",
+   "year": "1975",
+   "blurb": "A rescue mission to a living island brings together an international roster of strangers who will save the original team — and then replace them for good."
+  },
+  {
+   "id": "second-genesis",
+   "name": "Second Genesis",
+   "era": "claremont-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "MAIN",
+   "mo": "M",
+   "tier": "Everything",
+   "importance": 4,
+   "quality": 4,
+   "year": "1975",
+   "blurb": "Storm, Nightcrawler, Colossus, and a gruff Canadian named Wolverine join forces for the first time, kicking off the sixteen-year run that makes Chris Claremont's name synonymous with the X-Men."
+  },
+  {
+   "id": "the-phoenix-saga",
+   "name": "The Phoenix Saga",
+   "era": "claremont-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "MAIN",
+   "mo": "M",
+   "tier": "Everything",
+   "importance": 5,
+   "quality": 4,
+   "year": "1976",
+   "blurb": "Jean Grey pilots the team home through a wall of solar radiation and comes back reborn as the Phoenix — a power with no ceiling, and no one yet knows how dangerous that might be."
+  },
+  {
+   "id": "byrne-era-begins-world-tour",
+   "name": "Byrne era begins / world tour",
+   "era": "claremont-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "MAIN",
+   "mo": "M",
+   "tier": "Everything",
+   "importance": 3,
+   "quality": 4,
+   "year": "1978",
+   "blurb": "John Byrne joins as artist and the team sets off across the globe, sharpening the character work that will carry the book into its greatest stories."
+  },
+  {
+   "id": "proteus-saga",
+   "name": "Proteus Saga",
+   "era": "claremont-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "MAIN",
+   "mo": "O",
+   "tier": "Everything",
+   "importance": 3,
+   "quality": 4,
+   "year": "1979",
+   "blurb": "A reality-warping mutant escapes confinement and starts unraveling the world around him, and only the X-Men stand between Proteus and total collapse."
+  },
+  {
+   "id": "uncanny-annuals",
+   "name": "Uncanny annuals",
+   "era": "claremont-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "MAIN",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "1979",
+   "blurb": "Extra-sized annual outings pit the team against cosmic mischief-makers, ancient threats, and — memorably — an entire nursery of X-Babies."
+  },
+  {
+   "id": "the-dark-phoenix-saga",
+   "name": "The Dark Phoenix Saga",
+   "era": "claremont-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "MAIN",
+   "mo": "M",
+   "tier": "Everything",
+   "importance": 5,
+   "quality": 5,
+   "year": "1980",
+   "blurb": "The power that remade Jean Grey begins remaking her mind, and the team that loves her most may be the only ones who can stop what she's about to become."
+  },
+  {
+   "id": "days-of-future-past",
+   "name": "Days of Future Past",
+   "era": "claremont-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "MAIN",
+   "mo": "M",
+   "tier": "Everything",
+   "importance": 5,
+   "quality": 5,
+   "year": "1981",
+   "blurb": "A grim tomorrow ruled by Sentinels sends a desperate warning racing back through time — and the X-Men get exactly one chance to keep that future from ever happening."
+  },
+  {
+   "id": "post-byrne-stretch",
+   "name": "Post-Byrne stretch",
+   "era": "claremont-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "MAIN",
+   "mo": "O",
+   "tier": "Everything",
+   "importance": 2,
+   "quality": 3,
+   "year": "1981",
+   "blurb": "With Byrne gone, the team regroups and even brings an old enemy in from the cold, as Magneto's long war against humanity starts, unexpectedly, to bend toward peace."
+  },
+  {
+   "id": "rogue-debuts-elsewhere",
+   "name": "Rogue debuts (elsewhere)",
+   "era": "claremont-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "MINI",
+   "mo": "O",
+   "tier": "Everything",
+   "importance": 3,
+   "quality": 4,
+   "year": "1981",
+   "blurb": "A power-stealing Southern belle makes her first strike against Ms. Marvel — long before she'll need the X-Men's help to control what she took."
+  },
+  {
+   "id": "the-brood-saga",
+   "name": "The Brood Saga",
+   "era": "claremont-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "MAIN",
+   "mo": "M",
+   "tier": "Everything",
+   "importance": 3,
+   "quality": 4,
+   "year": "1982",
+   "blurb": "A rescue mission in deep space turns into a body-horror nightmare, and the New Mutants join the fold just in time to help clean up the wreckage back home."
+  },
+  {
+   "id": "wolverine-goes-solo",
+   "name": "Wolverine goes solo",
+   "era": "claremont-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SOLO",
+   "mo": "M",
+   "tier": "Everything",
+   "importance": 4,
+   "quality": 5,
+   "year": "1982",
+   "blurb": "Logan heads undercover to Madripoor, and Wolverine's first solo outing proves there's a whole lot more to the man than his claws."
+  },
+  {
+   "id": "new-mutants-founded",
+   "name": "New Mutants founded",
+   "era": "claremont-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SPIN-OFF",
+   "mo": "O",
+   "tier": "Everything",
+   "importance": 3,
+   "quality": 3,
+   "year": "1982",
+   "blurb": "Professor X starts a brand-new class of students, proving the dream doesn't end with just one team of X-Men."
+  },
+  {
+   "id": "morlocks-and-madelyne",
+   "name": "Morlocks and Madelyne",
+   "era": "claremont-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "MAIN",
+   "mo": "O",
+   "tier": "Everything",
+   "importance": 3,
+   "quality": 3,
+   "year": "1983",
+   "blurb": "A tunnel-dwelling society of outcast mutants surfaces from beneath New York, right as a mysterious redhead who looks an awful lot like Jean Grey enters Scott Summers' life."
+  },
+  {
+   "id": "rogue-joins-japan",
+   "name": "Rogue joins / Japan",
+   "era": "claremont-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "MAIN",
+   "mo": "M",
+   "tier": "Everything",
+   "importance": 4,
+   "quality": 4,
+   "year": "1983",
+   "blurb": "Rogue defects from the Brotherhood to join her former enemies, and a wedding halfway across the world gets violently interrupted before the vows are even said."
+  },
+  {
+   "id": "secret-wars",
+   "name": "Secret Wars",
+   "era": "claremont-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "importance": 2,
+   "quality": 3,
+   "year": "1984",
+   "blurb": "Pulled across the galaxy by a mysterious Beyonder, the X-Men side with Magneto against Earth's mightiest heroes on a patchwork Battleworld built for one purpose: war."
+  },
+  {
+   "id": "demon-bear-saga",
+   "name": "Demon Bear Saga",
+   "era": "claremont-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SPIN-OFF",
+   "mo": "O",
+   "tier": "Everything",
+   "importance": 2,
+   "quality": 5,
+   "year": "1984",
+   "blurb": "A New Mutant's nightmares take terrifying physical form in one of the most visually daring stories the young team will ever face."
+  },
+  {
+   "id": "forge-and-lifedeath",
+   "name": "Forge and LifeDeath",
+   "era": "claremont-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "MAIN",
+   "mo": "M",
+   "tier": "Everything",
+   "importance": 4,
+   "quality": 4,
+   "year": "1984",
+   "blurb": "A brilliant, guilt-ridden inventor named Forge enters Storm's life right as her powers vanish — and rebuilding herself without them may be the hardest fight she's ever faced."
+  },
+  {
+   "id": "new-mutants-annuals",
+   "name": "New Mutants annuals",
+   "era": "claremont-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SPIN-OFF",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "1984",
+   "blurb": "Extra-sized annual adventures send the New Mutants up against threats too big for a single issue — and introduce a ninja assassin who'll matter a great deal later."
+  },
+  {
+   "id": "kitty-pryde-and-wolverine",
+   "name": "Kitty Pryde and Wolverine",
+   "era": "claremont-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "MINI",
+   "mo": "O",
+   "tier": "Everything",
+   "importance": 2,
+   "quality": 4,
+   "year": "1984",
+   "blurb": "Logan takes young Kitty Pryde to Japan to save her from a cult of ninjas, and Shadowcat earns both her hero name and a lifelong bond with the best there is at what he does."
+  },
+  {
+   "id": "legion-and-the-road-to-the-massacre",
+   "name": "Legion and the road to the Massacre",
+   "era": "claremont-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SPIN-OFF",
+   "mo": "O",
+   "tier": "Everything",
+   "importance": 3,
+   "quality": 4,
+   "year": "1985",
+   "blurb": "Xavier's unstable, reality-warping son enters the picture, as the New Mutants brush up against a Beyonder-fueled crisis on the way to the X-books' darkest year yet."
+  },
+  {
+   "id": "trial-of-magneto-road-to-the-massacre",
+   "name": "Trial of Magneto / road to the Massacre",
+   "era": "claremont-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "MAIN",
+   "mo": "M",
+   "tier": "Everything",
+   "year": "1985",
+   "blurb": "Magneto stands trial for crimes committed long before he sought peace, a dying Xavier makes an astonishing choice about who should run his school, and a certain infant makes his first appearance in the nursery."
+  },
+  {
+   "id": "secret-wars-ii-tie-ins",
+   "name": "Secret Wars II tie-ins",
+   "era": "claremont-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "importance": 1,
+   "quality": 2,
+   "year": "1986",
+   "blurb": "The godlike Beyonder returns to Earth for a second helping of cosmic mischief, and this time it's the New Mutants who get caught in the blast radius."
+  },
+  {
+   "id": "asgardian-wars",
+   "name": "Asgardian Wars",
+   "era": "claremont-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "MINI",
+   "mo": "O",
+   "tier": "Everything",
+   "importance": 2,
+   "quality": 4,
+   "year": "1985",
+   "blurb": "A trip to Asgard pits the X-Men and Alpha Flight against gods and giants, in a lavishly illustrated adventure far from Xavier's mansion."
+  },
+  {
+   "id": "x-factor-forms",
+   "name": "X-Factor forms",
+   "era": "claremont-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SPIN-OFF",
+   "mo": "O",
+   "tier": "Everything",
+   "importance": 4,
+   "quality": 3,
+   "year": "1986",
+   "blurb": "The original five X-Men reunite as X-Factor — posing as mutant hunters to secretly protect the very mutants they're 'capturing' — while Jean Grey's shocking return from the dead changes everything."
+  },
+  {
+   "id": "x-factor-annuals",
+   "name": "X-Factor annuals",
+   "era": "claremont-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SPIN-OFF",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "1986",
+   "blurb": "Extra-sized team-ups send the original five up against threats worthy of an annual-sized page count."
+  },
+  {
+   "id": "mutant-massacre",
+   "name": "Mutant Massacre",
+   "era": "claremont-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "M",
+   "tier": "Everything",
+   "importance": 5,
+   "quality": 4,
+   "year": "1986",
+   "blurb": "The Marauders descend on the Morlock tunnels with orders to kill everyone inside, and the X-Men arrive too late to stop a slaughter that will haunt the team for years."
+  },
+  {
+   "id": "aftermath-and-outback-setup",
+   "name": "Aftermath and Outback setup",
+   "era": "claremont-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "MAIN",
+   "mo": "O",
+   "tier": "Everything",
+   "importance": 3,
+   "quality": 3,
+   "year": "1987",
+   "blurb": "Shaken by the Massacre, the team regroups under a mysterious new benefactor — even as a genetically engineered mastermind starts pulling strings from the shadows."
+  },
+  {
+   "id": "excalibur-launches",
+   "name": "Excalibur launches",
+   "era": "claremont-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SPIN-OFF",
+   "mo": "O",
+   "tier": "Everything",
+   "importance": 2,
+   "quality": 4,
+   "year": "1988",
+   "blurb": "Presumed-dead X-Men Nightcrawler and Shadowcat wash up in England and assemble a scrappy new team with Captain Britain and Meggan — proof the dream survives even when the mansion doesn't."
+  },
+  {
+   "id": "fall-of-the-mutants-new-mutants",
+   "name": "Fall of the Mutants: New Mutants",
+   "era": "claremont-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "importance": 3,
+   "quality": 3,
+   "year": "1988",
+   "blurb": "As the world turns against mutantkind all at once, the New Mutants pay a higher price than a team this young should ever have to."
+  },
+  {
+   "id": "fall-of-the-mutants-x-men",
+   "name": "Fall of the Mutants: X-Men",
+   "era": "claremont-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "M",
+   "tier": "Everything",
+   "importance": 4,
+   "quality": 4,
+   "year": "1988",
+   "blurb": "Publicly 'killed' on live television by a demon-lord, the X-Men are reborn in secret — free, for the first time in years, to disappear from the world's radar entirely."
+  },
+  {
+   "id": "fall-of-the-mutants-x-factor",
+   "name": "Fall of the Mutants: X-Factor",
+   "era": "claremont-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "M",
+   "tier": "Everything",
+   "importance": 4,
+   "quality": 4,
+   "year": "1988",
+   "blurb": "Warren Worthington's darkest hour transforms him into Archangel, Horseman of Death, in a storyline whose echoes reach decades into Apocalypse's mythology."
+  },
+  {
+   "id": "genosha",
+   "name": "Genosha",
+   "era": "claremont-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "MAIN",
+   "mo": "M",
+   "tier": "Everything",
+   "importance": 4,
+   "quality": 4,
+   "year": "1988",
+   "blurb": "The X-Men uncover a nation built on mutant slavery, and Genosha becomes the ugliest mirror the team has ever been forced to look into."
+  },
+  {
+   "id": "wolverine-patch-in-madripoor",
+   "name": "Wolverine: Patch in Madripoor",
+   "era": "claremont-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SOLO",
+   "mo": "O",
+   "tier": "Everything",
+   "importance": 2,
+   "quality": 3,
+   "year": "1988",
+   "blurb": "Logan's very first solo ongoing sends him deep undercover in Madripoor's criminal underworld — claws sheathed, instincts as sharp as ever."
+  },
+  {
+   "id": "inferno",
+   "name": "Inferno",
+   "era": "claremont-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "M",
+   "tier": "Everything",
+   "importance": 4,
+   "quality": 4,
+   "year": "1988",
+   "blurb": "New York's demons come out to play as the Goblin Queen's true identity is revealed, and Madelyne Pryor's tragic unraveling threatens to consume everyone Scott Summers has ever loved."
+  },
+  {
+   "id": "outback-dissolution",
+   "name": "Outback dissolution",
+   "era": "claremont-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "MAIN",
+   "mo": "O",
+   "tier": "Everything",
+   "importance": 3,
+   "quality": 3,
+   "year": "1989",
+   "blurb": "A dazzling new mutant named Jubilee stumbles into the team's orbit right as the worn-down, hunted X-Men walk through the mystical Siege Perilous and scatter to the winds."
+  },
+  {
+   "id": "acts-of-vengeance-ninja-psylocke",
+   "name": "Acts of Vengeance / ninja Psylocke",
+   "era": "claremont-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "MAIN",
+   "mo": "O",
+   "tier": "Everything",
+   "importance": 3,
+   "quality": 4,
+   "year": "1989",
+   "blurb": "A line-wide villain team-up catches the X-Men in the crossfire, and Psylocke emerges from the chaos reborn in a body — and a fighting style — nobody expected."
+  },
+  {
+   "id": "cable-arrives",
+   "name": "Cable arrives",
+   "era": "claremont-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SPIN-OFF",
+   "mo": "M",
+   "tier": "Everything",
+   "importance": 4,
+   "quality": 3,
+   "year": "1990",
+   "blurb": "A gun-toting soldier from a war-torn future crashes into the New Mutants' lives, and Cable's arrival reshapes the team, and the entire X-line, for a generation."
+  },
+  {
+   "id": "gambit-and-the-rebuild",
+   "name": "Gambit and the rebuild",
+   "era": "claremont-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "MAIN",
+   "mo": "O",
+   "tier": "Everything",
+   "importance": 3,
+   "quality": 4,
+   "year": "1990",
+   "blurb": "A charming Cajun thief with a mysterious past joins the rebuilding team, as the X-Men slowly climb back from the losses of the Outback years."
+  },
+  {
+   "id": "x-tinction-agenda",
+   "name": "X-Tinction Agenda",
+   "era": "claremont-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "M",
+   "tier": "Everything",
+   "importance": 4,
+   "quality": 4,
+   "year": "1990",
+   "blurb": "Genosha's mutant-hating regime strikes at the X-Men's newest generation, and old teams reunite to bring their students home by any means necessary."
+  },
+  {
+   "id": "wolverine-patch-and-beyond",
+   "name": "Wolverine: Patch and beyond",
+   "era": "claremont-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SOLO",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "1989",
+   "blurb": "Logan's solo adventures deepen as old enemies and older secrets from his past keep finding him, no matter how far undercover he goes."
+  },
+  {
+   "id": "deadpool-debuts",
+   "name": "Deadpool debuts",
+   "era": "claremont-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SPIN-OFF",
+   "mo": "M",
+   "tier": "Everything",
+   "importance": 4,
+   "quality": 3,
+   "year": "1991",
+   "blurb": "A scarred, motor-mouthed mercenary crashes into the New Mutants' world for the first time — nobody involved yet realizes how big a star Deadpool is about to become."
+  },
+  {
+   "id": "weapon-x",
+   "name": "Weapon X",
+   "era": "claremont-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SOLO",
+   "mo": "O",
+   "tier": "Everything",
+   "importance": 3,
+   "quality": 5,
+   "year": "1991",
+   "blurb": "The brutal, wordless story of how a man became a weapon — the adamantium origin, told at last, in Wolverine's darkest and most essential tale."
+  },
+  {
+   "id": "excalibur-annuals",
+   "name": "Excalibur annuals",
+   "era": "claremont-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SPIN-OFF",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "1991",
+   "blurb": "An extra-sized outing gives Britain's scrappiest super-team room to stretch beyond their usual pages."
+  },
+  {
+   "id": "muir-island-saga",
+   "name": "Muir Island Saga",
+   "era": "claremont-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "importance": 3,
+   "quality": 3,
+   "year": "1991",
+   "blurb": "The Shadow King's psychic grip on Muir Island is finally broken, freeing Charles Xavier from his wheelchair and clearing the deck for the biggest X-Men relaunch yet."
+  },
+  {
+   "id": "x-force-launch",
+   "name": "X-Force launch",
+   "era": "claremont-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SPIN-OFF",
+   "mo": "M",
+   "tier": "Everything",
+   "year": "1991",
+   "blurb": "The New Mutants graduate into something harder-edged and more dangerous, as Cable rebrands the team X-Force for a new decade of mutant action."
+  },
+  {
+   "id": "weapon-x-the-90s",
+   "name": "Weapon X",
+   "era": "the-90s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SOLO",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "1991",
+   "blurb": "Fragments of Logan's shattered memory keep surfacing throughout Marvel Comics Presents, piecing together the adamantium nightmare one issue at a time."
+  },
+  {
+   "id": "uncanny-annuals-the-90s",
+   "name": "Uncanny annuals",
+   "era": "the-90s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "MAIN",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "1991",
+   "blurb": "An extra-sized annual outing closes out the Claremont era's tradition of Kings-and-Queens-sized stakes."
+  },
+  {
+   "id": "mutant-genesis",
+   "name": "Mutant Genesis",
+   "era": "the-90s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "MAIN",
+   "mo": "M",
+   "tier": "Everything",
+   "importance": 5,
+   "quality": 4,
+   "year": "1991",
+   "blurb": "Jim Lee's blockbuster relaunch splits the roster into Blue and Gold strike teams — and becomes the best-selling comic book of all time."
+  },
+  {
+   "id": "x-force-launch-the-90s",
+   "name": "X-Force launch",
+   "era": "the-90s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SPIN-OFF",
+   "mo": "M",
+   "tier": "Everything",
+   "importance": 3,
+   "quality": 3,
+   "year": "1991",
+   "blurb": "Cable's paramilitary young guns hit the ground running, trading in the New Mutants' classroom for gunmetal and attitude."
+  },
+  {
+   "id": "wolverine-patch-and-beyond-the-90s",
+   "name": "Wolverine: Patch and beyond",
+   "era": "the-90s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SOLO",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "1990",
+   "blurb": "Logan's solo book digs deeper into his shadowy past, pitting him against old rivals like Sabretooth in some of the character's defining showdowns."
+  },
+  {
+   "id": "excalibur-alan-davis-era",
+   "name": "Excalibur: Alan Davis era",
+   "era": "the-90s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SPIN-OFF",
+   "mo": "O",
+   "tier": "Everything",
+   "importance": 2,
+   "quality": 4,
+   "year": "1991",
+   "blurb": "Britain's most British super-team keeps the dream alive with equal parts swashbuckling adventure and off-kilter humor."
+  },
+  {
+   "id": "x-factor-government-team",
+   "name": "X-Factor: government team",
+   "era": "the-90s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SPIN-OFF",
+   "mo": "O",
+   "tier": "Everything",
+   "importance": 2,
+   "quality": 4,
+   "year": "1991",
+   "blurb": "A brand-new roster reinvents X-Factor as a government-sanctioned team under Peter David's beloved, character-driven run."
+  },
+  {
+   "id": "bishop-arrives",
+   "name": "Bishop arrives",
+   "era": "the-90s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "MAIN",
+   "mo": "O",
+   "tier": "Everything",
+   "importance": 3,
+   "quality": 3,
+   "year": "1991",
+   "blurb": "A hard-edged lawman from a devastated future crosses the timestream in pursuit of a traitor — and stays to become one of the team's most dependable soldiers."
+  },
+  {
+   "id": "excalibur-annuals-the-90s",
+   "name": "Excalibur annuals",
+   "era": "the-90s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SPIN-OFF",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "1991",
+   "blurb": "Extra-sized outings keep the team's offbeat charm running at annual scale."
+  },
+  {
+   "id": "omega-red-and-wolverines-past",
+   "name": "Omega Red and Wolverine's past",
+   "era": "the-90s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "MAIN",
+   "mo": "O",
+   "tier": "Everything",
+   "importance": 3,
+   "quality": 4,
+   "year": "1992",
+   "blurb": "A Soviet super-soldier with a very personal grudge digs into Wolverine's Cold War history — and doesn't much care what it costs to settle the score."
+  },
+  {
+   "id": "uncanny-x-men-annuals",
+   "name": "Uncanny X-Men annuals",
+   "era": "the-90s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "MAIN",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "1992",
+   "blurb": "The flagship title's annual tradition rolls on, swinging for bigger stakes than a regular month allows."
+  },
+  {
+   "id": "x-factor-annuals-the-90s",
+   "name": "X-Factor annuals",
+   "era": "the-90s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SPIN-OFF",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "1992",
+   "blurb": "X-Factor's own annual outings keep pace with the team's government-sanctioned adventures."
+  },
+  {
+   "id": "x-force-annuals",
+   "name": "X-Force annuals",
+   "era": "the-90s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SPIN-OFF",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "1992",
+   "blurb": "X-Force takes its mayhem to annual-sized scope — including the first appearance of a rogue's gallery regular."
+  },
+  {
+   "id": "x-men-1991-annuals",
+   "name": "X-Men (1991) annuals",
+   "era": "the-90s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "MAIN",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "1992",
+   "blurb": "The flagship's sister title gets its own annual-sized spotlight, including a fateful first meeting with a certain Cutioner."
+  },
+  {
+   "id": "x-cutioners-song",
+   "name": "X-Cutioner's Song",
+   "era": "the-90s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "importance": 3,
+   "quality": 3,
+   "year": "1992",
+   "blurb": "A mysterious sniper guns down Xavier in cold blood, and the hunt for the shooter drags four teams into Cable and Stryfe's oldest, bitterest secret."
+  },
+  {
+   "id": "cable-solo",
+   "name": "Cable solo",
+   "era": "the-90s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SOLO",
+   "mo": "O",
+   "tier": "Everything",
+   "importance": 1,
+   "quality": 2,
+   "year": "1993",
+   "blurb": "Cable steps out from X-Force's shadow into his own title, and the Askani legacy behind his soldier's discipline finally starts to unspool."
+  },
+  {
+   "id": "illyana-and-the-legacy-virus",
+   "name": "Illyana and the Legacy Virus",
+   "era": "the-90s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "MAIN",
+   "mo": "O",
+   "tier": "Everything",
+   "importance": 3,
+   "quality": 3,
+   "year": "1993",
+   "blurb": "A mysterious plague with no cure begins claiming mutant lives, starting with one no one expected to lose so soon."
+  },
+  {
+   "id": "fatal-attractions",
+   "name": "Fatal Attractions",
+   "era": "the-90s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "M",
+   "tier": "Everything",
+   "importance": 5,
+   "quality": 4,
+   "year": "1993",
+   "blurb": "Magneto's long-simmering rage finally boils over in an act of violence against Wolverine so brutal it changes the shape of the entire X-line."
+  },
+  {
+   "id": "scott-and-jean-wed",
+   "name": "Scott and Jean wed",
+   "era": "the-90s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "MAIN",
+   "mo": "O",
+   "tier": "Everything",
+   "importance": 3,
+   "quality": 3,
+   "year": "1994",
+   "blurb": "After more false starts than anyone can count, Cyclops and Jean Grey finally make it down the aisle."
+  },
+  {
+   "id": "phalanx-covenant",
+   "name": "Phalanx Covenant",
+   "era": "the-90s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "importance": 3,
+   "quality": 3,
+   "year": "1994",
+   "blurb": "A techno-organic hive mind hunts mutantkind's next generation, and a scattered group of teenagers with nowhere else to go finds a new home in the process."
+  },
+  {
+   "id": "generation-x",
+   "name": "Generation X",
+   "era": "the-90s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SPIN-OFF",
+   "mo": "O",
+   "tier": "Everything",
+   "importance": 2,
+   "quality": 4,
+   "year": "1994",
+   "blurb": "Emma Frost trades her Hellfire Club colors for a faculty badge, mentoring a fresh class of students with a decidedly '90s edge."
+  },
+  {
+   "id": "legion-quest",
+   "name": "Legion Quest",
+   "era": "the-90s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "M",
+   "tier": "Everything",
+   "importance": 4,
+   "quality": 3,
+   "year": "1995",
+   "blurb": "A desperate trip into the past to save one troubled young man's soul goes catastrophically wrong — and reality itself pays the price."
+  },
+  {
+   "id": "age-of-apocalypse",
+   "name": "Age of Apocalypse",
+   "era": "alt",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "importance": 3,
+   "quality": 5,
+   "year": "1995",
+   "blurb": "With Xavier erased from history, Apocalypse rules an unrecognizable world — and a scattered handful of survivors must find a way to set the timeline right."
+  },
+  {
+   "id": "return-and-sabretooth",
+   "name": "Return and Sabretooth",
+   "era": "the-90s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "MAIN",
+   "mo": "O",
+   "tier": "Everything",
+   "importance": 2,
+   "quality": 3,
+   "year": "1995",
+   "blurb": "The 616 timeline reassembles itself, and the team barely has time to catch its breath before old grudges — and Sabretooth's claws — come calling again."
+  },
+  {
+   "id": "x-man",
+   "name": "X-Man",
+   "era": "the-90s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SOLO",
+   "mo": "O",
+   "tier": "Everything",
+   "importance": 1,
+   "quality": 2,
+   "year": "1995",
+   "blurb": "An Age of Apocalypse survivor finds himself stranded in an unfamiliar world, wielding power that terrifies even him."
+  },
+  {
+   "id": "cable-nicieza-and-loeb",
+   "name": "Cable: Nicieza and Loeb",
+   "era": "the-90s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SOLO",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "1995",
+   "blurb": "Cable's solo adventures keep pace with the fallout of Genosha and the deepening war against the Legacy Virus."
+  },
+  {
+   "id": "wolverine-bone-claws-and-back",
+   "name": "Wolverine: bone claws and back",
+   "era": "the-90s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SOLO",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "1995",
+   "blurb": "Logan's healing factor and memory both take a beating, as revelations about what's really under his skin start rewriting everything readers thought they knew."
+  },
+  {
+   "id": "generation-x-annuals",
+   "name": "Generation X annuals",
+   "era": "the-90s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SPIN-OFF",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "1995",
+   "blurb": "An extra-sized outing gives Xavier's youngest class room to test their powers against bigger threats."
+  },
+  {
+   "id": "onslaught",
+   "name": "Onslaught",
+   "era": "the-90s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "importance": 3,
+   "quality": 3,
+   "year": "1996",
+   "blurb": "A psychic entity born from Xavier's darkest impulses declares war on humanity, and the fallout will seemingly cost the Avengers and Fantastic Four their lives."
+  },
+  {
+   "id": "x-man-annuals",
+   "name": "X-Man annuals",
+   "era": "the-90s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SPIN-OFF",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "1997",
+   "blurb": "Nate Grey's solo adventures get their own extra-sized outings, expanding his uneasy life in an unfamiliar world."
+  },
+  {
+   "id": "deadpool-joe-kelly-run",
+   "name": "Deadpool: Joe Kelly run",
+   "era": "the-90s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SOLO",
+   "mo": "O",
+   "tier": "Everything",
+   "importance": 2,
+   "quality": 5,
+   "year": "1997",
+   "blurb": "Deadpool finally lands a solo ongoing worthy of the character, and Joe Kelly's run cracks open the heart hiding under all that motor-mouthed chaos."
+  },
+  {
+   "id": "operation-zero-tolerance",
+   "name": "Operation: Zero Tolerance",
+   "era": "the-90s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "importance": 2,
+   "quality": 3,
+   "year": "1997",
+   "blurb": "A shadowy anti-mutant task force led by the enigmatic Bastion launches an all-out purge — and no corner of the X-line is safe from the crackdown."
+  },
+  {
+   "id": "cable-ladronn-and-robinson",
+   "name": "Cable: Ladronn and Robinson",
+   "era": "the-90s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SOLO",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "1997",
+   "blurb": "Cable's soldier's war against the Legacy Virus and its architects grinds on, propelled by some of the era's most striking artwork."
+  },
+  {
+   "id": "seagle-and-kelly-era",
+   "name": "Seagle and Kelly era",
+   "era": "the-90s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "MAIN",
+   "mo": "O",
+   "tier": "Everything",
+   "importance": 2,
+   "quality": 3,
+   "year": "1997",
+   "blurb": "The flagship title heads into leaner, stranger territory, unraveling a long-buried secret about the Mutant Massacre along the way."
+  },
+  {
+   "id": "x-men-annuals",
+   "name": "X-Men annuals",
+   "era": "the-90s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "MAIN",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "1998",
+   "blurb": "The sister flagship's own annual tradition rounds out the decade with extra-sized stakes."
+  },
+  {
+   "id": "magneto-war",
+   "name": "Magneto War",
+   "era": "the-90s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "1999",
+   "blurb": "Magneto seizes control of Genosha once and for all, forcing the X-Men to reckon with their oldest enemy as head of state."
+  },
+  {
+   "id": "magneto-war-and-genosha-handover",
+   "name": "Magneto War and Genosha handover",
+   "era": "the-90s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "MINI",
+   "mo": "O",
+   "tier": "Everything",
+   "importance": 3,
+   "quality": 3,
+   "year": "1999",
+   "blurb": "The United Nations formally cedes Genosha to Magneto's rule, and the island nation's uneasy new era begins."
+  },
+  {
+   "id": "deadpool-gischler-and-beyond",
+   "name": "Deadpool: Gischler and beyond",
+   "era": "the-90s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SOLO",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "1999",
+   "blurb": "Deadpool's solo chaos rolls on through the turn of the millennium, needling the entire Marvel Universe along the way."
+  },
+  {
+   "id": "apocalypse-the-twelve",
+   "name": "Apocalypse: The Twelve",
+   "era": "the-90s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "importance": 2,
+   "quality": 2,
+   "year": "2000",
+   "blurb": "Apocalypse makes his boldest play yet, gathering twelve of mutantkind's most powerful to fuel a ritual only he fully understands."
+  },
+  {
+   "id": "wolverine-rucka-and-way",
+   "name": "Wolverine: Rucka and Way",
+   "era": "the-90s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SOLO",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "1999",
+   "blurb": "A new creative direction puts Logan back on the streets, chasing down mysteries with a harder, grittier edge."
+  },
+  {
+   "id": "cable-soldier-x-lead-in",
+   "name": "Cable: Soldier X lead-in",
+   "era": "the-90s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SOLO",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2000",
+   "blurb": "Cable's ongoing war heads toward a rebrand, closing out this volume's numbering on the way to Soldier X."
+  },
+  {
+   "id": "claremonts-revolution",
+   "name": "Claremont's Revolution",
+   "era": "the-90s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "MAIN",
+   "mo": "O",
+   "tier": "Everything",
+   "importance": 1,
+   "quality": 2,
+   "year": "2000",
+   "blurb": "Chris Claremont makes a surprise return to the franchise he built, steering the flagship team through a bold, divisive new direction."
+  },
+  {
+   "id": "search-for-cyclops",
+   "name": "Search for Cyclops",
+   "era": "the-90s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "MINI",
+   "mo": "O",
+   "tier": "Everything",
+   "importance": 2,
+   "quality": 2,
+   "year": "2000",
+   "blurb": "With Scott Summers missing and possibly possessed, the team races to track him down before Apocalypse's influence finishes what it started."
+  },
+  {
+   "id": "uncanny-casey-and-austen-years",
+   "name": "Uncanny: Casey and Austen years",
+   "era": "the-90s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "MAIN",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2001",
+   "blurb": "The flagship coasts through a long, divisive stretch — reliably skippable, but never quite boring."
+  },
+  {
+   "id": "x-treme-x-men",
+   "name": "X-Treme X-Men",
+   "era": "morrison-and-the-2000s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SPIN-OFF",
+   "mo": "O",
+   "tier": "Everything",
+   "importance": 2,
+   "quality": 3,
+   "year": "2001",
+   "blurb": "Storm leads a globe-trotting splinter squad on the hunt for Destiny's prophetic diaries — and the secrets inside them prove worth killing for."
+  },
+  {
+   "id": "deadpool-gischler-and-beyond-morrison-and-the-2000s",
+   "name": "Deadpool: Gischler and beyond",
+   "era": "morrison-and-the-2000s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SOLO",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2001",
+   "blurb": "Deadpool's first ongoing volume winds toward its finale, still finding new ways to be the funniest, saddest book on the stands."
+  },
+  {
+   "id": "cable-soldier-x-lead-in-morrison-and-the-2000s",
+   "name": "Cable: Soldier X lead-in",
+   "era": "morrison-and-the-2000s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SOLO",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2001",
+   "blurb": "Cable's rebrand as Soldier X closes out the volume, sending the soldier further from the X-line than he's ever gone."
+  },
+  {
+   "id": "e-is-for-extinction",
+   "name": "E Is for Extinction",
+   "era": "morrison-and-the-2000s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "MAIN",
+   "mo": "M",
+   "tier": "Everything",
+   "importance": 5,
+   "quality": 5,
+   "year": "2001",
+   "blurb": "A new voice takes the wheel and immediately raises the stakes to genocide, as Genosha's destruction reshapes the entire mutant world overnight."
+  },
+  {
+   "id": "x-force-becomes-x-statix",
+   "name": "X-Force becomes X-Statix",
+   "era": "morrison-and-the-2000s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SPIN-OFF",
+   "mo": "O",
+   "tier": "Everything",
+   "importance": 1,
+   "quality": 4,
+   "year": "2001",
+   "blurb": "A fame-hungry, reality-TV mutant squad claws for ratings as much as survival — and in this book, nobody's safety is guaranteed by their popularity."
+  },
+  {
+   "id": "wolverine-rucka-and-way-morrison-and-the-2000s",
+   "name": "Wolverine: Rucka and Way",
+   "era": "morrison-and-the-2000s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SOLO",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2000",
+   "blurb": "Logan's solo book keeps its street-level grit, chasing conspiracies that hit closer to home than usual."
+  },
+  {
+   "id": "uncanny-casey-and-austen-years-morrison-and-the-2000s",
+   "name": "Uncanny: Casey and Austen years",
+   "era": "morrison-and-the-2000s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "MAIN",
+   "mo": "O",
+   "tier": "Everything",
+   "importance": 1,
+   "quality": 1,
+   "year": "2001",
+   "blurb": "The flagship's long, divisive stretch runs its course — reliably skippable, but the Massacre-secret payoff waiting at its end is worth the patience."
+  },
+  {
+   "id": "exiles",
+   "name": "Exiles",
+   "era": "alt",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SPIN-OFF",
+   "mo": "O",
+   "tier": "Everything",
+   "importance": 1,
+   "quality": 4,
+   "year": "2001",
+   "blurb": "A reality-hopping strike team led by Blink jumps from timeline to timeline, fixing broken worlds they'll never get to call home."
+  },
+  {
+   "id": "new-x-men-2001-annuals",
+   "name": "New X-Men (2001) annuals",
+   "era": "morrison-and-the-2000s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "MAIN",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2001",
+   "blurb": "An extra-sized outing marks a strange new arrival that will loom over Morrison's run for its entire length."
+  },
+  {
+   "id": "germ-free-generation-and-imperiaux",
+   "name": "Germ-Free Generation and Imperiaux",
+   "era": "morrison-and-the-2000s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "MAIN",
+   "mo": "M",
+   "tier": "Everything",
+   "year": "2001",
+   "blurb": "A secret society of psychic teenage triplets and an alien empire in turmoil both crash into Xavier's newly rebuilt school at once."
+  },
+  {
+   "id": "uncanny-x-men-annuals-morrison-and-the-2000s",
+   "name": "Uncanny X-Men annuals",
+   "era": "morrison-and-the-2000s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "MAIN",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2002",
+   "blurb": "The flagship's annual tradition rolls into the new century, still chasing bigger stakes than a regular month allows."
+  },
+  {
+   "id": "x-treme-x-men-annuals",
+   "name": "X-Treme X-Men annuals",
+   "era": "morrison-and-the-2000s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SPIN-OFF",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2002",
+   "blurb": "Storm's globe-trotting squad gets its own extra-sized spotlight."
+  },
+  {
+   "id": "interlude-issues",
+   "name": "Interlude issues",
+   "era": "morrison-and-the-2000s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "MAIN",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2002",
+   "blurb": "Quieter character-driven issues catch their breath between bigger arcs, introducing a strange new ally who'll matter far more than he first lets on."
+  },
+  {
+   "id": "riot-at-xaviers-murder-at-the-mansion",
+   "name": "Riot at Xavier's / Murder at the Mansion",
+   "era": "morrison-and-the-2000s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "MAIN",
+   "mo": "M",
+   "tier": "Everything",
+   "year": "2003",
+   "blurb": "A student's psychic rebellion spirals into tragedy, and a secret affair inside the mansion's walls threatens to break the team from within."
+  },
+  {
+   "id": "wolverine-2003-rucka-and-millar",
+   "name": "Wolverine (2003): Rucka and Millar",
+   "era": "morrison-and-the-2000s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SOLO",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2003",
+   "blurb": "A fresh volume sends Logan hunting a brainwashing conspiracy that turns him into a weapon aimed at his own allies."
+  },
+  {
+   "id": "assault-on-weapon-plus",
+   "name": "Assault on Weapon Plus",
+   "era": "morrison-and-the-2000s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "MAIN",
+   "mo": "M",
+   "tier": "Everything",
+   "importance": 4,
+   "quality": 4,
+   "year": "2003",
+   "blurb": "The truth about the shadowy program that built Wolverine goes far, far deeper than adamantium — all the way to Weapon Ten."
+  },
+  {
+   "id": "planet-x",
+   "name": "Planet X",
+   "era": "morrison-and-the-2000s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "MAIN",
+   "mo": "M",
+   "tier": "Everything",
+   "importance": 5,
+   "quality": 4,
+   "year": "2003",
+   "blurb": "A trusted ally's true face is unmasked, and the fallout costs the team something no victory can undo."
+  },
+  {
+   "id": "x-23-origin",
+   "name": "X-23 origin",
+   "era": "morrison-and-the-2000s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SOLO",
+   "mo": "O",
+   "tier": "Everything",
+   "importance": 2,
+   "quality": 4,
+   "year": "2005",
+   "blurb": "Long before she ever meets the X-Men, a lab-grown girl named Laura Kinney survives a childhood built entirely around becoming a weapon."
+  },
+  {
+   "id": "here-comes-tomorrow",
+   "name": "Here Comes Tomorrow",
+   "era": "morrison-and-the-2000s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "MAIN",
+   "mo": "M",
+   "tier": "Everything",
+   "importance": 4,
+   "quality": 4,
+   "year": "2004",
+   "blurb": "A glimpse of a devastated future gives Morrison's landmark run its final, elegiac send-off."
+  },
+  {
+   "id": "cable-and-deadpool",
+   "name": "Cable and Deadpool",
+   "era": "morrison-and-the-2000s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SPIN-OFF",
+   "mo": "O",
+   "tier": "Everything",
+   "importance": 1,
+   "quality": 4,
+   "year": "2004",
+   "blurb": "An unlikely buddy comedy pairs the X-line's gruffest soldier with its most unkillable smart mouth — and somehow perfects both characters in the process."
+  },
+  {
+   "id": "astonishing-gifted",
+   "name": "Astonishing: Gifted",
+   "era": "morrison-and-the-2000s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "MAIN",
+   "mo": "M",
+   "tier": "Everything",
+   "importance": 4,
+   "quality": 5,
+   "year": "2004",
+   "blurb": "Joss Whedon and John Cassaday relaunch the flagship with a miracle cure for the mutant gene — and a betrayal from somewhere nobody was watching."
+  },
+  {
+   "id": "madrox",
+   "name": "Madrox",
+   "era": "morrison-and-the-2000s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "MINI",
+   "mo": "O",
+   "tier": "Everything",
+   "importance": 2,
+   "quality": 4,
+   "year": "2004",
+   "blurb": "A dupe-making detective named Jamie Madrox takes on a case that plants the seed for his own mutant-town investigation agency."
+  },
+  {
+   "id": "enemy-of-the-state",
+   "name": "Enemy of the State",
+   "era": "morrison-and-the-2000s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SOLO",
+   "mo": "O",
+   "tier": "Everything",
+   "importance": 2,
+   "quality": 4,
+   "year": "2004",
+   "blurb": "The Hand seizes control of Wolverine's mind, turning him into the deadliest assassin the Marvel Universe has ever had to face — himself."
+  },
+  {
+   "id": "astonishing-dangerous",
+   "name": "Astonishing: Dangerous",
+   "era": "morrison-and-the-2000s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "MAIN",
+   "mo": "M",
+   "tier": "Everything",
+   "importance": 3,
+   "quality": 4,
+   "year": "2005",
+   "blurb": "A sentient training-room threat forces the team to reckon with just how much danger they've been sparring with all along."
+  },
+  {
+   "id": "house-of-m",
+   "name": "House of M",
+   "era": "morrison-and-the-2000s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "M",
+   "tier": "Everything",
+   "importance": 5,
+   "quality": 4,
+   "year": "2005",
+   "blurb": "The Scarlet Witch remakes reality into a mutant-ruled utopia — and the price of undoing it will be paid by every mutant on Earth."
+  },
+  {
+   "id": "wolverine-2003-guggenheim-and-aaron",
+   "name": "Wolverine (2003): Guggenheim and Aaron",
+   "era": "morrison-and-the-2000s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SOLO",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2005",
+   "blurb": "Logan's solo adventures swing from globe-trotting mystery to a reckoning with Mystique that's been a long time coming."
+  },
+  {
+   "id": "deadly-genesis",
+   "name": "Deadly Genesis",
+   "era": "morrison-and-the-2000s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "MINI",
+   "mo": "O",
+   "tier": "Everything",
+   "importance": 3,
+   "quality": 4,
+   "year": "2006",
+   "blurb": "A team of X-Men nobody remembers gets pulled from Xavier's most carefully buried secret — and the truth costs the current team dearly."
+  },
+  {
+   "id": "x-factor-investigations",
+   "name": "X-Factor Investigations",
+   "era": "morrison-and-the-2000s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SPIN-OFF",
+   "mo": "O",
+   "tier": "Everything",
+   "importance": 2,
+   "quality": 5,
+   "year": "2006",
+   "blurb": "Jamie Madrox opens a mutant-town detective agency, and the noir mysteries that follow prove there's always an X-Factor nobody saw coming."
+  },
+  {
+   "id": "new-x-men-childhoods-end",
+   "name": "New X-Men: Childhood's End",
+   "era": "morrison-and-the-2000s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SPIN-OFF",
+   "mo": "O",
+   "tier": "Everything",
+   "importance": 3,
+   "quality": 4,
+   "year": "2006",
+   "blurb": "The school's newest generation of students grows up fast, as an anti-mutant massacre and unfinished business with a certain feral teenager close in."
+  },
+  {
+   "id": "astonishing-torn",
+   "name": "Astonishing: Torn",
+   "era": "morrison-and-the-2000s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "MAIN",
+   "mo": "M",
+   "tier": "Everything",
+   "importance": 4,
+   "quality": 5,
+   "year": "2006",
+   "blurb": "A familiar face returns with a stunning secret, and the team's trust in each other gets tested from every direction at once."
+  },
+  {
+   "id": "wolverine-origins",
+   "name": "Wolverine: Origins",
+   "era": "morrison-and-the-2000s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SOLO",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2006",
+   "blurb": "Logan's most tangled, soap-operatic solo book unearths a son he never knew he had — and a shadowy figure pulling strings since long before Weapon X."
+  },
+  {
+   "id": "rise-and-fall-of-the-shiar-empire",
+   "name": "Rise and Fall of the Shi'ar Empire",
+   "era": "morrison-and-the-2000s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "MAIN",
+   "mo": "O",
+   "tier": "Everything",
+   "importance": 2,
+   "quality": 4,
+   "year": "2006",
+   "blurb": "The Shi'ar throne turns violently unstable, and a Summers family secret from deep space finally claims the crown."
+  },
+  {
+   "id": "exiles-annuals",
+   "name": "Exiles annuals",
+   "era": "alt",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SPIN-OFF",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2007",
+   "blurb": "The reality-hopping squad gets an extra-sized outing between worlds."
+  },
+  {
+   "id": "x-men-2004-annuals",
+   "name": "X-Men (2004) annuals",
+   "era": "morrison-and-the-2000s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "MAIN",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2007",
+   "blurb": "An extra-sized outing gives the flagship's sister title room to breathe outside its regular pages."
+  },
+  {
+   "id": "astonishing-unstoppable",
+   "name": "Astonishing: Unstoppable",
+   "era": "morrison-and-the-2000s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "MAIN",
+   "mo": "M",
+   "tier": "Everything",
+   "importance": 4,
+   "quality": 5,
+   "year": "2007",
+   "blurb": "Whedon and Cassaday's celebrated run barrels toward its finale, with a send-off that leaves the team — and readers — gutted."
+  },
+  {
+   "id": "wolverine-2003-get-mystique-loeb",
+   "name": "Wolverine (2003): Get Mystique / Loeb",
+   "era": "morrison-and-the-2000s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SOLO",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2007",
+   "blurb": "Logan's long-simmering history with Mystique finally comes to a head, just as the volume heads toward its own conclusion."
+  },
+  {
+   "id": "messiah-complex",
+   "name": "Messiah Complex",
+   "era": "morrison-and-the-2000s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "M",
+   "tier": "Everything",
+   "importance": 5,
+   "quality": 4,
+   "year": "2007",
+   "blurb": "The birth of the first mutant since M-Day sets off a three-way race between the X-Men, the Purifiers, and a splinter cell that will change the shape of the entire line."
+  },
+  {
+   "id": "wolverine-origins-utopia-era",
+   "name": "Wolverine: Origins",
+   "era": "utopia-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SOLO",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2008",
+   "blurb": "Logan's tangled search for the truth behind Weapon X reaches its endpoint, as the shadowy Romulus's full plan finally comes into view."
+  },
+  {
+   "id": "cable-and-deadpool-utopia-era",
+   "name": "Cable and Deadpool",
+   "era": "utopia-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SPIN-OFF",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2008",
+   "blurb": "The unlikely buddy book winds toward its finale, still finding new ways to wring pathos out of chaos."
+  },
+  {
+   "id": "exiles-utopia-era",
+   "name": "Exiles",
+   "era": "alt",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SPIN-OFF",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2008",
+   "blurb": "The reality-hopping team's long mission finally reaches the end of the road."
+  },
+  {
+   "id": "astonishing-unstoppable-utopia-era",
+   "name": "Astonishing: Unstoppable",
+   "era": "utopia-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "MAIN",
+   "mo": "M",
+   "tier": "Everything",
+   "year": "2008",
+   "blurb": "A giant-sized coda gives Whedon and Cassaday's acclaimed run its true final word."
+  },
+  {
+   "id": "wolverine-2003-get-mystique-loeb-utopia-era",
+   "name": "Wolverine (2003): Get Mystique / Loeb",
+   "era": "utopia-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SOLO",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2008",
+   "blurb": "Logan's volume closes out its numbering, tying off long-running threads before the character heads into a new era."
+  },
+  {
+   "id": "x-force-angels-and-demons",
+   "name": "X-Force: Angels and Demons",
+   "era": "utopia-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SPIN-OFF",
+   "mo": "M",
+   "tier": "Everything",
+   "importance": 3,
+   "quality": 4,
+   "year": "2008",
+   "blurb": "Cyclops greenlights a black-ops kill squad to do the job the X-Men's public image can't afford to — and it's Wolverine who carries out the orders."
+  },
+  {
+   "id": "x-men-legacy-carey-run",
+   "name": "X-Men Legacy: Carey run",
+   "era": "utopia-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SPIN-OFF",
+   "mo": "O",
+   "tier": "Everything",
+   "importance": 2,
+   "quality": 4,
+   "year": "2008",
+   "blurb": "Rebranded around Charles Xavier, this long, thoughtful run rebuilds the Professor's fractured psyche piece by piece."
+  },
+  {
+   "id": "san-francisco-era",
+   "name": "San Francisco era",
+   "era": "utopia-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "MAIN",
+   "mo": "O",
+   "tier": "Everything",
+   "importance": 2,
+   "quality": 3,
+   "year": "2008",
+   "blurb": "Driven from their coastal compound, the X-Men relocate to San Francisco and start rebuilding mutant society in plain sight."
+  },
+  {
+   "id": "x-factor-2005-annuals",
+   "name": "X-Factor (2005) annuals",
+   "era": "utopia-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SPIN-OFF",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2008",
+   "blurb": "Madrox's detective agency gets an extra-sized case to sink its teeth into."
+  },
+  {
+   "id": "cable-raising-hope",
+   "name": "Cable: raising Hope",
+   "era": "utopia-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SOLO",
+   "mo": "O",
+   "tier": "Everything",
+   "importance": 2,
+   "quality": 3,
+   "year": "2008",
+   "blurb": "Cable vanishes into the timestream with a mutant infant in his arms, determined to raise her safely no matter how many centuries it takes."
+  },
+  {
+   "id": "old-man-logan",
+   "name": "Old Man Logan",
+   "era": "utopia-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SOLO",
+   "mo": "O",
+   "tier": "Everything",
+   "importance": 1,
+   "quality": 4,
+   "year": "2008",
+   "blurb": "Decades from now, in a future ruled by conquering villains, a broken and pacifist Logan is finally pushed past his breaking point."
+  },
+  {
+   "id": "wolverine-2003-guggenheim-and-aaron-utopia-era",
+   "name": "Wolverine (2003): Guggenheim and Aaron",
+   "era": "utopia-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SOLO",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2008",
+   "blurb": "One final arc closes out Logan's long-running volume before its numbering winds down."
+  },
+  {
+   "id": "deadpool-2008-daniel-way",
+   "name": "Deadpool (2008): Daniel Way",
+   "era": "utopia-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SOLO",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2008",
+   "blurb": "Deadpool's ongoing chaos collides with the Dark Reign era, as Wade Wilson finds himself somehow employed by Norman Osborn's regime."
+  },
+  {
+   "id": "x-force-not-forgotten",
+   "name": "X-Force: Not Forgotten",
+   "era": "utopia-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SPIN-OFF",
+   "mo": "O",
+   "tier": "Everything",
+   "importance": 2,
+   "quality": 4,
+   "year": "2008",
+   "blurb": "Cyclops' secret squad keeps doing the X-Men's dirtiest work, one target at a time."
+  },
+  {
+   "id": "messiah-war",
+   "name": "Messiah War",
+   "era": "utopia-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "importance": 3,
+   "quality": 3,
+   "year": "2009",
+   "blurb": "Cable and Hope, hunted across the timestream by Bishop, face down Stryfe's return in the second chapter of the Messiah trilogy."
+  },
+  {
+   "id": "wolverine-2003-finale",
+   "name": "Wolverine (2003): finale",
+   "era": "utopia-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SOLO",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2009",
+   "blurb": "Logan's long-running volume reaches its final issues, closing out one era before Weapon X's next chapter begins."
+  },
+  {
+   "id": "wolverine-weapon-x",
+   "name": "Wolverine: Weapon X",
+   "era": "utopia-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SOLO",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2009",
+   "blurb": "A darker corner of Wolverine's past resurfaces, as a shadow organization's fingerprints turn up on more of Logan's history than he'd like."
+  },
+  {
+   "id": "utopia",
+   "name": "Utopia",
+   "era": "utopia-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "importance": 3,
+   "quality": 3,
+   "year": "2009",
+   "blurb": "The mutant nation relocates to a reclaimed island off San Francisco, and a new team of Dark X-Men complicates an already fragile peace."
+  },
+  {
+   "id": "necrosha",
+   "name": "Necrosha",
+   "era": "utopia-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "importance": 2,
+   "quality": 3,
+   "year": "2009",
+   "blurb": "The ancient villain Selene raises an army of the mutant dead, and old faces long thought gone for good start walking again."
+  },
+  {
+   "id": "second-coming",
+   "name": "Second Coming",
+   "era": "utopia-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "M",
+   "tier": "Everything",
+   "importance": 5,
+   "quality": 4,
+   "year": "2010",
+   "blurb": "Hope Summers finally comes home to a mutant nation desperate for a savior — and an army of Bastion's Sentinels is waiting for her when she arrives."
+  },
+  {
+   "id": "wolverine-2010-jason-aaron",
+   "name": "Wolverine (2010): Jason Aaron",
+   "era": "utopia-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SOLO",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2010",
+   "blurb": "A fresh volume sends Logan literally to Hell and back, kicking off one of his most acclaimed modern runs."
+  },
+  {
+   "id": "uxf-the-apocalypse-solution",
+   "name": "UXF: The Apocalypse Solution",
+   "era": "utopia-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SPIN-OFF",
+   "mo": "M",
+   "tier": "Everything",
+   "importance": 4,
+   "quality": 5,
+   "year": "2010",
+   "blurb": "A covert strike team led by Storm and Archangel takes on a mission so dark it can never be spoken of again: killing a child version of Apocalypse."
+  },
+  {
+   "id": "generation-hope",
+   "name": "Generation Hope",
+   "era": "utopia-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SPIN-OFF",
+   "mo": "O",
+   "tier": "Everything",
+   "importance": 1,
+   "quality": 3,
+   "year": "2011",
+   "blurb": "Hope Summers and the Five Lights — the first new mutants born since M-Day — try to figure out what their strange new powers even mean."
+  },
+  {
+   "id": "uxf-deathlok-nation-and-the-world",
+   "name": "UXF: Deathlok Nation and The World",
+   "era": "utopia-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SPIN-OFF",
+   "mo": "O",
+   "tier": "Everything",
+   "importance": 3,
+   "quality": 4,
+   "year": "2011",
+   "blurb": "Uncanny X-Force's black-ops missions push the team's morality further into the dark, forging an uneasy new ally along the way."
+  },
+  {
+   "id": "schism",
+   "name": "Schism",
+   "era": "utopia-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "M",
+   "tier": "Everything",
+   "importance": 4,
+   "quality": 4,
+   "year": "2011",
+   "blurb": "A Sentinel attack on the school forces Cyclops and Wolverine's philosophical divide into the open — and the team splits for good."
+  },
+  {
+   "id": "the-dark-angel-saga",
+   "name": "The Dark Angel Saga",
+   "era": "utopia-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SPIN-OFF",
+   "mo": "M",
+   "tier": "Everything",
+   "importance": 4,
+   "quality": 5,
+   "year": "2011",
+   "blurb": "Archangel's darkest impulses finally take full control, and Uncanny X-Force faces an impossible choice about the man they've sworn to protect."
+  },
+  {
+   "id": "wolverine-and-the-x-men",
+   "name": "Wolverine and the X-Men",
+   "era": "utopia-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SPIN-OFF",
+   "mo": "O",
+   "tier": "Everything",
+   "importance": 2,
+   "quality": 4,
+   "year": "2011",
+   "blurb": "Logan opens his own school on the ashes of Xavier's dream, proving even the most reluctant teacher can find his calling."
+  },
+  {
+   "id": "uncanny-v2-gillen",
+   "name": "Uncanny v2: Gillen",
+   "era": "utopia-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "MAIN",
+   "mo": "O",
+   "tier": "Everything",
+   "importance": 3,
+   "quality": 4,
+   "year": "2012",
+   "blurb": "A newly formed Extinction Team turns mutant power into a public statement — global, unapologetic, and impossible to ignore."
+  },
+  {
+   "id": "uxf-final-execution",
+   "name": "UXF: Final Execution",
+   "era": "utopia-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SPIN-OFF",
+   "mo": "O",
+   "tier": "Everything",
+   "importance": 3,
+   "quality": 4,
+   "year": "2012",
+   "blurb": "Uncanny X-Force's blackest mission yet forces the team to reckon with everything they've become — and whether they can ever stop."
+  },
+  {
+   "id": "avengers-vs-x-men",
+   "name": "Avengers vs X-Men",
+   "era": "utopia-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "importance": 4,
+   "quality": 3,
+   "year": "2012",
+   "blurb": "The Phoenix Force sets its sights on Hope Summers, and the Avengers and X-Men go to outright war over what to do about it."
+  },
+  {
+   "id": "wolverine-2010-back-in-japan",
+   "name": "Wolverine (2010): Back in Japan",
+   "era": "utopia-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SOLO",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2010",
+   "blurb": "Logan's adopted homeland pulls him back in, as old debts and a returning old enemy catch up with him at once."
+  },
+  {
+   "id": "wolverine-and-the-x-men-bendis-to-ivx",
+   "name": "Wolverine and the X-Men",
+   "era": "bendis-to-ivx",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SPIN-OFF",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2012",
+   "blurb": "Logan's school keeps growing, proving a place built on second chances can weather just about anything."
+  },
+  {
+   "id": "uxf-final-execution-bendis-to-ivx",
+   "name": "UXF: Final Execution",
+   "era": "bendis-to-ivx",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SPIN-OFF",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2013",
+   "blurb": "Uncanny X-Force's darkest mission reaches its final, costly conclusion, and the squad pays a price no black-ops team walks away from clean."
+  },
+  {
+   "id": "deadpool-2008-daniel-way-bendis-to-ivx",
+   "name": "Deadpool (2008): Daniel Way",
+   "era": "bendis-to-ivx",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SOLO",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2012",
+   "blurb": "Deadpool's long-running volume winds toward its close, still gleefully unkillable to the very end."
+  },
+  {
+   "id": "wolverine-2010-back-in-japan-bendis-to-ivx",
+   "name": "Wolverine (2010): Back in Japan",
+   "era": "bendis-to-ivx",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SOLO",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2011",
+   "blurb": "Logan's adopted homeland keeps pulling him back for one more round with the ghosts of his past."
+  },
+  {
+   "id": "all-new-x-men",
+   "name": "All-New X-Men",
+   "era": "bendis-to-ivx",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "MAIN",
+   "mo": "O",
+   "tier": "Everything",
+   "importance": 3,
+   "quality": 4,
+   "year": "2013",
+   "blurb": "The five original X-Men are yanked from the past into the present — and meeting the adults they'll become is not the reunion young Cyclops was hoping for."
+  },
+  {
+   "id": "deadpool-2012-posehn-and-duggan",
+   "name": "Deadpool (2012): Posehn and Duggan",
+   "era": "bendis-to-ivx",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SOLO",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2013",
+   "blurb": "Deadpool takes down an army of undead U.S. presidents in a run that somehow smuggles in real heartbreak between the jokes."
+  },
+  {
+   "id": "x-men-legacy-legion",
+   "name": "X-Men Legacy: Legion",
+   "era": "bendis-to-ivx",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SPIN-OFF",
+   "mo": "O",
+   "tier": "Everything",
+   "importance": 1,
+   "quality": 4,
+   "year": "2013",
+   "blurb": "Rebranded once more, this volume hands the spotlight to David Haller — Legion — as he tries to build something stable out of a shattered mind."
+  },
+  {
+   "id": "uncanny-v3-the-revolution",
+   "name": "Uncanny v3: the revolution",
+   "era": "bendis-to-ivx",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "MAIN",
+   "mo": "O",
+   "tier": "Everything",
+   "importance": 3,
+   "quality": 3,
+   "year": "2013",
+   "blurb": "Cyclops, powers broken and reputation in ruins, leads a new generation of mutants down a defiantly revolutionary path."
+  },
+  {
+   "id": "wolverine-2013-cornell",
+   "name": "Wolverine (2013): Cornell",
+   "era": "bendis-to-ivx",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SOLO",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2013",
+   "blurb": "Logan's healing factor starts failing him for the first time ever, and a man who's cheated death his whole life has to face what that really means."
+  },
+  {
+   "id": "x-men-all-women-team",
+   "name": "X-Men (all-women team)",
+   "era": "bendis-to-ivx",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "MAIN",
+   "mo": "O",
+   "tier": "Everything",
+   "importance": 1,
+   "quality": 3,
+   "year": "2013",
+   "blurb": "An all-female roster headlines the flagship for the first time, tackling threats that hit close to home in every sense."
+  },
+  {
+   "id": "battle-of-the-atom",
+   "name": "Battle of the Atom",
+   "era": "bendis-to-ivx",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "importance": 2,
+   "quality": 3,
+   "year": "2013",
+   "blurb": "Multiple generations of X-Men descend on the present, each with their own demands about where the time-displaced original five belong."
+  },
+  {
+   "id": "amazing-x-men-quest-for-nightcrawler",
+   "name": "Amazing X-Men: Quest for Nightcrawler",
+   "era": "bendis-to-ivx",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SPIN-OFF",
+   "mo": "O",
+   "tier": "Everything",
+   "importance": 2,
+   "quality": 3,
+   "year": "2014",
+   "blurb": "A rescue mission to the afterlife sets out to bring a beloved teammate back from the dead — assuming Heaven is willing to let him go."
+  },
+  {
+   "id": "the-trial-of-jean-grey",
+   "name": "The Trial of Jean Grey",
+   "era": "bendis-to-ivx",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "importance": 2,
+   "quality": 3,
+   "year": "2014",
+   "blurb": "The Shi'ar Empire puts teenage Jean Grey on trial for crimes her adult self hasn't even committed yet."
+  },
+  {
+   "id": "magneto-solo",
+   "name": "Magneto solo",
+   "era": "bendis-to-ivx",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SOLO",
+   "mo": "O",
+   "tier": "Everything",
+   "importance": 1,
+   "quality": 4,
+   "year": "2014",
+   "blurb": "Stripped of the crown and the costume, Magneto goes it alone as a lethal, unaffiliated avenger for a mutant race he no longer leads."
+  },
+  {
+   "id": "wolverine-2014-three-months-to-die",
+   "name": "Wolverine (2014): Three Months to Die",
+   "era": "bendis-to-ivx",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SOLO",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2014",
+   "blurb": "With his healing factor gone for good, Logan gets a death sentence and a countdown clock — and decides exactly how he's going to spend it."
+  },
+  {
+   "id": "wolverine-2014-rot",
+   "name": "Wolverine (2014): Rot",
+   "era": "bendis-to-ivx",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SOLO",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2014",
+   "blurb": "Logan's final months wind down fast, as old enemies circle a target who, for the first time, can't just heal his way out of trouble."
+  },
+  {
+   "id": "death-of-wolverine",
+   "name": "Death of Wolverine",
+   "era": "bendis-to-ivx",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SOLO",
+   "mo": "O",
+   "tier": "Everything",
+   "importance": 3,
+   "quality": 3,
+   "year": "2014",
+   "blurb": "After decades of surviving the unsurvivable, Logan faces a threat with no adamantium loophole and no healing-factor escape hatch."
+  },
+  {
+   "id": "deadpool-2015-worlds-greatest",
+   "name": "Deadpool (2015): World's Greatest",
+   "era": "bendis-to-ivx",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SOLO",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2016",
+   "blurb": "Deadpool assembles his own ragtag team and somehow becomes Marvel's top-selling hero of the moment — chaos, mercifully, intact."
+  },
+  {
+   "id": "all-new-wolverine",
+   "name": "All-New Wolverine",
+   "era": "bendis-to-ivx",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SOLO",
+   "mo": "O",
+   "tier": "Everything",
+   "importance": 2,
+   "quality": 4,
+   "year": "2016",
+   "blurb": "Laura Kinney steps out of X-23's shadow and into the Wolverine mask, carving her own path as the mantle's newest — and most disciplined — bearer."
+  },
+  {
+   "id": "extraordinary-x-men",
+   "name": "Extraordinary X-Men",
+   "era": "bendis-to-ivx",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "MAIN",
+   "mo": "O",
+   "tier": "Everything",
+   "importance": 2,
+   "quality": 2,
+   "year": "2016",
+   "blurb": "A mysterious cloud starts sterilizing mutants worldwide, and a scattered, shorthanded team fights to keep the species from quietly dying out."
+  },
+  {
+   "id": "uncanny-v4",
+   "name": "Uncanny v4",
+   "era": "bendis-to-ivx",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "MAIN",
+   "mo": "O",
+   "tier": "Everything",
+   "importance": 1,
+   "quality": 3,
+   "year": "2016",
+   "blurb": "A morally gray roster, assembled by Magneto of all people, tries to hold the line while the world keeps closing in."
+  },
+  {
+   "id": "death-of-x",
+   "name": "Death of X",
+   "era": "bendis-to-ivx",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "MINI",
+   "mo": "O",
+   "tier": "Everything",
+   "importance": 2,
+   "quality": 2,
+   "year": "2016",
+   "blurb": "The truth behind Cyclops' death finally comes out — and it's far stranger, and far more devastating, than anyone expected."
+  },
+  {
+   "id": "inhumans-vs-x-men",
+   "name": "Inhumans vs X-Men",
+   "era": "bendis-to-ivx",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "importance": 2,
+   "quality": 2,
+   "year": "2017",
+   "blurb": "A toxic cloud that's slowly killing every mutant on Earth forces a war against the very Inhumans whose Terrigen Mists are causing it."
+  },
+  {
+   "id": "all-new-wolverine-resurrxion",
+   "name": "All-New Wolverine",
+   "era": "resurrxion",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SOLO",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2017",
+   "blurb": "Laura Kinney's solo book keeps building her legacy as Wolverine, cloned sister and all."
+  },
+  {
+   "id": "uncanny-v4-resurrxion",
+   "name": "Uncanny v4",
+   "era": "resurrxion",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "MAIN",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2017",
+   "blurb": "Magneto's uneasy roster reaches the end of its road, one final gray-morality mission at a time."
+  },
+  {
+   "id": "extraordinary-x-men-resurrxion",
+   "name": "Extraordinary X-Men",
+   "era": "resurrxion",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "MAIN",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2017",
+   "blurb": "The fight against mutant extinction reaches a breaking point, as the team's last-ditch efforts to save the species come due."
+  },
+  {
+   "id": "deadpool-2015-worlds-greatest-resurrxion",
+   "name": "Deadpool (2015): World's Greatest",
+   "era": "resurrxion",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SOLO",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2016",
+   "blurb": "Deadpool's chart-topping run keeps the hits coming, one glorious mess at a time."
+  },
+  {
+   "id": "cable-2017-conquest",
+   "name": "Cable (2017): Conquest",
+   "era": "resurrxion",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SOLO",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2017",
+   "blurb": "A fresh solo volume sends Cable hunting a time-traveling killer, soldier's instincts as sharp as ever."
+  },
+  {
+   "id": "x-men-blue",
+   "name": "X-Men Blue",
+   "era": "resurrxion",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "MAIN",
+   "mo": "O",
+   "tier": "Everything",
+   "importance": 1,
+   "quality": 3,
+   "year": "2017",
+   "blurb": "The time-displaced original five, now under Magneto's uneasy mentorship, chase a foe determined to erase mutantkind's future."
+  },
+  {
+   "id": "x-men-gold",
+   "name": "X-Men Gold",
+   "era": "resurrxion",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "MAIN",
+   "mo": "O",
+   "tier": "Everything",
+   "importance": 1,
+   "quality": 2,
+   "year": "2017",
+   "blurb": "A classic-flavored roster reunites for a return to the mansion, old-school adventure with a lighter touch."
+  },
+  {
+   "id": "astonishing-soule",
+   "name": "Astonishing: Soule",
+   "era": "resurrxion",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "MAIN",
+   "mo": "O",
+   "tier": "Everything",
+   "importance": 2,
+   "quality": 3,
+   "year": "2017",
+   "blurb": "The Astonishing name returns for a run built around Xavier's own complicated, controversial legacy."
+  },
+  {
+   "id": "despicable-deadpool",
+   "name": "Despicable Deadpool",
+   "era": "resurrxion",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SOLO",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2017",
+   "blurb": "Renumbered back to his legacy count, Deadpool's chaos takes an even more mercenary turn — with a ghost from his past along for the ride."
+  },
+  {
+   "id": "phoenix-resurrection",
+   "name": "Phoenix Resurrection",
+   "era": "resurrxion",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "MINI",
+   "mo": "O",
+   "tier": "Everything",
+   "importance": 3,
+   "quality": 3,
+   "year": "2018",
+   "blurb": "After fourteen years gone, the adult Jean Grey claws her way back from the dead — and the whole mutant world has to reckon with what that means."
+  },
+  {
+   "id": "cable-2017-newer-mutants",
+   "name": "Cable (2017): Newer Mutants",
+   "era": "resurrxion",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SOLO",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2017",
+   "blurb": "Cable's legacy numbering picks back up, as an older, more familiar version of the soldier returns to the fold."
+  },
+  {
+   "id": "x-men-red-2018",
+   "name": "X-Men Red (2018)",
+   "era": "resurrxion",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "MAIN",
+   "mo": "O",
+   "tier": "Everything",
+   "importance": 2,
+   "quality": 4,
+   "year": "2018",
+   "blurb": "Jean Grey leads a globally-minded team dedicated to fixing the world's problems before they start — one crisis at a time."
+  },
+  {
+   "id": "x-23-2018-family-album",
+   "name": "X-23 (2018): Family Album",
+   "era": "resurrxion",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SOLO",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2018",
+   "blurb": "Laura and her clone-sister Gabby headline together, family drama and mutant action running side by side."
+  },
+  {
+   "id": "deadpool-2018-skottie-young",
+   "name": "Deadpool (2018): Skottie Young",
+   "era": "resurrxion",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SOLO",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2018",
+   "blurb": "Deadpool's chaos takes an absurdist turn, monster-hunting his way through some of the weirder corners of the Marvel Universe."
+  },
+  {
+   "id": "extermination",
+   "name": "Extermination",
+   "era": "resurrxion",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "MINI",
+   "mo": "O",
+   "tier": "Everything",
+   "importance": 3,
+   "quality": 3,
+   "year": "2018",
+   "blurb": "The time-displaced original five finally face the truth: their moment in the present has an expiration date."
+  },
+  {
+   "id": "x-men-disassembled",
+   "name": "X-Men Disassembled",
+   "era": "resurrxion",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "MAIN",
+   "mo": "O",
+   "tier": "Everything",
+   "importance": 2,
+   "quality": 3,
+   "year": "2019",
+   "blurb": "The team's fragile unity collapses in real time, right as a mysterious new philosophy starts pulling mutants away one by one."
+  },
+  {
+   "id": "x-23-2018-x-assassin",
+   "name": "X-23 (2018): X-Assassin",
+   "era": "resurrxion",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SOLO",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2019",
+   "blurb": "Laura's solo adventures take a darker turn, as her past as a weapon refuses to stay buried."
+  },
+  {
+   "id": "uncanny-this-is-forever",
+   "name": "Uncanny: This Is Forever",
+   "era": "resurrxion",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "MAIN",
+   "mo": "O",
+   "tier": "Everything",
+   "importance": 2,
+   "quality": 2,
+   "year": "2019",
+   "blurb": "As the team vanishes one by one into a strange new reality, Cyclops and Wolverine hold what's left of the line together for as long as they can."
+  },
+  {
+   "id": "deadpool-2018-skottie-young-krakoa-era",
+   "name": "Deadpool (2018): Skottie Young",
+   "era": "krakoa-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SOLO",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2019",
+   "blurb": "Deadpool's absurdist run closes out its final issues before the character's next reinvention."
+  },
+  {
+   "id": "uncanny-this-is-forever-krakoa-era",
+   "name": "Uncanny: This Is Forever",
+   "era": "krakoa-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "MAIN",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2019",
+   "blurb": "The line's last holdouts make their final stand as the Age of X-Man's grip tightens — and a devastating loss lands right before the dawn of something entirely new."
+  },
+  {
+   "id": "house-of-x-powers-of-x",
+   "name": "House of X / Powers of X",
+   "era": "krakoa-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "M",
+   "tier": "Everything",
+   "importance": 5,
+   "quality": 5,
+   "year": "2019",
+   "blurb": "Charles Xavier unveils a living island nation, a resurrection protocol that promises the end of mutant death, and a hidden history stretching across a thousand years — all at once."
+  },
+  {
+   "id": "x-force-v6",
+   "name": "X-Force v6",
+   "era": "krakoa-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SPIN-OFF",
+   "mo": "M",
+   "tier": "Everything",
+   "importance": 4,
+   "quality": 4,
+   "year": "2020",
+   "blurb": "Krakoa's intelligence agency does the ugly, necessary work no press release will ever mention — starting with who really killed Charles Xavier."
+  },
+  {
+   "id": "excalibur-v4",
+   "name": "Excalibur v4",
+   "era": "krakoa-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SPIN-OFF",
+   "mo": "O",
+   "tier": "Everything",
+   "importance": 2,
+   "quality": 3,
+   "year": "2019",
+   "blurb": "Captain Britain unlocks the mystical realm of Otherworld, and Krakoa's outreach to magic itself proves just as dangerous as its politics."
+  },
+  {
+   "id": "marauders",
+   "name": "Marauders",
+   "era": "krakoa-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SPIN-OFF",
+   "mo": "O",
+   "tier": "Everything",
+   "importance": 2,
+   "quality": 4,
+   "year": "2019",
+   "blurb": "Kitty Pryde captains a pirate ship smuggling persecuted mutants to safety, all while running a legitimate trading company as cover."
+  },
+  {
+   "id": "new-mutants-v4",
+   "name": "New Mutants v4",
+   "era": "krakoa-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SPIN-OFF",
+   "mo": "O",
+   "tier": "Everything",
+   "importance": 1,
+   "quality": 3,
+   "year": "2020",
+   "blurb": "A new generation of students gets the classic New Mutants treatment, sci-fi adventure and growing pains in equal measure."
+  },
+  {
+   "id": "x-men-hickman",
+   "name": "X-Men: Hickman",
+   "era": "krakoa-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "MAIN",
+   "mo": "M",
+   "tier": "Everything",
+   "importance": 4,
+   "quality": 4,
+   "year": "2019",
+   "blurb": "The flagship's new status quo takes center stage, as the Quiet Council's grand designs start reshaping mutant life on a planetary scale."
+  },
+  {
+   "id": "giant-size-specials",
+   "name": "Giant-Size specials",
+   "era": "krakoa-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "MINI",
+   "mo": "O",
+   "tier": "Everything",
+   "importance": 1,
+   "quality": 4,
+   "year": "2020",
+   "blurb": "A string of extra-sized one-shots spotlight Krakoa's founding figures, each getting a moment the ongoing books don't have room for."
+  },
+  {
+   "id": "wolverine-v7",
+   "name": "Wolverine v7",
+   "era": "krakoa-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SOLO",
+   "mo": "O",
+   "tier": "Everything",
+   "importance": 2,
+   "quality": 3,
+   "year": "2020",
+   "blurb": "Logan takes on Krakoa's off-the-books wetwork, exactly the kind of job only he could ever be trusted with."
+  },
+  {
+   "id": "cable-v4",
+   "name": "Cable v4",
+   "era": "krakoa-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SOLO",
+   "mo": "O",
+   "tier": "Everything",
+   "importance": 1,
+   "quality": 3,
+   "year": "2020",
+   "blurb": "A teenage version of Cable navigates Krakoa's politics and his own complicated future, all while still figuring out who he wants to become."
+  },
+  {
+   "id": "hellions",
+   "name": "Hellions",
+   "era": "krakoa-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SPIN-OFF",
+   "mo": "O",
+   "tier": "Everything",
+   "importance": 2,
+   "quality": 4,
+   "year": "2020",
+   "blurb": "Sinister's court-mandated misfit squad gets group therapy disguised as a mission roster — and it goes about as well as you'd expect."
+  },
+  {
+   "id": "x-factor-v4",
+   "name": "X-Factor v4",
+   "era": "krakoa-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SPIN-OFF",
+   "mo": "O",
+   "tier": "Everything",
+   "importance": 2,
+   "quality": 3,
+   "year": "2020",
+   "blurb": "A new X-Factor investigates mutant deaths for the resurrection protocols, and not every case closes as cleanly as the paperwork suggests."
+  },
+  {
+   "id": "x-of-swords",
+   "name": "X of Swords",
+   "era": "krakoa-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "M",
+   "tier": "Everything",
+   "importance": 4,
+   "quality": 4,
+   "year": "2020",
+   "blurb": "An ancient, sealed-off realm of Otherworld reopens, and a tournament with impossibly high stakes decides the fate of two worlds at once."
+  },
+  {
+   "id": "s-w-o-r-d",
+   "name": "S.W.O.R.D.",
+   "era": "krakoa-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SPIN-OFF",
+   "mo": "O",
+   "tier": "Everything",
+   "importance": 2,
+   "quality": 4,
+   "year": "2021",
+   "blurb": "Abigail Brand's space agency drags mutantkind into interplanetary politics, orbital drama, and a very complicated relationship with a certain Dane Whitman."
+  },
+  {
+   "id": "way-of-x",
+   "name": "Way of X",
+   "era": "krakoa-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SPIN-OFF",
+   "mo": "O",
+   "tier": "Everything",
+   "importance": 2,
+   "quality": 4,
+   "year": "2021",
+   "blurb": "Nightcrawler sets out to build Krakoa a soul, questioning what a nation of resurrection actually means for its citizens' faith."
+  },
+  {
+   "id": "hellfire-gala-i-planet-size",
+   "name": "Hellfire Gala I / Planet-Size",
+   "era": "krakoa-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "M",
+   "tier": "Everything",
+   "importance": 4,
+   "quality": 4,
+   "year": "2021",
+   "blurb": "Krakoa throws its first annual gala for the world's elite, even as a new mutant world gets terraformed right under everyone's nose."
+  },
+  {
+   "id": "x-men-v6-duggan",
+   "name": "X-Men v6: Duggan",
+   "era": "krakoa-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "MAIN",
+   "mo": "M",
+   "tier": "Everything",
+   "importance": 3,
+   "quality": 3,
+   "year": "2021",
+   "blurb": "A new flagship era begins as a shadowy anti-mutant organization called Orchis starts making its opening moves."
+  },
+  {
+   "id": "inferno-2021",
+   "name": "Inferno (2021)",
+   "era": "krakoa-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "M",
+   "tier": "Everything",
+   "importance": 5,
+   "quality": 5,
+   "year": "2021",
+   "blurb": "Cracks in the Quiet Council's carefully managed peace finally show, and Moira MacTaggert's best-kept secret comes crashing into the open."
+  },
+  {
+   "id": "the-trial-of-magneto",
+   "name": "The Trial of Magneto",
+   "era": "krakoa-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "MINI",
+   "mo": "O",
+   "tier": "Everything",
+   "importance": 1,
+   "quality": 2,
+   "year": "2021",
+   "blurb": "Magneto stands accused of a murder even resurrection can't quite explain away, and Krakoa's justice system faces its first real test."
+  },
+  {
+   "id": "x-lives-x-deaths-of-wolverine",
+   "name": "X Lives / X Deaths of Wolverine",
+   "era": "krakoa-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SOLO",
+   "mo": "O",
+   "tier": "Everything",
+   "importance": 2,
+   "quality": 3,
+   "year": "2022",
+   "blurb": "Wolverine's original adamantium-bonding origin gets rewritten from the inside, as Moira's ancient rivalry with Destiny finally surfaces."
+  },
+  {
+   "id": "marauders-v2",
+   "name": "Marauders v2",
+   "era": "krakoa-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SPIN-OFF",
+   "mo": "O",
+   "tier": "Everything",
+   "importance": 1,
+   "quality": 2,
+   "year": "2022",
+   "blurb": "A new captain takes the ship's wheel, charting fresh waters for Krakoa's smuggling operation."
+  },
+  {
+   "id": "sabretooth-and-the-exiles",
+   "name": "Sabretooth and the Exiles",
+   "era": "krakoa-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "MINI",
+   "mo": "O",
+   "tier": "Everything",
+   "importance": 2,
+   "quality": 4,
+   "year": "2022",
+   "blurb": "Locked in the Pit for his crimes, Sabretooth discovers Krakoa's underworld is stranger — and far more dangerous — than anyone above ground realizes."
+  },
+  {
+   "id": "immortal-x-men",
+   "name": "Immortal X-Men",
+   "era": "krakoa-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "MAIN",
+   "mo": "M",
+   "tier": "Everything",
+   "importance": 5,
+   "quality": 5,
+   "year": "2022",
+   "blurb": "The Quiet Council's private chess match plays out in full, as the mutants really running Krakoa reveal exactly how far they'll go to protect it."
+  },
+  {
+   "id": "knights-of-x",
+   "name": "Knights of X",
+   "era": "krakoa-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SPIN-OFF",
+   "mo": "O",
+   "tier": "Everything",
+   "importance": 1,
+   "quality": 3,
+   "year": "2022",
+   "blurb": "Otherworld's throne sits empty, and Captain Britain's found family steps up to defend a realm none of them ever expected to call home."
+  },
+  {
+   "id": "x-men-red-v2",
+   "name": "X-Men Red v2",
+   "era": "krakoa-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SPIN-OFF",
+   "mo": "O",
+   "tier": "Everything",
+   "importance": 3,
+   "quality": 5,
+   "year": "2022",
+   "blurb": "Arakko's fierce new society navigates first contact with the wider world, Storm at the head of a court unlike anything Krakoa ever built."
+  },
+  {
+   "id": "legion-of-x",
+   "name": "Legion of X",
+   "era": "krakoa-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SPIN-OFF",
+   "mo": "O",
+   "tier": "Everything",
+   "importance": 1,
+   "quality": 3,
+   "year": "2022",
+   "blurb": "Xavier's son takes on Krakoa's mental health, in a book that treats psychic wellbeing as seriously as any battlefield."
+  },
+  {
+   "id": "a-x-e-judgment-day",
+   "name": "A.X.E.: Judgment Day",
+   "era": "krakoa-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "importance": 3,
+   "quality": 4,
+   "year": "2022",
+   "blurb": "A cosmic Progenitor wakes up to judge the worthiness of every superhuman on Earth — mutant and Eternal alike."
+  },
+  {
+   "id": "hellfire-gala-2022",
+   "name": "Hellfire Gala 2022",
+   "era": "krakoa-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2022",
+   "blurb": "Krakoa's resurrection program goes fully public at the year's biggest gala, and the world's reaction is anything but predictable."
+  },
+  {
+   "id": "deadpool-2022-alyssa-wong",
+   "name": "Deadpool (2022): Alyssa Wong",
+   "era": "krakoa-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SOLO",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2023",
+   "blurb": "Deadpool adopts a flerken-symbiote sidekick named Princess, because of course that's exactly the kind of chaos his life needed next."
+  },
+  {
+   "id": "dark-web",
+   "name": "Dark Web",
+   "era": "krakoa-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "importance": 1,
+   "quality": 2,
+   "year": "2023",
+   "blurb": "A demonic corner of the internet threatens to consume mutant and hero alike, dragging Krakoa into a line-wide crisis it didn't start."
+  },
+  {
+   "id": "sins-of-sinister",
+   "name": "Sins of Sinister",
+   "era": "krakoa-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "importance": 2,
+   "quality": 4,
+   "year": "2023",
+   "blurb": "Mister Sinister's contingency plan for Krakoa's fall unfolds a thousand years into a nightmare future entirely of his own design."
+  },
+  {
+   "id": "hellfire-gala-2023-the-fall-begins",
+   "name": "Hellfire Gala 2023 / the Fall begins",
+   "era": "krakoa-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "M",
+   "tier": "Everything",
+   "importance": 5,
+   "quality": 4,
+   "year": "2023",
+   "blurb": "This year's gala turns into an ambush, as Orchis springs its long-prepared trap on mutantkind's entire elected leadership at once."
+  },
+  {
+   "id": "fall-of-x-core",
+   "name": "Fall of X: core",
+   "era": "krakoa-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "MAIN",
+   "mo": "M",
+   "tier": "Everything",
+   "importance": 4,
+   "quality": 3,
+   "year": "2023",
+   "blurb": "With Krakoa's leadership scattered and the island itself under siege, the X-Men wage a desperate, multi-front war just to survive what Orchis unleashed."
+  },
+  {
+   "id": "fall-of-the-house-of-x-rise-of-the-powers-of-x",
+   "name": "Fall of the House of X / Rise of the Powers of X",
+   "era": "krakoa-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "M",
+   "tier": "Everything",
+   "year": "2024",
+   "blurb": "The war for Krakoa reaches its endgame, as Moira's oldest gambit and the island nation's entire experiment both come due at once."
+  },
+  {
+   "id": "x-men-forever-2024",
+   "name": "X-Men Forever (2024)",
+   "era": "krakoa-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "MINI",
+   "mo": "O",
+   "tier": "Everything",
+   "importance": 2,
+   "quality": 3,
+   "year": "2024",
+   "blurb": "An alternate coda imagines how Krakoa's story might have ended, outside the bounds of the main timeline's fall."
+  },
+  {
+   "id": "deadpool-2024-cody-ziglar",
+   "name": "Deadpool (2024): Cody Ziglar",
+   "era": "krakoa-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SOLO",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2024",
+   "blurb": "A brand-new Deadpool volume kicks off right as Krakoa's age draws to a close, with a very different kind of family drama waiting in the wings."
+  },
+  {
+   "id": "krakoa-finale",
+   "name": "Krakoa finale",
+   "era": "krakoa-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "MAIN",
+   "mo": "M",
+   "tier": "Everything",
+   "importance": 5,
+   "quality": 4,
+   "year": "2024",
+   "blurb": "The Krakoan age reaches its final page, as the mutants who built a nation decide, one by one, what comes next."
+  },
+  {
+   "id": "nyx-v2",
+   "name": "NYX v2",
+   "era": "from-the-ashes",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SPIN-OFF",
+   "mo": "O",
+   "tier": "Everything",
+   "importance": 1,
+   "quality": 3,
+   "year": "2024",
+   "blurb": "A scrappy group of unaffiliated mutant teens navigates New York without Krakoa's safety net, finding family in each other instead."
+  },
+  {
+   "id": "phoenix",
+   "name": "Phoenix",
+   "era": "from-the-ashes",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SOLO",
+   "mo": "O",
+   "tier": "Everything",
+   "importance": 1,
+   "quality": 3,
+   "year": "2024",
+   "blurb": "A new bearer of the Phoenix Force tries to figure out what the cosmic power means without a mutant nation to fall back on."
+  },
+  {
+   "id": "x-force-v7",
+   "name": "X-Force v7",
+   "era": "from-the-ashes",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SPIN-OFF",
+   "mo": "O",
+   "tier": "Everything",
+   "importance": 1,
+   "quality": 2,
+   "year": "2024",
+   "blurb": "A leaner, meaner black-ops squad reassembles for a world where mutants no longer have an island to hide behind."
+  },
+  {
+   "id": "x-men-v7",
+   "name": "X-Men v7",
+   "era": "from-the-ashes",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "MAIN",
+   "mo": "M",
+   "tier": "Everything",
+   "importance": 4,
+   "quality": 3,
+   "year": "2024",
+   "blurb": "Cyclops leads a working-class strike team out of Alaska, and a strange new conspiracy starts pulling at threads left over from Krakoa's fall."
+  },
+  {
+   "id": "deadpool-2024-cody-ziglar-from-the-ashes",
+   "name": "Deadpool (2024): Cody Ziglar",
+   "era": "from-the-ashes",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SOLO",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2024",
+   "blurb": "Deadpool's daughter Ellie steps into the spotlight, proving chaos really does run in the family."
+  },
+  {
+   "id": "wolverine-v8",
+   "name": "Wolverine v8",
+   "era": "from-the-ashes",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SOLO",
+   "mo": "O",
+   "tier": "Everything",
+   "importance": 1,
+   "quality": 3,
+   "year": "2024",
+   "blurb": "A shadowy government program called Department H drags Logan back into black-ops territory he thought he'd left behind for good."
+  },
+  {
+   "id": "uncanny-x-men-v6",
+   "name": "Uncanny X-Men v6",
+   "era": "from-the-ashes",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "MAIN",
+   "mo": "M",
+   "tier": "Everything",
+   "importance": 3,
+   "quality": 4,
+   "year": "2024",
+   "blurb": "Rogue reopens the doors of a haunted New Orleans mansion, gathering the world's Outliers under a roof that's seen its share of ghosts."
+  },
+  {
+   "id": "x-factor-v5",
+   "name": "X-Factor v5",
+   "era": "from-the-ashes",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SPIN-OFF",
+   "mo": "O",
+   "tier": "Everything",
+   "importance": 1,
+   "quality": 2,
+   "year": "2024",
+   "blurb": "A new X-Factor reckons with a mutant world stripped of Krakoa's resurrection safety net for the first time in years."
+  },
+  {
+   "id": "exceptional-x-men",
+   "name": "Exceptional X-Men",
+   "era": "from-the-ashes",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SPIN-OFF",
+   "mo": "O",
+   "tier": "Everything",
+   "importance": 2,
+   "quality": 4,
+   "year": "2024",
+   "blurb": "Kate Pryde and Emma Frost take three fresh students under their wing, proving the dream of Xavier's school never really needed an island to survive."
+  },
+  {
+   "id": "storm-solo",
+   "name": "Storm solo",
+   "era": "from-the-ashes",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SOLO",
+   "mo": "O",
+   "tier": "Everything",
+   "importance": 1,
+   "quality": 4,
+   "year": "2024",
+   "blurb": "Ororo Munroe steps into power on a scale even the X-Men have rarely seen, an Avengers-tier storm all her own."
+  },
+  {
+   "id": "raid-on-graymalkin",
+   "name": "Raid on Graymalkin",
+   "era": "from-the-ashes",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "importance": 2,
+   "quality": 3,
+   "year": "2025",
+   "blurb": "Cyclops' and Rogue's teams collide over a shared prisoner, and old rivalries flare right back up the moment they're in the same room."
+  },
+  {
+   "id": "x-manhunt",
+   "name": "X-Manhunt",
+   "era": "from-the-ashes",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "importance": 2,
+   "quality": 3,
+   "year": "2025",
+   "blurb": "A captive Charles Xavier makes a break for freedom, and every corner of the mutant world gets pulled into the search for him."
+  },
+  {
+   "id": "giant-size-x-men-2025-specials",
+   "name": "Giant-Size X-Men (2025) specials",
+   "era": "from-the-ashes",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "MINI",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2025",
+   "blurb": "A run of extra-sized specials revisits pivotal moments across mutant history, framed through fresh eyes."
+  },
+  {
+   "id": "hellfire-vigil-2025",
+   "name": "Hellfire Vigil (2025)",
+   "era": "from-the-ashes",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2025",
+   "blurb": "Mutantkind gathers to mourn everything Krakoa cost them, in a memorial gala that closes out the From the Ashes era in style."
+  },
+  {
+   "id": "prologue",
+   "name": "Prologue",
+   "era": "from-the-ashes",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "M",
+   "tier": "Everything",
+   "year": "2025",
+   "blurb": "Gentle, unassuming Cypher accepts a mantle nobody saw coming — and the road to Revelation quietly begins."
+  },
+  {
+   "id": "overture",
+   "name": "Overture",
+   "era": "age-of-revelation",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "M",
+   "tier": "Everything",
+   "importance": 4,
+   "quality": 3,
+   "year": "2025",
+   "blurb": "Ten years into a future nobody chose, the scope of Revelation's Territories comes into full, unsettling view."
+  },
+  {
+   "id": "book-of-revelation",
+   "name": "Book of Revelation",
+   "era": "age-of-revelation",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "M",
+   "tier": "Everything",
+   "importance": 4,
+   "quality": 3,
+   "year": "2025",
+   "blurb": "The event's central spine follows the fight to reclaim a fractured world, one Territory at a time."
+  },
+  {
+   "id": "amazing-x-men-v3",
+   "name": "Amazing X-Men v3",
+   "era": "age-of-revelation",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "MAIN",
+   "mo": "M",
+   "tier": "Everything",
+   "importance": 3,
+   "quality": 3,
+   "year": "2025",
+   "blurb": "A rebellion's spearhead team leads the charge against Revelation's rule, whatever the cost."
+  },
+  {
+   "id": "unbreakable-x-men",
+   "name": "Unbreakable X-Men",
+   "era": "age-of-revelation",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "MAIN",
+   "mo": "O",
+   "tier": "Everything",
+   "importance": 2,
+   "quality": 3,
+   "year": "2025",
+   "blurb": "A resilient band of holdouts refuses to bow to the new order, no matter how dark the Territories get."
+  },
+  {
+   "id": "binary",
+   "name": "Binary",
+   "era": "age-of-revelation",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SOLO",
+   "mo": "O",
+   "tier": "Everything",
+   "importance": 1,
+   "quality": 3,
+   "year": "2025",
+   "blurb": "A cosmic-powered hero navigates Revelation's dark future on a scale few others can match."
+  },
+  {
+   "id": "laura-kinney-sabretooth",
+   "name": "Laura Kinney: Sabretooth",
+   "era": "age-of-revelation",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SOLO",
+   "mo": "O",
+   "tier": "Everything",
+   "importance": 1,
+   "quality": 3,
+   "year": "2025",
+   "blurb": "Laura Kinney wears an unexpected new mantle in this future gone wrong, her past as a weapon more relevant than ever."
+  },
+  {
+   "id": "iron-and-frost",
+   "name": "Iron and Frost",
+   "era": "age-of-revelation",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "MINI",
+   "mo": "O",
+   "tier": "Everything",
+   "importance": 1,
+   "quality": 3,
+   "year": "2025",
+   "blurb": "An unlikely alliance forms in the ashes of Revelation's world, tested by everything the future's thrown at it."
+  },
+  {
+   "id": "cloak-or-dagger",
+   "name": "Cloak or Dagger",
+   "era": "age-of-revelation",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "MINI",
+   "mo": "O",
+   "tier": "Everything",
+   "importance": 1,
+   "quality": 3,
+   "year": "2025",
+   "blurb": "A splintered duo faces Revelation's Territories separately, each carrying half of a bond the future tried to break."
+  },
+  {
+   "id": "longshots",
+   "name": "Longshots",
+   "era": "age-of-revelation",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "MINI",
+   "mo": "O",
+   "tier": "Everything",
+   "importance": 1,
+   "quality": 3,
+   "year": "2025",
+   "blurb": "A band of underdogs beats the odds against Revelation's rule, betting everything on luck that's always run thin."
+  },
+  {
+   "id": "radioactive-spider-man",
+   "name": "Radioactive Spider-Man",
+   "era": "age-of-revelation",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SOLO",
+   "mo": "O",
+   "tier": "Everything",
+   "importance": 1,
+   "quality": 3,
+   "year": "2025",
+   "blurb": "A twisted future version of a familiar hero finds an unlikely place in mutantkind's rebellion."
+  },
+  {
+   "id": "rogue-storm",
+   "name": "Rogue Storm",
+   "era": "age-of-revelation",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "MINI",
+   "mo": "O",
+   "tier": "Everything",
+   "importance": 2,
+   "quality": 3,
+   "year": "2025",
+   "blurb": "Two of the X-Men's most powerful women lead their own front in the fight to take back the Territories."
+  },
+  {
+   "id": "expatriate-x-men",
+   "name": "Expatriate X-Men",
+   "era": "age-of-revelation",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "MINI",
+   "mo": "O",
+   "tier": "Everything",
+   "importance": 1,
+   "quality": 3,
+   "year": "2025",
+   "blurb": "Mutants scattered far from home band together against Revelation's reach, wherever in the world they've landed."
+  },
+  {
+   "id": "the-last-wolverine",
+   "name": "The Last Wolverine",
+   "era": "age-of-revelation",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SOLO",
+   "mo": "O",
+   "tier": "Everything",
+   "importance": 1,
+   "quality": 3,
+   "year": "2025",
+   "blurb": "A future where healing factors mean less than ever puts Logan's legacy through its harshest test yet."
+  },
+  {
+   "id": "undeadpool",
+   "name": "Undeadpool",
+   "era": "age-of-revelation",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SOLO",
+   "mo": "O",
+   "tier": "Everything",
+   "importance": 1,
+   "quality": 3,
+   "year": "2025",
+   "blurb": "Even Revelation's dark future can't keep Deadpool down for long — literally."
+  },
+  {
+   "id": "x-vengers",
+   "name": "X-Vengers",
+   "era": "age-of-revelation",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "MINI",
+   "mo": "O",
+   "tier": "Everything",
+   "importance": 1,
+   "quality": 3,
+   "year": "2025",
+   "blurb": "Mutant and Avenger alike unite against a threat too large for either side to handle alone."
+  },
+  {
+   "id": "sinisters-six",
+   "name": "Sinister's Six",
+   "era": "age-of-revelation",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "MINI",
+   "mo": "O",
+   "tier": "Everything",
+   "importance": 1,
+   "quality": 3,
+   "year": "2025",
+   "blurb": "A rogue's gallery finds its own reasons to fight back against Revelation's new order."
+  },
+  {
+   "id": "omega-kids",
+   "name": "Omega Kids",
+   "era": "age-of-revelation",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "MINI",
+   "mo": "O",
+   "tier": "Everything",
+   "importance": 1,
+   "quality": 3,
+   "year": "2025",
+   "blurb": "The youngest mutants left in Revelation's world grow up faster than anyone should have to."
+  },
+  {
+   "id": "x-men-v7-age-of-revelation",
+   "name": "X-Men v7",
+   "era": "age-of-revelation",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "MAIN",
+   "mo": "M",
+   "tier": "Everything",
+   "year": "2025",
+   "blurb": "The From the Ashes era's flagship team closes out its run right as Revelation's future comes crashing into the present."
+  },
+  {
+   "id": "world-of-revelation",
+   "name": "World of Revelation",
+   "era": "age-of-revelation",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "importance": 1,
+   "quality": 3,
+   "year": "2025",
+   "blurb": "An anthology of stories from across the Territories widens the view of just how much Revelation's future has touched."
+  },
+  {
+   "id": "finale",
+   "name": "Finale",
+   "era": "age-of-revelation",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "M",
+   "tier": "Everything",
+   "importance": 4,
+   "quality": 3,
+   "year": "2026",
+   "blurb": "The dark future comes to a head, and the fight to make sure it never has to happen again reaches its final page."
+  },
+  {
+   "id": "wolverine-v8-continues",
+   "name": "Wolverine v8 continues",
+   "era": "shadows-of-tomorrow",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SOLO",
+   "mo": "O",
+   "tier": "Everything",
+   "importance": 1,
+   "quality": 3,
+   "year": "2026",
+   "blurb": "Logan's ongoing story picks back up on the other side of Revelation, older wounds and new mysteries both still very much open."
+  },
+  {
+   "id": "uncanny-x-men-v6-continues",
+   "name": "Uncanny X-Men v6 continues",
+   "era": "shadows-of-tomorrow",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "MAIN",
+   "mo": "M",
+   "tier": "Everything",
+   "importance": 3,
+   "quality": 4,
+   "year": "2026",
+   "blurb": "Rogue's haunted-mansion team carries on, its anniversary issue marking just how far this era has already come."
+  },
+  {
+   "id": "x-men-v7-continues",
+   "name": "X-Men v7 continues",
+   "era": "shadows-of-tomorrow",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "MAIN",
+   "mo": "M",
+   "tier": "Everything",
+   "importance": 3,
+   "quality": 3,
+   "year": "2026",
+   "blurb": "The flagship's ongoing story steps into a new normal, Shadows of Tomorrow style, with fresh art and unfinished business alike."
+  },
+  {
+   "id": "cyclops-solo",
+   "name": "Cyclops solo",
+   "era": "shadows-of-tomorrow",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SOLO",
+   "mo": "O",
+   "tier": "Everything",
+   "importance": 1,
+   "quality": 3,
+   "year": "2026",
+   "blurb": "Scott Summers headlines his own limited series, stepping outside team continuity for a story all his own."
+  },
+  {
+   "id": "magik-and-colossus",
+   "name": "Magik and Colossus",
+   "era": "shadows-of-tomorrow",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "MINI",
+   "mo": "O",
+   "tier": "Everything",
+   "importance": 1,
+   "quality": 3,
+   "year": "2026",
+   "blurb": "The Rasputin siblings share the spotlight in a limited series built entirely around their bond."
+  },
+  {
+   "id": "wade-wilson-deadpool",
+   "name": "Wade Wilson: Deadpool",
+   "era": "shadows-of-tomorrow",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SOLO",
+   "mo": "O",
+   "tier": "Everything",
+   "importance": 1,
+   "quality": 3,
+   "year": "2026",
+   "blurb": "A fresh ongoing take on Wade Wilson keeps the chaos rolling into the current moment."
+  },
+  {
+   "id": "generation-x-23",
+   "name": "Generation X-23",
+   "era": "shadows-of-tomorrow",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SPIN-OFF",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2026",
+   "blurb": "Laura Kinney and Scout mentor the Facility's newest generation, proving found family can outlast any lab."
+  },
+  {
+   "id": "inglorious-x-force",
+   "name": "Inglorious X-Force",
+   "era": "shadows-of-tomorrow",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SPIN-OFF",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2026",
+   "blurb": "A scrappier, less polished black-ops squad picks up the X-Force mantle for the current era."
+  },
+  {
+   "id": "x-men-united",
+   "name": "X-Men United",
+   "era": "shadows-of-tomorrow",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "MAIN",
+   "mo": "O",
+   "tier": "Everything",
+   "importance": 1,
+   "quality": 3,
+   "year": "2026",
+   "blurb": "A new hub called Graymatter Lane brings the scattered mutant line back under one roof for the current moment."
+  },
+  {
+   "id": "x-men-the-magneto-war",
+   "name": "X-Men: The Magneto War",
+   "era": "the-90s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "MAIN",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "1999"
+  },
+  {
+   "id": "deathlok-rage-against-the-machine",
+   "name": "Deathlok: Rage Against the Machine",
+   "era": "the-90s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "MAIN",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "1999"
+  },
+  {
+   "id": "beauty-and-the-beast",
+   "name": "Beauty & the Beast",
+   "era": "the-90s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "MAIN",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "1999"
+  },
+  {
+   "id": "astonishing-x-men-death-wish",
+   "name": "Astonishing X-Men: Death Wish",
+   "era": "the-90s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "1999"
+  },
+  {
+   "id": "first-and-last",
+   "name": "First & Last",
+   "era": "the-90s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "MAIN",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2000"
+  },
+  {
+   "id": "dreams-end",
+   "name": "Dream's End",
+   "era": "the-90s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "MAIN",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "1999"
+  },
+  {
+   "id": "hidden-lives",
+   "name": "Hidden Lives",
+   "era": "the-90s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "MAIN",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "1999"
+  },
+  {
+   "id": "x-men-gambit-the-complete-collection",
+   "name": "X-Men: Gambit - The Complete Collection",
+   "era": "the-90s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "1999"
+  },
+  {
+   "id": "x-men-unlimited",
+   "name": "X-Men Unlimited",
+   "era": "the-90s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "1999"
+  },
+  {
+   "id": "x-men-vs-apocalypse-the-ages-of-apocalypse",
+   "name": "X-Men vs. Apocalypse: The Ages of Apocalypse",
+   "era": "the-90s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2000"
+  },
+  {
+   "id": "bishop-the-last-x-man",
+   "name": "Bishop the Last X-Man",
+   "era": "the-90s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "1999"
+  },
+  {
+   "id": "hulk-by-john-byrne-and-ron-garney",
+   "name": "Hulk by John Byrne and Ron Garney",
+   "era": "the-90s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "1999"
+  },
+  {
+   "id": "x-men-the-198",
+   "name": "X-Men: The 198",
+   "era": "morrison-and-the-2000s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2006"
+  },
+  {
+   "id": "generation-m",
+   "name": "Generation M",
+   "era": "morrison-and-the-2000s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2006"
+  },
+  {
+   "id": "decimation-son-of-m",
+   "name": "Decimation: Son of M",
+   "era": "morrison-and-the-2000s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2006"
+  },
+  {
+   "id": "house-arrest",
+   "name": "House Arrest",
+   "era": "morrison-and-the-2000s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "MAIN",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2006",
+   "blurb": "The mutant population craters overnight, and across the line survivors reckon with a world where 'endangered species' just became literal."
+  },
+  {
+   "id": "what-lorna-saw",
+   "name": "What Lorna Saw",
+   "era": "morrison-and-the-2000s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "MAIN",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2006"
+  },
+  {
+   "id": "x-men-endangered-species",
+   "name": "X-Men: Endangered Species",
+   "era": "morrison-and-the-2000s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2007",
+   "blurb": "A line-wide backup feature follows Beast's increasingly desperate search for a cure to the mutant population's decline."
+  },
+  {
+   "id": "blinded-by-the-light",
+   "name": "Blinded by the Light",
+   "era": "morrison-and-the-2000s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "MAIN",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2007"
+  },
+  {
+   "id": "the-extremists",
+   "name": "The Extremists",
+   "era": "morrison-and-the-2000s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "MAIN",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2007"
+  },
+  {
+   "id": "wolverine-old-man-logan-warzones",
+   "name": "Wolverine: Old Man Logan: Warzones!",
+   "era": "alt",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2015",
+   "blurb": "Battleworld's patchwork domains offer twisted, alternate spins on classic mutant stories, tied loosely to the line-wide Secret Wars event."
+  },
+  {
+   "id": "house-of-m-alt",
+   "name": "House of M",
+   "era": "alt",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2015"
+  },
+  {
+   "id": "inferno-alt",
+   "name": "Inferno",
+   "era": "alt",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2015"
+  },
+  {
+   "id": "x-men-92",
+   "name": "X-Men '92",
+   "era": "alt",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2015"
+  },
+  {
+   "id": "generation-x-resurrxion",
+   "name": "Generation X",
+   "era": "resurrxion",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SPIN-OFF",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2017"
+  },
+  {
+   "id": "survival-of-the-fittest",
+   "name": "Survival of the Fittest",
+   "era": "resurrxion",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SPIN-OFF",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2018"
+  },
+  {
+   "id": "weapon-x-resurrxion",
+   "name": "Weapon X",
+   "era": "resurrxion",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SPIN-OFF",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2017",
+   "blurb": "A wave of smaller-scale ongoings gives new and returning faces alike some overdue solo spotlight."
+  },
+  {
+   "id": "weapons-of-mutant-destruction",
+   "name": "Weapons of Mutant Destruction",
+   "era": "resurrxion",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SPIN-OFF",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2017"
+  },
+  {
+   "id": "hunt-for-weapon-h",
+   "name": "Hunt for Weapon H",
+   "era": "resurrxion",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SPIN-OFF",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2017"
+  },
+  {
+   "id": "nuke-clear-war",
+   "name": "Nuke-Clear War",
+   "era": "resurrxion",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SPIN-OFF",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2018"
+  },
+  {
+   "id": "happy-birthday-old-man-logan",
+   "name": "Happy Birthday, Old Man Logan",
+   "era": "resurrxion",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SPIN-OFF",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2018"
+  },
+  {
+   "id": "sabretooths-in-charge",
+   "name": "Sabretooth's in Charge",
+   "era": "resurrxion",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SPIN-OFF",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2018"
+  },
+  {
+   "id": "if-he-dies-he-dies",
+   "name": "If He Dies, He Dies",
+   "era": "resurrxion",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SPIN-OFF",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2018"
+  },
+  {
+   "id": "weapon-x-force",
+   "name": "Weapon X-Force",
+   "era": "resurrxion",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SPIN-OFF",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2018"
+  },
+  {
+   "id": "iceman",
+   "name": "Iceman",
+   "era": "resurrxion",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SPIN-OFF",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2017"
+  },
+  {
+   "id": "champions-reunited",
+   "name": "Champions Reunited",
+   "era": "resurrxion",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SPIN-OFF",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2017"
+  },
+  {
+   "id": "the-apocalypse-seed",
+   "name": "The Apocalypse Seed",
+   "era": "resurrxion",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SPIN-OFF",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2018"
+  },
+  {
+   "id": "jean-grey",
+   "name": "Jean Grey",
+   "era": "resurrxion",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SPIN-OFF",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2017"
+  },
+  {
+   "id": "psych-wars",
+   "name": "Psych Wars",
+   "era": "resurrxion",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SPIN-OFF",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2017"
+  },
+  {
+   "id": "age-of-x-man-the-marvelous-x-men",
+   "name": "Age of X-Man: The Marvelous X-Men",
+   "era": "resurrxion",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2019",
+   "blurb": "An entire cast of mutants wakes up in a love-is-forbidden dystopia with no memory of their old lives — and no idea who's really pulling the strings."
+  },
+  {
+   "id": "age-of-x-man-x-tremists",
+   "name": "Age of X-Man: X-Tremists",
+   "era": "resurrxion",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2019"
+  },
+  {
+   "id": "age-of-x-man-nextgen",
+   "name": "Age of X-Man: Nextgen",
+   "era": "resurrxion",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2019"
+  },
+  {
+   "id": "age-of-x-man-the-amazing-nightcrawler",
+   "name": "Age of X-Man: The Amazing Nightcrawler",
+   "era": "resurrxion",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2019"
+  },
+  {
+   "id": "age-of-x-man-prisoner-x",
+   "name": "Age of X-Man: Prisoner X",
+   "era": "resurrxion",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2019"
+  },
+  {
+   "id": "age-of-x-man-apocalypse-and-the-x-tracts",
+   "name": "Age of X-Man: Apocalypse & the X-Tracts",
+   "era": "resurrxion",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2019"
+  },
+  {
+   "id": "a-x-e-death-to-the-mutants",
+   "name": "A.X.E.: Death to the Mutants",
+   "era": "krakoa-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2022"
+  },
+  {
+   "id": "a-x-e-x-men",
+   "name": "A.X.E.: X-Men",
+   "era": "krakoa-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2022"
+  },
+  {
+   "id": "a-x-e-judgment-day-omega",
+   "name": "A.X.E.: Judgment Day Omega",
+   "era": "krakoa-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2023"
+  },
+  {
+   "id": "uncanny-avengers",
+   "name": "Uncanny Avengers",
+   "era": "krakoa-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2023"
+  },
+  {
+   "id": "dark-x-men-mercy-crown",
+   "name": "Dark X-Men: Mercy Crown",
+   "era": "krakoa-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2023"
+  },
+  {
+   "id": "realm-of-x",
+   "name": "Realm of X",
+   "era": "krakoa-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2023"
+  },
+  {
+   "id": "children-of-the-vault",
+   "name": "Children of the Vault",
+   "era": "krakoa-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2023",
+   "blurb": "Across the wider Marvel Universe, mutants caught outside Krakoa's borders scramble to survive Orchis's coordinated purge."
+  },
+  {
+   "id": "ms-marvel-the-new-mutant",
+   "name": "Ms. Marvel: The New Mutant",
+   "era": "krakoa-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2023"
+  },
+  {
+   "id": "dazzler-world-tour",
+   "name": "Dazzler: World Tour",
+   "era": "from-the-ashes",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SPIN-OFF",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2024"
+  },
+  {
+   "id": "mystique-most-wanted",
+   "name": "Mystique: Most Wanted",
+   "era": "from-the-ashes",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SPIN-OFF",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2024"
+  },
+  {
+   "id": "sentinels-necessary-monsters",
+   "name": "Sentinels: Necessary Monsters",
+   "era": "from-the-ashes",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SPIN-OFF",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2024"
+  },
+  {
+   "id": "psylocke-guardian",
+   "name": "Psylocke: Guardian",
+   "era": "from-the-ashes",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SPIN-OFF",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2025"
+  },
+  {
+   "id": "psylocke-nightmares-of-the-past",
+   "name": "Psylocke: Nightmares of the Past",
+   "era": "from-the-ashes",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SPIN-OFF",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2025"
+  },
+  {
+   "id": "magik-unleashed",
+   "name": "Magik: Unleashed",
+   "era": "from-the-ashes",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SPIN-OFF",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2025"
+  },
+  {
+   "id": "magik-shadows-of-resistance",
+   "name": "Magik: Shadows of Resistance",
+   "era": "from-the-ashes",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SPIN-OFF",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2025"
+  },
+  {
+   "id": "heroes-never-come-home-so-alive",
+   "name": "Heroes Never Come Home: So Alive",
+   "era": "from-the-ashes",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SPIN-OFF",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2025"
+  },
+  {
+   "id": "laura-kinney-wolverine-one-mutant-army",
+   "name": "Laura Kinney: Wolverine: One-Mutant Army",
+   "era": "from-the-ashes",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SPIN-OFF",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2025"
+  },
+  {
+   "id": "laura-kinney-wolverine-my-so-called-perfect-life",
+   "name": "Laura Kinney: Wolverine: My So-Called Perfect Life",
+   "era": "from-the-ashes",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SPIN-OFF",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2025"
+  },
+  {
+   "id": "hellverine-resurrection",
+   "name": "Hellverine: Resurrection",
+   "era": "from-the-ashes",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SPIN-OFF",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2024",
+   "blurb": "A wave of character-focused miniseries and specials fills in the corners of a mutant world still finding its post-Krakoa footing."
+  },
+  {
+   "id": "hellverine-lost-highways",
+   "name": "Hellverine: Lost Highways",
+   "era": "from-the-ashes",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SPIN-OFF",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2025"
+  },
+  {
+   "id": "hellverine-hell-hulk-unleashed",
+   "name": "Hellverine: Hell Hulk Unleashed",
+   "era": "from-the-ashes",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SPIN-OFF",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2025"
+  },
+  {
+   "id": "cable-love-and-chrome",
+   "name": "Cable: Love and Chrome",
+   "era": "from-the-ashes",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SPIN-OFF",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2025"
+  },
+  {
+   "id": "weapon-x-men-the-real-thing",
+   "name": "Weapon X-Men: The Real Thing",
+   "era": "from-the-ashes",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SPIN-OFF",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2025"
+  },
+  {
+   "id": "deadpool-wolverine-a-time-of-stryfe",
+   "name": "Deadpool/Wolverine: A Time of Stryfe",
+   "era": "from-the-ashes",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SPIN-OFF",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2025"
+  },
+  {
+   "id": "deadpool-and-wolverine-wwiii",
+   "name": "Deadpool & Wolverine: WWIII",
+   "era": "from-the-ashes",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SPIN-OFF",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2024",
+   "blurb": "The screen's most famous mutant buddy duo gets a comics tie-in all their own, chaos and healing factors both fully intact."
+  },
+  {
+   "id": "hail-thanos",
+   "name": "Hail Thanos",
+   "era": "krakoa-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2022"
+  },
+  {
+   "id": "revenge-of-the-brood",
+   "name": "Revenge of the Brood",
+   "era": "krakoa-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2023"
+  },
+  {
+   "id": "invincible-iron-man-by-gerry-duggan-the-wedding-of-tony-stark-and-emma-frost",
+   "name": "Invincible Iron Man by Gerry Duggan: The Wedding of Tony Stark and Emma Frost",
+   "era": "krakoa-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2023"
+  },
+  {
+   "id": "fallen-friend-the-death-of-ms-marvel",
+   "name": "Fallen Friend: The Death of Ms. Marvel",
+   "era": "krakoa-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2023"
+  },
+  {
+   "id": "ghost-rider-wolverine-weapons-of-vengeance",
+   "name": "Ghost Rider/Wolverine: Weapons of Vengeance",
+   "era": "krakoa-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2023"
+  },
+  {
+   "id": "avengers-academy-second-semester",
+   "name": "Avengers Academy: Second Semester",
+   "era": "utopia-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2012"
+  },
+  {
+   "id": "secret-wars-1984-tie-ins",
+   "name": "Secret Wars (1984): the tie-ins",
+   "era": "claremont-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2015"
+  },
+  {
+   "id": "mutant-massacre-tie-ins",
+   "name": "Mutant Massacre: the tie-ins",
+   "era": "claremont-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "M",
+   "tier": "Everything",
+   "year": "1986"
+  },
+  {
+   "id": "fall-of-the-mutants-tie-ins",
+   "name": "Fall of the Mutants: the tie-ins",
+   "era": "claremont-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "M",
+   "tier": "Everything",
+   "year": "1988"
+  },
+  {
+   "id": "inferno-1988-tie-ins",
+   "name": "Inferno (1988): the tie-ins",
+   "era": "claremont-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "M",
+   "tier": "Everything",
+   "year": "1988"
+  },
+  {
+   "id": "x-cutioners-song-tie-ins",
+   "name": "X-Cutioner's Song: the tie-ins",
+   "era": "the-90s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "1993"
+  },
+  {
+   "id": "legion-quest-tie-ins",
+   "name": "Legion Quest: the tie-ins",
+   "era": "the-90s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "M",
+   "tier": "Everything",
+   "year": "1994"
+  },
+  {
+   "id": "age-of-apocalypse-tie-ins",
+   "name": "Age of Apocalypse: the tie-ins",
+   "era": "alt",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "1994"
+  },
+  {
+   "id": "onslaught-tie-ins",
+   "name": "Onslaught: the tie-ins",
+   "era": "the-90s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "1996"
+  },
+  {
+   "id": "magneto-war-tie-ins",
+   "name": "Magneto War: the tie-ins",
+   "era": "the-90s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "1999"
+  },
+  {
+   "id": "apocalypse-the-twelve-tie-ins",
+   "name": "Apocalypse: The Twelve: the tie-ins",
+   "era": "the-90s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2000"
+  },
+  {
+   "id": "house-of-m-tie-ins",
+   "name": "House of M: the tie-ins",
+   "era": "morrison-and-the-2000s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "M",
+   "tier": "Everything",
+   "year": "2005"
+  },
+  {
+   "id": "decimation-tie-ins",
+   "name": "Decimation: the tie-ins",
+   "era": "morrison-and-the-2000s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2006"
+  },
+  {
+   "id": "messiah-war-tie-ins",
+   "name": "Messiah War: the tie-ins",
+   "era": "utopia-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2009"
+  },
+  {
+   "id": "utopia-tie-ins",
+   "name": "Utopia: the tie-ins",
+   "era": "utopia-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2009"
+  },
+  {
+   "id": "necrosha-tie-ins",
+   "name": "Necrosha: the tie-ins",
+   "era": "utopia-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2010"
+  },
+  {
+   "id": "second-coming-tie-ins",
+   "name": "Second Coming: the tie-ins",
+   "era": "utopia-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "M",
+   "tier": "Everything",
+   "year": "2010"
+  },
+  {
+   "id": "avengers-vs-x-men-tie-ins",
+   "name": "Avengers vs. X-Men: the tie-ins",
+   "era": "utopia-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2012"
+  },
+  {
+   "id": "inhumans-vs-x-men-tie-ins",
+   "name": "Inhumans vs. X-Men: the tie-ins",
+   "era": "bendis-to-ivx",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2017"
+  },
+  {
+   "id": "hellfire-gala-tie-ins",
+   "name": "Hellfire Gala: the tie-ins",
+   "era": "krakoa-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "M",
+   "tier": "Everything",
+   "year": "2021"
+  },
+  {
+   "id": "a-x-e-judgment-day-tie-ins",
+   "name": "A.X.E.: Judgment Day: the tie-ins",
+   "era": "krakoa-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2018"
+  },
+  {
+   "id": "dark-web-tie-ins",
+   "name": "Dark Web: the tie-ins",
+   "era": "krakoa-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2023"
+  },
+  {
+   "id": "fall-of-x-tie-ins",
+   "name": "Fall of X: the tie-ins",
+   "era": "krakoa-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2023"
+  },
+  {
+   "id": "fall-of-the-house-of-x-tie-ins",
+   "name": "Fall of the House of X: the tie-ins",
+   "era": "krakoa-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "M",
+   "tier": "Everything",
+   "year": "2024"
+  },
+  {
+   "id": "secret-wars-2015-tie-ins",
+   "name": "Secret Wars (2015): the tie-ins",
+   "era": "alt",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2015"
+  }
+ ],
+ "sources": [
+  "data/eras/5000-foundations.json",
+  "data/eras/5010-claremont-era.json",
+  "data/eras/5020-the-90s.json",
+  "data/eras/5030-morrison-and-the-2000s.json",
+  "data/eras/5040-utopia-era.json",
+  "data/eras/5050-bendis-to-ivx.json",
+  "data/eras/5060-resurrxion.json",
+  "data/eras/5070-krakoa-era.json",
+  "data/eras/5080-from-the-ashes.json",
+  "data/eras/5090-age-of-revelation.json",
+  "data/eras/5100-shadows-of-tomorrow.json",
+  "data/eras/5110-alt.json"
+ ],
+ "events": [
+  {
+   "id": "secret-wars-1984",
+   "era": "claremont-era",
+   "arc": "secret-wars-1984-tie-ins"
+  },
+  {
+   "id": "secret-wars-ii",
+   "era": "claremont-era",
+   "arc": "secret-wars-ii-tie-ins"
+  },
+  {
+   "id": "mutant-massacre",
+   "era": "claremont-era",
+   "arc": "mutant-massacre-tie-ins"
+  },
+  {
+   "id": "fall-of-the-mutants",
+   "era": "claremont-era",
+   "arc": "fall-of-the-mutants-tie-ins"
+  },
+  {
+   "id": "inferno-1988",
+   "era": "claremont-era",
+   "arc": "inferno-1988-tie-ins"
+  },
+  {
+   "id": "x-tinction-agenda",
+   "era": "claremont-era"
+  },
+  {
+   "id": "muir-island-saga",
+   "era": "claremont-era"
+  },
+  {
+   "id": "x-cutioners-song",
+   "era": "the-90s",
+   "arc": "x-cutioners-song-tie-ins"
+  },
+  {
+   "id": "fatal-attractions",
+   "era": "the-90s"
+  },
+  {
+   "id": "phalanx-covenant",
+   "era": "the-90s"
+  },
+  {
+   "id": "legion-quest",
+   "era": "the-90s",
+   "arc": "legion-quest-tie-ins"
+  },
+  {
+   "id": "age-of-apocalypse",
+   "era": "alt",
+   "arc": "age-of-apocalypse-tie-ins",
+   "alt": true
+  },
+  {
+   "id": "onslaught",
+   "era": "the-90s",
+   "arc": "onslaught-tie-ins"
+  },
+  {
+   "id": "operation-zero-tolerance",
+   "era": "the-90s"
+  },
+  {
+   "id": "magneto-war",
+   "era": "the-90s",
+   "arc": "magneto-war-tie-ins"
+  },
+  {
+   "id": "apocalypse-the-twelve",
+   "era": "the-90s",
+   "arc": "apocalypse-the-twelve-tie-ins"
+  },
+  {
+   "id": "house-of-m",
+   "era": "morrison-and-the-2000s",
+   "arc": "house-of-m-tie-ins"
+  },
+  {
+   "id": "decimation",
+   "era": "morrison-and-the-2000s",
+   "arc": "decimation-tie-ins"
+  },
+  {
+   "id": "messiah-complex",
+   "era": "morrison-and-the-2000s"
+  },
+  {
+   "id": "messiah-war",
+   "era": "utopia-era",
+   "arc": "messiah-war-tie-ins"
+  },
+  {
+   "id": "utopia",
+   "era": "utopia-era",
+   "arc": "utopia-tie-ins"
+  },
+  {
+   "id": "necrosha",
+   "era": "utopia-era",
+   "arc": "necrosha-tie-ins"
+  },
+  {
+   "id": "second-coming",
+   "era": "utopia-era",
+   "arc": "second-coming-tie-ins"
+  },
+  {
+   "id": "schism",
+   "era": "utopia-era"
+  },
+  {
+   "id": "avengers-vs-x-men",
+   "era": "utopia-era",
+   "arc": "avengers-vs-x-men-tie-ins"
+  },
+  {
+   "id": "battle-of-the-atom",
+   "era": "bendis-to-ivx"
+  },
+  {
+   "id": "the-trial-of-jean-grey",
+   "era": "bendis-to-ivx"
+  },
+  {
+   "id": "inhumans-vs-x-men",
+   "era": "bendis-to-ivx",
+   "arc": "inhumans-vs-x-men-tie-ins"
+  },
+  {
+   "id": "house-of-x-powers-of-x",
+   "era": "krakoa-era"
+  },
+  {
+   "id": "x-of-swords",
+   "era": "krakoa-era"
+  },
+  {
+   "id": "hellfire-gala",
+   "era": "krakoa-era",
+   "arc": "hellfire-gala-tie-ins"
+  },
+  {
+   "id": "inferno-2021",
+   "era": "krakoa-era"
+  },
+  {
+   "id": "a-x-e-judgment-day",
+   "era": "krakoa-era",
+   "arc": "a-x-e-judgment-day-tie-ins"
+  },
+  {
+   "id": "dark-web",
+   "era": "krakoa-era",
+   "arc": "dark-web-tie-ins"
+  },
+  {
+   "id": "sins-of-sinister",
+   "era": "krakoa-era"
+  },
+  {
+   "id": "fall-of-x",
+   "era": "krakoa-era",
+   "arc": "fall-of-x-tie-ins"
+  },
+  {
+   "id": "fall-of-the-house-of-x",
+   "era": "krakoa-era",
+   "arc": "fall-of-the-house-of-x-tie-ins"
+  },
+  {
+   "id": "raid-on-graymalkin",
+   "era": "from-the-ashes"
+  },
+  {
+   "id": "x-manhunt",
+   "era": "from-the-ashes"
+  },
+  {
+   "id": "age-of-revelation",
+   "era": "from-the-ashes"
+  },
+  {
+   "id": "age-of-x-man",
+   "era": "resurrxion"
+  },
+  {
+   "id": "endangered-species",
+   "era": "morrison-and-the-2000s"
+  },
+  {
+   "id": "secret-wars-2015",
+   "era": "alt",
+   "arc": "secret-wars-2015-tie-ins",
+   "alt": true
+  }
+ ],
+ "legend": [
+  {
+   "term": "SKIP",
+   "meaning": "reader-confirmed safe-to-skip stretch (weak consensus quality)"
+  },
+  {
+   "term": "ALT",
+   "meaning": "alternate-universe / non-616 continuity"
+  },
+  {
+   "term": "FB",
+   "meaning": "flashback — placed at its in-story chronological point, not its publication date"
+  }
+ ],
+ "maintenance": [
+  "Every cover month is cited from Marvel Database and every on-sale date from GCD and Marvel Database (the date most sources agree on; a tie goes to GCD)."
+ ]
+}
