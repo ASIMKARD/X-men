@@ -5226,6 +5226,186 @@
    "year": "2012"
   },
   {
+   "id": "amazing-adventures",
+   "name": "Amazing Adventures",
+   "era": "foundations",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SOLO",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "1972"
+  },
+  {
+   "id": "avengers",
+   "name": "Avengers",
+   "era": "foundations",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "1967"
+  },
+  {
+   "id": "avengers-the-sentinels-strike",
+   "name": "Avengers: The Sentinels Strike",
+   "era": "foundations",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "1973"
+  },
+  {
+   "id": "avengers-the-coming-of-the-beast",
+   "name": "Avengers: The Coming of the Beast",
+   "era": "foundations",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "1975"
+  },
+  {
+   "id": "daredevil",
+   "name": "Daredevil",
+   "era": "foundations",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "1974"
+  },
+  {
+   "id": "defenders",
+   "name": "Defenders",
+   "era": "foundations",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "1974"
+  },
+  {
+   "id": "fantastic-four-annual",
+   "name": "Fantastic Four Annual",
+   "era": "foundations",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "1968"
+  },
+  {
+   "id": "fantastic-four",
+   "name": "Fantastic Four",
+   "era": "foundations",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "1970"
+  },
+  {
+   "id": "giant-size-defenders",
+   "name": "Giant-Size Defenders",
+   "era": "foundations",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "1975"
+  },
+  {
+   "id": "giant-size-fantastic-four",
+   "name": "Giant-Size Fantastic Four",
+   "era": "foundations",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "1975"
+  },
+  {
+   "id": "incredible-hulk",
+   "name": "Incredible Hulk",
+   "era": "foundations",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "1974"
+  },
+  {
+   "id": "journey-into-mystery",
+   "name": "Journey Into Mystery",
+   "era": "foundations",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "1964"
+  },
+  {
+   "id": "ka-zar",
+   "name": "Ka-Zar",
+   "era": "foundations",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "1970"
+  },
+  {
+   "id": "strange-tales",
+   "name": "Strange Tales",
+   "era": "foundations",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "1964"
+  },
+  {
+   "id": "tales-of-suspense",
+   "name": "Tales of Suspense",
+   "era": "foundations",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "1964"
+  },
+  {
    "id": "secret-wars-1984-tie-ins",
    "name": "Secret Wars (1984): the tie-ins",
    "era": "claremont-era",
