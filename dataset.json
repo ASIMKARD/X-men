@@ -5235,7 +5235,8 @@
    "type": "SOLO",
    "mo": "O",
    "tier": "Everything",
-   "year": "1972"
+   "year": "1972",
+   "blurb": "Hank McCoy leaves the X-Men for a research job, drinks his own mutation formula to hide from a spy, and is trapped in a furry new form."
   },
   {
    "id": "avengers",
@@ -5247,7 +5248,8 @@
    "type": "EVENT",
    "mo": "O",
    "tier": "Everything",
-   "year": "1967"
+   "year": "1967",
+   "blurb": "Escaped from the Stranger's world, Magneto lures Quicksilver and the Scarlet Witch into a trap, sure he can win the twins back to his Brotherhood."
   },
   {
    "id": "avengers-the-sentinels-strike",
@@ -5259,7 +5261,8 @@
    "type": "EVENT",
    "mo": "O",
    "tier": "Everything",
-   "year": "1973"
+   "year": "1973",
+   "blurb": "Answering a call from Xavier's wrecked mansion, the Avengers find the X-Men unconscious and fall into a trap laid by Magneto, disguised as the Angel."
   },
   {
    "id": "avengers-the-coming-of-the-beast",
@@ -5271,7 +5274,8 @@
    "type": "EVENT",
    "mo": "O",
    "tier": "Everything",
-   "year": "1975"
+   "year": "1975",
+   "blurb": "The Avengers hold open try-outs at Shea Stadium, and the Beast offers to join just as the Stranger attacks."
   },
   {
    "id": "daredevil",
@@ -5283,7 +5287,8 @@
    "type": "EVENT",
    "mo": "O",
    "tier": "Everything",
-   "year": "1974"
+   "year": "1974",
+   "blurb": "Black Spectre's new agent, the Silver Samurai, hunts Daredevil and carries off Shanna O'Hara to the Mandrill."
   },
   {
    "id": "defenders",
@@ -5295,7 +5300,8 @@
    "type": "EVENT",
    "mo": "O",
    "tier": "Everything",
-   "year": "1974"
+   "year": "1974",
+   "blurb": "Professor Xavier calls on the Defenders to stop Magneto, but they fight the Brotherhood too late to keep him from waking Alpha, the Ultimate Mutant."
   },
   {
    "id": "fantastic-four-annual",
@@ -5307,7 +5313,8 @@
    "type": "EVENT",
    "mo": "O",
    "tier": "Everything",
-   "year": "1968"
+   "year": "1968",
+   "blurb": "With Sue's life and her unborn baby's at stake, Reed, Ben and Johnny steal Element X from Annihilus in the Negative Zone."
   },
   {
    "id": "fantastic-four",
@@ -5319,7 +5326,8 @@
    "type": "EVENT",
    "mo": "O",
    "tier": "Everything",
-   "year": "1970"
+   "year": "1970",
+   "blurb": "Magneto tricks the Sub-Mariner into war with the surface world, and the Fantastic Four find an Atlantean fleet heading for the coast."
   },
   {
    "id": "giant-size-defenders",
@@ -5331,7 +5339,8 @@
    "type": "EVENT",
    "mo": "O",
    "tier": "Everything",
-   "year": "1975"
+   "year": "1975",
+   "blurb": "Investigating a temporal disruption, the Defenders meet the Guardians of the Galaxy and agree to help them fight the Badoon in the 31st century."
   },
   {
    "id": "giant-size-fantastic-four",
@@ -5343,7 +5352,8 @@
    "type": "EVENT",
    "mo": "O",
    "tier": "Everything",
-   "year": "1975"
+   "year": "1975",
+   "blurb": "Jamie Madrox, a mutant whose containment suit is failing, multiplies with every blow until Charles Xavier helps the Fantastic Four stop him and takes him into his care."
   },
   {
    "id": "incredible-hulk",
@@ -5355,7 +5365,8 @@
    "type": "EVENT",
    "mo": "O",
    "tier": "Everything",
-   "year": "1974"
+   "year": "1974",
+   "blurb": "In the Canadian woods the Hulk fights the Wendigo, and a costumed adventurer with metal claws, the Wolverine, enters the fight."
   },
   {
    "id": "journey-into-mystery",
@@ -5367,7 +5378,8 @@
    "type": "EVENT",
    "mo": "O",
    "tier": "Everything",
-   "year": "1964"
+   "year": "1964",
+   "blurb": "Magneto's hunt for the X-Men's hideout brings Thor down on him, and the X-Men save the Thunder God from Magneto's proton bomb."
   },
   {
    "id": "ka-zar",
@@ -5379,7 +5391,8 @@
    "type": "EVENT",
    "mo": "O",
    "tier": "Everything",
-   "year": "1970"
+   "year": "1970",
+   "blurb": "The Angel's father is murdered by agents of a crime lord called the Dazzler, and the Angel vows revenge."
   },
   {
    "id": "strange-tales",
@@ -5391,7 +5404,8 @@
    "type": "EVENT",
    "mo": "O",
    "tier": "Everything",
-   "year": "1964"
+   "year": "1964",
+   "blurb": "The Human Torch and the Iceman squabble over a date on a New York Harbor cruise, then team up when the pirate Captain Barracuda raids the ship."
   },
   {
    "id": "tales-of-suspense",
@@ -5403,7 +5417,8 @@
    "type": "EVENT",
    "mo": "O",
    "tier": "Everything",
-   "year": "1964"
+   "year": "1964",
+   "blurb": "Caught in an atomic blast, the Angel quits the X-Men for the Brotherhood, until Iron Man gambles his own life to bring him back to his senses."
   },
   {
    "id": "secret-wars-1984-tie-ins",

@@ -18,7 +18,7 @@ approved plan and John's answers are Research-Repo `sessions/2026-12-16-x-men-1/
     (`CLAUDE.md`, `PROGRESS.md`) or already the same bytes (the 43 event files). Checked file by file on 21 Dec: every
     other difference from template `main` is X-Men's own (its data, icons, manifest, the build's stamps, its docs).
 
-## Where it stands (21 Dec): stage 3, Foundations, built (v3); its checks done, its questions to John
+## Where it stands (22 Dec): stage 3, Foundations, built (v3) with John's answers; every gate passed
 
 Stage 1 is live as v2 (`075780e`, tag `v2`, merged 19 Dec). Stage 2, the census and the plan, ended with John's
 answers of 21 Dec (Research-Repo `stage2-questions.md`). Stage 3 is the first era built from that plan, on the branch
@@ -26,7 +26,9 @@ answers of 21 Dec (Research-Repo `stage2-questions.md`). Stage 3 is the first er
 - **What it adds** (Research-Repo `change-report-stage3.md`): 32 issues in Foundations (1963-75), each a row of its own
   with its Marvel Database page and revision, its cited cover month and on-sale date, and its credits. Nothing is
   removed, and no existing row moves; 8 rows' `seq` went up a step inside their cover month, because an added issue
-  went on sale earlier that month. 15 new arcs; no existing arc changed.
+  went on sale earlier that month. 15 new arcs, each with a one-line blurb written from its first issue's Marvel
+  Database synopsis (John, 22 Dec, S3-D7; each cited in Research-Repo `arc-blurbs.json`, as arcs have no source
+  field); no existing arc changed.
   - **7 Essential:** Amazing Adventures #11-17, the Beast's own feature (SOLO).
   - **25 Complete only** (T-X9's `"complete": {"source"}`; John, 21 Dec: "every issue from another hero's book added as
     an extra is Complete only"): 16 guest stories, 4 first appearances, 4 first looks (Incredible Hulk #180-182,
@@ -40,10 +42,14 @@ answers of 21 Dec (Research-Repo `stage2-questions.md`). Stage 3 is the first er
     issues here. Comic Book Herald refuses automated requests (403) and is not tried any other way.
   - **The extras** (`extras-stage3.md`): the 32 by group, each with John's answer; no ideas in this era.
   - **The questions** (`stage3-questions.md`): seven defaults used (S3-D1 to S3-D7), each with the rows it touched,
-    for John's end-of-stage form (John, 20 Dec).
-  - **The phone page:** "X-Men stage 3: Foundations" (private), the era in story order with the added issues marked.
+    asked together at the end of the stage (John, 20 Dec). **John's answers, 22 Dec:** he kept six ("Complete only",
+    "Essential", "Series' name, flagged", "EVENT and SOLO, as v1", "Keep with the note", "As X-Men's annuals") and
+    changed S3-D7 to "One line from the synopsis", now built in. The pull request: "Open it now".
+  - **The phone page:** "X-Men stage 3: Foundations" (private), the era in story order with the added issues marked,
+    John's answers and the blurbs; updated 22 Dec at 95%, its live files matching by hash.
 - **The gates on this data:**
-  - `build.py --check` fresh: v3, build `bb2b3ea16dd1` (4,362 rows, 12 eras, 43 events).
+  - `build.py --check` fresh: v3, build `e36c8c223b10` (4,362 rows, 12 eras, 43 events). Built from `main`'s v2
+    `data.js`, so the stage goes live as one version.
   - The verify gate: 4,362 rows, 0 failures, 12 warnings (the five old era colours, credits at 99.2% and the lone
     issues, as v2).
   - Harness: 2,210 assertions, 0 failed, 44 suites.
@@ -266,13 +272,12 @@ reaches `main` only through a pull request John merges.
 
 ## Where the next step begins
 
-**Stage 3 is complete on the branch.** Nothing is half-made.
-1. **John's answers** to the stage 3 form (S3-D1 to S3-D7). A changed default is rebuilt here: the rows each touches are
-   listed in `stage3-questions.md`, and `stage_rows.py`, `build_stage1.py` and the stage's reports run again.
-2. **The stage 3 pull request** to `main`, which John merges. After the merge, every live file is checked by hash,
-   and the version tag `v3`.
+**Stage 3 is complete on the branch, with John's answers built in.** Nothing is half-made, and no question is open.
+1. **The stage 3 pull request** to `main` (John, 22 Dec: "Open it now"), which John merges. After the merge, every live
+   file is checked by hash, and the version tag `v3`.
 
 Then stage 4, the Claremont era (ROADMAP Phase 2 §5; Research-Repo `plan-stage2.md`).
 - **The first file:** Research-Repo `sessions/2026-12-16-x-men-1/stage-rows.json`, from
-  `python3 -I scripts/stage_rows.py claremont-era` (its issues to add, read from Marvel Database).
+  `python3 -I scripts/stage_rows.py claremont-era` (its issues to add, read from Marvel Database). Its new arcs take
+  blurbs the same way (`arc-blurbs.json`).
 - **The first test:** `node test/run.js` and the verify gate once its rows are built in.
