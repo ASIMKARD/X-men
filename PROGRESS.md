@@ -18,7 +18,28 @@ approved plan and John's answers are Research-Repo `sessions/2026-12-16-x-men-1/
     (`CLAUDE.md`, `PROGRESS.md`) or already the same bytes (the 43 event files). Checked file by file on 21 Dec: every
     other difference from template `main` is X-Men's own (its data, icons, manifest, the build's stamps, its docs).
 
-## Where it stands (23 Dec): stage 3 live as v3
+## Where it stands (23 Dec, 12:20 UTC): stage 4, the Claremont era, 65% done
+
+Worked through on defaults (John, 20 Dec), its questions to be asked together at the end. Nothing of stage 4 is
+committed here yet: the build waits for GCD's on-sale dates (one stream, 12 s apart, in 110-minute runs).
+- **The rows:** 815 Claremont issues read from Marvel Database (Research-Repo `stage-rows.json`): 806 to build, 1 carried
+  to The 90s, 2 with no cover month and 6 canceled, each listed. 162 new arcs; 135 have a one-line blurb from their
+  first issue's synopsis, 27 have none (no synopsis on Marvel Database).
+- **A trial build** (on GCD's partial cache, reverted after): 5,165 rows, v4. The build's numbering check stopped two
+  things, both now defaults:
+  - **S4-D7:** Alpha Flight #28, Dazzler #40 and X-Factor #35, event chapters X-Men lacked, become rows of the runs this
+    stage adds around them.
+  - **S4-D8:** Marvel Comics Presents #85 waits for stage 5, after the #79-84 X-Men reads in The 90s.
+- **The verify gate's one failure,** "shown as blocks: Avengers (1963) vs Defenders (1972)", is two books published
+  apart (the Beast's Avengers years, then the Defenders'), every row at its cover month. It needs a template change:
+  **T-X11, template PR ASIMKARD/Pull-List-template#29** (`7e4d1fb`), for John's approval. Its harness is 2215, 0 failed;
+  its bug-back proof catches 4 of 4; the same-data proof leaves the template, its fixtures, Green Lantern, Absolute
+  and live X-Men unchanged. Once merged, `tools/verify_gate.py` is copied here byte for byte.
+- **The reports** (Research-Repo `scripts/stage_report.py`, `stage_crosscheck.py`, `stage_extras.py`,
+  `stage4_questions.py`) and the phone page (`phone4/`) ran on the trial and were fixed where they read wrong. Nine
+  questions so far, S4-D1 to S4-D9.
+
+## Stage 3 live as v3 (23 Dec)
 
 **Stage 3 is merged and live.** John merged X-Men PR #2 (https://github.com/ASIMKARD/X-men/pull/2) at 10:54 UTC on
 23 Dec, as `f27ddc2`.
@@ -284,10 +305,12 @@ reaches `main` only through a pull request John merges.
 
 ## Where the next step begins
 
-**Stage 3 is live as v3.** Nothing is half-made, and no question is open.
-
-Next is stage 4, the Claremont era (ROADMAP Phase 2 §5; Research-Repo `plan-stage2.md`). It is built like stage 3:
-- **The first file:** Research-Repo `sessions/2026-12-16-x-men-1/stage-rows.json`, from
-  `python3 -I scripts/stage_rows.py claremont-era` (its issues to add, read from Marvel Database).
-- **Its new arcs** take blurbs the same way (`arc-blurbs.json`).
-- **The first test:** `node test/run.js` and the verify gate, once its rows are built in.
+**Stage 4 is 65% done; nothing of it is committed here yet.** Every step so far is committed in Research-Repo
+(`claude/x-men-code-1`). The next step:
+- **The first file:** Research-Repo `cache/gcd/`. Wait for `scripts/gcd_dates.py` to finish; on exit 3, run it again,
+  `GCD_PACE_S=12 GCD_BUDGET_S=6600 python3 -I scripts/gcd_dates.py`.
+- **Then the build:** `scripts/dates.py`, `scripts/build_stage1.py` (with `XMEN_WORKBOOK`), `scripts/stage_blurbs.py
+  claremont-era`, `scripts/build_stage1.py` again, then here `git checkout origin/main -- data.js index.html sw.js` and
+  `python3 tools/build.py` (v4).
+- **The first test:** `node test/run.js`, then the verify gate. It passes only with T-X11 (template PR #29), copied here.
+- **Half-made decisions:** S4-D1 to S4-D9 are defaults, not answers (Research-Repo `stage4-questions.md`).
