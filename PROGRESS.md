@@ -18,7 +18,19 @@ approved plan and John's answers are Research-Repo `sessions/2026-12-16-x-men-1/
     (`CLAUDE.md`, `PROGRESS.md`) or already the same bytes (the 43 event files). Checked file by file on 21 Dec: every
     other difference from template `main` is X-Men's own (its data, icons, manifest, the build's stamps, its docs).
 
-## Where it stands (22 Dec): stage 3, Foundations, built (v3) with John's answers; every gate passed
+## Where it stands (23 Dec): stage 3 live as v3
+
+**Stage 3 is merged and live.** John merged X-Men PR #2 (https://github.com/ASIMKARD/X-men/pull/2) at 10:54 UTC on
+23 Dec, as `f27ddc2`.
+- The merge's tree is exactly that of `0f10f6d`, the commit every gate and CI (run 51033802103) ran on.
+- `version-tag.yml` tagged it `v3` (build `e36c8c223b10`). `v1` stays at `663fe46`, John's rollback.
+- Every live file, by hash (Research-Repo `proofs/live-v3.json`): all 308 files GitHub Pages serves match their blob's
+  SHA-256. The two not served are the workflow files, which Pages never serves.
+- In Chromium the live page opens as v3, its worker controls the page, and no script error is logged
+  (`proofs/live-v3-page.json`).
+- The branch `claude/x-men-code-1` restarted from `main` `f27ddc2` for stage 4.
+
+## Stage 3 (22 Dec): Foundations, built (v3) with John's answers; every gate passed
 
 Stage 1 is live as v2 (`075780e`, tag `v2`, merged 19 Dec). Stage 2, the census and the plan, ended with John's
 answers of 21 Dec (Research-Repo `stage2-questions.md`). Stage 3 is the first era built from that plan, on the branch
@@ -272,12 +284,10 @@ reaches `main` only through a pull request John merges.
 
 ## Where the next step begins
 
-**Stage 3 is complete on the branch, with John's answers built in.** Nothing is half-made, and no question is open.
-1. **The stage 3 pull request** to `main` (John, 22 Dec: "Open it now"), which John merges. After the merge, every live
-   file is checked by hash, and the version tag `v3`.
+**Stage 3 is live as v3.** Nothing is half-made, and no question is open.
 
-Then stage 4, the Claremont era (ROADMAP Phase 2 §5; Research-Repo `plan-stage2.md`).
+Next is stage 4, the Claremont era (ROADMAP Phase 2 §5; Research-Repo `plan-stage2.md`). It is built like stage 3:
 - **The first file:** Research-Repo `sessions/2026-12-16-x-men-1/stage-rows.json`, from
-  `python3 -I scripts/stage_rows.py claremont-era` (its issues to add, read from Marvel Database). Its new arcs take
-  blurbs the same way (`arc-blurbs.json`).
-- **The first test:** `node test/run.js` and the verify gate once its rows are built in.
+  `python3 -I scripts/stage_rows.py claremont-era` (its issues to add, read from Marvel Database).
+- **Its new arcs** take blurbs the same way (`arc-blurbs.json`).
+- **The first test:** `node test/run.js` and the verify gate, once its rows are built in.
