@@ -282,6 +282,34 @@
    "seq": 100
   },
   {
+   "issueId": "tales-of-suspense-1959-49",
+   "series": "Tales of Suspense",
+   "vol": "1959",
+   "num": "49",
+   "title": "Tales of Suspense (1959) #49",
+   "era": "foundations",
+   "arc": "tales-of-suspense",
+   "date": {
+    "cover": "1964-01",
+    "onsale": "1963-10-08",
+    "source": "Marvel Database, \"Tales of Suspense Vol 1 49\" (rev 11331259, fetched 2026-12-21): cover January 1964; Marvel Database, \"Tales of Suspense Vol 1 49\" (rev 11331259, fetched 2026-12-21): release date October 8, 1963; Grand Comics Database, \"Tales of Suspense (1959 series) #49\" (https://www.comics.org/issue/18188/, fetched 2026-12-21): on sale 1963-10-08; on sale 1963-10-08: both sources agree"
+   },
+   "credits": {
+    "writers": [
+     "Stan Lee",
+     "Larry Lieber"
+    ],
+    "artists": [
+     "Steve Ditko",
+     "Larry Lieber"
+    ]
+   },
+   "complete": {
+    "source": "John, 21 Dec: every issue from another hero's book added as an extra is Complete only (T-X9); Form 4 Q3: Major guest stories (not cameos) for each of your 31 characters, as the research finds them"
+   },
+   "seq": 100
+  },
+  {
    "issueId": "x-men-1963-3",
    "series": "X-Men",
    "vol": "1963",
@@ -309,7 +337,7 @@
     "key": "FND||X-Men #3",
     "arc": "FND||Silver Age debut"
    },
-   "seq": 100
+   "seq": 200
   },
   {
    "issueId": "x-men-1963-4",
@@ -343,6 +371,35 @@
    "seq": 100
   },
   {
+   "issueId": "strange-tales-1951-120",
+   "series": "Strange Tales",
+   "vol": "1951",
+   "num": "120",
+   "title": "Strange Tales (1951) #120",
+   "era": "foundations",
+   "arc": "strange-tales",
+   "date": {
+    "cover": "1964-05",
+    "onsale": "1964-02-11",
+    "source": "Marvel Database, \"Strange Tales Vol 1 120\" (rev 11330696, fetched 2026-12-21): cover May 1964; Marvel Database, \"Strange Tales Vol 1 120\" (rev 11330696, fetched 2026-12-21): release date February 11, 1964; Grand Comics Database, \"Strange Tales (1951 series) #120\" (https://www.comics.org/issue/18391/, fetched 2026-12-21): on sale 1964-02-11; on sale 1964-02-11: both sources agree"
+   },
+   "credits": {
+    "writers": [
+     "Stan Lee",
+     "Jack Kirby",
+     "Steve Ditko"
+    ],
+    "artists": [
+     "Jack Kirby",
+     "Steve Ditko"
+    ]
+   },
+   "complete": {
+    "source": "John, 21 Dec: every issue from another hero's book added as an extra is Complete only (T-X9); Form 4 Q3: Major guest stories (not cameos) for each of your 31 characters, as the research finds them"
+   },
+   "seq": 100
+  },
+  {
    "issueId": "x-men-1963-5",
    "series": "X-Men",
    "vol": "1963",
@@ -370,7 +427,7 @@
     "key": "FND||X-Men #5",
     "arc": "FND||Silver Age debut"
    },
-   "seq": 100
+   "seq": 200
   },
   {
    "issueId": "x-men-1963-6",
@@ -429,6 +486,32 @@
    "legacy": {
     "key": "FND||X-Men #7",
     "arc": "FND||Silver Age debut"
+   },
+   "seq": 100
+  },
+  {
+   "issueId": "journey-into-mystery-1952-109",
+   "series": "Journey into Mystery",
+   "vol": "1952",
+   "num": "109",
+   "title": "Journey Into Mystery (1952) #109",
+   "era": "foundations",
+   "arc": "journey-into-mystery",
+   "date": {
+    "cover": "1964-10",
+    "onsale": "1964-08-04",
+    "source": "Marvel Database, \"Journey Into Mystery Vol 1 109\" (rev 11319292, fetched 2026-12-21): cover October 1964; Marvel Database, \"Journey Into Mystery Vol 1 109\" (rev 11319292, fetched 2026-12-21): release date August 4, 1964; Grand Comics Database, \"Journey into Mystery (1952 series) #109\" (https://www.comics.org/issue/18695/, fetched 2026-12-21): on sale 1964-08-04; on sale 1964-08-04: both sources agree"
+   },
+   "credits": {
+    "writers": [
+     "Stan Lee"
+    ],
+    "artists": [
+     "Jack Kirby"
+    ]
+   },
+   "complete": {
+    "source": "John, 21 Dec: every issue from another hero's book added as an extra is Complete only (T-X9); Form 4 Q3: Major guest stories (not cameos) for each of your 31 characters, as the research finds them"
    },
    "seq": 100
   },
@@ -710,6 +793,35 @@
    "seq": 100
   },
   {
+   "issueId": "strange-tales-1951-141",
+   "series": "Strange Tales",
+   "vol": "1951",
+   "num": "141",
+   "title": "Strange Tales (1951) #141",
+   "era": "foundations",
+   "arc": "strange-tales",
+   "date": {
+    "cover": "1966-02",
+    "onsale": "1965-11-11",
+    "source": "Marvel Database, \"Strange Tales Vol 1 141\" (rev 11330721, fetched 2026-12-21): cover February 1966; Marvel Database, \"Strange Tales Vol 1 141\" (rev 11330721, fetched 2026-12-21): release date November 11, 1965; Grand Comics Database, \"Strange Tales (1951 series) #141\" (https://www.comics.org/issue/19845/, fetched 2026-12-21): on sale 1965-11-11; on sale 1965-11-11: both sources agree"
+   },
+   "credits": {
+    "writers": [
+     "Stan Lee",
+     "Jack Kirby",
+     "Steve Ditko"
+    ],
+    "artists": [
+     "Jack Kirby",
+     "Steve Ditko"
+    ]
+   },
+   "complete": {
+    "source": "John, 21 Dec: every issue from another hero's book added as an extra is Complete only (T-X9); Form 3 Q4: Every other first appearance the research finds"
+   },
+   "seq": 100
+  },
+  {
    "issueId": "x-men-1963-17",
    "series": "X-Men",
    "vol": "1963",
@@ -738,7 +850,7 @@
     "key": "FND||X-Men #17",
     "arc": "FND||Silver Age debut"
    },
-   "seq": 100
+   "seq": 200
   },
   {
    "issueId": "x-men-1963-18",
@@ -1405,6 +1517,32 @@
    "seq": 100
   },
   {
+   "issueId": "avengers-1963-47",
+   "series": "Avengers",
+   "vol": "1963",
+   "num": "47",
+   "title": "Avengers (1963) #47",
+   "era": "foundations",
+   "arc": "avengers",
+   "date": {
+    "cover": "1967-12",
+    "onsale": "1967-10-10",
+    "source": "Marvel Database, \"Avengers Vol 1 47\" (rev 11306424, fetched 2026-12-21): cover December 1967; Marvel Database, \"Avengers Vol 1 47\" (rev 11306424, fetched 2026-12-21): release date October 10, 1967; Grand Comics Database, \"The Avengers (1963 series) #47\" (https://www.comics.org/issue/21515/, fetched 2026-12-21): on sale 1967-10-10; on sale 1967-10-10: both sources agree"
+   },
+   "credits": {
+    "writers": [
+     "Roy Thomas"
+    ],
+    "artists": [
+     "John Buscema"
+    ]
+   },
+   "complete": {
+    "source": "John, 21 Dec: every issue from another hero's book added as an extra is Complete only (T-X9); Form 4 Q3: Major guest stories (not cameos) for each of your 31 characters, as the research finds them"
+   },
+   "seq": 200
+  },
+  {
    "issueId": "x-men-1963-40",
    "series": "X-Men",
    "vol": "1963",
@@ -1436,6 +1574,32 @@
    "seq": 100
   },
   {
+   "issueId": "avengers-1963-48",
+   "series": "Avengers",
+   "vol": "1963",
+   "num": "48",
+   "title": "Avengers (1963) #48",
+   "era": "foundations",
+   "arc": "avengers",
+   "date": {
+    "cover": "1968-01",
+    "onsale": "1967-11-09",
+    "source": "Marvel Database, \"Avengers Vol 1 48\" (rev 11306425, fetched 2026-12-21): cover January 1968; Marvel Database, \"Avengers Vol 1 48\" (rev 11306425, fetched 2026-12-21): release date November 9, 1967; Grand Comics Database, \"The Avengers (1963 series) #48\" (https://www.comics.org/issue/21590/, fetched 2026-12-21): on sale 1967-11-09; on sale 1967-11-09: both sources agree"
+   },
+   "credits": {
+    "writers": [
+     "Roy Thomas"
+    ],
+    "artists": [
+     "George Tuska"
+    ]
+   },
+   "complete": {
+    "source": "John, 21 Dec: every issue from another hero's book added as an extra is Complete only (T-X9); Form 4 Q3: Major guest stories (not cameos) for each of your 31 characters, as the research finds them"
+   },
+   "seq": 200
+  },
+  {
    "issueId": "x-men-1963-41",
    "series": "X-Men",
    "vol": "1963",
@@ -1465,6 +1629,32 @@
     "arc": "FND||Silver Age growth"
    },
    "seq": 100
+  },
+  {
+   "issueId": "avengers-1963-49",
+   "series": "Avengers",
+   "vol": "1963",
+   "num": "49",
+   "title": "Avengers (1963) #49",
+   "era": "foundations",
+   "arc": "avengers",
+   "date": {
+    "cover": "1968-02",
+    "onsale": "1967-12-12",
+    "source": "Marvel Database, \"Avengers Vol 1 49\" (rev 11340260, fetched 2026-12-21): cover February 1968; Marvel Database, \"Avengers Vol 1 49\" (rev 11340260, fetched 2026-12-21): release date December 12, 1967; Grand Comics Database, \"The Avengers (1963 series) #49\" (https://www.comics.org/issue/21659/, fetched 2026-12-21): on sale 1967-12-12; on sale 1967-12-12: both sources agree"
+   },
+   "credits": {
+    "writers": [
+     "Roy Thomas"
+    ],
+    "artists": [
+     "John Buscema"
+    ]
+   },
+   "complete": {
+    "source": "John, 21 Dec: every issue from another hero's book added as an extra is Complete only (T-X9); Form 4 Q3: Major guest stories (not cameos) for each of your 31 characters, as the research finds them"
+   },
+   "seq": 200
   },
   {
    "issueId": "x-men-1963-42",
@@ -1594,6 +1784,32 @@
    "seq": 100
   },
   {
+   "issueId": "avengers-1963-53",
+   "series": "Avengers",
+   "vol": "1963",
+   "num": "53",
+   "title": "Avengers (1963) #53",
+   "era": "foundations",
+   "arc": "avengers",
+   "date": {
+    "cover": "1968-06",
+    "onsale": "1968-04-09",
+    "source": "Marvel Database, \"Avengers Vol 1 53\" (rev 11345449, fetched 2026-12-21): cover June 1968; Marvel Database, \"Avengers Vol 1 53\" (rev 11345449, fetched 2026-12-21): release date April 9, 1968; Grand Comics Database, \"The Avengers (1963 series) #53\" (https://www.comics.org/issue/21935/, fetched 2026-12-21): on sale 1968-04-09; on sale 1968-04-09: both sources agree"
+   },
+   "credits": {
+    "writers": [
+     "Roy Thomas"
+    ],
+    "artists": [
+     "John Buscema"
+    ]
+   },
+   "complete": {
+    "source": "John, 21 Dec: every issue from another hero's book added as an extra is Complete only (T-X9); Form 4 Q3: Major guest stories (not cameos) for each of your 31 characters, as the research finds them"
+   },
+   "seq": 200
+  },
+  {
    "issueId": "x-men-1963-46",
    "series": "X-Men",
    "vol": "1963",
@@ -1721,6 +1937,32 @@
    "seq": 100
   },
   {
+   "issueId": "fantastic-four-1961-annual-6",
+   "series": "Fantastic Four",
+   "vol": "1961",
+   "num": "Annual 6",
+   "title": "Fantastic Four (1961) Annual #6",
+   "era": "foundations",
+   "arc": "fantastic-four-annual",
+   "date": {
+    "cover": "1968-11",
+    "onsale": "1968-08-13",
+    "source": "Marvel Database, \"Fantastic Four Annual Vol 1 6\" (rev 11313868, fetched 2026-12-21): cover November 1968; Marvel Database, \"Fantastic Four Annual Vol 1 6\" (rev 11313868, fetched 2026-12-21): release date August 13, 1968; Grand Comics Database, \"Fantastic Four Annual (1963 series) #6\" (https://www.comics.org/issue/22289/, fetched 2026-12-21): on sale 1968-08-13; on sale 1968-08-13: both sources agree"
+   },
+   "credits": {
+    "writers": [
+     "Stan Lee"
+    ],
+    "artists": [
+     "Jack Kirby"
+    ]
+   },
+   "complete": {
+    "source": "John, 21 Dec: every issue from another hero's book added as an extra is Complete only (T-X9); Form 3 Q4: Every other first appearance the research finds"
+   },
+   "seq": 100
+  },
+  {
    "issueId": "x-men-1963-50",
    "series": "X-Men",
    "vol": "1963",
@@ -1749,7 +1991,7 @@
     "key": "FND||X-Men #50",
     "arc": "FND||Thomas-Adams peak"
    },
-   "seq": 100
+   "seq": 200
   },
   {
    "issueId": "x-men-1963-51",
@@ -2242,6 +2484,110 @@
    "seq": 100
   },
   {
+   "issueId": "fantastic-four-1961-102",
+   "series": "Fantastic Four",
+   "vol": "1961",
+   "num": "102",
+   "title": "Fantastic Four (1961) #102",
+   "era": "foundations",
+   "arc": "fantastic-four",
+   "date": {
+    "cover": "1970-09",
+    "onsale": "1970-06-09",
+    "source": "Marvel Database, \"Fantastic Four Vol 1 102\" (rev 11313909, fetched 2026-12-21): cover September 1970; Marvel Database, \"Fantastic Four Vol 1 102\" (rev 11313909, fetched 2026-12-21): release date June 18, 1970; Grand Comics Database, \"Fantastic Four (1961 series) #102\" (https://www.comics.org/issue/23715/, fetched 2026-12-21): on sale 1970-06-09; on sale 1970-06-09: the sources disagree; a tie goes to GCD"
+   },
+   "credits": {
+    "writers": [
+     "Stan Lee"
+    ],
+    "artists": [
+     "Jack Kirby"
+    ]
+   },
+   "complete": {
+    "source": "John, 21 Dec: every issue from another hero's book added as an extra is Complete only (T-X9); Form 4 Q3: Major guest stories (not cameos) for each of your 31 characters, as the research finds them"
+   },
+   "seq": 100
+  },
+  {
+   "issueId": "fantastic-four-1961-103",
+   "series": "Fantastic Four",
+   "vol": "1961",
+   "num": "103",
+   "title": "Fantastic Four (1961) #103",
+   "era": "foundations",
+   "arc": "fantastic-four",
+   "date": {
+    "cover": "1970-10",
+    "onsale": "1970-07-14",
+    "source": "Marvel Database, \"Fantastic Four Vol 1 103\" (rev 11313910, fetched 2026-12-21): cover October 1970; Marvel Database, \"Fantastic Four Vol 1 103\" (rev 11313910, fetched 2026-12-21): release date July 21, 1970; Grand Comics Database, \"Fantastic Four (1961 series) #103\" (https://www.comics.org/issue/23777/, fetched 2026-12-21): on sale 1970-07-14; on sale 1970-07-14: the sources disagree; a tie goes to GCD"
+   },
+   "credits": {
+    "writers": [
+     "Stan Lee"
+    ],
+    "artists": [
+     "John Romita"
+    ]
+   },
+   "complete": {
+    "source": "John, 21 Dec: every issue from another hero's book added as an extra is Complete only (T-X9); Form 4 Q3: Major guest stories (not cameos) for each of your 31 characters, as the research finds them"
+   },
+   "seq": 100
+  },
+  {
+   "issueId": "fantastic-four-1961-104",
+   "series": "Fantastic Four",
+   "vol": "1961",
+   "num": "104",
+   "title": "Fantastic Four (1961) #104",
+   "era": "foundations",
+   "arc": "fantastic-four",
+   "date": {
+    "cover": "1970-11",
+    "onsale": "1970-08-11",
+    "source": "Marvel Database, \"Fantastic Four Vol 1 104\" (rev 11313911, fetched 2026-12-21): cover November 1970; Marvel Database, \"Fantastic Four Vol 1 104\" (rev 11313911, fetched 2026-12-21): release date August 18, 1970; Grand Comics Database, \"Fantastic Four (1961 series) #104\" (https://www.comics.org/issue/23834/, fetched 2026-12-21): on sale 1970-08-11; on sale 1970-08-11: the sources disagree; a tie goes to GCD"
+   },
+   "credits": {
+    "writers": [
+     "Stan Lee"
+    ],
+    "artists": [
+     "John Romita"
+    ]
+   },
+   "complete": {
+    "source": "John, 21 Dec: every issue from another hero's book added as an extra is Complete only (T-X9); Form 4 Q3: Major guest stories (not cameos) for each of your 31 characters, as the research finds them"
+   },
+   "seq": 100
+  },
+  {
+   "issueId": "ka-zar-1970-2",
+   "series": "Ka-Zar",
+   "vol": "1970",
+   "num": "2",
+   "title": "Ka-Zar (1970) #2",
+   "era": "foundations",
+   "arc": "ka-zar",
+   "date": {
+    "cover": "1970-12",
+    "onsale": "1970-07-14",
+    "source": "Marvel Database, \"Ka-Zar Vol 1 2\" (rev 11319479, fetched 2026-12-21): cover December 1970; Marvel Database, \"Ka-Zar Vol 1 2\" (rev 11319479, fetched 2026-12-21): release date August 11, 1970; Grand Comics Database, \"Ka-Zar (1970 series) #2\" (https://www.comics.org/issue/23903/, fetched 2026-12-21): on sale 1970-07-14; on sale 1970-07-14: the sources disagree; a tie goes to GCD"
+   },
+   "credits": {
+    "writers": [
+     "Jerry Siegel"
+    ],
+    "artists": [
+     "George Tuska"
+    ]
+   },
+   "complete": {
+    "source": "John, 21 Dec: every issue from another hero's book added as an extra is Complete only (T-X9); Form 4 Q3: Major guest stories (not cameos) for each of your 31 characters, as the research finds them"
+   },
+   "seq": 100
+  },
+  {
    "issueId": "x-men-1963-annual-1",
    "series": "X-Men",
    "vol": "1963",
@@ -2261,7 +2607,7 @@
     "key": "FND||X-Men King-Size Special #1",
     "arc": "FND||Silver Age annuals"
    },
-   "seq": 100
+   "seq": 200
   },
   {
    "issueId": "x-men-1963-67",
@@ -2284,7 +2630,7 @@
     "key": "FND||X-Men #67",
     "arc": "FND||Reprint years"
    },
-   "seq": 200
+   "seq": 300
   },
   {
    "issueId": "x-men-the-hidden-years-1999-1",
@@ -2376,6 +2722,32 @@
    "legacy": {
     "key": "FND||X-Men #68",
     "arc": "FND||Reprint years"
+   },
+   "seq": 100
+  },
+  {
+   "issueId": "ka-zar-1970-3",
+   "series": "Ka-Zar",
+   "vol": "1970",
+   "num": "3",
+   "title": "Ka-Zar (1970) #3",
+   "era": "foundations",
+   "arc": "ka-zar",
+   "date": {
+    "cover": "1971-03",
+    "onsale": "1970-10-27",
+    "source": "Marvel Database, \"Ka-Zar Vol 1 3\" (rev 11319480, fetched 2026-12-21): cover March 1971; Marvel Database, \"Ka-Zar Vol 1 3\" (rev 11319480, fetched 2026-12-21): release date October 27, 1970; Grand Comics Database, \"Ka-Zar (1970 series) #3\" (https://www.comics.org/issue/24102/, fetched 2026-12-21): on sale 1970-10-27; on sale 1970-10-27: both sources agree"
+   },
+   "credits": {
+    "writers": [
+     "Jerry Siegel"
+    ],
+    "artists": [
+     "George Tuska"
+    ]
+   },
+   "complete": {
+    "source": "John, 21 Dec: every issue from another hero's book added as an extra is Complete only (T-X9); Form 4 Q3: Major guest stories (not cameos) for each of your 31 characters, as the research finds them"
    },
    "seq": 100
   },
@@ -2954,6 +3326,29 @@
    "seq": 100
   },
   {
+   "issueId": "amazing-adventures-1970-11",
+   "series": "Amazing Adventures",
+   "vol": "1970",
+   "num": "11",
+   "title": "Amazing Adventures (1970) #11",
+   "era": "foundations",
+   "arc": "amazing-adventures",
+   "date": {
+    "cover": "1972-03",
+    "onsale": "1971-12-14",
+    "source": "Marvel Database, \"Amazing Adventures Vol 2 11\" (rev 11303382, fetched 2026-12-21): cover March 1972; Marvel Database, \"Amazing Adventures Vol 2 11\" (rev 11303382, fetched 2026-12-21): release date December 14, 1971; Grand Comics Database, \"Amazing Adventures (1970 series) #11\" (https://www.comics.org/issue/24941/, fetched 2026-12-21): on sale 1971-12-14; on sale 1971-12-14: both sources agree"
+   },
+   "credits": {
+    "writers": [
+     "Gerry Conway"
+    ],
+    "artists": [
+     "Tom Sutton"
+    ]
+   },
+   "seq": 100
+  },
+  {
    "issueId": "x-men-the-hidden-years-1999-15",
    "series": "X-Men The Hidden Years",
    "vol": "1999",
@@ -3042,6 +3437,29 @@
    "legacy": {
     "key": "FND||X-Men #75",
     "arc": "FND||Reprint years"
+   },
+   "seq": 100
+  },
+  {
+   "issueId": "amazing-adventures-1970-12",
+   "series": "Amazing Adventures",
+   "vol": "1970",
+   "num": "12",
+   "title": "Amazing Adventures (1970) #12",
+   "era": "foundations",
+   "arc": "amazing-adventures",
+   "date": {
+    "cover": "1972-05",
+    "onsale": "1972-02-22",
+    "source": "Marvel Database, \"Amazing Adventures Vol 2 12\" (rev 11303383, fetched 2026-12-21): cover May 1972; Marvel Database, \"Amazing Adventures Vol 2 12\" (rev 11303383, fetched 2026-12-21): release date February 22, 1972; Grand Comics Database, \"Amazing Adventures (1970 series) #12\" (https://www.comics.org/issue/25098/, fetched 2026-12-21): on sale 1972-02-22; on sale 1972-02-22: both sources agree"
+   },
+   "credits": {
+    "writers": [
+     "Steve Englehart"
+    ],
+    "artists": [
+     "Tom Sutton"
+    ]
    },
    "seq": 100
   },
@@ -3138,6 +3556,29 @@
    "seq": 100
   },
   {
+   "issueId": "amazing-adventures-1970-13",
+   "series": "Amazing Adventures",
+   "vol": "1970",
+   "num": "13",
+   "title": "Amazing Adventures (1970) #13",
+   "era": "foundations",
+   "arc": "amazing-adventures",
+   "date": {
+    "cover": "1972-07",
+    "onsale": "1972-04-18",
+    "source": "Marvel Database, \"Amazing Adventures Vol 2 13\" (rev 11303384, fetched 2026-12-21): cover July 1972; Marvel Database, \"Amazing Adventures Vol 2 13\" (rev 11303384, fetched 2026-12-21): release date April 18, 1972; Grand Comics Database, \"Amazing Adventures (1970 series) #13\" (https://www.comics.org/issue/25267/, fetched 2026-12-21): on sale 1972-04-18; on sale 1972-04-18: both sources agree"
+   },
+   "credits": {
+    "writers": [
+     "Steve Englehart"
+    ],
+    "artists": [
+     "Tom Sutton"
+    ]
+   },
+   "seq": 100
+  },
+  {
    "issueId": "x-men-the-hidden-years-1999-19",
    "series": "X-Men The Hidden Years",
    "vol": "1999",
@@ -3226,6 +3667,29 @@
    "legacy": {
     "key": "FND||X-Men #77",
     "arc": "FND||Reprint years"
+   },
+   "seq": 100
+  },
+  {
+   "issueId": "amazing-adventures-1970-14",
+   "series": "Amazing Adventures",
+   "vol": "1970",
+   "num": "14",
+   "title": "Amazing Adventures (1970) #14",
+   "era": "foundations",
+   "arc": "amazing-adventures",
+   "date": {
+    "cover": "1972-09",
+    "onsale": "1972-06-20",
+    "source": "Marvel Database, \"Amazing Adventures Vol 2 14\" (rev 11303385, fetched 2026-12-21): cover September 1972; Marvel Database, \"Amazing Adventures Vol 2 14\" (rev 11303385, fetched 2026-12-21): release date June 20, 1972; Grand Comics Database, \"Amazing Adventures (1970 series) #14\" (https://www.comics.org/issue/25429/, fetched 2026-12-21): on sale 1972-06-20; on sale 1972-06-20: both sources agree"
+   },
+   "credits": {
+    "writers": [
+     "Steve Englehart"
+    ],
+    "artists": [
+     "Tom Sutton"
+    ]
    },
    "seq": 100
   },
@@ -3322,6 +3786,29 @@
    "seq": 100
   },
   {
+   "issueId": "amazing-adventures-1970-15",
+   "series": "Amazing Adventures",
+   "vol": "1970",
+   "num": "15",
+   "title": "Amazing Adventures (1970) #15",
+   "era": "foundations",
+   "arc": "amazing-adventures",
+   "date": {
+    "cover": "1972-11",
+    "onsale": "1972-08-15",
+    "source": "Marvel Database, \"Amazing Adventures Vol 2 15\" (rev 11303386, fetched 2026-12-21): cover November 1972; Marvel Database, \"Amazing Adventures Vol 2 15\" (rev 11303386, fetched 2026-12-21): release date August 15, 1972; Grand Comics Database, \"Amazing Adventures (1970 series) #15\" (https://www.comics.org/issue/25621/, fetched 2026-12-21): on sale 1972-08-15; on sale 1972-08-15: both sources agree"
+   },
+   "credits": {
+    "writers": [
+     "Steve Englehart"
+    ],
+    "artists": [
+     "Tom Sutton"
+    ]
+   },
+   "seq": 100
+  },
+  {
    "issueId": "x-men-1963-79",
    "series": "X-Men",
    "vol": "1963",
@@ -3340,6 +3827,30 @@
    "legacy": {
     "key": "FND||X-Men #79",
     "arc": "FND||Reprint years"
+   },
+   "seq": 100
+  },
+  {
+   "issueId": "amazing-adventures-1970-16",
+   "series": "Amazing Adventures",
+   "vol": "1970",
+   "num": "16",
+   "title": "Amazing Adventures (1970) #16",
+   "era": "foundations",
+   "arc": "amazing-adventures",
+   "date": {
+    "cover": "1973-01",
+    "onsale": "1972-10-17",
+    "source": "Marvel Database, \"Amazing Adventures Vol 2 16\" (rev 11303387, fetched 2026-12-21): cover January 1973; Marvel Database, \"Amazing Adventures Vol 2 16\" (rev 11303387, fetched 2026-12-21): release date October 17, 1972; Grand Comics Database, \"Amazing Adventures (1970 series) #16\" (https://www.comics.org/issue/25821/, fetched 2026-12-21): on sale 1972-10-17; on sale 1972-10-17: both sources agree"
+   },
+   "credits": {
+    "writers": [
+     "Steve Englehart"
+    ],
+    "artists": [
+     "William Robert Brown",
+     "Marie Severin"
+    ]
    },
    "seq": 100
   },
@@ -3366,6 +3877,30 @@
    "seq": 100
   },
   {
+   "issueId": "amazing-adventures-1970-17",
+   "series": "Amazing Adventures",
+   "vol": "1970",
+   "num": "17",
+   "title": "Amazing Adventures (1970) #17",
+   "era": "foundations",
+   "arc": "amazing-adventures",
+   "date": {
+    "cover": "1973-03",
+    "onsale": "1972-12-12",
+    "source": "Marvel Database, \"Amazing Adventures Vol 2 17\" (rev 11303388, fetched 2026-12-21): cover March 1973; Marvel Database, \"Amazing Adventures Vol 2 17\" (rev 11303388, fetched 2026-12-21): release date December 12, 1972; Grand Comics Database, \"Amazing Adventures (1970 series) #17\" (https://www.comics.org/issue/26017/, fetched 2026-12-21): on sale 1972-12-12; on sale 1972-12-12: both sources agree"
+   },
+   "credits": {
+    "writers": [
+     "Steve Englehart"
+    ],
+    "artists": [
+     "Jim Starlin",
+     "Werner Roth"
+    ]
+   },
+   "seq": 100
+  },
+  {
    "issueId": "x-men-1963-81",
    "series": "X-Men",
    "vol": "1963",
@@ -3384,6 +3919,59 @@
    "legacy": {
     "key": "FND||X-Men #81",
     "arc": "FND||Reprint years"
+   },
+   "seq": 100
+  },
+  {
+   "issueId": "avengers-1963-110",
+   "series": "Avengers",
+   "vol": "1963",
+   "num": "110",
+   "title": "Avengers (1963) #110",
+   "era": "foundations",
+   "arc": "avengers-the-sentinels-strike",
+   "date": {
+    "cover": "1973-04",
+    "onsale": "1973-01-09",
+    "source": "Marvel Database, \"Avengers Vol 1 110\" (rev 11305911, fetched 2026-12-21): cover April 1973; Marvel Database, \"Avengers Vol 1 110\" (rev 11305911, fetched 2026-12-21): release date January 9, 1973; Grand Comics Database, \"The Avengers (1963 series) #110\" (https://www.comics.org/issue/26126/, fetched 2026-12-21): on sale 1973-01-09; on sale 1973-01-09: both sources agree"
+   },
+   "credits": {
+    "writers": [
+     "Steve Englehart"
+    ],
+    "artists": [
+     "Don Heck",
+     "John Buscema"
+    ]
+   },
+   "complete": {
+    "source": "John, 21 Dec: every issue from another hero's book added as an extra is Complete only (T-X9); Form 4 Q3: Major guest stories (not cameos) for each of your 31 characters, as the research finds them"
+   },
+   "seq": 200
+  },
+  {
+   "issueId": "avengers-1963-111",
+   "series": "Avengers",
+   "vol": "1963",
+   "num": "111",
+   "title": "Avengers (1963) #111",
+   "era": "foundations",
+   "arc": "avengers-the-sentinels-strike",
+   "date": {
+    "cover": "1973-05",
+    "onsale": "1973-02-20",
+    "source": "Marvel Database, \"Avengers Vol 1 111\" (rev 11305912, fetched 2026-12-21): cover May 1973; Marvel Database, \"Avengers Vol 1 111\" (rev 11305912, fetched 2026-12-21): release date February 20, 1973; Grand Comics Database, \"The Avengers (1963 series) #111\" (https://www.comics.org/issue/26204/, fetched 2026-12-21): on sale 1973-02-20; on sale 1973-02-20: both sources agree"
+   },
+   "credits": {
+    "writers": [
+     "Steve Englehart"
+    ],
+    "artists": [
+     "Don Heck"
+    ]
+   },
+   "complete": {
+    "source": "John, 21 Dec: every issue from another hero's book added as an extra is Complete only (T-X9); Form 4 Q3: Major guest stories (not cameos) for each of your 31 characters, as the research finds them"
    },
    "seq": 100
   },
@@ -3542,6 +4130,32 @@
    "seq": 100
   },
   {
+   "issueId": "daredevil-1964-111",
+   "series": "Daredevil",
+   "vol": "1964",
+   "num": "111",
+   "title": "Daredevil (1964) #111",
+   "era": "foundations",
+   "arc": "daredevil",
+   "date": {
+    "cover": "1974-07",
+    "onsale": "1974-04-02",
+    "source": "Marvel Database, \"Daredevil Vol 1 111\" (rev 11310245, fetched 2026-12-21): cover July 1974; Marvel Database, \"Daredevil Vol 1 111\" (rev 11310245, fetched 2026-12-21): release date April 2, 1974; Grand Comics Database, \"Daredevil (1964 series) #111\" (https://www.comics.org/issue/27557/, fetched 2026-12-21): on sale 1974-04-02; on sale 1974-04-02: both sources agree"
+   },
+   "credits": {
+    "writers": [
+     "Steve Gerber"
+    ],
+    "artists": [
+     "William Robert Brown"
+    ]
+   },
+   "complete": {
+    "source": "John, 21 Dec: every issue from another hero's book added as an extra is Complete only (by the same rule, S3-D1) (T-X9); Form 3 Q4: Incredible Hulk #180-182 (Wolverine, 1974), Iron Fist #14 (Sabretooth, 1977), Ms. Marvel #16-18 (Mystique, 1978), Captain Britain #8 (Psylocke, 1976), Daredevil #111 (Silver Samurai, 1974)"
+   },
+   "seq": 100
+  },
+  {
    "issueId": "x-men-1963-89",
    "series": "X-Men",
    "vol": "1963",
@@ -3560,6 +4174,59 @@
    "legacy": {
     "key": "FND||X-Men #89",
     "arc": "FND||Reprint years"
+   },
+   "seq": 100
+  },
+  {
+   "issueId": "defenders-1972-15",
+   "series": "Defenders",
+   "vol": "1972",
+   "num": "15",
+   "title": "Defenders (1972) #15",
+   "era": "foundations",
+   "arc": "defenders",
+   "date": {
+    "cover": "1974-09",
+    "onsale": "1974-06-18",
+    "source": "Marvel Database, \"Defenders Vol 1 15\" (rev 11312205, fetched 2026-12-21): cover September 1974; Marvel Database, \"Defenders Vol 1 15\" (rev 11312205, fetched 2026-12-21): release date June 18, 1974; Grand Comics Database, \"The Defenders (1972 series) #15\" (https://www.comics.org/issue/27735/, fetched 2026-12-21): on sale 1974-06-18; on sale 1974-06-18: both sources agree"
+   },
+   "credits": {
+    "writers": [
+     "Len Wein"
+    ],
+    "artists": [
+     "Sal Buscema",
+     "Klaus Janson"
+    ]
+   },
+   "complete": {
+    "source": "John, 21 Dec: every issue from another hero's book added as an extra is Complete only (T-X9); Form 4 Q3: Major guest stories (not cameos) for each of your 31 characters, as the research finds them"
+   },
+   "seq": 100
+  },
+  {
+   "issueId": "incredible-hulk-1968-180",
+   "series": "Incredible Hulk",
+   "vol": "1968",
+   "num": "180",
+   "title": "Incredible Hulk (1968) #180",
+   "era": "foundations",
+   "arc": "incredible-hulk",
+   "date": {
+    "cover": "1974-10",
+    "onsale": "1974-07-02",
+    "source": "Marvel Database, \"Incredible Hulk Vol 1 180\" (rev 11317298, fetched 2026-12-21): cover October 1974; Marvel Database, \"Incredible Hulk Vol 1 180\" (rev 11317298, fetched 2026-12-21): release date July 2, 1974; Grand Comics Database, \"The Incredible Hulk (1968 series) #180\" (https://www.comics.org/issue/27833/, fetched 2026-12-21): on sale 1974-07-02; on sale 1974-07-02: both sources agree"
+   },
+   "credits": {
+    "writers": [
+     "Len Wein"
+    ],
+    "artists": [
+     "Herb Trimpe"
+    ]
+   },
+   "complete": {
+    "source": "John, 21 Dec: every issue from another hero's book added as an extra is Complete only (by the same rule, S3-D1) (T-X9); Form 3 Q4: Incredible Hulk #180-182 (Wolverine, 1974), Iron Fist #14 (Sabretooth, 1977), Ms. Marvel #16-18 (Mystique, 1978), Captain Britain #8 (Psylocke, 1976), Daredevil #111 (Silver Samurai, 1974)"
    },
    "seq": 100
   },
@@ -3583,6 +4250,84 @@
     "key": "FND||X-Men #90",
     "arc": "FND||Reprint years"
    },
+   "seq": 200
+  },
+  {
+   "issueId": "defenders-1972-16",
+   "series": "Defenders",
+   "vol": "1972",
+   "num": "16",
+   "title": "Defenders (1972) #16",
+   "era": "foundations",
+   "arc": "defenders",
+   "date": {
+    "cover": "1974-10",
+    "onsale": "1974-07-16",
+    "source": "Marvel Database, \"Defenders Vol 1 16\" (rev 11312206, fetched 2026-12-21): cover October 1974; Marvel Database, \"Defenders Vol 1 16\" (rev 11312206, fetched 2026-12-21): release date July 16, 1974; Grand Comics Database, \"The Defenders (1972 series) #16\" (https://www.comics.org/issue/27825/, fetched 2026-12-21): on sale 1974-07-16; on sale 1974-07-16: both sources agree"
+   },
+   "credits": {
+    "writers": [
+     "Len Wein"
+    ],
+    "artists": [
+     "Sal Buscema"
+    ]
+   },
+   "complete": {
+    "source": "John, 21 Dec: every issue from another hero's book added as an extra is Complete only (T-X9); Form 4 Q3: Major guest stories (not cameos) for each of your 31 characters, as the research finds them"
+   },
+   "seq": 300
+  },
+  {
+   "issueId": "incredible-hulk-1968-181",
+   "series": "Incredible Hulk",
+   "vol": "1968",
+   "num": "181",
+   "title": "Incredible Hulk (1968) #181",
+   "era": "foundations",
+   "arc": "incredible-hulk",
+   "date": {
+    "cover": "1974-11",
+    "onsale": "1974-07-30",
+    "source": "Marvel Database, \"Incredible Hulk Vol 1 181\" (rev 11317299, fetched 2026-12-21): cover November 1974; Marvel Database, \"Incredible Hulk Vol 1 181\" (rev 11317299, fetched 2026-12-21): release date July 30, 1974; Grand Comics Database, \"The Incredible Hulk (1968 series) #181\" (https://www.comics.org/issue/27934/, fetched 2026-12-21): on sale 1974-07-30; on sale 1974-07-30: both sources agree"
+   },
+   "credits": {
+    "writers": [
+     "Len Wein"
+    ],
+    "artists": [
+     "Herb Trimpe"
+    ]
+   },
+   "complete": {
+    "source": "John, 21 Dec: every issue from another hero's book added as an extra is Complete only (by the same rule, S3-D1) (T-X9); Form 3 Q4: Incredible Hulk #180-182 (Wolverine, 1974), Iron Fist #14 (Sabretooth, 1977), Ms. Marvel #16-18 (Mystique, 1978), Captain Britain #8 (Psylocke, 1976), Daredevil #111 (Silver Samurai, 1974)"
+   },
+   "seq": 100
+  },
+  {
+   "issueId": "incredible-hulk-1968-182",
+   "series": "Incredible Hulk",
+   "vol": "1968",
+   "num": "182",
+   "title": "Incredible Hulk (1968) #182",
+   "era": "foundations",
+   "arc": "incredible-hulk",
+   "date": {
+    "cover": "1974-12",
+    "onsale": "1974-09-03",
+    "source": "Marvel Database, \"Incredible Hulk Vol 1 182\" (rev 11317300, fetched 2026-12-21): cover December 1974; Marvel Database, \"Incredible Hulk Vol 1 182\" (rev 11317300, fetched 2026-12-21): release date September 3, 1974; Grand Comics Database, \"The Incredible Hulk (1968 series) #182\" (https://www.comics.org/issue/28021/, fetched 2026-12-21): on sale 1974-09-03; on sale 1974-09-03: both sources agree"
+   },
+   "credits": {
+    "writers": [
+     "Len Wein"
+    ],
+    "artists": [
+     "Herb Trimpe"
+    ]
+   },
+   "complete": {
+    "source": "John, 21 Dec: every issue from another hero's book added as an extra is Complete only (by the same rule, S3-D1) (T-X9); Form 3 Q4: Incredible Hulk #180-182 (Wolverine, 1974), Iron Fist #14 (Sabretooth, 1977), Ms. Marvel #16-18 (Mystique, 1978), Captain Britain #8 (Psylocke, 1976), Daredevil #111 (Silver Samurai, 1974)"
+   },
    "seq": 100
   },
   {
@@ -3605,7 +4350,7 @@
     "key": "FND||X-Men #91",
     "arc": "FND||Reprint years"
    },
-   "seq": 100
+   "seq": 200
   },
   {
    "issueId": "x-men-1963-92",
@@ -3628,6 +4373,35 @@
     "arc": "FND||Reprint years"
    },
    "seq": 100
+  },
+  {
+   "issueId": "giant-size-fantastic-four-1974-4",
+   "series": "Giant-Size Fantastic Four",
+   "vol": "1974",
+   "num": "4",
+   "title": "Giant-Size Fantastic Four (1974) #4",
+   "era": "foundations",
+   "arc": "giant-size-fantastic-four",
+   "date": {
+    "cover": "1975-02",
+    "onsale": "1974-11-19",
+    "source": "Marvel Database, \"Giant-Size Fantastic Four Vol 1 4\" (rev 11315722, fetched 2026-12-21): cover February 1975; Marvel Database, \"Giant-Size Fantastic Four Vol 1 4\" (rev 11315722, fetched 2026-12-21): release date November 19, 1974; Grand Comics Database, \"Giant-Size Fantastic Four (1974 series) #4\" (https://www.comics.org/issue/28253/, fetched 2026-12-21): on sale 1974-11-19; on sale 1974-11-19: both sources agree"
+   },
+   "credits": {
+    "writers": [
+     "Len Wein",
+     "Chris Claremont",
+     "Stan Lee"
+    ],
+    "artists": [
+     "John Buscema",
+     "Jack Kirby"
+    ]
+   },
+   "complete": {
+    "source": "John, 21 Dec: every issue from another hero's book added as an extra is Complete only (T-X9); Form 3 Q4: Every other first appearance the research finds"
+   },
+   "seq": 200
   },
   {
    "issueId": "x-men-1963-93",
@@ -3679,6 +4453,63 @@
     "arc": "FND||All-New All-Different"
    },
    "seq": 100
+  },
+  {
+   "issueId": "avengers-1963-137",
+   "series": "Avengers",
+   "vol": "1963",
+   "num": "137",
+   "title": "Avengers (1963) #137",
+   "era": "foundations",
+   "arc": "avengers-the-coming-of-the-beast",
+   "date": {
+    "cover": "1975-07",
+    "onsale": "1975-04-15",
+    "source": "Marvel Database, \"Avengers Vol 1 137\" (rev 11305944, fetched 2026-12-21): cover July 1975; Marvel Database, \"Avengers Vol 1 137\" (rev 11305944, fetched 2026-12-21): release date April 15, 1975; on sale 1975-04-15: one source (Marvel Database)"
+   },
+   "credits": {
+    "writers": [
+     "Steve Englehart"
+    ],
+    "artists": [
+     "George Tuska"
+    ]
+   },
+   "complete": {
+    "source": "John, 21 Dec: every issue from another hero's book added as an extra is Complete only (T-X9); Form 3 Q5: Beast's Avengers years (from Avengers #137, 1975)"
+   },
+   "seq": 100
+  },
+  {
+   "issueId": "giant-size-defenders-1974-5",
+   "series": "Giant-Size Defenders",
+   "vol": "1974",
+   "num": "5",
+   "title": "Giant-Size Defenders #5",
+   "era": "foundations",
+   "arc": "giant-size-defenders",
+   "date": {
+    "cover": "1975-07",
+    "onsale": "1975-04-22",
+    "source": "Marvel Database, \"Giant-Size Defenders Vol 1 5\" (rev 11315714, fetched 2026-12-21): cover July 1975; Marvel Database, \"Giant-Size Defenders Vol 1 5\" (rev 11315714, fetched 2026-12-21): release date April 22, 1975; Grand Comics Database, \"Giant-Size Defenders (1974 series) #5\" (https://www.comics.org/issue/28779/, fetched 2026-12-21): on sale 1975-04-22; on sale 1975-04-22: both sources agree"
+   },
+   "credits": {
+    "writers": [
+     "Steve Gerber",
+     "Gerry Conway",
+     "Roger Slifer",
+     "Len Wein",
+     "Chris Claremont",
+     "Scott Edelman"
+    ],
+    "artists": [
+     "Don Heck"
+    ]
+   },
+   "complete": {
+    "source": "John, 21 Dec: every issue from another hero's book added as an extra is Complete only (T-X9); Form 3 Q4: Every other first appearance the research finds"
+   },
+   "seq": 200
   }
  ]
 }
