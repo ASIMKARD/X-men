@@ -18,24 +18,28 @@ approved plan and John's answers are Research-Repo `sessions/2026-12-16-x-men-1/
     (`CLAUDE.md`, `PROGRESS.md`) or already the same bytes (the 43 event files). Checked file by file on 21 Dec: every
     other difference from template `main` is X-Men's own (its data, icons, manifest, the build's stamps, its docs).
 
-## Where it stands (23 Dec, 14:50 UTC): stage 4, the Claremont era, built and checked, 90% done
+## Where it stands (24 Dec, 08:10 UTC): stage 4, the Claremont era, answered and rebuilt, 92% done
 
-Worked through on defaults (John, 20 Dec); its nine questions go to John together now.
-- **The build, v4** (`6311f82ca865`): 5,165 rows. **806 issues added** (463 Essential, 343 Complete only), 0 removed,
-  162 new arcs (135 with a blurb).
-  - **The order:** every existing row keeps v3's order; 231 change only their `seq`, 14 have their credits repaired.
-  - **Dates:** cited from Marvel Database and GCD (GCD complete: 5,057 of 5,082 rows).
-- **The gates:** `--check` is fresh. The upgrade proof from v1: 53 checks, 0 failed. The layout suite is running.
-  - **The harness:** 2210 assertions, 1 failed. The failure is this repo's own data against the verify gate: one
-    "shown as blocks" finding.
-  - **That finding is answered by T-X11, template PR ASIMKARD/Pull-List-template#29** (`7e4d1fb`, CI green), for
-    John's approval. With its two files copied in, the harness is 2214, 0 failed, and the gate passes with 0 failures.
-- **Not committed here yet:** the stage 4 build, because CI would fail without T-X11. It rebuilds byte for byte from
-  Research-Repo `82f7db5` (the commands are below). It is committed with T-X11 once John merges PR #29.
-- **Research-Repo** `claude/x-men-code-1` holds everything:
-  - the reports: `change-report-stage4.md`, `crosscheck-stage4.md`, `extras-stage4.md`;
-  - the questions: `stage4-questions.md`;
-  - the phone page, "X-Men stage 4: Claremont Era", a private claude.ai artifact.
+**John answered all nine questions on 24 Dec** (Research-Repo `stage4-questions.md`).
+- **Kept:** S4-D1 to S4-D4, S4-D7, S4-D8 and S4-D9.
+- **Changed, now built in:**
+  - **S4-D5, "GCD's cover date".** GCD gives no month for either issue without one, so both stay out, listed with
+    GCD's record.
+  - **S4-D6, "From the next issue with one".** 6 more arcs have a blurb, from the arc's first issue with a synopsis.
+- **The pull request:** "Open it then (Recommended)", once T-X11 is merged and every gate is green.
+
+**The build, v4** (`2b32e6e910d0`): 5,165 rows; 806 issues added (463 Essential, 343 Complete only), 0 removed; 162
+new arcs, 141 with a blurb. Every existing row keeps v3's order.
+
+**The gates:**
+- `--check` is fresh. The upgrade proof from v1: 53 checks, 0 failed. The layout suite is running on this build;
+  the one before it, which differs only by six blurbs, passed with 752 assertions and 0 failed.
+- **The harness:** 2210 assertions, 1 failed, its own data against the verify gate's "shown as blocks" check.
+  **T-X11, template PR ASIMKARD/Pull-List-template#29** (`7e4d1fb`, CI green) answers it and waits for John. With
+  its two files: 2214, 0 failed, and the gate passes with 0 failures.
+
+**Not committed here yet:** the stage 4 build, because CI would fail without T-X11. It rebuilds byte for byte from
+Research-Repo `af893e8` (the commands are below).
 
 ## Stage 3 live as v3 (23 Dec)
 
@@ -303,12 +307,11 @@ reaches `main` only through a pull request John merges.
 
 ## Where the next step begins
 
-**Stage 4 is built and checked; it waits for John.** Two things are open:
+**Stage 4 is answered, built and checked; it waits for T-X11.** What's left:
 1. **Template PR #29 (T-X11).** Once John merges it:
    - copy `tools/verify_gate.py` and `test/suites/23-verify-gate.test.js` from template `main` here, byte for byte;
    - rebuild (below) and commit the stage 4 build with them.
-2. **The answers to S4-D1 to S4-D9** (Research-Repo `stage4-questions.md`). A changed default is redone in
-   Research-Repo's scripts first.
+2. **Then the stage 4 pull request**, which John asked for once every gate is green (24 Dec).
 
 The rebuild, from Research-Repo `sessions/2026-12-16-x-men-1`:
 - `GCD_OFFLINE=1 MDB_OFFLINE=1 python3 -I scripts/dates.py`
