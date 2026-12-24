@@ -18,7 +18,7 @@ approved plan and John's answers are Research-Repo `sessions/2026-12-16-x-men-1/
     (`CLAUDE.md`, `PROGRESS.md`) or already the same bytes (the 43 event files). Checked file by file on 21 Dec: every
     other difference from template `main` is X-Men's own (its data, icons, manifest, the build's stamps, its docs).
 
-## Where it stands (24 Dec, 08:10 UTC): stage 4, the Claremont era, answered and rebuilt, 93% done
+## Where it stands (24 Dec, 08:10 UTC): stage 4, the Claremont era, answered, rebuilt and checked, 95% done
 
 **John answered all nine questions on 24 Dec** (Research-Repo `stage4-questions.md`).
 - **Kept:** S4-D1 to S4-D4, S4-D7, S4-D8 and S4-D9.
@@ -35,9 +35,8 @@ approved plan and John's answers are Research-Repo `sessions/2026-12-16-x-men-1/
 new arcs, 141 with a blurb. Every existing row keeps v3's order.
 
 **The gates:**
-- `--check` is fresh. The upgrade proof from v1: 53 checks, 0 failed. The layout suite is running on this build.
-  The build before John's answers, which differs only by six blurbs and X-Factor #35's flag, passed it with 752
-  assertions and 0 failed.
+- `--check` is fresh. The upgrade proof from v1: 53 checks, 0 failed. The layout suite in Chromium: 752 assertions,
+  0 failed, 15 suites.
 - **The harness:** 2210 assertions, 1 failed, its own data against the verify gate's "shown as blocks" check.
   **T-X11, template PR ASIMKARD/Pull-List-template#29** (`7e4d1fb`, CI green) answers it and waits for John. With
   its two files: 2214, 0 failed, and the gate passes with 0 failures.
