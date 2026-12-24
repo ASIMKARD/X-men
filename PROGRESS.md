@@ -18,7 +18,7 @@ approved plan and John's answers are Research-Repo `sessions/2026-12-16-x-men-1/
     (`CLAUDE.md`, `PROGRESS.md`) or already the same bytes (the 43 event files). Checked file by file on 21 Dec: every
     other difference from template `main` is X-Men's own (its data, icons, manifest, the build's stamps, its docs).
 
-## Where it stands (24 Dec, 08:10 UTC): stage 4, the Claremont era, answered and rebuilt, 92% done
+## Where it stands (24 Dec, 08:10 UTC): stage 4, the Claremont era, answered and rebuilt, 93% done
 
 **John answered all nine questions on 24 Dec** (Research-Repo `stage4-questions.md`).
 - **Kept:** S4-D1 to S4-D4, S4-D7, S4-D8 and S4-D9.
@@ -27,19 +27,23 @@ approved plan and John's answers are Research-Repo `sessions/2026-12-16-x-men-1/
     GCD's record.
   - **S4-D6, "From the next issue with one".** 6 more arcs have a blurb, from the arc's first issue with a synopsis.
 - **The pull request:** "Open it then (Recommended)", once T-X11 is merged and every gate is green.
+- **S4-D10, found after the answers and asked apart: "Mandatory, as v3 (Recommended)".** X-Factor #35, an Inferno
+  chapter X-Men lacked in v3, joined its run (S4-D7) and would have turned optional. A chapter that joins its run now
+  keeps the Mandatory its event gives its tie-ins, so it stays mandatory, as in v3 (592 mandatory, as in v3).
 
-**The build, v4** (`2b32e6e910d0`): 5,165 rows; 806 issues added (463 Essential, 343 Complete only), 0 removed; 162
+**The build, v4** (`7db33aeffe30`): 5,165 rows; 806 issues added (463 Essential, 343 Complete only), 0 removed; 162
 new arcs, 141 with a blurb. Every existing row keeps v3's order.
 
 **The gates:**
-- `--check` is fresh. The upgrade proof from v1: 53 checks, 0 failed. The layout suite is running on this build;
-  the one before it, which differs only by six blurbs, passed with 752 assertions and 0 failed.
+- `--check` is fresh. The upgrade proof from v1: 53 checks, 0 failed. The layout suite is running on this build.
+  The build before John's answers, which differs only by six blurbs and X-Factor #35's flag, passed it with 752
+  assertions and 0 failed.
 - **The harness:** 2210 assertions, 1 failed, its own data against the verify gate's "shown as blocks" check.
   **T-X11, template PR ASIMKARD/Pull-List-template#29** (`7e4d1fb`, CI green) answers it and waits for John. With
   its two files: 2214, 0 failed, and the gate passes with 0 failures.
 
 **Not committed here yet:** the stage 4 build, because CI would fail without T-X11. It rebuilds byte for byte from
-Research-Repo `af893e8` (the commands are below).
+Research-Repo `claude/x-men-code-1` (the commands are below).
 
 ## Stage 3 live as v3 (23 Dec)
 
