@@ -21,7 +21,10 @@ approved plan and John's answers are Research-Repo `sessions/2026-12-16-x-men-1/
     the verify gate: a pair published apart isn't "shown as blocks"). Its two files, `tools/verify_gate.py` and
     `test/suites/23-verify-gate.test.js`, are copied here byte for byte.
 
-## Where it stands (26 Dec, 03:45 UTC): stage 4, the Claremont era, with the order check built in, 95% done
+## Where it stands (26 Dec, 05:25 UTC): stage 4, the Claremont era, with the order check: pull request open, 95% done
+
+**The stage 4 pull request is ASIMKARD/X-men#3** (opened 26 Dec, John: "Then open the PR"). It waits for John's merge,
+and the end-of-stage questions S4-D11 to S4-D16 wait for his answers (Research-Repo `stage4-questions.md`).
 
 **T-X11 is merged** (template PR ASIMKARD/Pull-List-template#29, merged 02:43 UTC on 26 Dec, template `main` at
 `a455653`). Its two files are copied here byte for byte: `tools/verify_gate.py` and
@@ -50,6 +53,10 @@ Mandatory 592. Two existing rows move, each to its cited place: New Mutants #73 
 **The gates:**
 - `--check` is fresh. The harness: 2214 assertions, 0 failed. The verify gate: 0 failures, 17 warnings.
 - The layout suite in Chromium: 752 assertions, 0 failed, 15 suites. The upgrade proof from v1: 53 checks, 0 failed.
+- CI: green on `022c28a` (the build) and `dcdeb97` (harness 2214 and layout 752, 0 failed each), in 73 of its 90
+  minutes (39 on v3's data). The reachability sweep on X-Men's own data took 54 of them, and it grows faster than the
+  rows (Research-Repo `proofs/ci-time-stage4.json`). **S4-D16** asks what to do before stage 5; its default, A, is a
+  template change, T-X12: every control still checked exactly as now, with less repeated work.
 
 **John's earlier answers (24 Dec)** stay built in: he kept S4-D1 to S4-D4 and S4-D7 to S4-D10, changed S4-D5 ("GCD's
 cover date") and S4-D6 ("From the next issue with one"), and chose "Open it then (Recommended)" for the pull request.
@@ -320,10 +327,12 @@ reaches `main` only through a pull request John merges.
 
 ## Where the next step begins
 
-**Stage 4 is built with the order check and every gate has passed on it.** What's left:
-1. **CI on the branch**, then **the stage 4 pull request** (John, 26 Dec: "Then open the PR"), and the end-of-stage
-   form: S4-D11 to S4-D15.
-2. **After the merge:** every live file by hash (`scripts/live_verify.py`), the tag `v4`, and the template PR for the
+**Stage 4 is built with the order check, every gate has passed, and its pull request is open (ASIMKARD/X-men#3).**
+What's left:
+1. **John's answers to S4-D11 to S4-D16.** A changed answer is rebuilt (below) and pushed to the same pull request.
+2. **S4-D16's default, T-X12:** measure a sweep that scrolls once per position (`test/layout/lib.js`
+   `reachability()`) on X-Men's data (Research-Repo `scripts/reach_profile.js`), then open it as a template PR.
+3. **After the merge:** every live file by hash (`scripts/live_verify.py`), the tag `v4`, and the template PR for the
    changed event files if John keeps S4-D15's default.
 
 The rebuild, from Research-Repo `sessions/2026-12-16-x-men-1`:
