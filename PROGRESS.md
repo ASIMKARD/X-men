@@ -25,7 +25,7 @@ approved plan and John's answers are Research-Repo `sessions/2026-12-16-x-men-1/
   - **`c8cd615`:** template PR ASIMKARD/Pull-List-template#30 (every event file stage 4 changed, and Hellfire
     Gala in five), merged at 13:57 UTC on 26 Dec; its 57 event files are this repo's, byte for byte.
 
-## Where it stands (26 Dec, 14:25 UTC): stage 4 live as v4; stage 5, The 90s, under way
+## Where it stands (26 Dec, 20:25 UTC): stage 4 live as v4; stage 5, The 90s, built, its PR open
 
 **Stage 4 is merged and live as v4.** John merged X-Men PR #3 (https://github.com/ASIMKARD/X-men/pull/3) at 13:28 UTC on
 26 Dec, as `c621429`.
@@ -43,25 +43,37 @@ approved plan and John's answers are Research-Repo `sessions/2026-12-16-x-men-1/
   differs is X-Men's own (its data, docs, icons, manifest and the build's stamps).
 - The branch `claude/x-men-code-1` restarted from `main` `c621429` for stage 5.
 
-**Stage 5, The 90s (26 Dec, 14:25 UTC): a trial build on Marvel Database's dates, every check green.** The rules are
-the stage 4 ones (S4-D1 to S4-D10), the order check's ("where 4+ of these sources agree on an order and none disagrees,
-follow it with a cited place") and Repeated events rule 3. Research-Repo `README.md`, "Stage 5", has the counts.
+**Stage 5, The 90s (26 Dec): built on GCD's dates, every gate green; its pull request is ASIMKARD/X-men#4.** The rules are the
+stage 4 ones (S4-D1 to S4-D10), the order rule's ("where 4+ of these sources agree on an order and none disagrees, follow
+it with a cited place") and Repeated events rule 3. Research-Repo `README.md`, "Stage 5", has the counts.
 - **Rows** (Research-Repo `stage-rows.json`): 952 new issues, read from Marvel Database. 6 have a year alone there and on
   GCD, so they are left out and listed. The types follow S4-D1 with the type X-Men gives books like them (default
   S5-D1). Marvel Comics Presents #85 is built here, as S4-D8 carried it, and joins "Blood Hungry" (#85–92).
 - **Repeated events rule 3** adds 9: Marvel Swimsuit Special #1–4 and Marvel Holiday Special 1991–94 and 1996, each with an
-  X-Men member in a new story by Marvel Database's appearance lists (defaults S5-D2, S5-D3).
+  X-Men member in a new story by Marvel Database's appearance lists (defaults S5-D2, S5-D3, S5-D4).
+- **Dates:** GCD's on-sale dates in four runs; 40 of the 45 90s volumes GCD's search missed are placed by hand
+  (Research-Repo `gcd-series.json`). 5 keep Marvel Database's dates alone.
 - **Wizard's half issues** (Wolverine, X-Men (1991) and Generation X #½) are numbers below 1, as #-1 and #0 already are
   (Green Lantern's rule), so the per-series number check passes over them.
 - **Blurbs:** 161 of the 290 new arcs, 22 from the arc's first issue with a synopsis (S4-D6). 129 have no issue with a
   story synopsis on Marvel Database, and are listed.
 - **The order rule** (Research-Repo `order-rule-the-90s.md`): 9 events, 689 pairs some source reads the other way, none
   with 4 sources agreeing. 20 have 3 agreeing and none disagreeing; X-Men's order stays.
-- **The build:** v5, 6109 rows; `--check` fresh, harness 2218 assertions, 0 failed; the verify gate passes.
+- **The build:** v5, build `9d64b18a9f78`, 6109 rows (6007 checkable), 12 eras, 47 events.
+- **Gates:** `--check` fresh; harness 2218 assertions, 0 failed; layout suite 752 assertions, 0 failed (68 minutes locally); the verify gate passes (22
+  warnings); the upgrade proof from v1 in Chromium, 53 checks, 0 failed (Research-Repo `proofs/upgrade-v1-stage5.json`).
+- **Template PRs open, for John:**
+  - ASIMKARD/Pull-List-template#32, T-X13 (S5-D5's default): 45-root checks the list one era at a time, plus the whole
+    list once. On the trial build CI's layout suite took 114 to 140 of the job's 180 minutes in three runs (v4's data:
+    47 to 70), 90 to 107 of them in that sweep (Research-Repo `proofs/ci-time-stage5.json`). Its CI passed. This repo copies `test/layout/45-root.test.js` once it is merged.
+  - ASIMKARD/Pull-List-template#33: the seven event files stage 5 changes, byte for byte (S4-D15).
+- **Questions** (Research-Repo `stage5-questions.md`), asked together with the default used for each: S5-D1 the 90s'
+  types; S5-D2 rule 3's books EVENT, optional, Complete only; S5-D3 a cameo counts, a mention doesn't; S5-D4 keep Marvel
+  Holiday Special 1992 and 1993; S5-D5 T-X13.
 
-**Where the next step begins:** GCD's on-sale dates for the new rows (Research-Repo `scripts/gcd_dates.py`, one stream,
-12 s apart, in 110-minute runs; exit 3 means run it again). Then `dates.py`, the build, `stage_blurbs.py the-90s
-/home/user/x-men`, `order_rule.py`, the reports, every gate and the phone page.
+**Where the next step begins:** John's answers to S5-D1–S5-D5 and his merges. A changed answer is rebuilt from
+Research-Repo `scripts/build_stage1.py` (S5-D1: `VOL_TYPE_90S`; S5-D2 and S5-D3: `scripts/repeated_events.py`), then every
+gate again. After the merge: every live file by hash and the tag `v5`. Then stage 6, Morrison and the 2000s.
 
 ## Stage 4 (26 Dec): the Claremont era, with every answer of John's; merged as v4
 
