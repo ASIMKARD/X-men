@@ -21,13 +21,14 @@ approved plan and John's answers are Research-Repo `sessions/2026-12-16-x-men-1/
     the verify gate: a pair published apart isn't "shown as blocks"). Its two files, `tools/verify_gate.py` and
     `test/suites/23-verify-gate.test.js`, are copied here byte for byte.
 
-## Where it stands (26 Dec, 10:03 UTC): stage 4, the Claremont era, with every answer of John's: pull request open, 97% done
+## Where it stands (26 Dec, 10:49 UTC): stage 4, the Claremont era, with every answer of John's: pull request open, 97% done
 
 **The stage 4 pull request is ASIMKARD/X-men#3.** It waits for John's merge. Every stage 4 question is answered
 (Research-Repo `stage4-questions.md`). John's end-of-stage form (26 Dec):
 - **S4-D16, "Raise the limit to 180":** template PR ASIMKARD/Pull-List-template#31 (T-X12), CI's `timeout-minutes` 90 →
-  180. This repo takes the workflow from template `main` once it is merged, before stage 5's pull request; this stage's CI
-  fits in 90.
+  180. This repo already has it, byte for byte from that PR's branch (`6bf7a51`): CI on `6f6dbbe` ran twice on the same
+  tree, and its pull-request run passed in 58 minutes while its push run was cancelled at the 90-minute limit, still in
+  the layout suite (https://github.com/ASIMKARD/X-men/actions/runs/51927043747). Stage 4 can't wait for stage 5.
 - **S4-D17, "Hellfire Gala (2021) … (Recommended)":** the names as built.
 - **S4-D18, "Each gala's own":** each split gala's tie-ins take the Mandatory of that gala's own arcs. Hellfire Gala Guide
   (2022) #1 and X-Men: The Hellfire Murder #1 turn optional; Mandatory 590 (v3: 592).
@@ -354,8 +355,8 @@ reaches `main` only through a pull request John merges.
 and its pull request is open (ASIMKARD/X-men#3).** What's left:
 1. **John's merges:** ASIMKARD/X-men#3 (stage 4), and the template PRs ASIMKARD/Pull-List-template#30 (the event
    masters) and #31 (T-X12, CI's limit).
-2. **After T-X12 is merged:** copy `.github/workflows/harness.yml` from template `main` here, byte for byte, at the start
-   of stage 5.
+2. **After T-X12 is merged:** check that `.github/workflows/harness.yml` here equals template `main`'s byte for byte (it is
+   PR #31's copy; if John changes that PR, copy it again).
 3. **After X-Men #3 is merged:** every live file by hash (`scripts/live_verify.py`) and the tag `v4`.
 
 The rebuild, from Research-Repo `sessions/2026-12-16-x-men-1`:
