@@ -21,11 +21,16 @@ approved plan and John's answers are Research-Repo `sessions/2026-12-16-x-men-1/
     the verify gate: a pair published apart isn't "shown as blocks"). Its two files, `tools/verify_gate.py` and
     `test/suites/23-verify-gate.test.js`, are copied here byte for byte.
 
-## Where it stands (26 Dec, 09:16 UTC): stage 4, the Claremont era, with John's 26 Dec answers: pull request open, 96% done
+## Where it stands (26 Dec, 10:03 UTC): stage 4, the Claremont era, with every answer of John's: pull request open, 97% done
 
-**The stage 4 pull request is ASIMKARD/X-men#3.** It waits for John's merge. Three end-of-stage questions wait for his
-answers, each built on its default (Research-Repo `stage4-questions.md`): S4-D16 (CI's time, before stage 5), S4-D17
-(the split galas' names) and S4-D18 (Mandatory for the split galas' tie-ins).
+**The stage 4 pull request is ASIMKARD/X-men#3.** It waits for John's merge. Every stage 4 question is answered
+(Research-Repo `stage4-questions.md`). John's end-of-stage form (26 Dec):
+- **S4-D16, "Raise the limit to 180":** template PR ASIMKARD/Pull-List-template#31 (T-X12), CI's `timeout-minutes` 90 →
+  180. This repo takes the workflow from template `main` once it is merged, before stage 5's pull request; this stage's CI
+  fits in 90.
+- **S4-D17, "Hellfire Gala (2021) … (Recommended)":** the names as built.
+- **S4-D18, "Each gala's own":** each split gala's tie-ins take the Mandatory of that gala's own arcs. Hellfire Gala Guide
+  (2022) #1 and X-Men: The Hellfire Murder #1 turn optional; Mandatory 590 (v3: 592).
 
 **John's 26 Dec answers, built in:** "S4-D11: A. S4-D12: A (sources split 3–2, so its own release date decides: 23 Sep
 1986, before UXM #213's 7 Oct). S4-D13: B, and the 2021 guide the same way: both came out about five weeks before their
@@ -42,7 +47,7 @@ galas (Marvel Database: 28 Apr 2021 and 8 Jun 2022), and only Marvel Database li
    (Research-Repo `scripts/events_split.py`), each chapter in the year Marvel Database's "Hellfire Gala" page files it
    under. Every chapter keeps its id and its view. v3's arc "Hellfire Gala: the tie-ins" gives way to one per gala;
    The Hellfire Murder, its event's one chapter, takes an arc of its event's name, as Hellfire Vigil (2025) has.
-   Mandatory stays as v3 (S4-D18, default). **"The event files' master copy is the template's, so open that as its own
+   Mandatory is each gala's own (S4-D18). **"The event files' master copy is the template's, so open that as its own
    PR and keep working":** template PR ASIMKARD/Pull-List-template#30, every event file stage 4 changes, byte for byte
    (this repo's `events/README.md` too).
 2. **The "Repeated events" tag group:** stage 15 (Research-Repo `PLAN.md`).
@@ -64,8 +69,8 @@ checked against the seven sources (Research-Repo `order-check-stage4.md`, `scrip
   disagrees, follow it with a cited place." (Research-Repo `PLAN.md`, the stages, step 2.)
 - Comic Book Herald refuses automated requests (403, 18 and 26 Dec) and is not tried any other way.
 
-**The build, v4** (`42970348bf0e`): 5,165 rows, 47 events. The views' counts are unchanged: Essential 4,328, Complete
-5,063, Mandatory 592, and no row's Mandatory changes. Two existing rows move, each to its cited place: New Mutants #73
+**The build, v4** (`4af21e9b2403`): 5,165 rows, 47 events. The views' counts are unchanged: Essential 4,328, Complete
+5,063. Mandatory 590 (v3: 592; S4-D18). Two existing rows move, each to its cited place: New Mutants #73
 and Dark Web #1.
 
 **The gates:**
@@ -74,8 +79,7 @@ and Dark Web #1.
 - The layout suite in Chromium: 752 assertions, 0 failed, 15 suites. The upgrade proof from v1: 53 checks, 0 failed.
 - CI: green on the first build, `022c28a`, and on `dcdeb97` (harness 2214 and layout 752, 0 failed each), in 73 of its 90
   minutes (39 on v3's data). The reachability sweep on X-Men's own data took 54 of them, and it grows faster than the
-  rows (Research-Repo `proofs/ci-time-stage4.json`). **S4-D16** asks what to do before stage 5; its default, A, is a
-  template change, T-X12: every control still checked exactly as now, with less repeated work.
+  rows (Research-Repo `proofs/ci-time-stage4.json`). John's answer (S4-D16): "Raise the limit to 180", T-X12.
 
 **John's 24 Dec answers** stay built in: he kept S4-D1 to S4-D4 and S4-D7 to S4-D10, changed S4-D5 ("GCD's
 cover date") and S4-D6 ("From the next issue with one"), and chose "Open it then (Recommended)" for the pull request.
@@ -346,13 +350,13 @@ reaches `main` only through a pull request John merges.
 
 ## Where the next step begins
 
-**Stage 4 is built with John's 26 Dec answers and the Hellfire Gala in five, every gate has passed, and its pull request
-is open (ASIMKARD/X-men#3).** What's left:
-1. **John's answers to S4-D16, S4-D17 and S4-D18.** A changed answer is rebuilt (below) and pushed to the same pull
-   request; a changed S4-D17 also renames the five event files in template PR ASIMKARD/Pull-List-template#30.
-2. **S4-D16's default, T-X12:** measure a sweep that scrolls once per position (`test/layout/lib.js`
-   `reachability()`) on X-Men's data (Research-Repo `scripts/reach_profile.js`), then open it as a template PR.
-3. **After the merge:** every live file by hash (`scripts/live_verify.py`) and the tag `v4`.
+**Stage 4 is built with every answer of John's (S4-D1 to S4-D18) and the Hellfire Gala in five, every gate has passed,
+and its pull request is open (ASIMKARD/X-men#3).** What's left:
+1. **John's merges:** ASIMKARD/X-men#3 (stage 4), and the template PRs ASIMKARD/Pull-List-template#30 (the event
+   masters) and #31 (T-X12, CI's limit).
+2. **After T-X12 is merged:** copy `.github/workflows/harness.yml` from template `main` here, byte for byte, at the start
+   of stage 5.
+3. **After X-Men #3 is merged:** every live file by hash (`scripts/live_verify.py`) and the tag `v4`.
 
 The rebuild, from Research-Repo `sessions/2026-12-16-x-men-1`:
 - `ORDER_CACHE=… python3 -I scripts/order_check.py` (only when a source page changes; it writes
