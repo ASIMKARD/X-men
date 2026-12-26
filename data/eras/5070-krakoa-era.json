@@ -4662,6 +4662,25 @@
    "seq": 1000
   },
   {
+   "issueId": "hellfire-gala-guide-2021-1",
+   "series": "Hellfire Gala Guide",
+   "vol": "2021",
+   "num": "1",
+   "title": "Hellfire Gala Guide (2021) #1",
+   "date": {
+    "cover": "2021-04",
+    "onsale": "2021-04-28",
+    "source": "Marvel Database, \"Hellfire Gala Guide Vol 1 1\" (rev 11316300, fetched 2026-12-18): cover April 2021; Marvel Database, \"Hellfire Gala Guide Vol 1 1\" (rev 11316300, fetched 2026-12-18): release date April 28, 2021; on sale 2021-04-28: one source (Marvel Database)"
+   },
+   "era": "krakoa-era",
+   "arc": "hellfire-gala-2021-tie-ins",
+   "place": {
+    "before": "marauders-2019-21",
+    "source": "John, 26 Dec, S4-D13: \"B, and the 2021 guide the same way: both came out about five weeks before their galas (Marvel Database: 28 Apr 2021 and 8 Jun 2022), and only Marvel Database lists them after.\" Hellfire Gala Guide (2021) #1 on sale 2021-04-28 (Marvel Database, \"Hellfire Gala Guide Vol 1 1\" (rev 11316300, fetched 2026-12-18): release date April 28, 2021); Marauders #21 on sale 2021-06-02 (Marvel Database, \"Marauders Vol 1 21\" (rev 11320241, fetched 2026-12-16): release date June 2, 2021; Grand Comics Database, \"Marauders (2019 series) #21\" (https://www.comics.org/issue/2227493/, fetched 2026-12-16): on sale 2021-06-02). John, 26 Dec (order check, item 7): \"Hellfire Gala: Gala Guide (2022), FCBD 2023 Avengers/X-Men and The Hellfire Murder each read with their own year's gala.\""
+   },
+   "seq": 1100
+  },
+  {
    "issueId": "way-of-x-2021-1",
    "series": "Way of X",
    "vol": "2021",
@@ -8308,7 +8327,7 @@
     "key": "KRA||Giant-Size X-Men: Thunderbird #1",
     "arc": "KRA||Giant-Size specials"
    },
-   "seq": 1000
+   "seq": 1100
   },
   {
    "issueId": "sabretooth-2022-4",
@@ -8365,7 +8384,7 @@
     "key": "KRA||Legion of X #1",
     "arc": "KRA||Legion of X"
    },
-   "seq": 1200
+   "seq": 1300
   },
   {
    "issueId": "knights-of-x-2022-2",
@@ -8428,6 +8447,37 @@
    "seq": 900
   },
   {
+   "issueId": "free-comic-book-day-2022-avengers-x-men-2022-1",
+   "series": "Free Comic Book Day 2022: Avengers / X-Men",
+   "vol": "2022",
+   "num": "1",
+   "title": "Free Comic Book Day 2022: Avengers/X-Men #1",
+   "date": {
+    "cover": "2022-06",
+    "onsale": "2022-05-07",
+    "source": "Marvel Database, \"Free Comic Book Day 2022: Avengers/X-Men Vol 1 1\" (rev 11315012, fetched 2026-12-18): cover June 2022; Marvel Database, \"Free Comic Book Day 2022: Avengers/X-Men Vol 1 1\" (rev 11315012, fetched 2026-12-18): release date May 7, 2022; Grand Comics Database, \"Free Comic Book Day 2022: Avengers / X-Men (2022 series) #1\" (https://www.comics.org/issue/2398530/, fetched 2026-12-17): on sale 2022-05-07; on sale 2022-05-07: both sources agree"
+   },
+   "credits": {
+    "writers": [
+     "Kieron Gillen",
+     "Danny Lore",
+     "Gerry Duggan"
+    ],
+    "artists": [
+     "Dustin Weaver",
+     "Karen S. Darboe",
+     "Matteo Lolli"
+    ]
+   },
+   "era": "krakoa-era",
+   "arc": "a-x-e-judgment-day-tie-ins",
+   "place": {
+    "before": "a-x-e-judgment-day-2022-1",
+    "source": "John, 26 Dec (order check, item 6): \"A.X.E.: FCBD 2022 Avengers/X-Men #1 and Eve of Judgment #1 read just before A.X.E.: Judgment Day #1, not after Avengers (2018) #8.\" Checked against the seven sources: Free Comic Book Day 2022: Avengers/X-Men #1 before A.X.E.: Judgment Day #1: 4 agree (Comic Book Reading Orders, Comic Book Treasury, How To Love Comics, Marvel Database). Free Comic Book Day 2022: Avengers/X-Men #1 before X-Men: Hellfire Gala (2022) #1: 3 agree (Comic Book Reading Orders, Marvel Guides, Marvel Database). Pages: Comic Book Reading Orders, https://comicbookreadingorders.com/marvel/events/x-men-krakoa-era-reading-order/ (fetched 2026-12-18); Comic Book Treasury, https://www.comicbooktreasury.com/a-x-e-judgment-day-reading-order/ (fetched 2026-12-26); How To Love Comics, https://www.howtolovecomics.com/2022/04/28/avengers-x-men-eternals-judgment-day-reading-order/ (fetched 2026-12-26); Marvel Database, https://marvel.fandom.com/wiki/A.X.E.:_Judgment_Day?oldid=11159461 (revision 11159461); Marvel Guides, https://marvelguides.com/destiny-of-x-reading-order (fetched 2026-12-26). Comic Book Herald refuses automated requests (403, 18 and 26 Dec), not tried any other way; the other sources are silent. Each source's lines: Research-Repo, sessions/2026-12-16-x-men-1/order-check-stage4.json"
+   },
+   "seq": 1000
+  },
+  {
    "issueId": "x-men-red-2022-2",
    "series": "X-Men Red",
    "vol": "2022",
@@ -8452,7 +8502,26 @@
     "key": "KRA||X-Men Red (2022) #2",
     "arc": "KRA||X-Men Red v2"
    },
-   "seq": 1100
+   "seq": 1200
+  },
+  {
+   "issueId": "hellfire-gala-guide-2022-1",
+   "series": "Hellfire Gala Guide",
+   "vol": "2022",
+   "num": "1",
+   "title": "Hellfire Gala Guide (2022) #1",
+   "date": {
+    "cover": "2022-06",
+    "onsale": "2022-06-08",
+    "source": "Marvel Database, \"Hellfire Gala Guide Vol 2 1\" (rev 11316301, fetched 2026-12-18): cover June 2022; Marvel Database, \"Hellfire Gala Guide Vol 2 1\" (rev 11316301, fetched 2026-12-18): release date June 8, 2022; on sale 2022-06-08: one source (Marvel Database)"
+   },
+   "era": "krakoa-era",
+   "arc": "hellfire-gala-2022-tie-ins",
+   "place": {
+    "before": "x-men-hellfire-gala-2022-1",
+    "source": "John, 26 Dec, S4-D13: \"B, and the 2021 guide the same way: both came out about five weeks before their galas (Marvel Database: 28 Apr 2021 and 8 Jun 2022), and only Marvel Database lists them after.\" Hellfire Gala Guide (2022) #1 on sale 2022-06-08 (Marvel Database, \"Hellfire Gala Guide Vol 2 1\" (rev 11316301, fetched 2026-12-18): release date June 8, 2022); X-Men: Hellfire Gala (2022) #1 on sale 2022-07-13 (Marvel Database, \"X-Men: Hellfire Gala Vol 1 1\" (rev 11339235, fetched 2026-12-16): release date July 13, 2022; Grand Comics Database, \"X-Men: Hellfire Gala (2022 series) #1\" (https://www.comics.org/issue/2418520/, fetched 2026-12-17): on sale 2022-07-13). John, 26 Dec (order check, item 7): \"Hellfire Gala: Gala Guide (2022), FCBD 2023 Avengers/X-Men and The Hellfire Murder each read with their own year's gala.\" Checked against the seven sources: Hellfire Gala Guide (2022) #1 with X-Men: Hellfire Gala (2022) #1: 1 agrees (Marvel Database). Hellfire Gala Guide (2022) #1 after X-Men: Hellfire Gala (2022) #1: 1 agrees (Marvel Database). Hellfire Gala Guide (2022) #1 after X-Men: Hellfire Gala (2022) #1: 1 agrees (Marvel Database). Pages: Marvel Database, https://marvel.fandom.com/wiki/Hellfire_Gala?oldid=11073484 (revision 11073484). Comic Book Herald refuses automated requests (403, 18 and 26 Dec), not tried any other way; the other sources are silent. Each source's lines: Research-Repo, sessions/2026-12-16-x-men-1/order-check-stage4.json"
+   },
+   "seq": 1400
   },
   {
    "issueId": "immortal-x-men-2022-3",
@@ -8869,7 +8938,7 @@
     "key": "KRA||A.X.E.: Judgment Day #1",
     "arc": "KRA||A.X.E.: Judgment Day"
    },
-   "seq": 700
+   "seq": 800
   },
   {
    "issueId": "x-men-hellfire-gala-2022-1",
@@ -8987,7 +9056,7 @@
     "key": "KRA||Knights of X #4",
     "arc": "KRA||Knights of X"
    },
-   "seq": 800
+   "seq": 900
   },
   {
    "issueId": "marauders-2022-4",
@@ -9047,6 +9116,33 @@
     "arc": "KRA||X-Men Red v2"
    },
    "seq": 1000
+  },
+  {
+   "issueId": "a-x-e-eve-of-judgment-2022-1",
+   "series": "A.X.E.: Eve of Judgment",
+   "vol": "2022",
+   "num": "1",
+   "title": "A.X.E.: Eve of Judgment #1",
+   "date": {
+    "cover": "2022-09",
+    "onsale": "2022-07-13",
+    "source": "Marvel Database, \"A.X.E.: Eve of Judgment Vol 1 1\" (rev 11302588, fetched 2026-12-18): cover September 2022; Marvel Database, \"A.X.E.: Eve of Judgment Vol 1 1\" (rev 11302588, fetched 2026-12-18): release date July 13, 2022; Grand Comics Database, \"A.X.E.: Eve of Judgment (2022 series) #1\" (https://www.comics.org/issue/2419938/, fetched 2026-12-17): on sale 2022-07-13; on sale 2022-07-13: both sources agree"
+   },
+   "credits": {
+    "writers": [
+     "Kieron Gillen"
+    ],
+    "artists": [
+     "Pasqual Ferry"
+    ]
+   },
+   "era": "krakoa-era",
+   "arc": "a-x-e-judgment-day-tie-ins",
+   "place": {
+    "before": "a-x-e-judgment-day-2022-1",
+    "source": "John, 26 Dec (order check, item 6): \"A.X.E.: FCBD 2022 Avengers/X-Men #1 and Eve of Judgment #1 read just before A.X.E.: Judgment Day #1, not after Avengers (2018) #8.\" Checked against the seven sources: A.X.E.: Eve of Judgment #1 before A.X.E.: Judgment Day #1: 5 agree (Comic Book Reading Orders, Comic Book Treasury, Marvel Guides, How To Love Comics, Marvel Database). Pages: Comic Book Reading Orders, https://comicbookreadingorders.com/marvel/events/x-men-krakoa-era-reading-order/ (fetched 2026-12-18); Comic Book Treasury, https://www.comicbooktreasury.com/a-x-e-judgment-day-reading-order/ (fetched 2026-12-26); Marvel Guides, https://marvelguides.com/axe-judgement-day-reading-order (fetched 2026-12-26); How To Love Comics, https://www.howtolovecomics.com/2022/04/28/avengers-x-men-eternals-judgment-day-reading-order/ (fetched 2026-12-26); Marvel Database, https://marvel.fandom.com/wiki/A.X.E.:_Judgment_Day?oldid=11159461 (revision 11159461). Comic Book Herald refuses automated requests (403, 18 and 26 Dec), not tried any other way; the other sources are silent. Each source's lines: Research-Repo, sessions/2026-12-16-x-men-1/order-check-stage4.json"
+   },
+   "seq": 700
   },
   {
    "issueId": "x-men-2021-13",
@@ -10270,6 +10366,10 @@
    "legacy": {
     "key": "KRA||Dark Web X-Men tie-ins (bundle) (Dark Web: X-Men #1-3 + crossover issues)",
     "arc": "KRA||Dark Web"
+   },
+   "place": {
+    "before": "dark-web-x-men-2023-1",
+    "source": "John, 26 Dec (order check, item 8): \"Dark Web #1 before Dark Web: X-Men #1.\" Checked against the seven sources: Dark Web #1 before Dark Web: X-Men #1: 5 agree (Comic Book Reading Orders, Comic Book Treasury, Marvel Guides, How To Love Comics, Marvel Database). Pages: Comic Book Reading Orders, https://comicbookreadingorders.com/marvel/events/dark-web-reading-order/ (fetched 2026-12-18); Comic Book Treasury, https://www.comicbooktreasury.com/spider-man-dark-web-reading-order-marvel/ (fetched 2026-12-26); Marvel Guides, https://marvelguides.com/dark-web-reading-order (fetched 2026-12-26); How To Love Comics, https://www.howtolovecomics.com/2022/10/26/dark-web-reading-order/ (fetched 2026-12-26); Marvel Database, https://marvel.fandom.com/wiki/Dark_Web?oldid=11195445 (revision 11195445). Comic Book Herald refuses automated requests (403, 18 and 26 Dec), not tried any other way; the other sources are silent. Each source's lines: Research-Repo, sessions/2026-12-16-x-men-1/order-check-stage4.json"
    },
    "seq": 1400
   },
@@ -11742,7 +11842,7 @@
     "key": "KRA||X-Men Red (2022) #11",
     "arc": "KRA||X-Men Red v2"
    },
-   "seq": 200
+   "seq": 300
   },
   {
    "issueId": "marauders-2022-12",
@@ -11938,6 +12038,36 @@
    "seq": 900
   },
   {
+   "issueId": "free-comic-book-day-2023-avengers-x-men-2023-1",
+   "series": "Free Comic Book Day 2023: Avengers / X-Men",
+   "vol": "2023",
+   "num": "1",
+   "title": "Free Comic Book Day 2023: Avengers/X-Men #1",
+   "date": {
+    "cover": "2023-07",
+    "onsale": "2023-05-06",
+    "source": "Marvel Database, \"Free Comic Book Day 2023: Avengers/X-Men Vol 1 1\" (rev 11315017, fetched 2026-12-18): cover July 2023; Marvel Database, \"Free Comic Book Day 2023: Avengers/X-Men Vol 1 1\" (rev 11315017, fetched 2026-12-18): release date May 6, 2023; Grand Comics Database, \"Free Comic Book Day 2023: Avengers / X-Men (2023 series) #1\" (https://www.comics.org/issue/2523359/, fetched 2026-12-17): on sale 2023-05-06; on sale 2023-05-06: both sources agree"
+   },
+   "credits": {
+    "writers": [
+     "Gerry Duggan",
+     "Jonathan Hickman"
+    ],
+    "artists": [
+     "Joshua Cassara",
+     "Javier Garrón",
+     "Valerio Schiti"
+    ]
+   },
+   "era": "krakoa-era",
+   "arc": "hellfire-gala-2023-tie-ins",
+   "place": {
+    "after": "x-men-hellfire-gala-2023-2023-1",
+    "source": "John, 26 Dec (order check, item 7): \"Hellfire Gala: Gala Guide (2022), FCBD 2023 Avengers/X-Men and The Hellfire Murder each read with their own year's gala.\" Checked against the seven sources: Free Comic Book Day 2023: Avengers/X-Men #1 with X-Men: Hellfire Gala 2023 #1: 4 agree (Comic Book Reading Orders, Comic Book Treasury, Marvel Guides, Marvel Database). Free Comic Book Day 2023: Avengers/X-Men #1 after X-Men: Hellfire Gala 2023 #1: 3 agree (Comic Book Reading Orders, Comic Book Treasury, Marvel Database), 1 disagrees (Marvel Guides). Free Comic Book Day 2023: Avengers/X-Men #1 after X-Men: Hellfire Gala 2023 #1: 3 agree (Comic Book Reading Orders, Comic Book Treasury, Marvel Database), 1 disagrees (Marvel Guides). Pages: Comic Book Reading Orders, https://comicbookreadingorders.com/marvel/events/x-men-krakoa-era-reading-order/ (fetched 2026-12-18); Comic Book Treasury, https://www.comicbooktreasury.com/x-men-reading-order-part-7/ (fetched 2026-12-26); Marvel Guides, https://marvelguides.com/fall-of-x-reading-order (fetched 2026-12-26); Marvel Database, https://marvel.fandom.com/wiki/Hellfire_Gala?oldid=11073484 (revision 11073484). Comic Book Herald refuses automated requests (403, 18 and 26 Dec), not tried any other way; the other sources are silent. Each source's lines: Research-Repo, sessions/2026-12-16-x-men-1/order-check-stage4.json"
+   },
+   "seq": 200
+  },
+  {
    "issueId": "immortal-x-men-2022-12",
    "series": "Immortal X-Men",
    "vol": "2022",
@@ -12016,7 +12146,7 @@
     "key": "KRA||X-Men (2021) #22",
     "arc": "KRA||X-Men v6: Duggan"
    },
-   "seq": 500
+   "seq": 600
   },
   {
    "issueId": "wolverine-2020-33",
@@ -12045,7 +12175,7 @@
     "key": "KRA||Wolverine (2020) #33",
     "arc": "KRA||Wolverine v7"
    },
-   "seq": 300
+   "seq": 400
   },
   {
    "issueId": "captain-marvel-2019-49",
@@ -12071,7 +12201,7 @@
    "complete": {
     "source": "John, 18 Dec: \"All 39, Complete only\" and \"Template change T-X9\"; Comic Book Reading Orders, https://comicbookreadingorders.com/marvel/events/x-men-krakoa-era-reading-order/ (fetched 2026-12-18): a tie-in from another line, in no X-Men event"
    },
-   "seq": 400
+   "seq": 500
   },
   {
    "issueId": "x-force-2020-40",
@@ -12099,7 +12229,7 @@
     "key": "KRA||X-Force (2019) #40",
     "arc": "KRA||X-Force v6"
    },
-   "seq": 600
+   "seq": 700
   },
   {
    "issueId": "deadpool-2023-7",
@@ -12126,7 +12256,7 @@
     "key": "KRA||Deadpool (2022) #7",
     "arc": "KRA||Deadpool (2022): Alyssa Wong"
    },
-   "seq": 700
+   "seq": 800
   },
   {
    "issueId": "immortal-x-men-2022-13",

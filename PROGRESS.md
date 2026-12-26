@@ -17,8 +17,87 @@ approved plan and John's answers are Research-Repo `sessions/2026-12-16-x-men-1/
     file that changed is `events/README.md`, copied here byte for byte in stage 3. The rest are X-Men's own copies
     (`CLAUDE.md`, `PROGRESS.md`) or already the same bytes (the 43 event files). Checked file by file on 21 Dec: every
     other difference from template `main` is X-Men's own (its data, icons, manifest, the build's stamps, its docs).
+  - **`a455653`:** John merged template PR ASIMKARD/Pull-List-template#29 at 02:43 UTC on 26 Dec: T-X11 (`7e4d1fb`,
+    the verify gate: a pair published apart isn't "shown as blocks"). Its two files, `tools/verify_gate.py` and
+    `test/suites/23-verify-gate.test.js`, are copied here byte for byte.
 
-## Where it stands (22 Dec): stage 3, Foundations, built (v3) with John's answers; every gate passed
+## Where it stands (26 Dec, 10:49 UTC): stage 4, the Claremont era, with every answer of John's: pull request open, 97% done
+
+**The stage 4 pull request is ASIMKARD/X-men#3.** It waits for John's merge. Every stage 4 question is answered
+(Research-Repo `stage4-questions.md`). John's end-of-stage form (26 Dec):
+- **S4-D16, "Raise the limit to 180":** template PR ASIMKARD/Pull-List-template#31 (T-X12), CI's `timeout-minutes` 90 →
+  180. This repo already has it, byte for byte from that PR's branch (`6bf7a51`): CI on `6f6dbbe` ran twice on the same
+  tree, and its pull-request run passed in 58 minutes while its push run was cancelled at the 90-minute limit, still in
+  the layout suite (https://github.com/ASIMKARD/X-men/actions/runs/51927043747). Stage 4 can't wait for stage 5.
+- **S4-D17, "Hellfire Gala (2021) … (Recommended)":** the names as built.
+- **S4-D18, "Each gala's own":** each split gala's tie-ins take the Mandatory of that gala's own arcs. Hellfire Gala Guide
+  (2022) #1 and X-Men: The Hellfire Murder #1 turn optional; Mandatory 590 (v3: 592).
+
+**John's 26 Dec answers, built in:** "S4-D11: A. S4-D12: A (sources split 3–2, so its own release date decides: 23 Sep
+1986, before UXM #213's 7 Oct). S4-D13: B, and the 2021 guide the same way: both came out about five weeks before their
+galas (Marvel Database: 28 Apr 2021 and 8 Jun 2022), and only Marvel Database lists them after. S4-D14: A."
+- **S4-D13:** Hellfire Gala Guide (2022) #1 reads directly before X-Men: Hellfire Gala (2022) #1, and Hellfire Gala
+  Guide (2021) #1, a chapter X-Men lacked, is now a row (as S4-D11's are) directly before Marauders #21, the 2021 gala's
+  first issue. Each place cites John's answer and both dates.
+- **S4-D12:** kept; the place now cites John's answer and every date. His dates are Marvel Database's; X-Men's vote
+  takes GCD's where they differ (Daredevil #238 2 Sep 1986, Uncanny X-Men #213 16 Sep), and by either #238 reads first.
+
+**Repeated events (John, 26 Dec):**
+1. **"Each Hellfire Gala is its own event, read at its own point in time … Do it in stage 4."** Done: Hellfire Gala
+   (2021), (2022) and (2023), Hellfire Vigil (2025) and The Hellfire Murder (2026) replace `hellfire-gala`
+   (Research-Repo `scripts/events_split.py`), each chapter in the year Marvel Database's "Hellfire Gala" page files it
+   under. Every chapter keeps its id and its view. v3's arc "Hellfire Gala: the tie-ins" gives way to one per gala;
+   The Hellfire Murder, its event's one chapter, takes an arc of its event's name, as Hellfire Vigil (2025) has.
+   Mandatory is each gala's own (S4-D18). **"The event files' master copy is the template's, so open that as its own
+   PR and keep working":** template PR ASIMKARD/Pull-List-template#30, every event file stage 4 changes, byte for byte
+   (this repo's `events/README.md` too).
+2. **The "Repeated events" tag group:** stage 15 (Research-Repo `PLAN.md`).
+3. **A tagged book X-Men lacks, with an X-Men character, goes in at its own date in its era's stage:** in the Claremont
+   era they are all here already (Giant-Size X-Men #1–2, Uncanny X-Men #175, X-Men vs. the Avengers #1–4). Marvel
+   Holiday Special #1 (cover December 1991) is stage 5's.
+
+**The order check (John, 26 Dec):** "Before you open the stage 4 PR, build in the Master Chat's order check (24 Dec,
+7 sources …). Check each against the sources yourself and cite them in each place (T6)." His eight orders are each
+checked against the seven sources (Research-Repo `order-check-stage4.md`, `scripts/order_check.py`) and built in:
+- **Rows (S4-D11, John: A):** 49 chapters X-Men lacked become rows, so each can read at its own date or a cited place:
+  38 of Secret Wars II at their own dates (item 1), X-Terminators #1–3, Daredevil #238, Captain America #339, Free
+  Comic Book Day 2022 and 2023, Eve of Judgment, both Gala Guides and The Hellfire Murder. Each keeps its id, so
+  saved marks carry over, and its view (19 Essential, 30 Complete only).
+- **12 cited places,** each quoting John's item or answer and naming the sources that agree and disagree.
+- **Item 5:** Point One #1 (January 2012) replaces Marvel NOW! Point One #1 in Avengers vs. X-Men; the old id is in
+  `retiredIds`.
+- **Standing rule for later stages:** "In each later stage, where 4+ of these sources agree on an order and none
+  disagrees, follow it with a cited place." (Research-Repo `PLAN.md`, the stages, step 2.)
+- Comic Book Herald refuses automated requests (403, 18 and 26 Dec) and is not tried any other way.
+
+**The build, v4** (`4af21e9b2403`): 5,165 rows, 47 events. The views' counts are unchanged: Essential 4,328, Complete
+5,063. Mandatory 590 (v3: 592; S4-D18). Two existing rows move, each to its cited place: New Mutants #73
+and Dark Web #1.
+
+**The gates:**
+- `--check` is fresh. The harness: 2218 assertions, 0 failed (+4 in `10-schema`: 47 event files). The verify gate:
+  0 failures, 17 warnings.
+- The layout suite in Chromium: 752 assertions, 0 failed, 15 suites. The upgrade proof from v1: 53 checks, 0 failed.
+- CI: green on the first build, `022c28a`, and on `dcdeb97` (harness 2214 and layout 752, 0 failed each), in 73 of its 90
+  minutes (39 on v3's data). The reachability sweep on X-Men's own data took 54 of them, and it grows faster than the
+  rows (Research-Repo `proofs/ci-time-stage4.json`). John's answer (S4-D16): "Raise the limit to 180", T-X12.
+
+**John's 24 Dec answers** stay built in: he kept S4-D1 to S4-D4 and S4-D7 to S4-D10, changed S4-D5 ("GCD's
+cover date") and S4-D6 ("From the next issue with one"), and chose "Open it then (Recommended)" for the pull request.
+
+## Stage 3 live as v3 (23 Dec)
+
+**Stage 3 is merged and live.** John merged X-Men PR #2 (https://github.com/ASIMKARD/X-men/pull/2) at 10:54 UTC on
+23 Dec, as `f27ddc2`.
+- The merge's tree is exactly that of `0f10f6d`, the commit every gate and CI (run 51033802103) ran on.
+- `version-tag.yml` tagged it `v3` (build `e36c8c223b10`). `v1` stays at `663fe46`, John's rollback.
+- Every live file, by hash (Research-Repo `proofs/live-v3.json`): all 308 files GitHub Pages serves match their blob's
+  SHA-256. The two not served are the workflow files, which Pages never serves.
+- In Chromium the live page opens as v3, its worker controls the page, and no script error is logged
+  (`proofs/live-v3-page.json`).
+- The branch `claude/x-men-code-1` restarted from `main` `f27ddc2` for stage 4.
+
+## Stage 3 (22 Dec): Foundations, built (v3) with John's answers; every gate passed
 
 Stage 1 is live as v2 (`075780e`, tag `v2`, merged 19 Dec). Stage 2, the census and the plan, ended with John's
 answers of 21 Dec (Research-Repo `stage2-questions.md`). Stage 3 is the first era built from that plan, on the branch
@@ -272,12 +351,20 @@ reaches `main` only through a pull request John merges.
 
 ## Where the next step begins
 
-**Stage 3 is complete on the branch, with John's answers built in.** Nothing is half-made, and no question is open.
-1. **The stage 3 pull request** to `main` (John, 22 Dec: "Open it now"), which John merges. After the merge, every live
-   file is checked by hash, and the version tag `v3`.
+**Stage 4 is built with every answer of John's (S4-D1 to S4-D18) and the Hellfire Gala in five, every gate has passed,
+and its pull request is open (ASIMKARD/X-men#3).** What's left:
+1. **John's merges:** ASIMKARD/X-men#3 (stage 4), and the template PRs ASIMKARD/Pull-List-template#30 (the event
+   masters) and #31 (T-X12, CI's limit).
+2. **After T-X12 is merged:** check that `.github/workflows/harness.yml` here equals template `main`'s byte for byte (it is
+   PR #31's copy; if John changes that PR, copy it again).
+3. **After X-Men #3 is merged:** every live file by hash (`scripts/live_verify.py`) and the tag `v4`.
 
-Then stage 4, the Claremont era (ROADMAP Phase 2 §5; Research-Repo `plan-stage2.md`).
-- **The first file:** Research-Repo `sessions/2026-12-16-x-men-1/stage-rows.json`, from
-  `python3 -I scripts/stage_rows.py claremont-era` (its issues to add, read from Marvel Database). Its new arcs take
-  blurbs the same way (`arc-blurbs.json`).
-- **The first test:** `node test/run.js` and the verify gate once its rows are built in.
+The rebuild, from Research-Repo `sessions/2026-12-16-x-men-1`:
+- `ORDER_CACHE=… python3 -I scripts/order_check.py` (only when a source page changes; it writes
+  `order-check-stage4.json`, which the build reads)
+- `python3 -I scripts/events_split.py` (only after `scripts/events.py`, which calls it too: the Hellfire Gala in five)
+- `GCD_OFFLINE=1 MDB_OFFLINE=1 python3 -I scripts/dates.py`
+- `XMEN_WORKBOOK=… GCD_OFFLINE=1 MDB_OFFLINE=1 python3 -I scripts/build_stage1.py /home/user/x-men`
+- here: `git checkout origin/main -- data.js index.html sw.js`, then `python3 tools/build.py`
+
+**The first test:** `node test/run.js` (2218 expected), then `python3 tools/verify_gate.py`.
