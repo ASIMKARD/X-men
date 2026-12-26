@@ -157,9 +157,12 @@
   "ACO",
   "CAFU",
   "ChrisCross",
+  "D'Israeli",
   "Gurihiru",
   "Jock",
-  "Lewis"
+  "Lewis",
+  "Pacella",
+  "Pedi"
  ],
  "arcs": [
   {
@@ -5443,8 +5446,7 @@
    "type": "SPIN-OFF",
    "mo": "O",
    "tier": "Everything",
-   "year": "1983",
-   "blurb": "Canada shuts down Department H and its super-hero team, Alpha Flight, and Mac Hudson flies home in his Vindicator armor to tell his wife Heather."
+   "year": "1983"
   },
   {
    "id": "alpha-flight-classic-vol-2",
@@ -5456,8 +5458,7 @@
    "type": "SPIN-OFF",
    "mo": "O",
    "tier": "Everything",
-   "year": "1984",
-   "blurb": "Walter Langkowski and fellow researchers study a strange radiation pattern at an isolated station in the Rocky Mountains, and a modified satellite dish teleports something in."
+   "year": "1984"
   },
   {
    "id": "alpha-flight-classic-vol-3",
@@ -5469,8 +5470,7 @@
    "type": "SPIN-OFF",
    "mo": "O",
    "tier": "Everything",
-   "year": "1985",
-   "blurb": "Snowbird presses Talisman to train her powers, and Heather looks for a new headquarters for the team near Sasquatch and Aurora."
+   "year": "1985"
   },
   {
    "id": "alpha-flight-30-66",
@@ -5482,8 +5482,7 @@
    "type": "SPIN-OFF",
    "mo": "O",
    "tier": "Everything",
-   "year": "1986",
-   "blurb": "Alpha Flight moves into its new government-refitted base on Tamarind Island, and clashes with the military police over Scramble's machines."
+   "year": "1986"
   },
   {
    "id": "wrath-of-the-dreamqueen",
@@ -5495,8 +5494,7 @@
    "type": "SPIN-OFF",
    "mo": "O",
    "tier": "Everything",
-   "year": "1989",
-   "blurb": "The origin of the Dreamqueen, daughter of a succubus and Nightmare, and her plan to escape her prison dimension and take the realm of man."
+   "year": "1989"
   },
   {
    "id": "alpha-flight-71-80",
@@ -5556,8 +5554,7 @@
    "type": "SPIN-OFF",
    "mo": "O",
    "tier": "Everything",
-   "year": "1990",
-   "blurb": "Aurora seeks counsel on her powers, Windshear visits his grandfather's grave, and Diamond Lil fears she has cancer."
+   "year": "1990"
   },
   {
    "id": "the-final-option",
@@ -5569,8 +5566,7 @@
    "type": "SPIN-OFF",
    "mo": "O",
    "tier": "Everything",
-   "year": "1991",
-   "blurb": "Fleeing the Consortium, the drained J'Ridia crash-lands in Toronto while Heather and James tour Alpha Flight's nearly finished headquarters."
+   "year": "1991"
   },
   {
    "id": "amazing-spider-man-203",
@@ -5582,8 +5578,7 @@
    "type": "EVENT",
    "mo": "O",
    "tier": "Everything",
-   "year": "1980",
-   "blurb": "Spider-Man saves the Dazzler from a strange orb of light, but she does not trust him, attacks him and escapes."
+   "year": "1980"
   },
   {
    "id": "amazing-spider-man-282",
@@ -5595,8 +5590,7 @@
    "type": "EVENT",
    "mo": "O",
    "tier": "Everything",
-   "year": "1986",
-   "blurb": "Flash Thompson's jailbreak makes the news, and the police vow to bring him back."
+   "year": "1986"
   },
   {
    "id": "assassin-nation-plot",
@@ -5608,8 +5602,7 @@
    "type": "EVENT",
    "mo": "O",
    "tier": "Everything",
-   "year": "1989",
-   "blurb": "Spider-Man goes with Silver Sable and the Wild Pack to Symkaria to stop an assassination plot."
+   "year": "1989"
   },
   {
    "id": "amazing-spider-man-327",
@@ -5621,8 +5614,7 @@
    "type": "EVENT",
    "mo": "O",
    "tier": "Everything",
-   "year": "1989",
-   "blurb": "Spider-Man tests the new powers that let him shape his webbing with his mind, while villains he has never fought keep attacking him."
+   "year": "1989"
   },
   {
    "id": "avengers-annual-6-9",
@@ -5634,8 +5626,7 @@
    "type": "EVENT",
    "mo": "O",
    "tier": "Everything",
-   "year": "1976",
-   "blurb": "An injured Scarlet Witch warns the Avengers that the Living Laser has the Serpent Crown, and Iron Man and Captain America track it toward California."
+   "year": "1976"
   },
   {
    "id": "avengers-annual-13",
@@ -5647,8 +5638,7 @@
    "type": "EVENT",
    "mo": "O",
    "tier": "Everything",
-   "year": "1984",
-   "blurb": "The Avengers gather at Northwind Observatory to work out Bruce Banner's inventions, and the She-Hulk meets Hank McCoy."
+   "year": "1984"
   },
   {
    "id": "avengers-annual-17",
@@ -5660,8 +5650,7 @@
    "type": "EVENT",
    "mo": "O",
    "tier": "Everything",
-   "year": "1988",
-   "blurb": "When a rebuilt Jocasta calls for help, the empty Avengers' computer summons an unlikely reserve team, the Beast among them."
+   "year": "1988"
   },
   {
    "id": "avengers-the-coming-of-the-beast-claremont-era",
@@ -5673,8 +5662,7 @@
    "type": "EVENT",
    "mo": "O",
    "tier": "Everything",
-   "year": "1975",
-   "blurb": "With the Wasp in hospital after the Stranger's attack, Yellowjacket leads a team of Avengers to hunt the Stranger down before he strikes again."
+   "year": "1975"
   },
   {
    "id": "avengers-the-serpent-crown",
@@ -5686,8 +5674,7 @@
    "type": "EVENT",
    "mo": "O",
    "tier": "Everything",
-   "year": "1975",
-   "blurb": "On his way to the hospital to visit Hank Pym and Janet van Dyne, the Beast is ambushed by armed, costumed criminals until Captain America lends a hand."
+   "year": "1975"
   },
   {
    "id": "avengers-the-big-three",
@@ -5699,8 +5686,7 @@
    "type": "EVENT",
    "mo": "O",
    "tier": "Everything",
-   "year": "1976",
-   "blurb": "The Avengers finally announce who will make up their next line-up, before a crowd of reporters at the mansion's door."
+   "year": "1976"
   },
   {
    "id": "avengers-the-private-war-of-dr-doom",
@@ -5712,8 +5698,7 @@
    "type": "EVENT",
    "mo": "O",
    "tier": "Everything",
-   "year": "1976",
-   "blurb": "At the press conference unveiling the new line-up, a delivered crate bursts open to reveal Wonder Man, long thought dead."
+   "year": "1976"
   },
   {
    "id": "avengers-the-bride-of-ultron",
@@ -5725,8 +5710,7 @@
    "type": "EVENT",
    "mo": "O",
    "tier": "Everything",
-   "year": "1977",
-   "blurb": "The stone statue of the Black Knight smashes into Avengers Mansion, overpowers Iron Man, Yellowjacket and the Beast, and tells them a strange being has brought him back to life."
+   "year": "1977"
   },
   {
    "id": "avengers-legends-korvac-saga",
@@ -5738,8 +5722,7 @@
    "type": "EVENT",
    "mo": "O",
    "tier": "Everything",
-   "year": "1978",
-   "blurb": "The Guardians of the Galaxy arrive from the 31st century, hunting the cyborg Korvac, who means to change history by killing the boy Vance Astro."
+   "year": "1978"
   },
   {
    "id": "avengers-178-180",
@@ -5751,8 +5734,7 @@
    "type": "EVENT",
    "mo": "O",
    "tier": "Everything",
-   "year": "1978",
-   "blurb": "After a ruined night out, the Beast is accosted in the rain by a strange apparition that claims to take on all the spiritual harm done to him."
+   "year": "1978"
   },
   {
    "id": "avengers-nights-of-wundagore",
@@ -5764,8 +5746,7 @@
    "type": "EVENT",
    "mo": "O",
    "tier": "Everything",
-   "year": "1979",
-   "blurb": "After a film, the Beast shows Wonder Man why ordinary people need heroes with a feat of agility on the street."
+   "year": "1979"
   },
   {
    "id": "avengers-heart-of-stone",
@@ -5777,8 +5758,7 @@
    "type": "EVENT",
    "mo": "O",
    "tier": "Everything",
-   "year": "1979",
-   "blurb": "The Avengers take Quicksilver home to Attilan, where Crystal tells him she is pregnant and the Scarlet Witch wonders whether she and the Vision could have a child."
+   "year": "1979"
   },
   {
    "id": "avengers-hawkeye",
@@ -5790,8 +5770,7 @@
    "type": "EVENT",
    "mo": "O",
    "tier": "Everything",
-   "year": "1979",
-   "blurb": "After the Arsenal case, Thor departs and the Falcon returns to a mansion full of reserve Avengers."
+   "year": "1979"
   },
   {
    "id": "avengers-197-200",
@@ -5803,8 +5782,7 @@
    "type": "EVENT",
    "mo": "O",
    "tier": "Everything",
-   "year": "1980",
-   "blurb": "The Beast talks Wonder Man into a double date, while Ms. Marvel finds the Scarlet Witch weighing whether to give up the Avengers for motherhood."
+   "year": "1980"
   },
   {
    "id": "george-perez-the-avengers-artist-select-series",
@@ -5816,8 +5794,7 @@
    "type": "EVENT",
    "mo": "O",
    "tier": "Everything",
-   "year": "1980",
-   "blurb": "With the mansion repaired after their last battle, the Avengers go their separate ways for a while."
+   "year": "1980"
   },
   {
    "id": "avengers-203-211",
@@ -5829,8 +5806,7 @@
    "type": "EVENT",
    "mo": "O",
    "tier": "Everything",
-   "year": "1981",
-   "blurb": "Back from fighting Ultron, the Avengers find Jocasta restored and set out to find the Beast and Wonder Man, lost in a strange neighborhood."
+   "year": "1981"
   },
   {
    "id": "avengers-absolute-vision",
@@ -5842,8 +5818,7 @@
    "type": "EVENT",
    "mo": "O",
    "tier": "Everything",
-   "year": "1984",
-   "blurb": "The Vision gathers former Avengers, the Beast among them, to appear with Wonder Man on David Letterman's show."
+   "year": "1984"
   },
   {
    "id": "avengers-312",
@@ -5855,8 +5830,7 @@
    "type": "EVENT",
    "mo": "O",
    "tier": "Everything",
-   "year": "1989",
-   "blurb": "Half of Freedom Force turns up at Avengers Park to fight the Avengers."
+   "year": "1989"
   },
   {
    "id": "the-collection-obsession",
@@ -5868,8 +5842,7 @@
    "type": "EVENT",
    "mo": "O",
    "tier": "Everything",
-   "year": "1991",
-   "blurb": "Thane and his warrior race, the Brethren, strike around the world and defeat the Avengers who come to stop them."
+   "year": "1991"
   },
   {
    "id": "avengers-west-coast-darker-than-scarlet",
@@ -5893,8 +5866,7 @@
    "type": "MINI",
    "mo": "O",
    "tier": "Everything",
-   "year": "1984",
-   "blurb": "Doctor Doom learns that a man in California claims to be his son, and goes to see for himself."
+   "year": "1984"
   },
   {
    "id": "captain-america-annual",
@@ -5906,8 +5878,7 @@
    "type": "EVENT",
    "mo": "O",
    "tier": "Everything",
-   "year": "1977",
-   "blurb": "Answering a newspaper ad about mutants, Captain America clashes with Magneto, and the man who placed it reveals a tiny mutant hidden in his wristwatch."
+   "year": "1977"
   },
   {
    "id": "captain-america",
@@ -5919,8 +5890,7 @@
    "type": "EVENT",
    "mo": "O",
    "tier": "Everything",
-   "year": "1990",
-   "blurb": "Magneto confronts the Red Skull, the Nazi who caused the suffering of millions of Jews, Magneto's own family among them, and the two villains fight."
+   "year": "1990"
   },
   {
    "id": "captain-britain-summer-special",
@@ -5944,8 +5914,7 @@
    "type": "EVENT",
    "mo": "O",
    "tier": "Everything",
-   "year": "1976",
-   "blurb": "Fighting for his life against the Reaver's men on Darkmoor, Captain Britain remembers how Brian Braddock became Britain's newest superhero."
+   "year": "1976"
   },
   {
    "id": "captain-britain-a-hero-reborn",
@@ -5957,8 +5926,7 @@
    "type": "EVENT",
    "mo": "O",
    "tier": "Everything",
-   "year": "1977",
-   "blurb": "With Captain America and the Prime Minister prisoners of the Red Skull, Captain Britain races to save them while Chief Inspector Dai Thomas refuses to believe him."
+   "year": "1977"
   },
   {
    "id": "captain-britain-end-game",
@@ -5970,8 +5938,7 @@
    "type": "EVENT",
    "mo": "O",
    "tier": "Everything",
-   "year": "1985",
-   "blurb": "Dai Thomas tries to convince Scotland Yard that Brian Braddock is Captain Britain, while Brian tells his sister his story."
+   "year": "1985"
   },
   {
    "id": "champions-classic-vol-1",
@@ -5983,8 +5950,7 @@
    "type": "EVENT",
    "mo": "O",
    "tier": "Everything",
-   "year": "1975",
-   "blurb": "Angel and Iceman's disappointing college days at UCLA are cut short when Harpies burst out of thin air, demanding to know where the goddess Venus is hiding."
+   "year": "1975"
   },
   {
    "id": "champions-classic-vol-2",
@@ -5996,8 +5962,7 @@
    "type": "EVENT",
    "mo": "O",
    "tier": "Everything",
-   "year": "1977",
-   "blurb": "After the Champions help Black Goliath against Stilt-Man, the Stranger burns through their wall, claiming he has come to save them from his own Null-Life Bomb."
+   "year": "1977"
   },
   {
    "id": "doom-supreme",
@@ -6009,8 +5974,7 @@
    "type": "EVENT",
    "mo": "O",
    "tier": "Everything",
-   "year": "1977",
-   "blurb": "Magneto comes to Latveria to propose that he and Doctor Doom conquer the world together, only for Doom to boast that his neurogas has already done it."
+   "year": "1977"
   },
   {
    "id": "daredevil-annual",
@@ -6034,8 +5998,7 @@
    "type": "EVENT",
    "mo": "O",
    "tier": "Everything",
-   "year": "1983",
-   "blurb": "Merlyn and Roma bring Captain Britain back to life, and it is revealed that Merlyn has long been manipulating his life."
+   "year": "1983"
   },
   {
    "id": "dazzler",
@@ -6047,8 +6010,7 @@
    "type": "SOLO",
    "mo": "O",
    "tier": "Everything",
-   "year": "1981",
-   "blurb": "Chased into a dead-end alley on her way home from the disco, the Dazzler fends off her pursuers with a light show made from music."
+   "year": "1981"
   },
   {
    "id": "defenders-103-109",
@@ -6060,8 +6022,7 @@
    "type": "EVENT",
    "mo": "O",
    "tier": "Everything",
-   "year": "1982",
-   "blurb": "Clea and Devil-Slayer track down the Gargoyle, who has been roaming New York in disguise because he sees himself as nothing but a monster."
+   "year": "1982"
   },
   {
    "id": "defenders-112-117",
@@ -6073,8 +6034,7 @@
    "type": "EVENT",
    "mo": "O",
    "tier": "Everything",
-   "year": "1982",
-   "blurb": "Doctor Strange takes the Defenders, the Vision and the Scarlet Witch to Earth-S, where Hyperion has stranded the Hulk, the Sub-Mariner and the Son of Satan."
+   "year": "1982"
   },
   {
    "id": "defenders-120-121",
@@ -6086,8 +6046,7 @@
    "type": "EVENT",
    "mo": "O",
    "tier": "Everything",
-   "year": "1983",
-   "blurb": "A discouraged Son of Satan reaches a monastery, where his old mentor Father Gossett nurses him back to health and tells him he must believe in himself."
+   "year": "1983"
   },
   {
    "id": "new-defenders",
@@ -6099,8 +6058,7 @@
    "type": "EVENT",
    "mo": "O",
    "tier": "Everything",
-   "year": "1983",
-   "blurb": "Free of the Darksoul, Daimon Hellstrom and Hellcat decide to marry and move to California, to mixed reactions from the other Defenders."
+   "year": "1983"
   },
   {
    "id": "defenders-132-139",
@@ -6112,8 +6070,7 @@
    "type": "EVENT",
    "mo": "O",
    "tier": "Everything",
-   "year": "1984",
-   "blurb": "A dying man who ate a plant grown on a gamma bomb fragment mutates into a tree-like creature at the Defenders' headquarters."
+   "year": "1984"
   },
   {
    "id": "the-cross-time-caper",
@@ -6125,8 +6082,7 @@
    "type": "SPIN-OFF",
    "mo": "O",
    "tier": "Everything",
-   "year": "1989",
-   "blurb": "On another Earth, Prince William, a young knight in search of adventure, finds Shadowcat thrown from a train that crashed out of nowhere."
+   "year": "1989"
   },
   {
    "id": "excalibur-25-31",
@@ -6138,8 +6094,7 @@
    "type": "SPIN-OFF",
    "mo": "O",
    "tier": "Everything",
-   "year": "1990",
-   "blurb": "Galactus looms over the lighthouse and demands Phoenix, whom he sees as a threat, and Rachel strikes his herald Nova into the moon."
+   "year": "1990"
   },
   {
    "id": "girls-school-from-heck",
@@ -6151,8 +6106,7 @@
    "type": "SPIN-OFF",
    "mo": "O",
    "tier": "Everything",
-   "year": "1990",
-   "blurb": "A woman dreams of another Excalibur, all men but for a female Captain Britain, defeating Nazis outside the Houses of Parliament."
+   "year": "1990"
   },
   {
    "id": "excalibur-35-36",
@@ -6164,8 +6118,7 @@
    "type": "SPIN-OFF",
    "mo": "O",
    "tier": "Everything",
-   "year": "1991",
-   "blurb": "Excalibur leave Kitty Pryde's welcome-back party to help Scotland Yard find a kidnapped girl whose confessed abductor will not say where she is."
+   "year": "1991"
   },
   {
    "id": "the-promethium-exchange",
@@ -6177,8 +6130,7 @@
    "type": "SPIN-OFF",
    "mo": "O",
    "tier": "Everything",
-   "year": "1991",
-   "blurb": "Kitty practises staying solid in the lighthouse kitchen, and Meggan makes her first, slightly burning, pancakes."
+   "year": "1991"
   },
   {
    "id": "excalibur-40-41",
@@ -6190,8 +6142,7 @@
    "type": "SPIN-OFF",
    "mo": "O",
    "tier": "Everything",
-   "year": "1991",
-   "blurb": "Badly hurt by Doctor Doom, Lockheed has an out-of-body experience as surgeons operate on him and Excalibur watch."
+   "year": "1991"
   },
   {
    "id": "fallen-angels",
@@ -6203,8 +6154,7 @@
    "type": "SPIN-OFF",
    "mo": "O",
    "tier": "Everything",
-   "year": "1987",
-   "blurb": "A soccer game among the New Mutants turns ugly when Roberto, as Sunspot, throws Sam into a tree, and the team turns on him."
+   "year": "1987"
   },
   {
    "id": "fantastic-four-visionaries-walter-simonson-vol-1",
@@ -6216,8 +6166,7 @@
    "type": "EVENT",
    "mo": "O",
    "tier": "Everything",
-   "year": "1989",
-   "blurb": "The Fantastic Four fly to Washington to speak at a Senate hearing on a new Super-Powers Registration Act, watched by an unseen device."
+   "year": "1989"
   },
   {
    "id": "fantastic-four-visionaries-walter-simonson-vol-3",
@@ -6229,8 +6178,7 @@
    "type": "EVENT",
    "mo": "O",
    "tier": "Everything",
-   "year": "1990",
-   "blurb": "The Skrull renegade De'Lila crash-lands on Earth while Reed and Sue take a break from unlocking Franklin's dormant mutant powers."
+   "year": "1990"
   },
   {
    "id": "fantastic-four-vs-the-x-men",
@@ -6242,8 +6190,7 @@
    "type": "MINI",
    "mo": "O",
    "tier": "Everything",
-   "year": "1987",
-   "blurb": "Franklin Richards dreams that his father has killed his mother, the rest of the Fantastic Four and their allies in the X-Men."
+   "year": "1987"
   },
   {
    "id": "x-men-origins-firestar",
@@ -6255,8 +6202,7 @@
    "type": "SOLO",
    "mo": "O",
    "tier": "Everything",
-   "year": "1986",
-   "blurb": "Thirteen-year-old Angelica Jones's microwave powers surface at her new high school, alienating her friends and frightening her father."
+   "year": "1986"
   },
   {
    "id": "ghost-rider",
@@ -6268,8 +6214,7 @@
    "type": "EVENT",
    "mo": "O",
    "tier": "Everything",
-   "year": "1991",
-   "blurb": "Ghost Rider fights Blackout to rescue the children the Morlocks have taken underground to keep them safe, and X-Factor is caught in the middle."
+   "year": "1991"
   },
   {
    "id": "giant-size-x-men",
@@ -6305,8 +6250,7 @@
    "type": "MINI",
    "mo": "O",
    "tier": "Everything",
-   "year": "1985",
-   "blurb": "The X-Men find their mansion suddenly standing in a barren desert, and one by one things begin to go wrong."
+   "year": "1985"
   },
   {
    "id": "hulk-comic-uk-1",
@@ -6318,8 +6262,7 @@
    "type": "EVENT",
    "mo": "O",
    "tier": "Everything",
-   "year": "1979",
-   "blurb": "On a mission for Merlyn, the Black Knight helps a downed pilot carry blood to a remote Cornish village, while the evil Mordred learns of him."
+   "year": "1979"
   },
   {
    "id": "hulk-comic-uk-3-8",
@@ -6331,8 +6274,7 @@
    "type": "EVENT",
    "mo": "O",
    "tier": "Everything",
-   "year": "1979",
-   "blurb": "The Black Knight is shot out of the sky by an RAF fighter just as two of Mordred's Hellravens appear."
+   "year": "1979"
   },
   {
    "id": "hulk-comic-uk-10-16",
@@ -6344,8 +6286,7 @@
    "type": "EVENT",
    "mo": "O",
    "tier": "Everything",
-   "year": "1979",
-   "blurb": "Led by the Walker toward Merlyn's Otherworld, Brian Braddock fights a town of enthralled villagers and wild dogs as Captain Britain, while Mordred watches."
+   "year": "1979"
   },
   {
    "id": "hulk-comic-uk-20-21",
@@ -6357,8 +6298,7 @@
    "type": "EVENT",
    "mo": "O",
    "tier": "Everything",
-   "year": "1979",
-   "blurb": "Elves bring Captain Britain to the island gateway to Otherworld, where he ignores the Doomwraiths' warning and opens the portal with his Star Sceptre."
+   "year": "1979"
   },
   {
    "id": "hulk-comic-uk-26-36",
@@ -6370,8 +6310,7 @@
    "type": "EVENT",
    "mo": "O",
    "tier": "Everything",
-   "year": "1979",
-   "blurb": "Merlyn knows a way to bring Captain Britain back to life, and the Black Knight stands guard while he goes into a trance."
+   "year": "1979"
   },
   {
    "id": "hulk-comic-uk-42-45",
@@ -6383,8 +6322,7 @@
    "type": "EVENT",
    "mo": "O",
    "tier": "Everything",
-   "year": "1979",
-   "blurb": "Merlyn reveals an evil greater than Mordred, the Nethergod Necromon, whose defeat lies hidden in Captain Britain's memory."
+   "year": "1979"
   },
   {
    "id": "hulk-comic-uk-48",
@@ -6396,8 +6334,7 @@
    "type": "EVENT",
    "mo": "O",
    "tier": "Everything",
-   "year": "1980",
-   "blurb": "The Black Knight inherits a jewel of great power from a dead dragon, and it almost corrupts him."
+   "year": "1980"
   },
   {
    "id": "hulk-comic-uk-52-55",
@@ -6409,8 +6346,7 @@
    "type": "EVENT",
    "mo": "O",
    "tier": "Everything",
-   "year": "1980",
-   "blurb": "Camelot is under attack, and the Black Knight and Moondog's archers are outmatched until Merlyn and a fully restored Captain Britain arrive."
+   "year": "1980"
   },
   {
    "id": "hulk-comic-uk-57-60",
@@ -6422,8 +6358,7 @@
    "type": "EVENT",
    "mo": "O",
    "tier": "Everything",
-   "year": "1980",
-   "blurb": "Searching for King Arthur's tomb, the Black Knight and Captain Britain fight the dragon Kharad Dur on a sea full of islands."
+   "year": "1980"
   },
   {
    "id": "iceman-claremont-era",
@@ -6435,8 +6370,7 @@
    "type": "SOLO",
    "mo": "O",
    "tier": "Everything",
-   "year": "1984",
-   "blurb": "Bobby Drake tells Mary Drake he is torn between the normal life his parents want for him and adventuring as Iceman."
+   "year": "1984"
   },
   {
    "id": "incredible-hulk-claremont-era",
@@ -6448,8 +6382,7 @@
    "type": "EVENT",
    "mo": "O",
    "tier": "Everything",
-   "year": "1990",
-   "blurb": "After a hurricane, Bruce Banner wakes in the ruins of a house with its returning owner's gun in his face."
+   "year": "1990"
   },
   {
    "id": "incredible-hulk-and-wolverine",
@@ -6473,8 +6406,7 @@
    "type": "EVENT",
    "mo": "O",
    "tier": "Everything",
-   "year": "1991",
-   "blurb": "Earth's heroes gather to attack Thanos and choose Adam Warlock over Doctor Doom to lead them."
+   "year": "1991"
   },
   {
    "id": "iron-fist",
@@ -6486,8 +6418,7 @@
    "type": "EVENT",
    "mo": "O",
    "tier": "Everything",
-   "year": "1977",
-   "blurb": "Iron Fist and Colleen are hunted through the Canadian mountains by the mercenary Sabretooth, who holds Jeryn prisoner, and Iron Fist takes him on alone."
+   "year": "1977"
   },
   {
    "id": "iron-man-annual",
@@ -6499,8 +6430,7 @@
    "type": "EVENT",
    "mo": "O",
    "tier": "Everything",
-   "year": "1977",
-   "blurb": "Hunting MODOK across the country, Iron Man finds an empty AIM energy station in Nevada and sets off to find the Champions."
+   "year": "1977"
   },
   {
    "id": "longshot",
@@ -6512,8 +6442,7 @@
    "type": "SOLO",
    "mo": "O",
    "tier": "Everything",
-   "year": "1985",
-   "blurb": "An amnesiac young man fleeing monsters on another world comes through a portal to New York State, where his uncanny luck saves a woman's life."
+   "year": "1985"
   },
   {
    "id": "magik-illyana-and-storm-limited-series",
@@ -6525,8 +6454,7 @@
    "type": "SOLO",
    "mo": "O",
    "tier": "Everything",
-   "year": "1983",
-   "blurb": "Illyana Rasputin remembers her years in Limbo, where an aged sorceress Storm and a grown ninja Kitty Pryde free her from Belasco after he corrupts a piece of her soul."
+   "year": "1983"
   },
   {
    "id": "save-the-tiger",
@@ -6538,8 +6466,7 @@
    "type": "EVENT",
    "mo": "O",
    "tier": "Everything",
-   "year": "1988",
-   "blurb": "Wolverine follows a dying man's trail to Madripoor and the crime lord Roche."
+   "year": "1988"
   },
   {
    "id": "gods-country",
@@ -6563,8 +6490,7 @@
    "type": "EVENT",
    "mo": "O",
    "tier": "Everything",
-   "year": "1989",
-   "blurb": "Moira McTaggart follows two children carried off in a bubble, and Scott Summers and Sean join the search."
+   "year": "1989"
   },
   {
    "id": "pharaohs-legacy",
@@ -6576,8 +6502,7 @@
    "type": "EVENT",
    "mo": "O",
    "tier": "Everything",
-   "year": "1989",
-   "blurb": "Havok refuses to give the Cult of the Living Pharaoh's queen his cosmic power, and Wolverine comes to get him out."
+   "year": "1989"
   },
   {
    "id": "having-a-wild-weekend",
@@ -6589,8 +6514,7 @@
    "type": "EVENT",
    "mo": "O",
    "tier": "Everything",
-   "year": "1989",
-   "blurb": "Shadowcat tumbles down a chute into a brightly lit chamber, part of the Loonies' plan."
+   "year": "1989"
   },
   {
    "id": "black-shadow-white-shadow",
@@ -6602,8 +6526,7 @@
    "type": "EVENT",
    "mo": "O",
    "tier": "Everything",
-   "year": "1990",
-   "blurb": "Wolverine and his allies face the monster Black Shadow."
+   "year": "1990"
   },
   {
    "id": "lifes-end",
@@ -6615,8 +6538,7 @@
    "type": "EVENT",
    "mo": "O",
    "tier": "Everything",
-   "year": "1990",
-   "blurb": "Spider-Man fights Wolverine, then teams up with him to rescue a mutant girl from her captors."
+   "year": "1990"
   },
   {
    "id": "the-wilding",
@@ -6628,8 +6550,7 @@
    "type": "EVENT",
    "mo": "O",
    "tier": "Everything",
-   "year": "1990",
-   "blurb": "Back in Ottawa after Madripoor, a drunken Wolverine is attacked by Wild Child, who seems to be behind a rash of local murders."
+   "year": "1990"
   },
   {
    "id": "on-the-road",
@@ -6641,8 +6562,7 @@
    "type": "EVENT",
    "mo": "O",
    "tier": "Everything",
-   "year": "1990",
-   "blurb": "Searching the Carolinas for the missing X-Men, Wolverine saves a man from a grizzly bear without realizing he is Bruce Banner."
+   "year": "1990"
   },
   {
    "id": "sign-of-the-beast",
@@ -6654,8 +6574,7 @@
    "type": "EVENT",
    "mo": "O",
    "tier": "Everything",
-   "year": "1990",
-   "blurb": "Wolverine is hot on the trail of the mercenaries who have captured Tiger and Archie."
+   "year": "1990"
   },
   {
    "id": "acts-of-vengeance",
@@ -6667,8 +6586,7 @@
    "type": "EVENT",
    "mo": "O",
    "tier": "Everything",
-   "year": "1990",
-   "blurb": "Drinking in a Madripoor bar, Wolverine scares off two ruffians with their own broken bottles, while in Brooklyn Dan Ketch is set upon by drunks."
+   "year": "1990"
   },
   {
    "id": "marvel-fanfare",
@@ -6680,8 +6598,7 @@
    "type": "EVENT",
    "mo": "O",
    "tier": "Everything",
-   "year": "1982",
-   "blurb": "Tanya Anderssen persuades the Angel to go with her to the Savage Land in search of her old love, Karl Lykos."
+   "year": "1982"
   },
   {
    "id": "x-men-god-loves-man-kills",
@@ -6693,8 +6610,7 @@
    "type": "SPIN-OFF",
    "mo": "O",
    "tier": "Everything",
-   "year": "1983",
-   "blurb": "When the Purifiers murder two young mutants, Magneto vows to make the killers pay, and the X-Men face the Purifiers' leader, a popular televangelist."
+   "year": "1983"
   },
   {
    "id": "dazzler-the-movie",
@@ -6706,8 +6622,7 @@
    "type": "SPIN-OFF",
    "mo": "O",
    "tier": "Everything",
-   "year": "1984",
-   "blurb": "Alison Blaire nearly loses control of her powers in an aerobics class, then is courted by a producer who wants to make her a star."
+   "year": "1984"
   },
   {
    "id": "the-aladdin-effect",
@@ -6719,8 +6634,7 @@
    "type": "EVENT",
    "mo": "O",
    "tier": "Everything",
-   "year": "1985",
-   "blurb": "A wish on a scrapbook of super-heroines snatches Tigra and the She-Hulk from their lives to a Wyoming town near a secret AIM base."
+   "year": "1985"
   },
   {
    "id": "revenge-of-the-living-monolith",
@@ -6732,8 +6646,7 @@
    "type": "EVENT",
    "mo": "O",
    "tier": "Everything",
-   "year": "1985",
-   "blurb": "The Living Pharaoh's daughter infiltrates the Fantastic Four's headquarters as Reed, Sue and Johnny are teleported away."
+   "year": "1985"
   },
   {
    "id": "wolverine-nick-fury-the-scorpio-connection",
@@ -6745,8 +6658,7 @@
    "type": "SPIN-OFF",
    "mo": "O",
    "tier": "Everything",
-   "year": "1989",
-   "blurb": "A killer called Scorpio wipes out a S.H.I.E.L.D. unit in Peru, while the X-Men break free from Arcade's Murderworld."
+   "year": "1989"
   },
   {
    "id": "wolverine-bloodlust",
@@ -6758,8 +6670,7 @@
    "type": "SPIN-OFF",
    "mo": "O",
    "tier": "Everything",
-   "year": "1990",
-   "blurb": "In the Canadian Yukon, Wolverine hunts a pack of Siberian were-creatures."
+   "year": "1990"
   },
   {
    "id": "excalibur-weird-war-iii",
@@ -6795,8 +6706,7 @@
    "type": "EVENT",
    "mo": "O",
    "tier": "Everything",
-   "year": "1981",
-   "blurb": "Captain Britain and Jackdaw arrive on a world that seems to be Earth, but is not the Earth he remembers."
+   "year": "1981"
   },
   {
    "id": "marvel-team-up",
@@ -6808,8 +6718,7 @@
    "type": "EVENT",
    "mo": "O",
    "tier": "Everything",
-   "year": "1980",
-   "blurb": "Swinging home one evening, Spider-Man's mind is attacked by a new mutant who can possess people: Karma."
+   "year": "1980"
   },
   {
    "id": "mephisto-vs",
@@ -6821,8 +6730,7 @@
    "type": "EVENT",
    "mo": "O",
    "tier": "Everything",
-   "year": "1987",
-   "blurb": "Mephisto's hunt for pure souls takes a mutant turn when he sets his sights on X-Factor."
+   "year": "1987"
   },
   {
    "id": "mighty-world-of-marvel",
@@ -6834,8 +6742,7 @@
    "type": "EVENT",
    "mo": "O",
    "tier": "Everything",
-   "year": "1983",
-   "blurb": "As the Jaspers Warp takes hold of England, two young women in a concentration camp share stories of hope, among them the tale of Captain Britain."
+   "year": "1983"
   },
   {
    "id": "ms-marvel-9",
@@ -6847,8 +6754,7 @@
    "type": "EVENT",
    "mo": "O",
    "tier": "Everything",
-   "year": "1977",
-   "blurb": "Ms. Marvel is attacked by Deathbird, hired by M.O.D.O.K. to kill her, in a battle across the city that puts innocent people at risk."
+   "year": "1977"
   },
   {
    "id": "ms-marvel-16-18",
@@ -6860,8 +6766,7 @@
    "type": "EVENT",
    "mo": "O",
    "tier": "Everything",
-   "year": "1978",
-   "blurb": "Ms. Marvel comes to Avengers Mansion for help chasing Tiger Shark, who has fled into the ocean with Namorita as his hostage, and clashes with the Beast and the Scarlet Witch."
+   "year": "1978"
   },
   {
    "id": "new-mutants-classic-vol-3",
@@ -6873,8 +6778,7 @@
    "type": "SPIN-OFF",
    "mo": "O",
    "tier": "Everything",
-   "year": "1984",
-   "blurb": "The girls of the New Mutants throw a slumber party at the school, while the alien Warlock crash-lands in the Xavier Institute's pond."
+   "year": "1984"
   },
   {
    "id": "new-mutants-classic-vol-5",
@@ -6886,8 +6790,7 @@
    "type": "SPIN-OFF",
    "mo": "O",
    "tier": "Everything",
-   "year": "1986",
-   "blurb": "Magneto greets the New Mutants as their new headmaster to a mixed reception, and that night Dani is ambushed by frat boys on the road home."
+   "year": "1986"
   },
   {
    "id": "new-mutants-classic-vol-6",
@@ -6899,8 +6802,7 @@
    "type": "SPIN-OFF",
    "mo": "O",
    "tier": "Everything",
-   "year": "1986",
-   "blurb": "Home on her parents' ranch, Dani meets an old friend who turned on her when her powers appeared, and hears him crash his car in a blizzard."
+   "year": "1986"
   },
   {
    "id": "new-mutants-classic-vol-7",
@@ -6912,8 +6814,7 @@
    "type": "SPIN-OFF",
    "mo": "O",
    "tier": "Everything",
-   "year": "1987",
-   "blurb": "Stranded in an alternate future, the New Mutants defy the Arbitrators, who take mutant children from their families, and wait for Magik to bring them home."
+   "year": "1987"
   },
   {
    "id": "new-mutants-55-58",
@@ -6925,8 +6826,7 @@
    "type": "SPIN-OFF",
    "mo": "O",
    "tier": "Everything",
-   "year": "1987",
-   "blurb": "Grounded and studying for exams, the New Mutants try to teach Bird-Brain to talk, and learn why he fears the moon."
+   "year": "1987"
   },
   {
    "id": "new-mutants-62-70",
@@ -6938,8 +6838,7 @@
    "type": "SPIN-OFF",
    "mo": "O",
    "tier": "Everything",
-   "year": "1988",
-   "blurb": "Cannonball reads the New Mutants a letter from Magma, who is with the Hellions in Nova Roma, while the Hellions train against her."
+   "year": "1988"
   },
   {
    "id": "new-mutants-74-85",
@@ -6951,8 +6850,7 @@
    "type": "SPIN-OFF",
    "mo": "O",
    "tier": "Everything",
-   "year": "1989",
-   "blurb": "After Inferno, the New Mutants and the X-Terminators pick up the pieces, and Magneto and Sebastian Shaw fall out in the Hellfire Club."
+   "year": "1989"
   },
   {
    "id": "new-warriors-annual",
@@ -6976,8 +6874,7 @@
    "type": "EVENT",
    "mo": "O",
    "tier": "Everything",
-   "year": "1990",
-   "blurb": "Nova, Namorita, Marvel Boy, Speedball, Firestar and the mysterious Night Thrasher come together as the New Warriors and battle Terrax."
+   "year": "1990"
   },
   {
    "id": "hard-choices",
@@ -6989,8 +6886,7 @@
    "type": "EVENT",
    "mo": "O",
    "tier": "Everything",
-   "year": "1991",
-   "blurb": "The New Warriors split when Night Thrasher wants to protect Silhouette from the assassin Bengal and Speedball needs help finding his missing mother."
+   "year": "1991"
   },
   {
    "id": "new-warriors-classic-vol-2",
@@ -7014,8 +6910,7 @@
    "type": "EVENT",
    "mo": "O",
    "tier": "Everything",
-   "year": "1991",
-   "blurb": "The Sphinx alters all of reality, and the New Warriors face Egyptian versions of the Avengers and the X-Men."
+   "year": "1991"
   },
   {
    "id": "new-warriors-classic-vol-3",
@@ -7039,8 +6934,7 @@
    "type": "SOLO",
    "mo": "O",
    "tier": "Everything",
-   "year": "1985",
-   "blurb": "Between Danger Room exercises, Nightcrawler entertains Kitty Pryde and Illyana Rasputin with a tale about the X-Men's old foe the Vanisher."
+   "year": "1985"
   },
   {
    "id": "peter-parker-the-spectacular-spider-man-17",
@@ -7052,8 +6946,7 @@
    "type": "EVENT",
    "mo": "O",
    "tier": "Everything",
-   "year": "1978",
-   "blurb": "Sent to Los Angeles to cover the Champions breaking up, Peter Parker finds the Angel in action outside the team's office tower."
+   "year": "1978"
   },
   {
    "id": "peter-parker-the-spectacular-spider-man-116",
@@ -7065,8 +6958,7 @@
    "type": "EVENT",
    "mo": "O",
    "tier": "Everything",
-   "year": "1986",
-   "blurb": "Stripped of her bad-luck powers, the Black Cat is badly beaten by the Foreigner's hired muscle while trying to rob him."
+   "year": "1986"
   },
   {
    "id": "peter-parker-the-spectacular-spider-man-119",
@@ -7078,8 +6970,7 @@
    "type": "EVENT",
    "mo": "O",
    "tier": "Everything",
-   "year": "1986",
-   "blurb": "Still concussed from fighting the Sinister Syndicate, Spider-Man keeps searching for Flash Thompson, on the run after being framed for the Hobgoblin's crimes."
+   "year": "1986"
   },
   {
    "id": "power-man-and-iron-fist-66",
@@ -7091,8 +6982,7 @@
    "type": "EVENT",
    "mo": "O",
    "tier": "Everything",
-   "year": "1980",
-   "blurb": "Hired to steal back the Jade Tiger, Misty Knight and Colleen Wing run into Sabretooth and the Constrictor, and Colleen is badly wounded."
+   "year": "1980"
   },
   {
    "id": "power-man-and-iron-fist-78",
@@ -7104,8 +6994,7 @@
    "type": "EVENT",
    "mo": "O",
    "tier": "Everything",
-   "year": "1982",
-   "blurb": "The Heroes for Hire and El Aguila join forces to catch a mysterious slasher preying on women in the neighborhood."
+   "year": "1982"
   },
   {
    "id": "power-man-and-iron-fist-84",
@@ -7117,8 +7006,7 @@
    "type": "EVENT",
    "mo": "O",
    "tier": "Everything",
-   "year": "1982",
-   "blurb": "Sabretooth returns with the Constrictor for revenge on Misty Knight, and tracks her to the apartment she shares with Harmony Young."
+   "year": "1982"
   },
   {
    "id": "rom-annual",
@@ -7130,8 +7018,7 @@
    "type": "EVENT",
    "mo": "O",
    "tier": "Everything",
-   "year": "1984",
-   "blurb": "Rom and Starshine reach a daycare center surrounded by Wraith-Hunters, where newly hatched Dire Wraiths with no Elders have killed a teacher and taken her form."
+   "year": "1984"
   },
   {
    "id": "rom",
@@ -7143,8 +7030,7 @@
    "type": "EVENT",
    "mo": "O",
    "tier": "Everything",
-   "year": "1982",
-   "blurb": "As the Torpedo fights the creature Hybrid in the snow, a prison transport carrying the Brotherhood of Evil Mutants rolls nearby."
+   "year": "1982"
   },
   {
    "id": "sensational-she-hulk",
@@ -7156,8 +7042,7 @@
    "type": "EVENT",
    "mo": "O",
    "tier": "Everything",
-   "year": "1991",
-   "blurb": "The She-Hulk and her ufologist clients fly up to a spaceship and find its owner, Apocalypse, displaced in time."
+   "year": "1991"
   },
   {
    "id": "spectacular-spider-man",
@@ -7169,8 +7054,7 @@
    "type": "EVENT",
    "mo": "O",
    "tier": "Everything",
-   "year": "1989",
-   "blurb": "In Acts of Vengeance, the Trapster ambushes Spider-Man on his way to meet Mary Jane, sending him crashing through the diner's ceiling."
+   "year": "1989"
   },
   {
    "id": "spider-man-versus-wolverine",
@@ -7182,8 +7066,7 @@
    "type": "MINI",
    "mo": "O",
    "tier": "Everything",
-   "year": "1987",
-   "blurb": "Years ago in Berlin, Wolverine fought off Russian spies to protect his injured friend Charlie, who vanished in the confusion."
+   "year": "1987"
   },
   {
    "id": "spider-man-and-the-new-mutants",
@@ -7207,8 +7090,7 @@
    "type": "MINI",
    "mo": "O",
    "tier": "Everything",
-   "year": "1982",
-   "blurb": "Power Man follows a struggling student to an arcade where adults hand teenagers cigarettes, and Spider-Man and Storm join him against Smokescreen."
+   "year": "1982"
   },
   {
    "id": "spider-woman",
@@ -7220,8 +7102,7 @@
    "type": "EVENT",
    "mo": "O",
    "tier": "Everything",
-   "year": "1981",
-   "blurb": "Spider-Woman asks Nick Fury to fast-track her private investigator's licence, and on her way home to San Francisco sees Morgan le Fay taunting her in the clouds."
+   "year": "1981"
   },
   {
    "id": "super-spider-man-and-captain-britain",
@@ -7233,8 +7114,7 @@
    "type": "EVENT",
    "mo": "O",
    "tier": "Everything",
-   "year": "1977",
-   "blurb": "As the Manipulators' plan gathers pace, a mind-controlled Queen leads the Royal Navy against Umbazi, and Captain Britain battles their henchman, the Highwayman."
+   "year": "1977"
   },
   {
    "id": "thor-and-the-eternals-the-celestials-saga",
@@ -7246,8 +7126,7 @@
    "type": "EVENT",
    "mo": "O",
    "tier": "Everything",
-   "year": "1980",
-   "blurb": "The Eye of Odin shows Thor visions of his past and of a Ragnarok unlike any he has seen."
+   "year": "1980"
   },
   {
    "id": "uncanny-x-men-176-183",
@@ -7259,8 +7138,7 @@
    "type": "MAIN",
    "mo": "O",
    "tier": "Everything",
-   "year": "1983",
-   "blurb": "Scott and Madelyne's honeymoon flight is crippled by a storm over the South Pacific, while in Japan Wolverine learns that Mastermind forced Mariko to call off their wedding."
+   "year": "1983"
   },
   {
    "id": "uncanny-x-men-189-195",
@@ -7272,8 +7150,7 @@
    "type": "MAIN",
    "mo": "O",
    "tier": "Everything",
-   "year": "1985",
-   "blurb": "Rachel Summers and Magma spend a day seeing New York, but at the Statue of Liberty Rachel remembers being a Hound in her apocalyptic future."
+   "year": "1985"
   },
   {
    "id": "uncanny-x-men-228-234",
@@ -7285,8 +7162,7 @@
    "type": "MAIN",
    "mo": "O",
    "tier": "Everything",
-   "year": "1988",
-   "blurb": "Hearing the X-Men are dead, O.Z. Chase rereads the last letter from his friend Alison Blaire and remembers seeing the Dazzler."
+   "year": "1988"
   },
   {
    "id": "uncanny-x-men-252-255",
@@ -7298,8 +7174,7 @@
    "type": "MAIN",
    "mo": "O",
    "tier": "Everything",
-   "year": "1989",
-   "blurb": "The young mutant Jubilee helps a battered Wolverine escape Donald Pierce's Reavers and their cyborg hounds."
+   "year": "1989"
   },
   {
    "id": "uncanny-x-men-259-264",
@@ -7311,8 +7186,7 @@
    "type": "MAIN",
    "mo": "O",
    "tier": "Everything",
-   "year": "1990",
-   "blurb": "An amnesiac Colossus saves two Genoshan fugitives from Magistrates, while an equally amnesiac Dazzler wakes in Hollywood and tries to learn who she is."
+   "year": "1990"
   },
   {
    "id": "uncanny-x-men-273-277",
@@ -7324,8 +7198,7 @@
    "type": "MAIN",
    "mo": "O",
    "tier": "Everything",
-   "year": "1991",
-   "blurb": "After the X-Tinction Agenda, the X-Men, X-Factor and the New Mutants weigh their next moves, Jean meets the Shadow King through Cerebro, and Lila Cheney teleports a team away to save Professor X."
+   "year": "1991"
   },
   {
    "id": "avengers-vision-and-the-scarlet-witch",
@@ -7337,8 +7210,7 @@
    "type": "EVENT",
    "mo": "O",
    "tier": "Everything",
-   "year": "1982",
-   "blurb": "On Halloween in their new suburban home, the Vision and the Scarlet Witch find that a housewarming gift, a Druidic tome, holds the essence of Samhain."
+   "year": "1982"
   },
   {
    "id": "avengers-vision-and-the-scarlet-witch-a-year-in-the-life",
@@ -7350,8 +7222,7 @@
    "type": "EVENT",
    "mo": "O",
    "tier": "Everything",
-   "year": "1985",
-   "blurb": "Fed up with Gyrich, the Vision and the Scarlet Witch quit the Avengers to live as private citizens, and zombies attack them as they look at a new house."
+   "year": "1985"
   },
   {
    "id": "web-of-spider-man",
@@ -7363,8 +7234,7 @@
    "type": "EVENT",
    "mo": "O",
    "tier": "Everything",
-   "year": "1990",
-   "blurb": "Spider-Man battles Goliath on the Triboro Bridge, one more villain to attack him out of the blue, as a Bugle photographer snaps away."
+   "year": "1990"
   },
   {
    "id": "west-coast-avengers-annual",
@@ -7388,8 +7258,7 @@
    "type": "SOLO",
    "mo": "O",
    "tier": "Everything",
-   "year": "1991",
-   "blurb": "The New Mutants struggle with a raving Rahne, who insists she is a princess, and it becomes clear she is not who they think."
+   "year": "1991"
   },
   {
    "id": "wolverine-the-jungle-adventure",
@@ -7413,8 +7282,7 @@
    "type": "SPIN-OFF",
    "mo": "O",
    "tier": "Everything",
-   "year": "1987",
-   "blurb": "After the Mutant Massacre, Warren Worthington is told that his wings must be amputated."
+   "year": "1987"
   },
   {
    "id": "x-factor-27-35",
@@ -7426,8 +7294,7 @@
    "type": "SPIN-OFF",
    "mo": "O",
    "tier": "Everything",
-   "year": "1988",
-   "blurb": "After fighting Apocalypse, X-Factor bring their young charges back to New York and a media circus at their new headquarters, Apocalypse's ship."
+   "year": "1988"
   },
   {
    "id": "x-factor-40-59",
@@ -7439,8 +7306,7 @@
    "type": "SPIN-OFF",
    "mo": "O",
    "tier": "Everything",
-   "year": "1989",
-   "blurb": "After Madelyne Pryor's funeral, X-Factor set out to return the children stolen in Inferno, watched by the Orphan Maker and Nanny."
+   "year": "1989"
   },
   {
    "id": "x-factor-63-68",
@@ -7452,8 +7318,7 @@
    "type": "SPIN-OFF",
    "mo": "O",
    "tier": "Everything",
-   "year": "1991",
-   "blurb": "Iceman's birthday dinner with Opal Tanaka, who has just learned she was adopted, is cut short by a squad of armored attackers."
+   "year": "1991"
   },
   {
    "id": "x-factor-prisoner-of-love",
@@ -7477,8 +7342,7 @@
    "type": "MAIN",
    "mo": "O",
    "tier": "Everything",
-   "year": "1980",
-   "blurb": "The X-Men welcome Kitty Pryde to the team after a grueling Danger Room session, though Nightcrawler's looks still frighten her."
+   "year": "1980"
   },
   {
    "id": "x-men-and-the-micronauts",
@@ -7490,8 +7354,7 @@
    "type": "MINI",
    "mo": "O",
    "tier": "Everything",
-   "year": "1984",
-   "blurb": "The Micronauts and Baron Karza unite against an entity threatening the whole Microverse for its own amusement."
+   "year": "1984"
   },
   {
    "id": "x-men-vs-avengers",
@@ -7503,8 +7366,3648 @@
    "type": "MINI",
    "mo": "O",
    "tier": "Everything",
-   "year": "1987",
-   "blurb": "Pieces of Magneto's Asteroid M fall to Earth, one stopped by the Avengers over the United States and another crashing in Russia."
+   "year": "1987"
+  },
+  {
+   "id": "adventures-of-cyclops-and-phoenix",
+   "name": "Adventures of Cyclops and Phoenix",
+   "era": "the-90s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "MINI",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "1994",
+   "blurb": "Scott and Jean wake in other bodies, without their powers, in a future ruled by Apocalypse."
+  },
+  {
+   "id": "alpha-flight-special",
+   "name": "Alpha Flight Special",
+   "era": "the-90s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SPIN-OFF",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "1992",
+   "blurb": "Logan clears Detective Benard of killing corrupt cops and has him moved to Department H, while Egghead gathers super-villains in Canada."
+  },
+  {
+   "id": "alpha-flight-101",
+   "name": "Alpha Flight #101",
+   "era": "the-90s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SPIN-OFF",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "1991"
+  },
+  {
+   "id": "el-equipo-primero",
+   "name": "El Equipo Primero",
+   "era": "the-90s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SPIN-OFF",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "1991"
+  },
+  {
+   "id": "alpha-flight-104-106",
+   "name": "Alpha Flight #104–106",
+   "era": "the-90s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SPIN-OFF",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "1992"
+  },
+  {
+   "id": "world-tour-1992",
+   "name": "World Tour 1992",
+   "era": "the-90s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SPIN-OFF",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "1992"
+  },
+  {
+   "id": "bare-bones",
+   "name": "Bare Bones",
+   "era": "the-90s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SPIN-OFF",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "1992",
+   "blurb": "Omega Flight attacks Talisman on a trip to the mall, as the Master of the World hints at a coming cosmic threat."
+  },
+  {
+   "id": "alpha-flight-113-114",
+   "name": "Alpha Flight #113–114",
+   "era": "the-90s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SPIN-OFF",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "1992"
+  },
+  {
+   "id": "extreme-prejudice",
+   "name": "Extreme Prejudice",
+   "era": "the-90s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SPIN-OFF",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "1992"
+  },
+  {
+   "id": "the-clampdown",
+   "name": "The Clampdown",
+   "era": "the-90s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SPIN-OFF",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "1993"
+  },
+  {
+   "id": "alpha-flight-121",
+   "name": "Alpha Flight #121",
+   "era": "the-90s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SPIN-OFF",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "1993"
+  },
+  {
+   "id": "holy-terror",
+   "name": "Holy Terror!",
+   "era": "the-90s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SPIN-OFF",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "1993"
+  },
+  {
+   "id": "alpha-flight-125-127",
+   "name": "Alpha Flight #125–127",
+   "era": "the-90s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SPIN-OFF",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "1993",
+   "blurb": "Talisman and Shaman battle in Paradise Omega, and the fight convinces Shaman to resist."
+  },
+  {
+   "id": "no-future",
+   "name": "No Future",
+   "era": "the-90s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SPIN-OFF",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "1994",
+   "blurb": "A shared dream shows Alpha Flight a future Canada seized by Joshua Lord."
+  },
+  {
+   "id": "alpha-flight-1-3",
+   "name": "Alpha Flight #1–3",
+   "era": "the-90s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SPIN-OFF",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "1997",
+   "blurb": "Years ago, a feral Wolverine, called Weapon X, fights James Hudson's Weapon Alpha."
+  },
+  {
+   "id": "mesmerized",
+   "name": "Mesmerized",
+   "era": "the-90s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SPIN-OFF",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "1997",
+   "blurb": "Mesmero listens in as Flex, Murmur, Radius and Sunfire eat at a restaurant outside Montreal."
+  },
+  {
+   "id": "alpha-flight-6-20",
+   "name": "Alpha Flight #6–20",
+   "era": "the-90s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SPIN-OFF",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "1998",
+   "blurb": "Sasquatch escapes his cell at Department H and vanishes."
+  },
+  {
+   "id": "alpha-flight-inhumans-annual",
+   "name": "Alpha Flight/Inhumans Annual",
+   "era": "the-90s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SPIN-OFF",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "1998"
+  },
+  {
+   "id": "alpha-flight-in-the-beginning",
+   "name": "Alpha Flight: In the Beginning",
+   "era": "the-90s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SPIN-OFF",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "1997",
+   "blurb": "Logan is best man at James Hudson's wedding."
+  },
+  {
+   "id": "amazing-spider-man-carnage-on-campus",
+   "name": "Amazing Spider-Man: Carnage on Campus",
+   "era": "the-90s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "1993"
+  },
+  {
+   "id": "archangel",
+   "name": "Archangel",
+   "era": "the-90s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SOLO",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "1996",
+   "blurb": "Archangel pulls away from Psylocke as he struggles with the wings Apocalypse gave him, until a psychic attack strikes him over New York."
+  },
+  {
+   "id": "askanison",
+   "name": "Askani'son",
+   "era": "the-90s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SOLO",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "1996",
+   "blurb": "Years after defeating Apocalypse, Nathan hears the story of how the X-Men were formed and of their final battle with him."
+  },
+  {
+   "id": "avengers-annual",
+   "name": "Avengers Annual",
+   "era": "the-90s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2000",
+   "blurb": "Patsy Walker goes on a talk show about her autobiography."
+  },
+  {
+   "id": "avengers-forever",
+   "name": "Avengers Forever",
+   "era": "the-90s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "1998",
+   "blurb": "Rebels on a planet in the 26th century freeze in time as they prepare to strike a spaceport."
+  },
+  {
+   "id": "avengers-two-wonder-man-and-beast",
+   "name": "Avengers Two: Wonder Man & Beast",
+   "era": "the-90s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "MINI",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2000",
+   "blurb": "Wonder Man and Hank McCoy, on a flight to Los Angeles, take on terrorists who hijack the plane."
+  },
+  {
+   "id": "the-collection-obsession-the-90s",
+   "name": "The Collection Obsession",
+   "era": "the-90s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "1991",
+   "blurb": "The Collector turns the Brethren back into bacteria that spread across the world, and Sersi links with Thane and his brother to recall them."
+  },
+  {
+   "id": "avengers-366",
+   "name": "Avengers #366",
+   "era": "the-90s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "1993",
+   "blurb": "The Avengers lose contact with the Black Knight's team, as the Kree bring the Nega-Bomb to Earth for revenge."
+  },
+  {
+   "id": "avengers-assemble",
+   "name": "Avengers Assemble",
+   "era": "the-90s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "1998",
+   "blurb": "Monsters attack former Avengers around the world and vanish after short battles."
+  },
+  {
+   "id": "avengers-the-crossing",
+   "name": "Avengers: The Crossing",
+   "era": "the-90s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "1995",
+   "blurb": "Yellowjacket, thrown from the 31st century into a near future, founds an Avengers hunted as enemies of the state."
+  },
+  {
+   "id": "babys-first-deadpool-book",
+   "name": "Baby's First Deadpool Book",
+   "era": "the-90s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SOLO",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "1998"
+  },
+  {
+   "id": "ballistic-wolverine",
+   "name": "Ballistic/Wolverine",
+   "era": "the-90s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "MINI",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "1997",
+   "blurb": "Looking for Zoe Culloden, Wolverine runs across Ballistic, and they end up fighting the mind-controlled Zoe."
+  },
+  {
+   "id": "battletide",
+   "name": "Battletide",
+   "era": "the-90s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "1992"
+  },
+  {
+   "id": "beast",
+   "name": "Beast",
+   "era": "the-90s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SOLO",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "1997",
+   "blurb": "Karma possesses Hank McCoy to search the Hellfire Club for her missing siblings."
+  },
+  {
+   "id": "before-the-fantastic-four-ben-grimm-and-logan",
+   "name": "Before the Fantastic Four: Ben Grimm and Logan",
+   "era": "the-90s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "MINI",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2000",
+   "blurb": "The test pilot Ben Grimm buzzes Logan, who drives on to the base where Grimm is stationed."
+  },
+  {
+   "id": "bishop-mountjoy-crisis",
+   "name": "Bishop: Mountjoy Crisis",
+   "era": "the-90s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SOLO",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "1994",
+   "blurb": "In the Danger Room, Bishop relives the deaths of Malcolm and Randall at Trevor Fitzroy's hands."
+  },
+  {
+   "id": "bishop-the-last-x-man-2-15",
+   "name": "Bishop the Last X-Man #2–15",
+   "era": "the-90s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SOLO",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "1999"
+  },
+  {
+   "id": "bishop-xse",
+   "name": "Bishop: XSE",
+   "era": "the-90s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SOLO",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "1998"
+  },
+  {
+   "id": "black-knight-exodus",
+   "name": "Black Knight: Exodus",
+   "era": "the-90s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "1996"
+  },
+  {
+   "id": "black-sun-banshee-and-sunfire",
+   "name": "Black Sun: Banshee and Sunfire",
+   "era": "the-90s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "MINI",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2000"
+  },
+  {
+   "id": "black-sun-colossus-and-nightcrawler",
+   "name": "Black Sun: Colossus and Nightcrawler",
+   "era": "the-90s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "MINI",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2000"
+  },
+  {
+   "id": "black-sun-storm",
+   "name": "Black Sun: Storm",
+   "era": "the-90s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "MINI",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2000"
+  },
+  {
+   "id": "black-sun-wolverine-and-thunderbird",
+   "name": "Black Sun: Wolverine and Thunderbird",
+   "era": "the-90s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "MINI",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2000"
+  },
+  {
+   "id": "black-sun-x-men",
+   "name": "Black Sun: X-Men",
+   "era": "the-90s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "MINI",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2000"
+  },
+  {
+   "id": "cable-blood-and-metal",
+   "name": "Cable - Blood and Metal",
+   "era": "the-90s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SOLO",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "1992",
+   "blurb": "Ten years ago, the Wild Pack bring down a building in Tehran for a man named Tolliver."
+  },
+  {
+   "id": "cable-machine-man-annual",
+   "name": "Cable/Machine Man Annual",
+   "era": "the-90s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SOLO",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "1998"
+  },
+  {
+   "id": "man-and-wolf",
+   "name": "Man and Wolf",
+   "era": "the-90s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "1992",
+   "blurb": "Captain America fights the Starkesboro werewolves, and Dredmund mesmerizes Wolverine when his healing factor beats Nightshade's wolf serum."
+  },
+  {
+   "id": "colossus",
+   "name": "Colossus",
+   "era": "the-90s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SOLO",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "1997",
+   "blurb": "On holiday in France, Colossus and Meggan are poisoned by Miss Locke and taken to Arcade's Murderworld."
+  },
+  {
+   "id": "daredevil-deadpool-annual",
+   "name": "Daredevil/Deadpool Annual",
+   "era": "the-90s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SOLO",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "1997",
+   "blurb": "Deadpool comes to New York to collect Typhoid Mary's debt, as Daredevil visits her at the Gutman Institute."
+  },
+  {
+   "id": "darkhold-pages-from-the-book-of-sins",
+   "name": "Darkhold: Pages from the Book of Sins",
+   "era": "the-90s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "1992"
+  },
+  {
+   "id": "daydreamers",
+   "name": "Daydreamers",
+   "era": "the-90s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SPIN-OFF",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "1997",
+   "blurb": "Franklin Richards, Artie, Leech and Tana Nile sail the Nexus of All Realities, escaping Black Tom through the Man-Thing."
+  },
+  {
+   "id": "deadpool",
+   "name": "Deadpool",
+   "era": "the-90s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SOLO",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "1994",
+   "blurb": "The Juggernaut frees Black Tom, and Banshee and Siryn help Deadpool fight off Black Tom's men."
+  },
+  {
+   "id": "deadpool-ride-my-hard-drive-baby",
+   "name": "Deadpool: Ride My Hard Drive, Baby!",
+   "era": "the-90s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SOLO",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2000",
+   "blurb": "Deadpool is downloaded into his buddy Weasel's computer, and mayhem follows in Cyberscape."
+  },
+  {
+   "id": "deadpool-the-circle-chase",
+   "name": "Deadpool: The Circle Chase",
+   "era": "the-90s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SOLO",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "1993",
+   "blurb": "Mercenaries hunt Deadpool through the war-torn streets of Sarajevo."
+  },
+  {
+   "id": "domination-factor",
+   "name": "Domination Factor",
+   "era": "the-90s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "1999"
+  },
+  {
+   "id": "x-men-domino",
+   "name": "X-Men: Domino",
+   "era": "the-90s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SOLO",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "1997",
+   "blurb": "Gyrich orders the captive Milo Thurman to use his powers to find shifts in the paranormal balance."
+  },
+  {
+   "id": "dream-team",
+   "name": "Dream Team",
+   "era": "the-90s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "1995",
+   "blurb": "A one-shot of pin-ups of Marvel and Ultraverse heroes."
+  },
+  {
+   "id": "encyclopaedia-deadpoolica",
+   "name": "Encyclopaedia Deadpoolica",
+   "era": "the-90s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SOLO",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "1998"
+  },
+  {
+   "id": "excalibur-1",
+   "name": "Excalibur #-1",
+   "era": "the-90s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SPIN-OFF",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "1997",
+   "blurb": "Kurt Wagner saves his foster sister Jimaine from a fall on the trapeze in a Winzeldorf circus."
+  },
+  {
+   "id": "excalibur-68-70",
+   "name": "Excalibur #68–70",
+   "era": "the-90s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SPIN-OFF",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "1993",
+   "blurb": "With Captain Britain lost in a temporal wave, Meggan mourns under a waterfall at Braddock Manor, beyond Excalibur's reach."
+  },
+  {
+   "id": "excalibur-72-77",
+   "name": "Excalibur #72–77",
+   "era": "the-90s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SPIN-OFF",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "1993",
+   "blurb": "The Gamesmaster plans a game to take Proteus's DNA from Muir Island."
+  },
+  {
+   "id": "the-douglock-chronicles",
+   "name": "The Douglock Chronicles",
+   "era": "the-90s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SPIN-OFF",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "1994",
+   "blurb": "Zero teaches Douglock, newly freed from the Phalanx, about the world, starting with fire."
+  },
+  {
+   "id": "excalibur-81",
+   "name": "Excalibur #81",
+   "era": "the-90s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SPIN-OFF",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "1994",
+   "blurb": "Britanic recalls his tumble through the timestream, where he watched a star explode."
+  },
+  {
+   "id": "soul-sword-trilogy",
+   "name": "Soul Sword Trilogy",
+   "era": "the-90s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SPIN-OFF",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "1994",
+   "blurb": "Shadowcat, who has forgotten the Soulsword once bonded to her, opens packages Bishop brings from the X-Mansion."
+  },
+  {
+   "id": "excalibur-86-87",
+   "name": "Excalibur #86–87",
+   "era": "the-90s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SPIN-OFF",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "1995",
+   "blurb": "The British agent Pete Wisdom lies in a smoking crater among bodies in Thailand."
+  },
+  {
+   "id": "dream-nails-trilogy",
+   "name": "Dream Nails Trilogy",
+   "era": "the-90s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SPIN-OFF",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "1995",
+   "blurb": "Pete Wisdom gets a distress call from his friend Culley and asks Brian Braddock to fly him to London."
+  },
+  {
+   "id": "excalibur-91-125",
+   "name": "Excalibur #91–125",
+   "era": "the-90s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SPIN-OFF",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "1995",
+   "blurb": "On Muir Island, Kitty Pryde and Pete Wisdom, new lovers, plan a drink with their teammates."
+  },
+  {
+   "id": "excalibur",
+   "name": "Excalibur",
+   "era": "the-90s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SPIN-OFF",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2001",
+   "blurb": "Tormented by dreams of Otherworld, Brian Braddock is attacked at the Darkmoor Research Centre."
+  },
+  {
+   "id": "exciting-x-patrol",
+   "name": "Exciting X-Patrol",
+   "era": "the-90s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "MINI",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "1997",
+   "blurb": "Shatterstarfire and Niles Cable battle the Broodlings."
+  },
+  {
+   "id": "further-adventures-of-cyclops-and-phoenix",
+   "name": "Further Adventures of Cyclops and Phoenix",
+   "era": "the-90s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "MINI",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "1996",
+   "blurb": "In London in 1859, Nathaniel Essex, who lost his first son, awaits the birth of his second child."
+  },
+  {
+   "id": "gambit-and-bishop",
+   "name": "Gambit & Bishop",
+   "era": "the-90s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "MINI",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2001"
+  },
+  {
+   "id": "gambit-and-bishop-alpha",
+   "name": "Gambit & Bishop: Alpha",
+   "era": "the-90s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "MINI",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2001"
+  },
+  {
+   "id": "gambit-annual",
+   "name": "Gambit Annual",
+   "era": "the-90s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SOLO",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "1999"
+  },
+  {
+   "id": "gambit-classic",
+   "name": "Gambit Classic",
+   "era": "the-90s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SOLO",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "1993",
+   "blurb": "Gambit finds Bella Donna alive, spares Marius in a duel, and seeks the Elixir of Thieves to save her."
+  },
+  {
+   "id": "x-men-gambit-the-complete-collection-vol-1",
+   "name": "X-Men: Gambit - The Complete Collection Vol. 1",
+   "era": "the-90s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SOLO",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "1999",
+   "blurb": "Gambit runs missions for the New Son, stealing alien technology from ancient Chinese temples."
+  },
+  {
+   "id": "the-sunset-dawn",
+   "name": "The Sunset Dawn",
+   "era": "the-90s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SOLO",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2000"
+  },
+  {
+   "id": "x-men-gambit-the-complete-collection-vol-2",
+   "name": "X-Men: Gambit - The Complete Collection Vol. 2",
+   "era": "the-90s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SOLO",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2000"
+  },
+  {
+   "id": "assassination-game",
+   "name": "Assassination Game",
+   "era": "the-90s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SOLO",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2000"
+  },
+  {
+   "id": "x-men-origins-gambit",
+   "name": "X-Men Origins: Gambit",
+   "era": "the-90s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SOLO",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "1994",
+   "blurb": "Sabretooth tells Rogue how he watched Gambit win the heart of a thief named Genevieve in Paris, and steal her pendant."
+  },
+  {
+   "id": "gambit-the-hunt-for-the-tomorrow-stone",
+   "name": "Gambit: The Hunt for the Tomorrow Stone",
+   "era": "the-90s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SOLO",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "1999",
+   "blurb": "Gambit helps Spat find the Tomorrow Stone to stop her de-aging, and runs into Sekhmet, who needs it too."
+  },
+  {
+   "id": "generation-x-annual",
+   "name": "Generation X Annual",
+   "era": "the-90s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SPIN-OFF",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "1999"
+  },
+  {
+   "id": "generation-x-holiday-special",
+   "name": "Generation X Holiday Special",
+   "era": "the-90s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SPIN-OFF",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "1999"
+  },
+  {
+   "id": "generation-x-underground",
+   "name": "Generation X Underground",
+   "era": "the-90s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SPIN-OFF",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "1998"
+  },
+  {
+   "id": "generation-x-1",
+   "name": "Generation X #-1",
+   "era": "the-90s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SPIN-OFF",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "1997",
+   "blurb": "A young Emma Frost, alone on the streets, meets someone like the Dark Beast."
+  },
+  {
+   "id": "generation-x-12",
+   "name": "Generation X #½",
+   "era": "the-90s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SPIN-OFF",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "1998"
+  },
+  {
+   "id": "generation-x-32-54",
+   "name": "Generation X #32–54",
+   "era": "the-90s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SPIN-OFF",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "1997",
+   "blurb": "A new term at the Massachusetts Academy brings a new headmistress and human students, as Dark Beast and Gene Nation target Generation X."
+  },
+  {
+   "id": "sins-of-the-past",
+   "name": "Sins of the Past",
+   "era": "the-90s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SPIN-OFF",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "1999"
+  },
+  {
+   "id": "generation-x-57-62",
+   "name": "Generation X #57–62",
+   "era": "the-90s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SPIN-OFF",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "1999"
+  },
+  {
+   "id": "correction",
+   "name": "Correction",
+   "era": "the-90s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SPIN-OFF",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2000"
+  },
+  {
+   "id": "come-on-die-young",
+   "name": "Come On Die Young",
+   "era": "the-90s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SPIN-OFF",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2000"
+  },
+  {
+   "id": "four-days",
+   "name": "Four Days",
+   "era": "the-90s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SPIN-OFF",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2001"
+  },
+  {
+   "id": "generation-x-75",
+   "name": "Generation X #75",
+   "era": "the-90s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SPIN-OFF",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2001"
+  },
+  {
+   "id": "generation-x-dracula-annual",
+   "name": "Generation X/Dracula Annual",
+   "era": "the-90s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SPIN-OFF",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "1998"
+  },
+  {
+   "id": "generation-x-opening-volley",
+   "name": "Generation X: Opening Volley",
+   "era": "the-90s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SPIN-OFF",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "1994"
+  },
+  {
+   "id": "ghost-rider-29",
+   "name": "Ghost Rider #29",
+   "era": "the-90s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "1992",
+   "blurb": "The Next Wave break with the Penner Security Group and cross Ghost Rider, Beast and Wolverine, and Wolverine battles Ghost Rider."
+  },
+  {
+   "id": "ghost-rider-37",
+   "name": "Ghost Rider #37",
+   "era": "the-90s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "1993",
+   "blurb": "Ghost Rider and Archangel take the fight to the Firm, whose real power turns out to be Centurious."
+  },
+  {
+   "id": "ghost-rider-57",
+   "name": "Ghost Rider #57",
+   "era": "the-90s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "1995"
+  },
+  {
+   "id": "brood-feud-ii",
+   "name": "Brood Feud II",
+   "era": "the-90s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "1995",
+   "blurb": "After a battle with the Brood, Ghost Rider and Gambit miss one warrior, which wakes."
+  },
+  {
+   "id": "ghost-rider-wolverine-punisher-hearts-of-darkness",
+   "name": "Ghost Rider/Wolverine/Punisher: Hearts of Darkness",
+   "era": "the-90s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "MINI",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "1991",
+   "blurb": "Wolverine and Ghost Rider join the Punisher against Blackheart in Christ's Crown, where he was born."
+  },
+  {
+   "id": "ghost-rider-wolverine-punisher-the-dark-design",
+   "name": "Ghost Rider/Wolverine/Punisher: The Dark Design",
+   "era": "the-90s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "MINI",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "1994"
+  },
+  {
+   "id": "luke-cage-iron-fist-and-the-heroes-for-hire",
+   "name": "Luke Cage, Iron Fist and the Heroes For Hire",
+   "era": "the-90s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "1998",
+   "blurb": "Raiders take a freighter in the South China Sea for the Stone Warrior Woman."
+  },
+  {
+   "id": "imperial-guard",
+   "name": "Imperial Guard",
+   "era": "the-90s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SPIN-OFF",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "1997",
+   "blurb": "After Onslaught, Lilandra appoints the Imperial Guard to protect Earth."
+  },
+  {
+   "id": "war-and-pieces",
+   "name": "War and Pieces",
+   "era": "the-90s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "1992",
+   "blurb": "The Pantheon fight to oust Trans-Sabal's tyrant Farnoq Dahn, until Rick Jones tells the Hulk they may be in the wrong."
+  },
+  {
+   "id": "incredible-hulk-454-457",
+   "name": "Incredible Hulk #454–457",
+   "era": "the-90s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "1997",
+   "blurb": "The Hulk becomes a god to the Locot tribe in the Savage Land."
+  },
+  {
+   "id": "incredible-hulk-mayhem-at-the-mount",
+   "name": "Incredible Hulk: Mayhem at the Mount",
+   "era": "the-90s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "1993"
+  },
+  {
+   "id": "infinity-gauntlet-the-90s",
+   "name": "Infinity Gauntlet",
+   "era": "the-90s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "1991",
+   "blurb": "Thanos freezes the heroes' attack in time, and Mephisto shows him the Silver Surfer and Adam Warlock closing in."
+  },
+  {
+   "id": "iron-fist-wolverine",
+   "name": "Iron Fist: Wolverine",
+   "era": "the-90s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "MINI",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2000",
+   "blurb": "The Hand capture Misty to draw Danny Rand to Tokyo, where he meets Wolverine."
+  },
+  {
+   "id": "juggernaut",
+   "name": "Juggernaut",
+   "era": "the-90s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "1999",
+   "blurb": "Stonecutter completes the Godmachine, and Professor X tries to reach the Juggernaut's mind as the heroes are held at the North Pole."
+  },
+  {
+   "id": "kitty-pryde-agent-of-s-h-i-e-l-d",
+   "name": "Kitty Pryde: Agent of S.H.I.E.L.D.",
+   "era": "the-90s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SOLO",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "1997"
+  },
+  {
+   "id": "logan-path-of-the-warlord",
+   "name": "Logan: Path of the Warlord",
+   "era": "the-90s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SOLO",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "1996",
+   "blurb": "Years ago in Japan, Logan fights the warlord Kimora on a mission, until Doctor Carling beheads him."
+  },
+  {
+   "id": "logan-shadow-society",
+   "name": "Logan: Shadow Society",
+   "era": "the-90s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SOLO",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "1997",
+   "blurb": "Logan bails Carol Danvers out of a blown undercover deal after the agent he replaced is killed."
+  },
+  {
+   "id": "magik",
+   "name": "Magik",
+   "era": "the-90s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SOLO",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2000"
+  },
+  {
+   "id": "magneto",
+   "name": "Magneto",
+   "era": "the-90s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SOLO",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "1993",
+   "blurb": "Joseph, de-aged and without Magneto's memories after Onslaught, sets out to learn who he really is."
+  },
+  {
+   "id": "magneto-dark-seduction",
+   "name": "Magneto: Dark Seduction",
+   "era": "the-90s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SOLO",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2000",
+   "blurb": "Months into ruling Genosha, Magneto rebuilds the war-torn nation with an iron hand."
+  },
+  {
+   "id": "blood-hungry",
+   "name": "Blood Hungry",
+   "era": "the-90s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "1991",
+   "blurb": "Cyber arrives in Madripoor."
+  },
+  {
+   "id": "wild-frontier",
+   "name": "Wild Frontier",
+   "era": "the-90s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "1992",
+   "blurb": "In a tale of what Wolverine's past might have been, the fur trapper Logan helps an Indian tribe fight demons."
+  },
+  {
+   "id": "dspryte-time-dspryte-measures",
+   "name": "D'Spryte Time, D'Spryte Measures",
+   "era": "the-90s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "1992",
+   "blurb": "Nightmare haunts Wolverine's dreams."
+  },
+  {
+   "id": "marvel-comics-presents-100",
+   "name": "Marvel Comics Presents #100",
+   "era": "the-90s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "1992",
+   "blurb": "Doctor Doom tries to keep Nightmare out of his dreams, and means to use Wolverine and Ghost Rider to do it."
+  },
+  {
+   "id": "male-bonding",
+   "name": "Male Bonding",
+   "era": "the-90s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "1992",
+   "blurb": "Nightcrawler returns to his old haunts in the German village of Winzeldorf and finds a hunt already begun."
+  },
+  {
+   "id": "typhoids-kiss",
+   "name": "Typhoid's Kiss",
+   "era": "the-90s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "1992",
+   "blurb": "Leaving the serial killer Roberts chained in a motel, Logan meets Mary Walker, who finds gaps in her memory."
+  },
+  {
+   "id": "claws-and-webs",
+   "name": "Claws and Webs",
+   "era": "the-90s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "1992",
+   "blurb": "Wolverine wakes tied to poles at the top of a tall tree, and breaks free."
+  },
+  {
+   "id": "passion-play",
+   "name": "Passion Play",
+   "era": "the-90s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "1993",
+   "blurb": "Wolverine saves Dr. Reiger Ilves from a burning building, which the dying doctor set alight to destroy someone who would end the world."
+  },
+  {
+   "id": "heart-and-soul",
+   "name": "Heart and Soul",
+   "era": "the-90s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "1993"
+  },
+  {
+   "id": "brothers-in-arms",
+   "name": "Brothers in Arms",
+   "era": "the-90s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "1993",
+   "blurb": "Wolverine has been marked for death, but he will go down fighting."
+  },
+  {
+   "id": "rumble-in-the-jungle",
+   "name": "Rumble in the Jungle",
+   "era": "the-90s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "1993",
+   "blurb": "Wolverine gets not a moment's rest on his island vacation."
+  },
+  {
+   "id": "marvel-comics-presents-149",
+   "name": "Marvel Comics Presents #149",
+   "era": "the-90s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "1994",
+   "blurb": "Colleen Wing and Misty Knight come between a brutal husband and his battered wife."
+  },
+  {
+   "id": "bloody-mary",
+   "name": "Bloody Mary",
+   "era": "the-90s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "1994",
+   "blurb": "Sent to free a young mutant from a secret research facility, Typhoid Mary shows a third personality: Bloody Mary."
+  },
+  {
+   "id": "pure-sacrifice",
+   "name": "Pure Sacrifice",
+   "era": "the-90s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "1994",
+   "blurb": "Wolverine's quiet evening in Madripoor with Tiger Tiger doesn't stay quiet for long."
+  },
+  {
+   "id": "marvel-frontier-comics-unlimited",
+   "name": "Marvel Frontier Comics Unlimited",
+   "era": "the-90s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "1994",
+   "blurb": "A college student who sold drugs and killed two customers falls into a coma, forced to live Poe's stories in his nightmares."
+  },
+  {
+   "id": "marvel-holiday-special-1",
+   "name": "Marvel Holiday Special #1",
+   "era": "the-90s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "1991"
+  },
+  {
+   "id": "marvel-holiday-special-1992-1994",
+   "name": "Marvel Holiday Special #1992–1994",
+   "era": "the-90s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "1993"
+  },
+  {
+   "id": "marvel-holiday-special-1996",
+   "name": "Marvel Holiday Special #1996",
+   "era": "the-90s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "1996"
+  },
+  {
+   "id": "marvel-swimsuit-special",
+   "name": "Marvel Swimsuit Special",
+   "era": "the-90s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "1992",
+   "blurb": "Pip the Troll wins the super-community from the Infinity Watch at poker and uses the gems to bring the heroes to a party on Monster Island."
+  },
+  {
+   "id": "maverick",
+   "name": "Maverick",
+   "era": "the-90s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SOLO",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "1997"
+  },
+  {
+   "id": "maximum-security-dangerous-planet",
+   "name": "Maximum Security: Dangerous Planet",
+   "era": "the-90s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2000"
+  },
+  {
+   "id": "new-eternals-apocalypse-now",
+   "name": "New Eternals: Apocalypse Now",
+   "era": "the-90s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "MINI",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2000",
+   "blurb": "Apocalypse turns a nuclear submarine on the Deviants to start a war between Deviants and humans."
+  },
+  {
+   "id": "new-mutants-truth-or-death",
+   "name": "New Mutants: Truth or Death",
+   "era": "the-90s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SPIN-OFF",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "1997"
+  },
+  {
+   "id": "new-warriors-annual-2",
+   "name": "New Warriors Annual #2",
+   "era": "the-90s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "1992"
+  },
+  {
+   "id": "forces-of-darkness-forces-of-light",
+   "name": "Forces of Darkness, Forces of Light",
+   "era": "the-90s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "1993",
+   "blurb": "The Darkforce claims more heroes, while Doctor Strange tells Darkling the true nature of the threat."
+  },
+  {
+   "id": "new-warriors-annual-4",
+   "name": "New Warriors Annual #4",
+   "era": "the-90s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "1994",
+   "blurb": "Henrique Gallante returns from the Darkforce Dimension as the new Asylum and gathers what is left of Psionex."
+  },
+  {
+   "id": "new-warriors-classic",
+   "name": "New Warriors Classic",
+   "era": "the-90s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "1991",
+   "blurb": "The Fantastic Four keep Terrax at bay until more help comes, leaving the New Warriors to deal with the aftermath."
+  },
+  {
+   "id": "new-warriors-18-21",
+   "name": "New Warriors #18–21",
+   "era": "the-90s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "1991"
+  },
+  {
+   "id": "nothing-but-the-truth",
+   "name": "Nothing But the Truth",
+   "era": "the-90s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "1992",
+   "blurb": "Have the New Warriors been betrayed by Night Thrasher?"
+  },
+  {
+   "id": "new-warriors-26",
+   "name": "New Warriors #26",
+   "era": "the-90s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "1992"
+  },
+  {
+   "id": "new-warriors-darkness-and-light",
+   "name": "New Warriors: Darkness & Light",
+   "era": "the-90s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "1992",
+   "blurb": "Rage chases a double of himself to a rooftop near Four Freedoms Plaza and absorbs it."
+  },
+  {
+   "id": "new-warriors-37-45",
+   "name": "New Warriors #37–45",
+   "era": "the-90s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "1993"
+  },
+  {
+   "id": "childs-play",
+   "name": "Child's Play",
+   "era": "the-90s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "1994"
+  },
+  {
+   "id": "new-warriors-47-60",
+   "name": "New Warriors #47–60",
+   "era": "the-90s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "1994"
+  },
+  {
+   "id": "maximum-clonage",
+   "name": "Maximum Clonage",
+   "era": "the-90s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "1995"
+  },
+  {
+   "id": "new-warriors-62-66",
+   "name": "New Warriors #62–66",
+   "era": "the-90s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "1995"
+  },
+  {
+   "id": "nightmare-in-scarlet",
+   "name": "Nightmare in Scarlet!",
+   "era": "the-90s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "1996"
+  },
+  {
+   "id": "future-shock",
+   "name": "Future Shock",
+   "era": "the-90s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "1996",
+   "blurb": "Advent comes from the future to end Spider-Man's career, and the Warriors are trapped in a twisted world of tomorrow."
+  },
+  {
+   "id": "new-warriors-72-75",
+   "name": "New Warriors #72–75",
+   "era": "the-90s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "1996",
+   "blurb": "The Avengers crash the New Warriors' crash pad after Hindsight borrows their equipment."
+  },
+  {
+   "id": "night-man-vs-wolverine",
+   "name": "Night Man vs. Wolverine",
+   "era": "the-90s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "MINI",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "1995"
+  },
+  {
+   "id": "nomad",
+   "name": "Nomad",
+   "era": "the-90s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "1992"
+  },
+  {
+   "id": "peter-parker-spider-man",
+   "name": "Peter Parker: Spider-Man",
+   "era": "the-90s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "1999",
+   "blurb": "A witness tells Betty Brant how Spider-Man and Iceman stopped the burning Shadrac."
+  },
+  {
+   "id": "phoenix-resurrection-the-90s",
+   "name": "Phoenix Resurrection",
+   "era": "the-90s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "MINI",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "1996"
+  },
+  {
+   "id": "phoenix-resurrection-aftermath",
+   "name": "Phoenix Resurrection: Aftermath",
+   "era": "the-90s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "MINI",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "1996"
+  },
+  {
+   "id": "phoenix-resurrection-revelations",
+   "name": "Phoenix Resurrection: Revelations",
+   "era": "the-90s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "MINI",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "1995"
+  },
+  {
+   "id": "prophet-cable",
+   "name": "Prophet/Cable",
+   "era": "the-90s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "MINI",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "1997"
+  },
+  {
+   "id": "pryde-and-wisdom",
+   "name": "Pryde and Wisdom",
+   "era": "the-90s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "MINI",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "1996"
+  },
+  {
+   "id": "psylocke-and-archangel-crimson-dawn",
+   "name": "Psylocke and Archangel Crimson Dawn",
+   "era": "the-90s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "MINI",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "1997"
+  },
+  {
+   "id": "avengers-quicksilver",
+   "name": "Avengers: Quicksilver",
+   "era": "the-90s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SOLO",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "1997",
+   "blurb": "The Knights of Wundagore wait on Quicksilver to retake Wundagore, after the Lunatic Legion's theft of Terrigen mists."
+  },
+  {
+   "id": "siege-of-wundagore",
+   "name": "Siege of Wundagore",
+   "era": "the-90s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SOLO",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "1998",
+   "blurb": "Quicksilver finds the Heroes devolved into subhumans and races the injured White Tiger to help."
+  },
+  {
+   "id": "real-heroes",
+   "name": "Real Heroes",
+   "era": "the-90s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "1994"
+  },
+  {
+   "id": "rise-of-apocalypse",
+   "name": "Rise of Apocalypse",
+   "era": "the-90s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SOLO",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "1996",
+   "blurb": "Five thousand years ago, a disfigured baby cast out to die is saved by Baal of the Sandstormers."
+  },
+  {
+   "id": "rogue",
+   "name": "Rogue",
+   "era": "the-90s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SOLO",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "1995"
+  },
+  {
+   "id": "sabretooth-special",
+   "name": "Sabretooth Special",
+   "era": "the-90s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SOLO",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "1996",
+   "blurb": "Sabretooth escapes from the Xavier Institute into the Morlock tunnels, with the X-Men on his trail."
+  },
+  {
+   "id": "sabretooth-death-hunt",
+   "name": "Sabretooth: Death Hunt",
+   "era": "the-90s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SOLO",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "1993",
+   "blurb": "The Hand attack Sabretooth outside his mansion in Vancouver."
+  },
+  {
+   "id": "sabretooth",
+   "name": "Sabretooth",
+   "era": "the-90s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SOLO",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "1998"
+  },
+  {
+   "id": "sabretooth-and-mystique",
+   "name": "Sabretooth and Mystique",
+   "era": "the-90s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "MINI",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "1996"
+  },
+  {
+   "id": "avengers-scarlet-witch-by-abnett-and-lanning",
+   "name": "Avengers: Scarlet Witch by Abnett and Lanning",
+   "era": "the-90s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "1994",
+   "blurb": "Wanda dreams of an evil entity with her face, and turns to Agatha Harkness for help."
+  },
+  {
+   "id": "doctor-strange-and-the-secret-defenders",
+   "name": "Doctor Strange and the Secret Defenders",
+   "era": "the-90s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "1993",
+   "blurb": "Doctor Strange's tarot cards warn him of a black-magic scheme and of the teammates he will need to fight it."
+  },
+  {
+   "id": "deadpool-and-the-secret-defenders",
+   "name": "Deadpool and the Secret Defenders",
+   "era": "the-90s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "1994"
+  },
+  {
+   "id": "sentry-x-men",
+   "name": "Sentry/X-Men",
+   "era": "the-90s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "MINI",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2001",
+   "blurb": "Watching the Sentry fly, Archangel remembers being sent by Xavier to meet him in his early days."
+  },
+  {
+   "id": "shadow-riders",
+   "name": "Shadow Riders",
+   "era": "the-90s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "1993"
+  },
+  {
+   "id": "silver-sable-and-the-wild-pack",
+   "name": "Silver Sable and the Wild Pack",
+   "era": "the-90s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "1994",
+   "blurb": "Deadpool attacks Silver Sable for the Genesis Coalition, and she pays him more to quit and name who hired him."
+  },
+  {
+   "id": "silver-surfer-lunacy-in-latveria",
+   "name": "Silver Surfer: Lunacy in Latveria",
+   "era": "the-90s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "1993"
+  },
+  {
+   "id": "spider-man-team-up-1",
+   "name": "Spider-Man Team-Up #1",
+   "era": "the-90s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "1995",
+   "blurb": "Spider-Man, told he is a clone, makes one last visit to the Daily Bugle and passes the Hellfire Club on the way."
+  },
+  {
+   "id": "spider-man-team-up-5",
+   "name": "Spider-Man Team-Up #5",
+   "era": "the-90s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "1996",
+   "blurb": "Ben Reilly meets a woman named Meredith DeWolff, really a police detective, at a Manhattan bar."
+  },
+  {
+   "id": "spider-man-and-x-factor-shadowgames",
+   "name": "Spider-Man and X-Factor: Shadowgames",
+   "era": "the-90s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "MINI",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "1994",
+   "blurb": "A team called Shadowforce ambushes Spider-Man as he swings through the city."
+  },
+  {
+   "id": "spider-man-punisher-sabretooth-designer-genes",
+   "name": "Spider-Man, Punisher, Sabretooth: Designer Genes",
+   "era": "the-90s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "MINI",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "1993",
+   "blurb": "An exhausted Peter Parker's experiment explodes on the Empire State University campus."
+  },
+  {
+   "id": "starjammers",
+   "name": "Starjammers",
+   "era": "the-90s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SPIN-OFF",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "1995",
+   "blurb": "The Shi'ar hunt the Starjammers, who carry dozens of Kree refugees."
+  },
+  {
+   "id": "x-men-storm-by-warren-ellis-and-terry-dodson",
+   "name": "X-Men: Storm by Warren Ellis and Terry Dodson",
+   "era": "the-90s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SOLO",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "1996",
+   "blurb": "Storm holds Mikhail Rasputin at knifepoint to make him open the gate so the Gene Nation Morlocks can escape."
+  },
+  {
+   "id": "sunfire-and-big-hero-six-1",
+   "name": "Sunfire and Big Hero Six #1",
+   "era": "the-90s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SPIN-OFF",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "1998"
+  },
+  {
+   "id": "land-of-the-rising-sun",
+   "name": "Land of the Rising Sun",
+   "era": "the-90s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SPIN-OFF",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "1998"
+  },
+  {
+   "id": "terror-inc",
+   "name": "Terror Inc.",
+   "era": "the-90s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "1993"
+  },
+  {
+   "id": "uncanny-origins-1",
+   "name": "Uncanny Origins #1",
+   "era": "the-90s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "1996"
+  },
+  {
+   "id": "uncanny-origins-3",
+   "name": "Uncanny Origins #3",
+   "era": "the-90s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "1996"
+  },
+  {
+   "id": "uncanny-origins-6",
+   "name": "Uncanny Origins #6",
+   "era": "the-90s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "1997"
+  },
+  {
+   "id": "uncanny-origins-8-9",
+   "name": "Uncanny Origins #8–9",
+   "era": "the-90s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "1997",
+   "blurb": "Mystique throws her baby off a cliff, and Margali Szardos takes in the young Kurt."
+  },
+  {
+   "id": "uncanny-origins-11",
+   "name": "Uncanny Origins #11",
+   "era": "the-90s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "1997"
+  },
+  {
+   "id": "uncanny-x-men-1",
+   "name": "Uncanny X-Men #-1",
+   "era": "the-90s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "MAIN",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "1997",
+   "blurb": "Stan Lee comments on an explosion aboard the X-Men's spaceship."
+  },
+  {
+   "id": "uncanny-x-men-288-293",
+   "name": "Uncanny X-Men #288–293",
+   "era": "the-90s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "MAIN",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "1992",
+   "blurb": "Storm begins Bishop's orientation at the mansion, while Archangel broods over his transformation and Mystique taunts him."
+  },
+  {
+   "id": "uncanny-x-men-297-299",
+   "name": "Uncanny X-Men #297–299",
+   "era": "the-90s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "MAIN",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "1993"
+  },
+  {
+   "id": "uncanny-x-men-305-315",
+   "name": "Uncanny X-Men #305–315",
+   "era": "the-90s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "MAIN",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "1993",
+   "blurb": "Storm, Yukio and Gambit fight the Phalanx, while Beast brings Iceman back with CPR."
+  },
+  {
+   "id": "uncanny-x-men-318-319",
+   "name": "Uncanny X-Men #318–319",
+   "era": "the-90s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "MAIN",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "1994",
+   "blurb": "Xavier's school is renamed the Xavier Institute for Higher Learning."
+  },
+  {
+   "id": "warriors-of-the-ebon-night",
+   "name": "Warriors of the Ebon Night",
+   "era": "the-90s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "MAIN",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "1996",
+   "blurb": "Doctor Strange sees Archangel, Psylocke and Wolverine in his scrying pool and sets out to aid the X-Men."
+  },
+  {
+   "id": "uncanny-x-men-331-332",
+   "name": "Uncanny X-Men #331–332",
+   "era": "the-90s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "MAIN",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "1996",
+   "blurb": "Beast's search for a Legacy Virus cure sets off a blast in his lab."
+  },
+  {
+   "id": "uncanny-x-men-338-345",
+   "name": "Uncanny X-Men #338–345",
+   "era": "the-90s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "MAIN",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "1996",
+   "blurb": "Archangel's metal wings shatter to show his feathered wings beneath, and Joseph studies Magneto in the Danger Room."
+  },
+  {
+   "id": "uncanny-x-men-347-349",
+   "name": "Uncanny X-Men #347–349",
+   "era": "the-90s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "MAIN",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "1997",
+   "blurb": "Gambit, home on Earth again, is struck by Grovel's giant tail."
+  },
+  {
+   "id": "uncanny-x-men-379-380",
+   "name": "Uncanny X-Men #379–380",
+   "era": "the-90s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "MAIN",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2000",
+   "blurb": "Xavier leaves Earth to teach the mutant Skrulls, and Kitty tells Colossus she wants a life beyond the X-Men."
+  },
+  {
+   "id": "uncanny-x-men-390-393",
+   "name": "Uncanny X-Men #390–393",
+   "era": "the-90s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "MAIN",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2001",
+   "blurb": "Beast finds a cure for the Legacy Virus that will kill the first mutant to use it, and Colossus uses it."
+  },
+  {
+   "id": "warheads",
+   "name": "Warheads",
+   "era": "the-90s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "1993"
+  },
+  {
+   "id": "warlock",
+   "name": "Warlock",
+   "era": "the-90s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SOLO",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "1999"
+  },
+  {
+   "id": "crisis-of-conscience",
+   "name": "Crisis of Conscience",
+   "era": "the-90s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "1993",
+   "blurb": "Doubting the Goddess's Infinity Crusade, Spider-Man is sent into his own soulscape by Moondragon."
+  },
+  {
+   "id": "wolverine-and-nick-fury-scorpio-rising",
+   "name": "Wolverine & Nick Fury: Scorpio Rising",
+   "era": "the-90s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "MINI",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "1994"
+  },
+  {
+   "id": "wolverine-annual",
+   "name": "Wolverine Annual",
+   "era": "the-90s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SOLO",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "1999",
+   "blurb": "A young author, Duncan Vess, tells a story of a werewolf in 1760."
+  },
+  {
+   "id": "wolverine-battlebook-blue-print-edition",
+   "name": "Wolverine BattleBook: Blue Print Edition",
+   "era": "the-90s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SOLO",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "1998",
+   "blurb": "A gamebook for two players with no story: each page shows Wolverine in a different battle pose."
+  },
+  {
+   "id": "wolverine-battlebook-streets-of-fire",
+   "name": "Wolverine BattleBook: Streets of Fire",
+   "era": "the-90s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SOLO",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "1998",
+   "blurb": "A gamebook for two players with no story: each page shows Wolverine in a battle pose, with speech bubbles."
+  },
+  {
+   "id": "wolverine-special",
+   "name": "Wolverine Special",
+   "era": "the-90s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SOLO",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "1996",
+   "blurb": "Spiral and the Warwolves abduct Wolverine to Mojoworld, where Mojo II makes him fight on air."
+  },
+  {
+   "id": "wolverine",
+   "name": "Wolverine",
+   "era": "the-90s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SOLO",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "1997"
+  },
+  {
+   "id": "wolverine-and-the-punisher-damaging-evidence",
+   "name": "Wolverine and The Punisher: Damaging Evidence",
+   "era": "the-90s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "MINI",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "1993"
+  },
+  {
+   "id": "wolverine-cable-guts-and-glory",
+   "name": "Wolverine/Cable: Guts and Glory",
+   "era": "the-90s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "MINI",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "1999"
+  },
+  {
+   "id": "wolverine-gambit-victims",
+   "name": "Wolverine/Gambit: Victims",
+   "era": "the-90s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "MINI",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "1995",
+   "blurb": "Gambit goes to London after five women, a detective he knew among them, are murdered by a new Jack the Ripper."
+  },
+  {
+   "id": "wolverine-punisher-revelation",
+   "name": "Wolverine/Punisher Revelation",
+   "era": "the-90s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "MINI",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "1999"
+  },
+  {
+   "id": "wolverine-shi-dark-night-judgment",
+   "name": "Wolverine/Shi: Dark Night Judgment",
+   "era": "the-90s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "MINI",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2000"
+  },
+  {
+   "id": "wolverine-black-rio",
+   "name": "Wolverine: Black Rio",
+   "era": "the-90s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SOLO",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "1998"
+  },
+  {
+   "id": "wolverine-danger-on-the-docks",
+   "name": "Wolverine: Danger on the Docks",
+   "era": "the-90s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SOLO",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "1993"
+  },
+  {
+   "id": "wolverine-doombringer",
+   "name": "Wolverine: Doombringer",
+   "era": "the-90s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SOLO",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "1997"
+  },
+  {
+   "id": "wolverine-evilution",
+   "name": "Wolverine: Evilution",
+   "era": "the-90s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SOLO",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "1994",
+   "blurb": "A vision sends Wolverine to Prescott, where Red Waterfall refuses to sell land the nuclear plant needs."
+  },
+  {
+   "id": "wolverine-global-jeopardy",
+   "name": "Wolverine: Global Jeopardy",
+   "era": "the-90s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SOLO",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "1993"
+  },
+  {
+   "id": "wolverine-inner-fury",
+   "name": "Wolverine: Inner Fury",
+   "era": "the-90s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SOLO",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "1992"
+  },
+  {
+   "id": "wolverine-killing",
+   "name": "Wolverine: Killing",
+   "era": "the-90s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SOLO",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "1993"
+  },
+  {
+   "id": "wolverine-knight-of-terra",
+   "name": "Wolverine: Knight of Terra",
+   "era": "the-90s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SOLO",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "1995",
+   "blurb": "In the medieval land of Geshem, the Shaman asks Wolverine to stop the rampage of a man called Beast."
+  },
+  {
+   "id": "wolverine-merciless-is-the-mongrel",
+   "name": "Wolverine: Merciless is the Mongrel",
+   "era": "the-90s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SOLO",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "1996",
+   "blurb": "Pale Flower plays a dangerous game with Wolverine in the middle, in the first appearances of Mongrel and Pale Flower."
+  },
+  {
+   "id": "wolverine-son-of-canada",
+   "name": "Wolverine: Son of Canada",
+   "era": "the-90s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SOLO",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2001"
+  },
+  {
+   "id": "wolverine-the-nuke-hunters",
+   "name": "Wolverine: The Nuke Hunters",
+   "era": "the-90s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SOLO",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "1994"
+  },
+  {
+   "id": "x-51",
+   "name": "X-51",
+   "era": "the-90s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "1999"
+  },
+  {
+   "id": "x-factor-1",
+   "name": "X-Factor #-1",
+   "era": "the-90s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SPIN-OFF",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "1997"
+  },
+  {
+   "id": "x-factor-90-91",
+   "name": "X-Factor #90–91",
+   "era": "the-90s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SPIN-OFF",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "1993",
+   "blurb": "X-Factor learns that the Legacy Virus has reached Genosha, and a mutate with the disease escapes."
+  },
+  {
+   "id": "the-longest-day",
+   "name": "The Longest Day",
+   "era": "the-90s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SPIN-OFF",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "1993",
+   "blurb": "X-Factor returns to the X-Mansion, Lila abducts Guido, and Forge decides to replace Val."
+  },
+  {
+   "id": "x-factor-95-105",
+   "name": "X-Factor #95–105",
+   "era": "the-90s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SPIN-OFF",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "1993",
+   "blurb": "Random tries to take out Polaris, and Havok gets used to Forge as X-Factor's new government liaison."
+  },
+  {
+   "id": "x-factor-107-111",
+   "name": "X-Factor #107–111",
+   "era": "the-90s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SPIN-OFF",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "1994",
+   "blurb": "Guido fights the Blob."
+  },
+  {
+   "id": "wreaking-havok",
+   "name": "Wreaking Havok",
+   "era": "the-90s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SPIN-OFF",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "1995",
+   "blurb": "A chartered Canadian jet crash-lands at New Tokyo International Airport."
+  },
+  {
+   "id": "x-factor-114-142",
+   "name": "X-Factor #114–142",
+   "era": "the-90s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SPIN-OFF",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "1995",
+   "blurb": "Mystique comes to terms with the inhibitor Forge put in her skull to control her shapeshifting."
+  },
+  {
+   "id": "fall-of-the-brotherhood",
+   "name": "Fall of the Brotherhood",
+   "era": "the-90s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SPIN-OFF",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "1998",
+   "blurb": "Rogue X.S.E. agents from the future track Mystique, as Havok moves to disband the Brotherhood."
+  },
+  {
+   "id": "x-factor-145-149",
+   "name": "X-Factor #145–149",
+   "era": "the-90s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SPIN-OFF",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "1998",
+   "blurb": "Havok's new team chases future mutants who mean to kill a kidnapped boy before he grows into a tyrant."
+  },
+  {
+   "id": "x-force-1",
+   "name": "X-Force #-1",
+   "era": "the-90s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SPIN-OFF",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "1997",
+   "blurb": "On the Camp Verde reservation, eleven-year-old James Proudstar flees a fanged monster that calls his name."
+  },
+  {
+   "id": "x-force-19-24",
+   "name": "X-Force #19–24",
+   "era": "the-90s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SPIN-OFF",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "1993",
+   "blurb": "At the X-Mansion, Boomer shows Lila Cheney the outfit she made with the Shi'ar synthesizer."
+  },
+  {
+   "id": "x-force-26-37",
+   "name": "X-Force #26–37",
+   "era": "the-90s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SPIN-OFF",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "1993",
+   "blurb": "At Camp Verde, X-Force waits for Cable to recover from the wounds Magneto gave him."
+  },
+  {
+   "id": "x-force-39-56",
+   "name": "X-Force #39–56",
+   "era": "the-90s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SPIN-OFF",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "1994",
+   "blurb": "At Camp Verde, a robot that says it is the Professor catches up with Domino."
+  },
+  {
+   "id": "cable-and-x-force-onslaught",
+   "name": "Cable & X-Force: Onslaught!",
+   "era": "the-90s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SPIN-OFF",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "1996",
+   "blurb": "Caliban turns on Sinister as he stands over Nate Grey and X-Force."
+  },
+  {
+   "id": "shatterstar-saga",
+   "name": "Shatterstar Saga",
+   "era": "the-90s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SPIN-OFF",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "1996",
+   "blurb": "X-Force questions Shatterstar, whom Cable no longer trusts."
+  },
+  {
+   "id": "x-force-62-66",
+   "name": "X-Force #62–66",
+   "era": "the-90s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SPIN-OFF",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "1997",
+   "blurb": "Shinobi Shaw's doctors test a machine to drain the young Nga Cao Mạnh of her powers."
+  },
+  {
+   "id": "x-force-71-86",
+   "name": "X-Force #71–86",
+   "era": "the-90s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SPIN-OFF",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "1997",
+   "blurb": "Without Cable, X-Force travels without using their powers, and their car breaks down in Ohio."
+  },
+  {
+   "id": "armageddon-now",
+   "name": "Armageddon Now",
+   "era": "the-90s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SPIN-OFF",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "1999",
+   "blurb": "Jesse's older brother captures X-Force to use their power to wake the Armageddon Man."
+  },
+  {
+   "id": "x-force-91-98",
+   "name": "X-Force #91–98",
+   "era": "the-90s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SPIN-OFF",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "1999",
+   "blurb": "X-Force fights across an island where all life is rapidly mutating."
+  },
+  {
+   "id": "new-mutants-x-force-demon-bear",
+   "name": "New Mutants/X-Force: Demon Bear",
+   "era": "the-90s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SPIN-OFF",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2000"
+  },
+  {
+   "id": "x-force-100-101",
+   "name": "X-Force #100–101",
+   "era": "the-90s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SPIN-OFF",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2000"
+  },
+  {
+   "id": "games-without-frontiers",
+   "name": "Games Without Frontiers",
+   "era": "the-90s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SPIN-OFF",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2000",
+   "blurb": "Pete Wisdom becomes X-Force's new leader."
+  },
+  {
+   "id": "murder-ballads",
+   "name": "Murder Ballads",
+   "era": "the-90s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SPIN-OFF",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2000"
+  },
+  {
+   "id": "rage-war",
+   "name": "Rage War",
+   "era": "the-90s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SPIN-OFF",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2001",
+   "blurb": "X-Force fights the Warborgs sent to cleanse Russian sleeper agents in the USA."
+  },
+  {
+   "id": "epitaph",
+   "name": "Epitaph",
+   "era": "the-90s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SPIN-OFF",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2001"
+  },
+  {
+   "id": "x-force-champions-annual",
+   "name": "X-Force/Champions Annual",
+   "era": "the-90s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SPIN-OFF",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "1998",
+   "blurb": "X-Force tour Yosemite as the Cult of Hades gathers in northern California."
+  },
+  {
+   "id": "x-force-youngblood",
+   "name": "X-Force/Youngblood",
+   "era": "the-90s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "MINI",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "1996"
+  },
+  {
+   "id": "x-man-all-saints-day",
+   "name": "X-Man All Saints Day",
+   "era": "the-90s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SOLO",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "1997"
+  },
+  {
+   "id": "x-man-incredible-hulk-annual",
+   "name": "X-Man/Incredible Hulk Annual",
+   "era": "the-90s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SPIN-OFF",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "1998"
+  },
+  {
+   "id": "x-men-unlimited-1-24",
+   "name": "X-Men Unlimited #1–24",
+   "era": "the-90s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SPIN-OFF",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "1993",
+   "blurb": "The Shi'ar envoy L'Deroh arrives at the X-Mansion as Storm and Forge talk about their relationship."
+  },
+  {
+   "id": "x-men-unlimited-27-31",
+   "name": "X-Men Unlimited #27–31",
+   "era": "the-90s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SPIN-OFF",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2000",
+   "blurb": "A Russian device meant to kill mutants instead changes Dr. Ivan Kivelki on Rebirth Island."
+  },
+  {
+   "id": "x-men-1",
+   "name": "X-Men #-1",
+   "era": "the-90s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "MAIN",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "1997",
+   "blurb": "Stan Lee tours the Marvel bullpen and looks back to Xavier and Amelia Voght before the X-Men."
+  },
+  {
+   "id": "x-men-12",
+   "name": "X-Men #½",
+   "era": "the-90s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "MAIN",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "1998"
+  },
+  {
+   "id": "x-men-10-13",
+   "name": "X-Men #10–13",
+   "era": "the-90s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "MAIN",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "1992",
+   "blurb": "Longshot tumbles into the X-Mansion as it crashes to the ground, and meets Cyclops, Wolverine and Beast, manipulated by Mojo."
+  },
+  {
+   "id": "a-skinning-of-souls",
+   "name": "A Skinning of Souls",
+   "era": "the-90s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "MAIN",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "1993"
+  },
+  {
+   "id": "x-men-a-skinning-of-souls",
+   "name": "X-Men: A Skinning of Souls",
+   "era": "the-90s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "MAIN",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "1993"
+  },
+  {
+   "id": "avengers-x-men-bloodties",
+   "name": "Avengers/X-Men: Bloodties",
+   "era": "the-90s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "MAIN",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "1993"
+  },
+  {
+   "id": "x-men-the-wedding-of-cyclops-and-phoenix",
+   "name": "X-Men: The Wedding of Cyclops & Phoenix",
+   "era": "the-90s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "MAIN",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "1993",
+   "blurb": "After Jubilee dreams of Sabretooth, the X-Men question why Xavier lets him stay at the mansion."
+  },
+  {
+   "id": "soul-possessions",
+   "name": "Soul Possessions",
+   "era": "the-90s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "MAIN",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "1994"
+  },
+  {
+   "id": "x-men-legion-quest",
+   "name": "X-Men: Legion Quest",
+   "era": "the-90s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "MAIN",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "1994",
+   "blurb": "Xavier, Scott and Jean look over the new sign of the renamed Xavier Institute."
+  },
+  {
+   "id": "x-men-42-45",
+   "name": "X-Men #42–45",
+   "era": "the-90s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "MAIN",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "1995",
+   "blurb": "Exodus toasts the bandaged being the Acolytes found in space, believing it the new dawn for mutantkind."
+  },
+  {
+   "id": "x-men-51-52",
+   "name": "X-Men #51–52",
+   "era": "the-90s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "MAIN",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "1996",
+   "blurb": "Bishop, Beast and Gambit find a New Jersey commuter train full of mutated passengers."
+  },
+  {
+   "id": "x-men-onslaught-aftermath",
+   "name": "X-Men: Onslaught Aftermath",
+   "era": "the-90s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "MAIN",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "1996",
+   "blurb": "Candra tries to take back her soul-gem from Storm, and Cyclops assembles a team to find her."
+  },
+  {
+   "id": "games-of-deceit-and-death",
+   "name": "Games of Deceit & Death",
+   "era": "the-90s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "MAIN",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "1997",
+   "blurb": "The X-Men join Shang-Chi against Sebastian Shaw, whom they think tied to a cure for the Legacy Virus."
+  },
+  {
+   "id": "x-men-gold-homecoming",
+   "name": "X-Men: Gold: Homecoming",
+   "era": "the-90s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "MAIN",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "1998",
+   "blurb": "As the mansion's residents fix it up on December 30, Beast brings a letter from Charles Xavier."
+  },
+  {
+   "id": "psi-war",
+   "name": "Psi-War",
+   "era": "the-90s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "MAIN",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "1998"
+  },
+  {
+   "id": "children-of-the-atom",
+   "name": "Children of the Atom",
+   "era": "the-90s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "MAIN",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "1998"
+  },
+  {
+   "id": "x-men-81-84",
+   "name": "X-Men #81–84",
+   "era": "the-90s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "MAIN",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "1998"
+  },
+  {
+   "id": "x-men-99",
+   "name": "X-Men #99",
+   "era": "the-90s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "MAIN",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2000",
+   "blurb": "A week after the High Evolutionary strips every mutant on Earth of their powers, the X-Men live as humans."
+  },
+  {
+   "id": "x-men-dreams-end",
+   "name": "X-Men: Dream's End",
+   "era": "the-90s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "MAIN",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2001"
+  },
+  {
+   "id": "x-men-eve-of-destruction",
+   "name": "X-Men: Eve of Destruction",
+   "era": "the-90s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "MAIN",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2001",
+   "blurb": "Trish Tilby reports from Genosha as its people wait for Magneto's address."
+  },
+  {
+   "id": "x-men-vs-the-brood",
+   "name": "X-Men vs. the Brood",
+   "era": "the-90s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "MINI",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "1996",
+   "blurb": "Hannah Connover dreams that the Brood Empress demands her allegiance, and Jean Grey feels it."
+  },
+  {
+   "id": "x-men-alpha-flight-the-90s",
+   "name": "X-Men/Alpha Flight",
+   "era": "the-90s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "MINI",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "1998"
+  },
+  {
+   "id": "x-men-children-of-the-atom",
+   "name": "X-Men: Children of the Atom",
+   "era": "the-90s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "MINI",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "1999",
+   "blurb": "An FBI agent is told to research mutants and the Anti-Mutant Militia's leader, William Metzger."
+  },
+  {
+   "id": "x-men-clan-destine",
+   "name": "X-Men: Clan Destine",
+   "era": "the-90s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "MINI",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "1996",
+   "blurb": "Gracie Gamble telepathically summons Professor X to lend his powers to the Destines' battle."
+  },
+  {
+   "id": "x-men-hellfire-club",
+   "name": "X-Men: Hellfire Club",
+   "era": "the-90s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "MINI",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2000"
+  },
+  {
+   "id": "x-men-liberators",
+   "name": "X-Men: Liberators",
+   "era": "the-90s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "MINI",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "1998"
+  },
+  {
+   "id": "x-men-phoenix",
+   "name": "X-Men: Phoenix",
+   "era": "the-90s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "MINI",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "1999"
+  },
+  {
+   "id": "x-men-time-gliders",
+   "name": "X-Men: Time Gliders",
+   "era": "the-90s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "MINI",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "1995"
+  },
+  {
+   "id": "x-men-true-friends",
+   "name": "X-Men: True Friends",
+   "era": "the-90s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "MINI",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "1999"
+  },
+  {
+   "id": "xse",
+   "name": "XSE",
+   "era": "the-90s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "MINI",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "1996"
+  },
+  {
+   "id": "youngblood-x-force",
+   "name": "Youngblood/X-Force",
+   "era": "the-90s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "MINI",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "1996"
   },
   {
    "id": "secret-wars-1984-tie-ins",
@@ -7553,30 +11056,6 @@
    "mo": "M",
    "tier": "Everything",
    "year": "1988"
-  },
-  {
-   "id": "x-cutioners-song-tie-ins",
-   "name": "X-Cutioner's Song: the tie-ins",
-   "era": "the-90s",
-   "strands": [
-    "X-Men"
-   ],
-   "type": "EVENT",
-   "mo": "O",
-   "tier": "Everything",
-   "year": "1993"
-  },
-  {
-   "id": "legion-quest-tie-ins",
-   "name": "Legion Quest: the tie-ins",
-   "era": "the-90s",
-   "strands": [
-    "X-Men"
-   ],
-   "type": "EVENT",
-   "mo": "M",
-   "tier": "Everything",
-   "year": "1994"
   },
   {
    "id": "age-of-apocalypse-tie-ins",
@@ -7880,8 +11359,7 @@
   },
   {
    "id": "x-cutioners-song",
-   "era": "the-90s",
-   "arc": "x-cutioners-song-tie-ins"
+   "era": "the-90s"
   },
   {
    "id": "fatal-attractions",
@@ -7893,8 +11371,7 @@
   },
   {
    "id": "legion-quest",
-   "era": "the-90s",
-   "arc": "legion-quest-tie-ins"
+   "era": "the-90s"
   },
   {
    "id": "age-of-apocalypse",

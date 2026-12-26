@@ -21,7 +21,7 @@ approved plan and John's answers are Research-Repo `sessions/2026-12-16-x-men-1/
     the verify gate: a pair published apart isn't "shown as blocks"). Its two files, `tools/verify_gate.py` and
     `test/suites/23-verify-gate.test.js`, are copied here byte for byte.
 
-## Where it stands (26 Dec, 13:35 UTC): stage 4 live as v4; stage 5, The 90s, begun
+## Where it stands (26 Dec, 15:00 UTC): stage 4 live as v4; stage 5, The 90s, under way
 
 **Stage 4 is merged and live as v4.** John merged X-Men PR #3 (https://github.com/ASIMKARD/X-men/pull/3) at 13:28 UTC on
 26 Dec, as `c621429`.
@@ -37,12 +37,25 @@ approved plan and John's answers are Research-Repo `sessions/2026-12-16-x-men-1/
 - Template PR ASIMKARD/Pull-List-template#30 (the event masters) has template `main` merged in; it waits for John.
 - The branch `claude/x-men-code-1` restarted from `main` `c621429` for stage 5.
 
-**Stage 5, The 90s:** the plan (Research-Repo `plan-stage2.md`) lists 956 issues to add. The first step is their rows
-from Marvel Database (`scripts/stage_rows.py the-90s`), with the stage 4 rules: S4-D1's types, S4-D2's arc names, S4-D3's
-optional, S4-D4's released issues, S4-D5's GCD cover month, S4-D6's blurbs, S4-D7's chapters inside a run, S4-D9's own
-dates, S4-D10's Mandatory, the order check's rule ("where 4+ of these sources agree on an order and none disagrees,
-follow it with a cited place") and Repeated events rule 3 (a tagged book X-Men lacks, with one X-Men character, at its
-own date). Marvel Comics Presents #85 (S4-D8) and Marvel Holiday Special #1 (December 1991) are this stage's.
+**Stage 5, The 90s (26 Dec, 15:00 UTC): a trial build on Marvel Database's dates, every check green.** The rules are
+the stage 4 ones (S4-D1 to S4-D10), the order check's ("where 4+ of these sources agree on an order and none disagrees,
+follow it with a cited place") and Repeated events rule 3. Research-Repo `README.md`, "Stage 5", has the counts.
+- **Rows** (Research-Repo `stage-rows.json`): 952 new issues, read from Marvel Database. 6 have a year alone there and on
+  GCD, so they are left out and listed. The types follow S4-D1 with the type X-Men gives books like them (default
+  S5-D1). Marvel Comics Presents #85 is built here, as S4-D8 carried it, and joins "Blood Hungry" (#85–92).
+- **Repeated events rule 3** adds 9: Marvel Swimsuit Special #1–4 and Marvel Holiday Special 1991–94 and 1996, each with an
+  X-Men member in a new story by Marvel Database's appearance lists (defaults S5-D2, S5-D3).
+- **Wizard's half issues** (Wolverine, X-Men (1991) and Generation X #½) are numbers below 1, as #-1 and #0 already are
+  (Green Lantern's rule), so the per-series number check passes over them.
+- **Blurbs:** 161 of the 290 new arcs, 22 from the arc's first issue with a synopsis (S4-D6). 129 have no issue with a
+  story synopsis on Marvel Database, and are listed.
+- **The order rule** (Research-Repo `order-rule-the-90s.md`): 9 events, 689 pairs some source reads the other way, none
+  with 4 sources agreeing. 20 have 3 agreeing and none disagreeing; X-Men's order stays.
+- **The build:** v5, 6109 rows; `--check` fresh, harness 2218 assertions, 0 failed; the verify gate passes.
+
+**Where the next step begins:** GCD's on-sale dates for the new rows (Research-Repo `scripts/gcd_dates.py`, one stream,
+12 s apart, in 110-minute runs; exit 3 means run it again). Then `dates.py`, the build, `stage_blurbs.py the-90s
+/home/user/x-men`, `order_rule.py`, the reports, every gate and the phone page.
 
 ## Stage 4 (26 Dec): the Claremont era, with every answer of John's; merged as v4
 

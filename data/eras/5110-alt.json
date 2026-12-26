@@ -35,7 +35,7 @@
     "arc": "N90||Age of Apocalypse"
    },
    "mo": "M",
-   "seq": 600
+   "seq": 1200
   },
   {
    "issueId": "astonishing-x-men-1995-1",
@@ -65,7 +65,7 @@
     "key": "N90||Astonishing X-Men (1995) #1",
     "arc": "N90||Age of Apocalypse"
    },
-   "seq": 100
+   "seq": 400
   },
   {
    "issueId": "x-calibre-1995-1",
@@ -95,7 +95,7 @@
     "key": "N90||X-Calibre #1",
     "arc": "N90||Age of Apocalypse"
    },
-   "seq": 200
+   "seq": 500
   },
   {
    "issueId": "gambit-and-the-x-ternals-1995-1",
@@ -125,7 +125,7 @@
     "key": "N90||Gambit and the X-Ternals #1",
     "arc": "N90||Age of Apocalypse"
    },
-   "seq": 300
+   "seq": 600
   },
   {
    "issueId": "generation-next-1995-1",
@@ -155,7 +155,7 @@
     "key": "N90||Generation Next #1",
     "arc": "N90||Age of Apocalypse"
    },
-   "seq": 400
+   "seq": 700
   },
   {
    "issueId": "weapon-x-1995-1",
@@ -185,7 +185,7 @@
     "key": "N90||Weapon X (1995) #1",
     "arc": "N90||Age of Apocalypse"
    },
-   "seq": 500
+   "seq": 800
   },
   {
    "issueId": "amazing-x-men-1995-1",
@@ -215,7 +215,7 @@
     "key": "N90||Amazing X-Men (1995) #1",
     "arc": "N90||Age of Apocalypse"
    },
-   "seq": 600
+   "seq": 900
   },
   {
    "issueId": "factor-x-1995-1",
@@ -246,7 +246,7 @@
     "key": "N90||Factor X #1",
     "arc": "N90||Age of Apocalypse"
    },
-   "seq": 700
+   "seq": 1000
   },
   {
    "issueId": "x-man-1995-1",
@@ -277,7 +277,7 @@
     "key": "N90||X-Man #1",
     "arc": "N90||Age of Apocalypse"
    },
-   "seq": 800
+   "seq": 1100
   },
   {
    "issueId": "amazing-x-men-1995-2",
@@ -307,7 +307,7 @@
     "key": "N90||Amazing X-Men (1995) #2",
     "arc": "N90||Age of Apocalypse"
    },
-   "seq": 100
+   "seq": 300
   },
   {
    "issueId": "factor-x-1995-2",
@@ -337,7 +337,7 @@
     "key": "N90||Factor X #2",
     "arc": "N90||Age of Apocalypse"
    },
-   "seq": 200
+   "seq": 400
   },
   {
    "issueId": "weapon-x-1995-2",
@@ -367,7 +367,7 @@
     "key": "N90||Weapon X (1995) #2",
     "arc": "N90||Age of Apocalypse"
    },
-   "seq": 300
+   "seq": 500
   },
   {
    "issueId": "gambit-and-the-x-ternals-1995-2",
@@ -397,7 +397,7 @@
     "key": "N90||Gambit and the X-Ternals #2",
     "arc": "N90||Age of Apocalypse"
    },
-   "seq": 400
+   "seq": 600
   },
   {
    "issueId": "x-calibre-1995-2",
@@ -430,7 +430,7 @@
     "key": "N90||X-Calibre #2",
     "arc": "N90||Age of Apocalypse"
    },
-   "seq": 500
+   "seq": 700
   },
   {
    "issueId": "generation-next-1995-2",
@@ -460,7 +460,7 @@
     "key": "N90||Generation Next #2",
     "arc": "N90||Age of Apocalypse"
    },
-   "seq": 600
+   "seq": 800
   },
   {
    "issueId": "astonishing-x-men-1995-2",
@@ -490,7 +490,7 @@
     "key": "N90||Astonishing X-Men (1995) #2",
     "arc": "N90||Age of Apocalypse"
    },
-   "seq": 700
+   "seq": 900
   },
   {
    "issueId": "x-man-1995-2",
@@ -520,7 +520,7 @@
     "key": "N90||X-Man #2",
     "arc": "N90||Age of Apocalypse"
    },
-   "seq": 800
+   "seq": 1000
   },
   {
    "issueId": "factor-x-1995-3",
@@ -551,7 +551,7 @@
     "key": "N90||Factor X #3",
     "arc": "N90||Age of Apocalypse"
    },
-   "seq": 100
+   "seq": 200
   },
   {
    "issueId": "astonishing-x-men-1995-3",
@@ -582,7 +582,7 @@
     "key": "N90||Astonishing X-Men (1995) #3",
     "arc": "N90||Age of Apocalypse"
    },
-   "seq": 200
+   "seq": 300
   },
   {
    "issueId": "amazing-x-men-1995-3",
@@ -612,7 +612,7 @@
     "key": "N90||Amazing X-Men (1995) #3",
     "arc": "N90||Age of Apocalypse"
    },
-   "seq": 300
+   "seq": 400
   },
   {
    "issueId": "x-calibre-1995-3",
@@ -642,7 +642,7 @@
     "key": "N90||X-Calibre #3",
     "arc": "N90||Age of Apocalypse"
    },
-   "seq": 400
+   "seq": 500
   },
   {
    "issueId": "gambit-and-the-x-ternals-1995-3",
@@ -672,7 +672,7 @@
     "key": "N90||Gambit and the X-Ternals #3",
     "arc": "N90||Age of Apocalypse"
    },
-   "seq": 500
+   "seq": 600
   },
   {
    "issueId": "generation-next-1995-3",
@@ -702,7 +702,7 @@
     "key": "N90||Generation Next #3",
     "arc": "N90||Age of Apocalypse"
    },
-   "seq": 600
+   "seq": 700
   },
   {
    "issueId": "x-man-1995-3",
@@ -732,7 +732,7 @@
     "key": "N90||X-Man #3",
     "arc": "N90||Age of Apocalypse"
    },
-   "seq": 700
+   "seq": 800
   },
   {
    "issueId": "weapon-x-1995-3",
@@ -762,7 +762,7 @@
     "key": "N90||Weapon X (1995) #3",
     "arc": "N90||Age of Apocalypse"
    },
-   "seq": 800
+   "seq": 900
   },
   {
    "issueId": "x-calibre-1995-4",
@@ -792,7 +792,7 @@
     "key": "N90||X-Calibre #4",
     "arc": "N90||Age of Apocalypse"
    },
-   "seq": 100
+   "seq": 200
   },
   {
    "issueId": "generation-next-1995-4",
@@ -822,7 +822,7 @@
     "key": "N90||Generation Next #4",
     "arc": "N90||Age of Apocalypse"
    },
-   "seq": 200
+   "seq": 300
   },
   {
    "issueId": "astonishing-x-men-1995-4",
@@ -852,7 +852,7 @@
     "key": "N90||Astonishing X-Men (1995) #4",
     "arc": "N90||Age of Apocalypse"
    },
-   "seq": 300
+   "seq": 400
   },
   {
    "issueId": "x-man-1995-4",
@@ -882,7 +882,7 @@
     "key": "N90||X-Man #4",
     "arc": "N90||Age of Apocalypse"
    },
-   "seq": 400
+   "seq": 500
   },
   {
    "issueId": "factor-x-1995-4",
@@ -913,7 +913,7 @@
     "key": "N90||Factor X #4",
     "arc": "N90||Age of Apocalypse"
    },
-   "seq": 500
+   "seq": 600
   },
   {
    "issueId": "weapon-x-1995-4",
@@ -943,7 +943,7 @@
     "key": "N90||Weapon X (1995) #4",
     "arc": "N90||Age of Apocalypse"
    },
-   "seq": 600
+   "seq": 700
   },
   {
    "issueId": "gambit-and-the-x-ternals-1995-4",
@@ -973,7 +973,7 @@
     "key": "N90||Gambit and the X-Ternals #4",
     "arc": "N90||Age of Apocalypse"
    },
-   "seq": 700
+   "seq": 800
   },
   {
    "issueId": "amazing-x-men-1995-4",
@@ -1003,7 +1003,7 @@
     "key": "N90||Amazing X-Men (1995) #4",
     "arc": "N90||Age of Apocalypse"
    },
-   "seq": 800
+   "seq": 900
   },
   {
    "issueId": "x-men-omega-1995-1",
@@ -1037,7 +1037,7 @@
     "arc": "N90||Age of Apocalypse"
    },
    "mo": "M",
-   "seq": 900
+   "seq": 1000
   },
   {
    "issueId": "exiles-2001-1",
