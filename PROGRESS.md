@@ -20,6 +20,10 @@ approved plan and John's answers are Research-Repo `sessions/2026-12-16-x-men-1/
   - **`a455653`:** John merged template PR ASIMKARD/Pull-List-template#29 at 02:43 UTC on 26 Dec: T-X11 (`7e4d1fb`,
     the verify gate: a pair published apart isn't "shown as blocks"). Its two files, `tools/verify_gate.py` and
     `test/suites/23-verify-gate.test.js`, are copied here byte for byte.
+  - **`49dc2f3`:** template PR ASIMKARD/Pull-List-template#31 (T-X12, CI's limit 180 minutes), merged 26 Dec;
+    `.github/workflows/harness.yml` is the same bytes here.
+  - **`c8cd615`:** template PR ASIMKARD/Pull-List-template#30 (every event file stage 4 changed, and Hellfire
+    Gala in five), merged at 13:57 UTC on 26 Dec; its 57 event files are this repo's, byte for byte.
 
 ## Where it stands (26 Dec, 14:25 UTC): stage 4 live as v4; stage 5, The 90s, under way
 
@@ -34,7 +38,9 @@ approved plan and John's answers are Research-Repo `sessions/2026-12-16-x-men-1/
 - In Chromium the live page opens as v4, build `4af21e9b2403`; its worker controls the page, its only cache is
   `x-men-4af21e9b2403`, and no script error is logged (`proofs/live-v4-page.json`, `scripts/live_page.js`).
 - `.github/workflows/harness.yml` equals template `main`'s byte for byte (T-X12, merged as template `49dc2f3`).
-- Template PR ASIMKARD/Pull-List-template#30 (the event masters) has template `main` merged in; it waits for John.
+- John merged template PR ASIMKARD/Pull-List-template#30 (the event masters) at 13:57 UTC on 26 Dec, as template
+  `c8cd615`. All 57 of its `events/` files equal this repo's `main` byte for byte; every other shared file that
+  differs is X-Men's own (its data, docs, icons, manifest and the build's stamps).
 - The branch `claude/x-men-code-1` restarted from `main` `c621429` for stage 5.
 
 **Stage 5, The 90s (26 Dec, 14:25 UTC): a trial build on Marvel Database's dates, every check green.** The rules are
@@ -387,13 +393,16 @@ reaches `main` only through a pull request John merges.
 
 ## Where the next step begins
 
-**Stage 4 is live as v4. Stage 5, The 90s, begins.** What's next:
-1. **The era's rows:** `python3 -I scripts/stage_rows.py the-90s` (Research-Repo `sessions/2026-12-16-x-men-1`), one
-   Marvel Database stream, 1 s apart. A new X-line volume with no type in `VOL_TYPE` stops it; each takes S4-D1's rule.
-2. **GCD** for the added issues' on-sale dates, one stream, 12 s apart, in runs that end cleanly.
-3. **The build** (`scripts/build_stage1.py`), the blurbs, the order check for 1991-2001, the reports, the gates, the
-   phone page, then the stage 5 pull request.
-4. **John's merge of template PR ASIMKARD/Pull-List-template#30.**
+**Stage 5, The 90s, is under way:** its rows, Repeated events rule 3, the blurbs, the order rule and a trial build are
+done (the top of this file). What's next:
+1. **GCD** for the added issues' on-sale dates (Research-Repo `scripts/gcd_dates.py`), one stream, 12 s apart, in
+   110-minute runs that end cleanly (exit 3: run it again). Then `scripts/gcd_find.py` for any volume GCD's search
+   missed (`GCD_FIND_STAGE=5`).
+2. **`dates.py` and the build** (below), then `stage_blurbs.py the-90s /home/user/x-men`, `order_rule.py the-90s`, the
+   reports, `stage5_questions.py`, the gates, the upgrade proof and the phone page; then the stage 5 pull request and
+   the end-of-stage form (S5-D1 to S5-D4).
+3. **The event files stage 5 changes** go to the template as their own PR (S4-D15): Age of Apocalypse, Apocalypse: The
+   Twelve, Legion Quest, Magneto War, Onslaught, Secret Wars (2015) and X-Cutioner's Song.
 
 The rebuild, from Research-Repo `sessions/2026-12-16-x-men-1`:
 - `ORDER_CACHE=… python3 -I scripts/order_check.py` (only when a source page changes; it writes
