@@ -49,7 +49,7 @@ Mandatory 592. Two existing rows move, each to its cited place: New Mutants #73 
 
 **The gates:**
 - `--check` is fresh. The harness: 2214 assertions, 0 failed. The verify gate: 0 failures, 17 warnings.
-- The layout suite and the upgrade proof from v1 are running on this build; their counts go here when they finish.
+- The layout suite in Chromium: 752 assertions, 0 failed, 15 suites. The upgrade proof from v1: 53 checks, 0 failed.
 
 **John's earlier answers (24 Dec)** stay built in: he kept S4-D1 to S4-D4 and S4-D7 to S4-D10, changed S4-D5 ("GCD's
 cover date") and S4-D6 ("From the next issue with one"), and chose "Open it then (Recommended)" for the pull request.
@@ -320,11 +320,10 @@ reaches `main` only through a pull request John merges.
 
 ## Where the next step begins
 
-**Stage 4 is built with the order check; it waits for its last two gates.** What's left:
-1. **The layout suite** on `b25c99f85ddc` (running in a scratch copy) and **the upgrade proof from v1**
-   (Research-Repo `scripts/upgrade_proof.js`, writing `proofs/upgrade-v1-stage4.json`). Record both counts here.
-2. **Then the stage 4 pull request** (John, 26 Dec: "Then open the PR"), and the end-of-stage form: S4-D11 to S4-D15.
-3. **After the merge:** every live file by hash (`scripts/live_verify.py`), the tag `v4`, and the template PR for the
+**Stage 4 is built with the order check and every gate has passed on it.** What's left:
+1. **CI on the branch**, then **the stage 4 pull request** (John, 26 Dec: "Then open the PR"), and the end-of-stage
+   form: S4-D11 to S4-D15.
+2. **After the merge:** every live file by hash (`scripts/live_verify.py`), the tag `v4`, and the template PR for the
    changed event files if John keeps S4-D15's default.
 
 The rebuild, from Research-Repo `sessions/2026-12-16-x-men-1`:
