@@ -17,32 +17,42 @@ approved plan and John's answers are Research-Repo `sessions/2026-12-16-x-men-1/
     file that changed is `events/README.md`, copied here byte for byte in stage 3. The rest are X-Men's own copies
     (`CLAUDE.md`, `PROGRESS.md`) or already the same bytes (the 43 event files). Checked file by file on 21 Dec: every
     other difference from template `main` is X-Men's own (its data, icons, manifest, the build's stamps, its docs).
+  - **`a455653`:** John merged template PR ASIMKARD/Pull-List-template#29 at 02:43 UTC on 26 Dec: T-X11 (`7e4d1fb`,
+    the verify gate: a pair published apart isn't "shown as blocks"). Its two files, `tools/verify_gate.py` and
+    `test/suites/23-verify-gate.test.js`, are copied here byte for byte.
 
-## Where it stands (24 Dec, 08:10 UTC): stage 4, the Claremont era, answered, rebuilt and checked, 95% done
+## Where it stands (26 Dec, 03:45 UTC): stage 4, the Claremont era, with the order check built in, 95% done
 
-**John answered all nine questions on 24 Dec** (Research-Repo `stage4-questions.md`).
-- **Kept:** S4-D1 to S4-D4, S4-D7, S4-D8 and S4-D9.
-- **Changed, now built in:**
-  - **S4-D5, "GCD's cover date".** GCD gives no month for either issue without one, so both stay out, listed with
-    GCD's record.
-  - **S4-D6, "From the next issue with one".** 6 more arcs have a blurb, from the arc's first issue with a synopsis.
-- **The pull request:** "Open it then (Recommended)", once T-X11 is merged and every gate is green.
-- **S4-D10, found after the answers and asked apart: "Mandatory, as v3 (Recommended)".** X-Factor #35, an Inferno
-  chapter X-Men lacked in v3, joined its run (S4-D7) and would have turned optional. A chapter that joins its run now
-  keeps the Mandatory its event gives its tie-ins, so it stays mandatory, as in v3 (592 mandatory, as in v3).
+**T-X11 is merged** (template PR ASIMKARD/Pull-List-template#29, merged 02:43 UTC on 26 Dec, template `main` at
+`a455653`). Its two files are copied here byte for byte: `tools/verify_gate.py` and
+`test/suites/23-verify-gate.test.js`.
 
-**The build, v4** (`7db33aeffe30`): 5,165 rows; 806 issues added (463 Essential, 343 Complete only), 0 removed; 162
-new arcs, 141 with a blurb. Every existing row keeps v3's order.
+**The order check (John, 26 Dec):** "Before you open the stage 4 PR, build in the Master Chat's order check (24 Dec,
+7 sources …). Check each against the sources yourself and cite them in each place (T6)." His eight orders are each
+checked against the seven sources (Research-Repo `order-check-stage4.md`, `scripts/order_check.py`) and built in:
+- **Rows (S4-D11, default):** 48 chapters X-Men lacked become rows, so each can read at its own date or a cited place:
+  38 of Secret Wars II at their own dates (item 1), X-Terminators #1–3, Daredevil #238, Captain America #339, Free
+  Comic Book Day 2022 and 2023, Eve of Judgment, the 2022 Gala Guide and The Hellfire Murder. Each keeps its id, so
+  saved marks carry over, and its view (18 Essential, 30 Complete only).
+- **11 cited places,** each quoting John's item and naming the sources that agree and disagree.
+- **Item 5:** Point One #1 (January 2012) replaces Marvel NOW! Point One #1 in Avengers vs. X-Men; the old id is in
+  `retiredIds`.
+- **Defaults John's words left open** (questions at the end of the stage): Daredevil #238 directly after Uncanny
+  X-Men #212 (S4-D12), the Gala Guide (2022) after X-Men: Hellfire Gala #1 (S4-D13), Free Comic Book Day 2023 after the
+  2023 gala (S4-D14), and the template's copy of the 10 changed event files after the merge (S4-D15).
+- **Standing rule for later stages:** "In each later stage, where 4+ of these sources agree on an order and none
+  disagrees, follow it with a cited place." (Research-Repo `PLAN.md`, the stages, step 2.)
+- Comic Book Herald refuses automated requests (403, 18 and 26 Dec) and is not tried any other way.
+
+**The build, v4** (`b25c99f85ddc`): 5,165 rows. The views' counts are unchanged: Essential 4,328, Complete 5,063,
+Mandatory 592. Two existing rows move, each to its cited place: New Mutants #73 and Dark Web #1.
 
 **The gates:**
-- `--check` is fresh. The upgrade proof from v1: 53 checks, 0 failed. The layout suite in Chromium: 752 assertions,
-  0 failed, 15 suites.
-- **The harness:** 2210 assertions, 1 failed, its own data against the verify gate's "shown as blocks" check.
-  **T-X11, template PR ASIMKARD/Pull-List-template#29** (`7e4d1fb`, CI green) answers it and waits for John. With
-  its two files: 2214, 0 failed, and the gate passes with 0 failures.
+- `--check` is fresh. The harness: 2214 assertions, 0 failed. The verify gate: 0 failures, 17 warnings.
+- The layout suite and the upgrade proof from v1 are running on this build; their counts go here when they finish.
 
-**Not committed here yet:** the stage 4 build, because CI would fail without T-X11. It rebuilds byte for byte from
-Research-Repo `claude/x-men-code-1` (the commands are below).
+**John's earlier answers (24 Dec)** stay built in: he kept S4-D1 to S4-D4 and S4-D7 to S4-D10, changed S4-D5 ("GCD's
+cover date") and S4-D6 ("From the next issue with one"), and chose "Open it then (Recommended)" for the pull request.
 
 ## Stage 3 live as v3 (23 Dec)
 
@@ -310,16 +320,18 @@ reaches `main` only through a pull request John merges.
 
 ## Where the next step begins
 
-**Stage 4 is answered, built and checked; it waits for T-X11.** What's left:
-1. **Template PR #29 (T-X11).** Once John merges it:
-   - copy `tools/verify_gate.py` and `test/suites/23-verify-gate.test.js` from template `main` here, byte for byte;
-   - rebuild (below) and commit the stage 4 build with them.
-2. **Then the stage 4 pull request**, which John asked for once every gate is green (24 Dec).
+**Stage 4 is built with the order check; it waits for its last two gates.** What's left:
+1. **The layout suite** on `b25c99f85ddc` (running in a scratch copy) and **the upgrade proof from v1**
+   (Research-Repo `scripts/upgrade_proof.js`, writing `proofs/upgrade-v1-stage4.json`). Record both counts here.
+2. **Then the stage 4 pull request** (John, 26 Dec: "Then open the PR"), and the end-of-stage form: S4-D11 to S4-D15.
+3. **After the merge:** every live file by hash (`scripts/live_verify.py`), the tag `v4`, and the template PR for the
+   changed event files if John keeps S4-D15's default.
 
 The rebuild, from Research-Repo `sessions/2026-12-16-x-men-1`:
+- `ORDER_CACHE=… python3 -I scripts/order_check.py` (only when a source page changes; it writes
+  `order-check-stage4.json`, which the build reads)
 - `GCD_OFFLINE=1 MDB_OFFLINE=1 python3 -I scripts/dates.py`
 - `XMEN_WORKBOOK=… GCD_OFFLINE=1 MDB_OFFLINE=1 python3 -I scripts/build_stage1.py /home/user/x-men`
-- `MDB_OFFLINE=1 python3 -I scripts/stage_blurbs.py claremont-era`, then `build_stage1.py` again
 - here: `git checkout origin/main -- data.js index.html sw.js`, then `python3 tools/build.py`
 
 **The first test:** `node test/run.js` (2214 expected), then `python3 tools/verify_gate.py`.
