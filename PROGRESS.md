@@ -21,7 +21,7 @@ approved plan and John's answers are Research-Repo `sessions/2026-12-16-x-men-1/
     the verify gate: a pair published apart isn't "shown as blocks"). Its two files, `tools/verify_gate.py` and
     `test/suites/23-verify-gate.test.js`, are copied here byte for byte.
 
-## Where it stands (26 Dec, 15:00 UTC): stage 4 live as v4; stage 5, The 90s, under way
+## Where it stands (26 Dec, 14:25 UTC): stage 4 live as v4; stage 5, The 90s, under way
 
 **Stage 4 is merged and live as v4.** John merged X-Men PR #3 (https://github.com/ASIMKARD/X-men/pull/3) at 13:28 UTC on
 26 Dec, as `c621429`.
@@ -37,7 +37,7 @@ approved plan and John's answers are Research-Repo `sessions/2026-12-16-x-men-1/
 - Template PR ASIMKARD/Pull-List-template#30 (the event masters) has template `main` merged in; it waits for John.
 - The branch `claude/x-men-code-1` restarted from `main` `c621429` for stage 5.
 
-**Stage 5, The 90s (26 Dec, 15:00 UTC): a trial build on Marvel Database's dates, every check green.** The rules are
+**Stage 5, The 90s (26 Dec, 14:25 UTC): a trial build on Marvel Database's dates, every check green.** The rules are
 the stage 4 ones (S4-D1 to S4-D10), the order check's ("where 4+ of these sources agree on an order and none disagrees,
 follow it with a cited place") and Repeated events rule 3. Research-Repo `README.md`, "Stage 5", has the counts.
 - **Rows** (Research-Repo `stage-rows.json`): 952 new issues, read from Marvel Database. 6 have a year alone there and on
