@@ -21,9 +21,32 @@ approved plan and John's answers are Research-Repo `sessions/2026-12-16-x-men-1/
     the verify gate: a pair published apart isn't "shown as blocks"). Its two files, `tools/verify_gate.py` and
     `test/suites/23-verify-gate.test.js`, are copied here byte for byte.
 
-## Where it stands (26 Dec, 10:49 UTC): stage 4, the Claremont era, with every answer of John's: pull request open, 97% done
+## Where it stands (26 Dec, 13:35 UTC): stage 4 live as v4; stage 5, The 90s, begun
 
-**The stage 4 pull request is ASIMKARD/X-men#3.** It waits for John's merge. Every stage 4 question is answered
+**Stage 4 is merged and live as v4.** John merged X-Men PR #3 (https://github.com/ASIMKARD/X-men/pull/3) at 13:28 UTC on
+26 Dec, as `c621429`.
+- The merge's tree is exactly that of `4d7071d`, the commit every gate and CI (runs 51937034618 and 51937038744, harness
+  2218 and layout 752, 0 failed) ran on.
+- `version-tag.yml` tagged it `v4` (build `4af21e9b2403`). `v1` stays at `663fe46`, John's rollback.
+- Every live file, by hash (Research-Repo `proofs/live-v4.json`): all 312 files GitHub Pages serves match their blob's
+  SHA-256; the two not served are the workflow files, which Pages never serves. The one file stage 4 removed,
+  `events/hellfire-gala.json`, is gone (404).
+- In Chromium the live page opens as v4, build `4af21e9b2403`; its worker controls the page, its only cache is
+  `x-men-4af21e9b2403`, and no script error is logged (`proofs/live-v4-page.json`, `scripts/live_page.js`).
+- `.github/workflows/harness.yml` equals template `main`'s byte for byte (T-X12, merged as template `49dc2f3`).
+- Template PR ASIMKARD/Pull-List-template#30 (the event masters) has template `main` merged in; it waits for John.
+- The branch `claude/x-men-code-1` restarted from `main` `c621429` for stage 5.
+
+**Stage 5, The 90s:** the plan (Research-Repo `plan-stage2.md`) lists 956 issues to add. The first step is their rows
+from Marvel Database (`scripts/stage_rows.py the-90s`), with the stage 4 rules: S4-D1's types, S4-D2's arc names, S4-D3's
+optional, S4-D4's released issues, S4-D5's GCD cover month, S4-D6's blurbs, S4-D7's chapters inside a run, S4-D9's own
+dates, S4-D10's Mandatory, the order check's rule ("where 4+ of these sources agree on an order and none disagrees,
+follow it with a cited place") and Repeated events rule 3 (a tagged book X-Men lacks, with one X-Men character, at its
+own date). Marvel Comics Presents #85 (S4-D8) and Marvel Holiday Special #1 (December 1991) are this stage's.
+
+## Stage 4 (26 Dec): the Claremont era, with every answer of John's; merged as v4
+
+**The stage 4 pull request was ASIMKARD/X-men#3,** merged on 26 Dec as `c621429`. Every stage 4 question is answered
 (Research-Repo `stage4-questions.md`). John's end-of-stage form (26 Dec):
 - **S4-D16, "Raise the limit to 180":** template PR ASIMKARD/Pull-List-template#31 (T-X12), CI's `timeout-minutes` 90 →
   180. This repo already has it, byte for byte from that PR's branch (`6bf7a51`): CI on `6f6dbbe` ran twice on the same
@@ -351,13 +374,13 @@ reaches `main` only through a pull request John merges.
 
 ## Where the next step begins
 
-**Stage 4 is built with every answer of John's (S4-D1 to S4-D18) and the Hellfire Gala in five, every gate has passed,
-and its pull request is open (ASIMKARD/X-men#3).** What's left:
-1. **John's merges:** ASIMKARD/X-men#3 (stage 4), and the template PRs ASIMKARD/Pull-List-template#30 (the event
-   masters) and #31 (T-X12, CI's limit).
-2. **After T-X12 is merged:** check that `.github/workflows/harness.yml` here equals template `main`'s byte for byte (it is
-   PR #31's copy; if John changes that PR, copy it again).
-3. **After X-Men #3 is merged:** every live file by hash (`scripts/live_verify.py`) and the tag `v4`.
+**Stage 4 is live as v4. Stage 5, The 90s, begins.** What's next:
+1. **The era's rows:** `python3 -I scripts/stage_rows.py the-90s` (Research-Repo `sessions/2026-12-16-x-men-1`), one
+   Marvel Database stream, 1 s apart. A new X-line volume with no type in `VOL_TYPE` stops it; each takes S4-D1's rule.
+2. **GCD** for the added issues' on-sale dates, one stream, 12 s apart, in runs that end cleanly.
+3. **The build** (`scripts/build_stage1.py`), the blurbs, the order check for 1991-2001, the reports, the gates, the
+   phone page, then the stage 5 pull request.
+4. **John's merge of template PR ASIMKARD/Pull-List-template#30.**
 
 The rebuild, from Research-Repo `sessions/2026-12-16-x-men-1`:
 - `ORDER_CACHE=… python3 -I scripts/order_check.py` (only when a source page changes; it writes
