@@ -4662,6 +4662,25 @@
    "seq": 1000
   },
   {
+   "issueId": "hellfire-gala-guide-2021-1",
+   "series": "Hellfire Gala Guide",
+   "vol": "2021",
+   "num": "1",
+   "title": "Hellfire Gala Guide (2021) #1",
+   "date": {
+    "cover": "2021-04",
+    "onsale": "2021-04-28",
+    "source": "Marvel Database, \"Hellfire Gala Guide Vol 1 1\" (rev 11316300, fetched 2026-12-18): cover April 2021; Marvel Database, \"Hellfire Gala Guide Vol 1 1\" (rev 11316300, fetched 2026-12-18): release date April 28, 2021; on sale 2021-04-28: one source (Marvel Database)"
+   },
+   "era": "krakoa-era",
+   "arc": "hellfire-gala-2021-tie-ins",
+   "place": {
+    "before": "marauders-2019-21",
+    "source": "John, 26 Dec, S4-D13: \"B, and the 2021 guide the same way: both came out about five weeks before their galas (Marvel Database: 28 Apr 2021 and 8 Jun 2022), and only Marvel Database lists them after.\" Hellfire Gala Guide (2021) #1 on sale 2021-04-28 (Marvel Database, \"Hellfire Gala Guide Vol 1 1\" (rev 11316300, fetched 2026-12-18): release date April 28, 2021); Marauders #21 on sale 2021-06-02 (Marvel Database, \"Marauders Vol 1 21\" (rev 11320241, fetched 2026-12-16): release date June 2, 2021; Grand Comics Database, \"Marauders (2019 series) #21\" (https://www.comics.org/issue/2227493/, fetched 2026-12-16): on sale 2021-06-02). John, 26 Dec (order check, item 7): \"Hellfire Gala: Gala Guide (2022), FCBD 2023 Avengers/X-Men and The Hellfire Murder each read with their own year's gala.\""
+   },
+   "seq": 1100
+  },
+  {
    "issueId": "way-of-x-2021-1",
    "series": "Way of X",
    "vol": "2021",
@@ -8497,10 +8516,10 @@
     "source": "Marvel Database, \"Hellfire Gala Guide Vol 2 1\" (rev 11316301, fetched 2026-12-18): cover June 2022; Marvel Database, \"Hellfire Gala Guide Vol 2 1\" (rev 11316301, fetched 2026-12-18): release date June 8, 2022; on sale 2022-06-08: one source (Marvel Database)"
    },
    "era": "krakoa-era",
-   "arc": "hellfire-gala-tie-ins",
+   "arc": "hellfire-gala-2022-tie-ins",
    "place": {
-    "after": "x-men-hellfire-gala-2022-1",
-    "source": "John, 26 Dec (order check, item 7): \"Hellfire Gala: Gala Guide (2022), FCBD 2023 Avengers/X-Men and The Hellfire Murder each read with their own year's gala.\" Checked against the seven sources: Hellfire Gala Guide (2022) #1 with X-Men: Hellfire Gala (2022) #1: 1 agrees (Marvel Database). Hellfire Gala Guide (2022) #1 after X-Men: Hellfire Gala (2022) #1: 1 agrees (Marvel Database). Hellfire Gala Guide (2022) #1 after X-Men: Hellfire Gala (2022) #1: 1 agrees (Marvel Database). Pages: Marvel Database, https://marvel.fandom.com/wiki/Hellfire_Gala?oldid=11073484 (revision 11073484). Comic Book Herald refuses automated requests (403, 18 and 26 Dec), not tried any other way; the other sources are silent. Each source's lines: Research-Repo, sessions/2026-12-16-x-men-1/order-check-stage4.json"
+    "before": "x-men-hellfire-gala-2022-1",
+    "source": "John, 26 Dec, S4-D13: \"B, and the 2021 guide the same way: both came out about five weeks before their galas (Marvel Database: 28 Apr 2021 and 8 Jun 2022), and only Marvel Database lists them after.\" Hellfire Gala Guide (2022) #1 on sale 2022-06-08 (Marvel Database, \"Hellfire Gala Guide Vol 2 1\" (rev 11316301, fetched 2026-12-18): release date June 8, 2022); X-Men: Hellfire Gala (2022) #1 on sale 2022-07-13 (Marvel Database, \"X-Men: Hellfire Gala Vol 1 1\" (rev 11339235, fetched 2026-12-16): release date July 13, 2022; Grand Comics Database, \"X-Men: Hellfire Gala (2022 series) #1\" (https://www.comics.org/issue/2418520/, fetched 2026-12-17): on sale 2022-07-13). John, 26 Dec (order check, item 7): \"Hellfire Gala: Gala Guide (2022), FCBD 2023 Avengers/X-Men and The Hellfire Murder each read with their own year's gala.\" Checked against the seven sources: Hellfire Gala Guide (2022) #1 with X-Men: Hellfire Gala (2022) #1: 1 agrees (Marvel Database). Hellfire Gala Guide (2022) #1 after X-Men: Hellfire Gala (2022) #1: 1 agrees (Marvel Database). Hellfire Gala Guide (2022) #1 after X-Men: Hellfire Gala (2022) #1: 1 agrees (Marvel Database). Pages: Marvel Database, https://marvel.fandom.com/wiki/Hellfire_Gala?oldid=11073484 (revision 11073484). Comic Book Herald refuses automated requests (403, 18 and 26 Dec), not tried any other way; the other sources are silent. Each source's lines: Research-Repo, sessions/2026-12-16-x-men-1/order-check-stage4.json"
    },
    "seq": 1400
   },
@@ -12041,7 +12060,7 @@
     ]
    },
    "era": "krakoa-era",
-   "arc": "hellfire-gala-tie-ins",
+   "arc": "hellfire-gala-2023-tie-ins",
    "place": {
     "after": "x-men-hellfire-gala-2023-2023-1",
     "source": "John, 26 Dec (order check, item 7): \"Hellfire Gala: Gala Guide (2022), FCBD 2023 Avengers/X-Men and The Hellfire Murder each read with their own year's gala.\" Checked against the seven sources: Free Comic Book Day 2023: Avengers/X-Men #1 with X-Men: Hellfire Gala 2023 #1: 4 agree (Comic Book Reading Orders, Comic Book Treasury, Marvel Guides, Marvel Database). Free Comic Book Day 2023: Avengers/X-Men #1 after X-Men: Hellfire Gala 2023 #1: 3 agree (Comic Book Reading Orders, Comic Book Treasury, Marvel Database), 1 disagrees (Marvel Guides). Free Comic Book Day 2023: Avengers/X-Men #1 after X-Men: Hellfire Gala 2023 #1: 3 agree (Comic Book Reading Orders, Comic Book Treasury, Marvel Database), 1 disagrees (Marvel Guides). Pages: Comic Book Reading Orders, https://comicbookreadingorders.com/marvel/events/x-men-krakoa-era-reading-order/ (fetched 2026-12-18); Comic Book Treasury, https://www.comicbooktreasury.com/x-men-reading-order-part-7/ (fetched 2026-12-26); Marvel Guides, https://marvelguides.com/fall-of-x-reading-order (fetched 2026-12-26); Marvel Database, https://marvel.fandom.com/wiki/Hellfire_Gala?oldid=11073484 (revision 11073484). Comic Book Herald refuses automated requests (403, 18 and 26 Dec), not tried any other way; the other sources are silent. Each source's lines: Research-Repo, sessions/2026-12-16-x-men-1/order-check-stage4.json"

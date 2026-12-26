@@ -7723,8 +7723,8 @@
    "year": "2017"
   },
   {
-   "id": "hellfire-gala-tie-ins",
-   "name": "Hellfire Gala: the tie-ins",
+   "id": "hellfire-gala-2021-tie-ins",
+   "name": "Hellfire Gala (2021): the tie-ins",
    "era": "krakoa-era",
    "strands": [
     "X-Men"
@@ -7733,6 +7733,42 @@
    "mo": "M",
    "tier": "Everything",
    "year": "2021"
+  },
+  {
+   "id": "hellfire-gala-2022-tie-ins",
+   "name": "Hellfire Gala (2022): the tie-ins",
+   "era": "krakoa-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "M",
+   "tier": "Everything",
+   "year": "2022"
+  },
+  {
+   "id": "hellfire-gala-2023-tie-ins",
+   "name": "Hellfire Gala (2023): the tie-ins",
+   "era": "krakoa-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "M",
+   "tier": "Everything",
+   "year": "2023"
+  },
+  {
+   "id": "hellfire-murder-2026",
+   "name": "The Hellfire Murder (2026)",
+   "era": "shadows-of-tomorrow",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "M",
+   "tier": "Everything",
+   "year": "2026"
   },
   {
    "id": "a-x-e-judgment-day-tie-ins",
@@ -7950,9 +7986,25 @@
    "era": "krakoa-era"
   },
   {
-   "id": "hellfire-gala",
+   "id": "hellfire-gala-2021",
    "era": "krakoa-era",
-   "arc": "hellfire-gala-tie-ins"
+   "arc": "hellfire-gala-2021-tie-ins"
+  },
+  {
+   "id": "hellfire-gala-2022",
+   "era": "krakoa-era"
+  },
+  {
+   "id": "hellfire-gala-2023",
+   "era": "krakoa-era"
+  },
+  {
+   "id": "hellfire-vigil-2025",
+   "era": "from-the-ashes"
+  },
+  {
+   "id": "hellfire-murder-2026",
+   "era": "shadows-of-tomorrow"
   },
   {
    "id": "inferno-2021",
