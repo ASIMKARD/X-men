@@ -28,7 +28,7 @@ approved plan and John's answers are Research-Repo `sessions/2026-12-16-x-men-1/
     `a7d32ee`; S5-D5, John: "T-X13, era by era (Recommended)"). Its one shared file, `test/layout/45-root.test.js`, is
     copied here byte for byte (27 Dec).
 
-## Where it stands (27 Dec, 09:46 UTC): stage 5 live as v5; T-X13 copied; stage 6 begun
+## Where it stands (27 Dec, 12:48 UTC): stage 5 live as v5; T-X13 copied; stage 6 built, every gate green
 
 **Stage 5 is merged and live as v5.** John merged X-Men PR #4 (https://github.com/ASIMKARD/X-men/pull/4) at 09:15 UTC on
 27 Dec, as `9c8746a`.
@@ -45,14 +45,45 @@ approved plan and John's answers are Research-Repo `sessions/2026-12-16-x-men-1/
 and size, and the whole list open once. On v5's data the layout suite ran 753 assertions, 0 failed (+1, T-X13's guard),
 in 22 minutes locally, against 48 before. The harness: 2218, 0 failed; `--check` fresh.
 
-**Stage 6, Morrison and the 2000s, begun** (worked through on defaults, asked together at its end):
-- **John's two order fixes (27 Dec)**, each a cited place, built on the branch and not yet committed here (Research-Repo
-  `order-fixes.md`): Daredevil #238 just before Uncanny X-Men #213 (in place of S4-D12's after #212), with Power Pack #27
-  (a chapter X-Men lacks) just before #212 in Mutant Massacre's order so #238 reads after it; Wolverine #147 just before
-  Cable #76. The two event files change with them (a template PR, S4-D15).
-- **The order rule's reading of the sources is corrected** (Research-Repo `scripts/order_rule.py`): Crushing Krisis's
-  list of each era's titles was read as an order, and Marvel Guides wasn't read. Rerun on the built eras, only Secret
-  Wars II's 5 pairs reach 4 agreeing with none against; S4's item 1 reads it at its own dates, so it stays (default).
+**Stage 6, Morrison and the 2000s (27 Dec): built on GCD's dates, every gate green; its pull request is opened for
+John.** Worked through on defaults (S6-D1 to S6-D7), asked together at the end of the stage. Research-Repo `README.md`,
+"Stage 6", has the counts.
+- **John's two order fixes (27 Dec)**, each a cited place (Research-Repo `order-fixes.md`):
+  - Daredevil #238 just before Uncanny X-Men #213, after Power Pack #27, Thor #374 and X-Factor #11 (in place of
+    S4-D12's after #212). Power Pack #27, a chapter X-Men lacks, moves to just before #212 in Mutant Massacre's order,
+    so #238 reads after it.
+  - Wolverine #147 just before Cable #76.
+  - Built as John gave them, with what each source reads next to his words. Crushing Krisis reads #238 just after #212,
+    then X-Factor #11; Comic Book Reading Orders and Marvel Database also read Wolverine #147 before Uncanny X-Men #377
+    (S6-D4, S6-D5).
+- **Rows:** 681 new issues, read from Marvel Database. The plan's 662; 11 from Repeated events rule 3 (the Marvel Holiday
+  Specials 2004-07, the 2005 Age of Apocalypse #1-6 and its one-shot); 8 event chapters that join a run (S4-D7: Uncanny
+  X-Men #462-468, X-Men Unlimited (2004) #13).
+  - Types by S5-D1's rule; where it leaves a choice, default S6-D1.
+  - S5-D4's B from here: a member counts only if they had joined by the book's cover month (Wikipedia's "List of X-Men
+    members"). S6-D2: the Age of Apocalypse's own X-Men count for its tag.
+- **Dates:** GCD's on-sale dates in three runs, the last after 7 volumes were placed by hand (Research-Repo
+  `gcd-series.json`).
+- **Blurbs:** 98 of the 185 new arcs; 87 have no synopsis on Marvel Database.
+- **The order rule** (Research-Repo `order-rule-morrison-and-the-2000s.md`):
+  - Its reading of the sources is corrected. Crushing Krisis is read from each era page's own order, page by page, and
+    Marvel Guides is read.
+  - Every order 4+ sources agree on with none against is kept by the build: 524 here. 10 House of M chapters X-Men
+    lacks move in the event's own order.
+  - Black Panther (2005) #7 and Captain America (2005) #10 can't be fitted to X-Men's own order and keep their place
+    (S6-D6).
+  - In the eras already built only Secret Wars II reaches 4 with none against; stage 4's item 1 keeps it at its own
+    dates (S6-D3).
+- **The build:** v6, build `bff518b5cd98`, 6781 rows (6679 checkable), 12 eras, 47 events.
+- **Gates:** `--check` fresh; harness 2218 assertions, 0 failed; layout suite 753 assertions, 0 failed (25 minutes locally); the verify gate passes (24 warnings); the
+  upgrade proof from v1 in Chromium, 53 checks, 0 failed (Research-Repo `proofs/upgrade-v1-stage6.json`).
+- **The event files** stage 6 changes (Mutant Massacre, Apocalypse: The Twelve, House of M, Decimation): a template PR
+  (S4-D15), on top of template PR #33.
+- **The phone page:** the artifact "X-Men stage 6: Morrison and the 2000s" (Research-Repo `phone6/`).
+
+**Where the next step begins:** John's merges: template #33, the stage 6 event-files PR, then X-Men's stage 6 PR. After
+the X-Men merge: every live file by hash and the tag `v6`. His answers to S6-D1 to S6-D7 are built last. Then stage 7, the
+Utopia era.
 
 ## Stage 5 (27 Dec): The 90s, with John's answers; merged as v5
 
@@ -438,14 +469,16 @@ reaches `main` only through a pull request John merges.
 
 ## Where the next step begins
 
-**Stage 6, Morrison and the 2000s, is under way** (the top of this file). Next: its rows (Research-Repo
-`scripts/repeated_events.py morrison-and-the-2000s`, then `scripts/stage_rows.py morrison-and-the-2000s`), GCD's dates,
-the build with John's order fixes, blurbs, the order rule, the reports, every gate, the phone page and its PR.
+**Stage 6, Morrison and the 2000s, is built and waits for John's merges** (the top of this file). After them: every live
+file by hash, the tag `v6`, John's answers to S6-D1 to S6-D7, then stage 7.
 
 The rebuild, from Research-Repo `sessions/2026-12-16-x-men-1`:
 - `ORDER_CACHE=… python3 -I scripts/order_check.py` (only when a source page changes; it writes
   `order-check-stage4.json`, which the build reads)
 - `python3 -I scripts/events_split.py` (only after `scripts/events.py`, which calls it too: the Hellfire Gala in five)
+- `ORDER_CACHE=… python3 -I scripts/order_fixes.py` (John's order fixes, 27 Dec: `order-fixes.json`, which the build reads)
+- `ORDER_CACHE=… python3 -I scripts/order_rule.py morrison-and-the-2000s /home/user/x-men` (the era's agreed orders, which
+  the build reads; a stage's era is added to `RULE_ERAS` in `scripts/build_stage1.py`)
 - `GCD_OFFLINE=1 MDB_OFFLINE=1 python3 -I scripts/dates.py`
 - `XMEN_WORKBOOK=… GCD_OFFLINE=1 MDB_OFFLINE=1 python3 -I scripts/build_stage1.py /home/user/x-men`
 - here: `git checkout origin/main -- data.js index.html sw.js`, then `python3 tools/build.py`
