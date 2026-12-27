@@ -20,10 +20,71 @@ approved plan and John's answers are Research-Repo `sessions/2026-12-16-x-men-1/
   - **`a455653`:** John merged template PR ASIMKARD/Pull-List-template#29 at 02:43 UTC on 26 Dec: T-X11 (`7e4d1fb`,
     the verify gate: a pair published apart isn't "shown as blocks"). Its two files, `tools/verify_gate.py` and
     `test/suites/23-verify-gate.test.js`, are copied here byte for byte.
+  - **`49dc2f3`:** template PR ASIMKARD/Pull-List-template#31 (T-X12, CI's limit 180 minutes), merged 26 Dec;
+    `.github/workflows/harness.yml` is the same bytes here.
+  - **`c8cd615`:** template PR ASIMKARD/Pull-List-template#30 (every event file stage 4 changed, and Hellfire
+    Gala in five), merged at 13:57 UTC on 26 Dec; its 57 event files are this repo's, byte for byte.
 
-## Where it stands (26 Dec, 10:49 UTC): stage 4, the Claremont era, with every answer of John's: pull request open, 97% done
+## Where it stands (27 Dec, 02:44 UTC): stage 4 live as v4; stage 5, The 90s, built with John's answers, its PR open
 
-**The stage 4 pull request is ASIMKARD/X-men#3.** It waits for John's merge. Every stage 4 question is answered
+**Stage 4 is merged and live as v4.** John merged X-Men PR #3 (https://github.com/ASIMKARD/X-men/pull/3) at 13:28 UTC on
+26 Dec, as `c621429`.
+- The merge's tree is exactly that of `4d7071d`, the commit every gate and CI (runs 51937034618 and 51937038744, harness
+  2218 and layout 752, 0 failed) ran on.
+- `version-tag.yml` tagged it `v4` (build `4af21e9b2403`). `v1` stays at `663fe46`, John's rollback.
+- Every live file, by hash (Research-Repo `proofs/live-v4.json`): all 312 files GitHub Pages serves match their blob's
+  SHA-256; the two not served are the workflow files, which Pages never serves. The one file stage 4 removed,
+  `events/hellfire-gala.json`, is gone (404).
+- In Chromium the live page opens as v4, build `4af21e9b2403`; its worker controls the page, its only cache is
+  `x-men-4af21e9b2403`, and no script error is logged (`proofs/live-v4-page.json`, `scripts/live_page.js`).
+- `.github/workflows/harness.yml` equals template `main`'s byte for byte (T-X12, merged as template `49dc2f3`).
+- John merged template PR ASIMKARD/Pull-List-template#30 (the event masters) at 13:57 UTC on 26 Dec, as template
+  `c8cd615`. All 57 of its `events/` files equal this repo's `main` byte for byte; every other shared file that
+  differs is X-Men's own (its data, docs, icons, manifest and the build's stamps).
+- The branch `claude/x-men-code-1` restarted from `main` `c621429` for stage 5.
+
+**Stage 5, The 90s (26–27 Dec): built on GCD's dates with John's answers of 27 Dec, every gate green; its pull request is
+ASIMKARD/X-men#4.** The rules are the
+stage 4 ones (S4-D1 to S4-D10), the order rule's ("where 4+ of these sources agree on an order and none disagrees, follow
+it with a cited place") and Repeated events rule 3. Research-Repo `README.md`, "Stage 5", has the counts.
+- **Rows** (Research-Repo `stage-rows.json`): 951 new issues, read from Marvel Database. 6 have a year alone there and on
+  GCD, so they are left out and listed. The types follow S4-D1 with the type X-Men gives books like them (default
+  S5-D1). Marvel Comics Presents #85 is built here, as S4-D8 carried it, and joins "Blood Hungry" (#85–92).
+- **Repeated events rule 3** adds 8: Marvel Swimsuit Special #1–4 and Marvel Holiday Special 1991, 1992, 1994 and 1996,
+  each with an X-Men member in a new story by Marvel Database's appearance lists (S5-D2, S5-D3). **S5-D4 (John, 27 Dec):
+  "S5-D4 Change answer to B Kepp firestar issue":** a book counts only through a member who had joined the X-Men by its
+  date, so Marvel Holiday Special 1993 (Spider-Man alone) is left out; 1992, the Firestar issue, is kept
+  (Research-Repo `scripts/repeated_events.py`, `LATE_ONLY`). Later stages apply B to every rule 3 book.
+- **Dates:** GCD's on-sale dates in four runs; 40 of the 45 90s volumes GCD's search missed are placed by hand
+  (Research-Repo `gcd-series.json`). 5 keep Marvel Database's dates alone.
+- **Wizard's half issues** (Wolverine, X-Men (1991) and Generation X #½) are numbers below 1, as #-1 and #0 already are
+  (Green Lantern's rule), so the per-series number check passes over them.
+- **Blurbs:** 161 of the 291 new arcs, 22 from the arc's first issue with a synopsis (S4-D6). 130 have no issue with a
+  story synopsis on Marvel Database, and are listed.
+- **The order rule** (Research-Repo `order-rule-the-90s.md`): 9 events, 689 pairs some source reads the other way, none
+  with 4 sources agreeing. 20 have 3 agreeing and none disagreeing; X-Men's order stays.
+- **The build:** v5, build `4bdc13faaa04`, 6108 rows (6006 checkable), 12 eras, 47 events.
+- **Gates:** `--check` fresh; harness 2218 assertions, 0 failed; layout suite 752 assertions, 0 failed (48 minutes locally); the verify gate passes (22
+  warnings); the upgrade proof from v1 in Chromium, 53 checks, 0 failed (Research-Repo `proofs/upgrade-v1-stage5.json`).
+- **Template PRs open, for John:**
+  - ASIMKARD/Pull-List-template#32, T-X13 (**S5-D5, John: "T-X13, era by era (Recommended)"**): 45-root checks the
+    list one era at a time, plus the whole list once. Stage 5's PR passed CI in 68 and 76 minutes (the trial build's
+    three runs at once: 114 to 140; v4's data: 47 to 70), 43 to 51 of them in that sweep (Research-Repo
+    `proofs/ci-time-stage5.json`). Its CI passed. This repo copies `test/layout/45-root.test.js` once it is merged.
+  - ASIMKARD/Pull-List-template#33: the seven event files stage 5 changes, byte for byte (S4-D15), updated for S5-D4
+    (`044ac14`).
+- **John's answers (27 Dec,** Research-Repo `stage5-questions.md`): S5-D1 "Like X-Men's (Recommended)"; S5-D2 "Complete
+  only (Recommended)"; S5-D3 "Member, cameo counts (Recommended)"; S5-D4 "S5-D4 Change answer to B Kepp firestar issue"
+  (built in, above); S5-D5 "T-X13, era by era (Recommended)".
+
+**Where the next step begins:** John's merges: X-Men #4, then template #32 (T-X13) and #33 (the event files). After the
+X-Men merge: every live file by hash and the tag `v5`. Once #32 is merged, copy `test/layout/45-root.test.js` here and
+record the template commit. Then stage 6, Morrison and the 2000s, where S5-D4's B applies to every rule 3 book: a member
+counts only if they had joined the X-Men by the book's date.
+
+## Stage 4 (26 Dec): the Claremont era, with every answer of John's; merged as v4
+
+**The stage 4 pull request was ASIMKARD/X-men#3,** merged on 26 Dec as `c621429`. Every stage 4 question is answered
 (Research-Repo `stage4-questions.md`). John's end-of-stage form (26 Dec):
 - **S4-D16, "Raise the limit to 180":** template PR ASIMKARD/Pull-List-template#31 (T-X12), CI's `timeout-minutes` 90 →
   180. This repo already has it, byte for byte from that PR's branch (`6bf7a51`): CI on `6f6dbbe` ran twice on the same
@@ -351,13 +412,8 @@ reaches `main` only through a pull request John merges.
 
 ## Where the next step begins
 
-**Stage 4 is built with every answer of John's (S4-D1 to S4-D18) and the Hellfire Gala in five, every gate has passed,
-and its pull request is open (ASIMKARD/X-men#3).** What's left:
-1. **John's merges:** ASIMKARD/X-men#3 (stage 4), and the template PRs ASIMKARD/Pull-List-template#30 (the event
-   masters) and #31 (T-X12, CI's limit).
-2. **After T-X12 is merged:** check that `.github/workflows/harness.yml` here equals template `main`'s byte for byte (it is
-   PR #31's copy; if John changes that PR, copy it again).
-3. **After X-Men #3 is merged:** every live file by hash (`scripts/live_verify.py`) and the tag `v4`.
+**Stage 5, The 90s, is built with John's answers and waits for his merge** (the top of this file). After it: every live
+file by hash, the tag `v5`, T-X13 copied once template #32 is merged, then stage 6.
 
 The rebuild, from Research-Repo `sessions/2026-12-16-x-men-1`:
 - `ORDER_CACHE=… python3 -I scripts/order_check.py` (only when a source page changes; it writes
