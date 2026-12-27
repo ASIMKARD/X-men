@@ -14916,7 +14916,11 @@
      "Paul Chadwick"
     ]
    },
-   "seq": 300
+   "seq": 300,
+   "place": {
+    "before": "alpha-flight-1983-28",
+    "source": "John, 27 Dec, S6-D3: \"The order rule\"; John, 26 Dec: \"In each later stage, where 4+ of these sources agree on an order and none disagrees, follow it with a cited place.\" Dazzler (1981) #40 before Alpha Flight (1983) #28: 4 agree (Comic Book Reading Orders, Comic Book Treasury, Marvel Guides, Marvel Database), none disagrees. Comic Book Reading Orders: https://comicbookreadingorders.com/marvel/events/secret-wars-ii-reading-order/ (fetched 2026-12-18). Comic Book Treasury: https://www.comicbooktreasury.com/secret-wars-ii-reading-order-marvel/ (fetched 2026-12-26). Marvel Guides: https://marvelguides.com/secret-wars-2-reading-order (fetched 2026-12-26). Marvel Database: Marvel Database, \"Secret Wars II\" (revision 10576671): its Part list."
+   }
   },
   {
    "issueId": "longshot-1985-3",
@@ -15478,7 +15482,11 @@
    },
    "era": "claremont-era",
    "arc": "secret-wars-ii-tie-ins",
-   "seq": 700
+   "seq": 700,
+   "place": {
+    "before": "doctor-strange-1974-74",
+    "source": "John, 27 Dec, S6-D3: \"The order rule\"; John, 26 Dec: \"In each later stage, where 4+ of these sources agree on an order and none disagrees, follow it with a cited place.\" Thing (1983) #30 before Doctor Strange (1974) #74: 4 agree (Comic Book Reading Orders, Comic Book Treasury, Marvel Guides, Marvel Database), none disagrees. Comic Book Reading Orders: https://comicbookreadingorders.com/marvel/events/secret-wars-ii-reading-order/ (fetched 2026-12-18). Comic Book Treasury: https://www.comicbooktreasury.com/secret-wars-ii-reading-order-marvel/ (fetched 2026-12-26). Marvel Guides: https://marvelguides.com/secret-wars-2-reading-order (fetched 2026-12-26). Marvel Database: Marvel Database, \"Secret Wars II\" (revision 10576671): its Part list."
+   }
   },
   {
    "issueId": "uncanny-x-men-1981-200",
@@ -16044,7 +16052,11 @@
    },
    "era": "claremont-era",
    "arc": "secret-wars-ii-tie-ins",
-   "seq": 1500
+   "seq": 1500,
+   "place": {
+    "before": "power-man-and-iron-fist-1981-121",
+    "source": "John, 27 Dec, S6-D3: \"The order rule\"; John, 26 Dec: \"In each later stage, where 4+ of these sources agree on an order and none disagrees, follow it with a cited place.\" Thor #363 before Power Man and Iron Fist (1981) #121: 4 agree (Comic Book Reading Orders, Comic Book Treasury, Marvel Guides, Marvel Database), none disagrees. Comic Book Reading Orders: https://comicbookreadingorders.com/marvel/events/secret-wars-ii-reading-order/ (fetched 2026-12-18). Comic Book Treasury: https://www.comicbooktreasury.com/secret-wars-ii-reading-order-marvel/ (fetched 2026-12-26). Marvel Guides: https://marvelguides.com/secret-wars-2-reading-order (fetched 2026-12-26). Marvel Database: Marvel Database, \"Secret Wars II\" (revision 10576671): its Part list."
+   }
   },
   {
    "issueId": "longshot-1985-6",
@@ -16429,7 +16441,11 @@
    },
    "era": "claremont-era",
    "arc": "secret-wars-ii-tie-ins",
-   "seq": 700
+   "seq": 700,
+   "place": {
+    "before": "avengers-1963-265",
+    "source": "John, 27 Dec, S6-D3: \"The order rule\"; John, 26 Dec: \"In each later stage, where 4+ of these sources agree on an order and none disagrees, follow it with a cited place.\" Amazing Spider-Man (1963) #274 before Avengers (1963) #265: 4 agree (Comic Book Reading Orders, Comic Book Treasury, Marvel Guides, Marvel Database), none disagrees. Comic Book Reading Orders: https://comicbookreadingorders.com/marvel/events/secret-wars-ii-reading-order/ (fetched 2026-12-18). Comic Book Treasury: https://www.comicbooktreasury.com/secret-wars-ii-reading-order-marvel/ (fetched 2026-12-26). Marvel Guides: https://marvelguides.com/secret-wars-2-reading-order (fetched 2026-12-26). Marvel Database: Marvel Database, \"Secret Wars II\" (revision 10576671): its Part list."
+   }
   },
   {
    "issueId": "x-factor-1986-2",

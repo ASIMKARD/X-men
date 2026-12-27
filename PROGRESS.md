@@ -45,8 +45,8 @@ approved plan and John's answers are Research-Repo `sessions/2026-12-16-x-men-1/
 and size, and the whole list open once. On v5's data the layout suite ran 753 assertions, 0 failed (+1, T-X13's guard),
 in 22 minutes locally, against 48 before. The harness: 2218, 0 failed; `--check` fresh.
 
-**Stage 6, Morrison and the 2000s (27 Dec): built on GCD's dates, every gate green; its pull request is opened for
-John.** Worked through on defaults (S6-D1 to S6-D7), asked together at the end of the stage. Research-Repo `README.md`,
+**Stage 6, Morrison and the 2000s (27 Dec): built on GCD's dates with John's answers of 27 Dec, every gate green; its
+pull request is ASIMKARD/X-men#5.** Worked through on defaults (S6-D1 to S6-D7), asked together at the end of the stage. Research-Repo `README.md`,
 "Stage 6", has the counts.
 - **John's two order fixes (27 Dec)**, each a cited place (Research-Repo `order-fixes.md`):
   - Daredevil #238 just before Uncanny X-Men #213, after Power Pack #27, Thor #374 and X-Factor #11 (in place of
@@ -74,16 +74,21 @@ John.** Worked through on defaults (S6-D1 to S6-D7), asked together at the end o
     (S6-D6).
   - In the eras already built only Secret Wars II reaches 4 with none against; stage 4's item 1 keeps it at its own
     dates (S6-D3).
-- **The build:** v6, build `bff518b5cd98`, 6781 rows (6679 checkable), 12 eras, 47 events.
-- **Gates:** `--check` fresh; harness 2218 assertions, 0 failed; layout suite 753 assertions, 0 failed (25 minutes locally); the verify gate passes (24 warnings); the
+- **John's answers (27 Dec,** Research-Repo `stage6-questions.md`): S6-D1 **"One-character books SOLO"** (X-Statix
+  Presents: Dead Girl and the five Weapon X: The Draft one-shots are SOLO); S6-D2 "Yes, for its tag (Recommended)"; S6-D3
+  **"The order rule"** (it wins over stage 4's item 1: Dazzler #40, The Thing #30, Thor #363 and Amazing Spider-Man #274
+  take cited places in Secret Wars II, and the order rule covers the Claremont era and the 90s too); S6-D4 "As you gave
+  it (Recommended)"; S6-D5 "Before Cable #76 (Recommended)"; S6-D6 "Keep their place (Recommended)"; S6-D7
+  "Research-Repo and PR (Recommended)".
+- **The build:** v6, build `cf60c2db6937`, 6781 rows (6679 checkable), 12 eras, 47 events.
+- **Gates:** `--check` fresh; harness 2218 assertions, 0 failed; layout suite 753 assertions, 0 failed (27 minutes locally); the verify gate passes (24 warnings); the
   upgrade proof from v1 in Chromium, 53 checks, 0 failed (Research-Repo `proofs/upgrade-v1-stage6.json`).
-- **The event files** stage 6 changes (Mutant Massacre, Apocalypse: The Twelve, House of M, Decimation): a template PR
-  (S4-D15), on top of template PR #33.
+- **The event files** stage 6 changes (Mutant Massacre, Apocalypse: The Twelve, House of M, Decimation, Secret Wars II):
+  template PR ASIMKARD/Pull-List-template#34 (S4-D15), on top of #33.
 - **The phone page:** the artifact "X-Men stage 6: Morrison and the 2000s" (Research-Repo `phone6/`).
 
 **Where the next step begins:** John's merges: template #33, the stage 6 event-files PR, then X-Men's stage 6 PR. After
-the X-Men merge: every live file by hash and the tag `v6`. His answers to S6-D1 to S6-D7 are built last. Then stage 7, the
-Utopia era.
+the X-Men merge: every live file by hash and the tag `v6`. Then stage 7, the Utopia era.
 
 ## Stage 5 (27 Dec): The 90s, with John's answers; merged as v5
 
@@ -469,8 +474,8 @@ reaches `main` only through a pull request John merges.
 
 ## Where the next step begins
 
-**Stage 6, Morrison and the 2000s, is built and waits for John's merges** (the top of this file). After them: every live
-file by hash, the tag `v6`, John's answers to S6-D1 to S6-D7, then stage 7.
+**Stage 6, Morrison and the 2000s, is built with John's answers and waits for his merges** (the top of this file). After
+them: every live file by hash, the tag `v6`, then stage 7, the Utopia era (add `utopia-era` to `RULE_ERAS`).
 
 The rebuild, from Research-Repo `sessions/2026-12-16-x-men-1`:
 - `ORDER_CACHE=… python3 -I scripts/order_check.py` (only when a source page changes; it writes
