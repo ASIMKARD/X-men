@@ -2533,7 +2533,7 @@
    "date": {
     "cover": "1991-12",
     "onsale": "1991-11-19",
-    "source": "Marvel Database, \"Marvel Holiday Special Vol 1 1\" (rev 11161592, fetched 2026-12-26): cover December 1991; Marvel Database, \"Marvel Holiday Special Vol 1 1\" (rev 11161592, fetched 2026-12-26): release date November 19, 1991; on sale 1991-11-19: one source (Marvel Database)"
+    "source": "Marvel Database, \"Marvel Holiday Special Vol 1 1\" (rev 11161592, fetched 2026-12-27): cover December 1991; Marvel Database, \"Marvel Holiday Special Vol 1 1\" (rev 11161592, fetched 2026-12-27): release date November 19, 1991; on sale 1991-11-19: one source (Marvel Database)"
    },
    "credits": {
     "writers": [
@@ -4292,7 +4292,7 @@
    "date": {
     "cover": "1992-06",
     "onsale": "1992-06-23",
-    "source": "Marvel Database, \"Marvel Swimsuit Special Vol 1 1\" (rev 11277418, fetched 2026-12-26): cover June 1992; Marvel Database, \"Marvel Swimsuit Special Vol 1 1\" (rev 11277418, fetched 2026-12-26): release date June 23, 1992; Grand Comics Database, \"Marvel Swimsuit Special (1992 series) #1\" (https://www.comics.org/issue/2570702/, fetched 2026-12-26): on sale 1992-06-23; on sale 1992-06-23: both sources agree"
+    "source": "Marvel Database, \"Marvel Swimsuit Special Vol 1 1\" (rev 11277418, fetched 2026-12-27): cover June 1992; Marvel Database, \"Marvel Swimsuit Special Vol 1 1\" (rev 11277418, fetched 2026-12-27): release date June 23, 1992; Grand Comics Database, \"Marvel Swimsuit Special (1992 series) #1\" (https://www.comics.org/issue/2570702/, fetched 2026-12-26): on sale 1992-06-23; on sale 1992-06-23: both sources agree"
    },
    "credits": {
     "writers": [
@@ -6332,11 +6332,11 @@
    "num": "1992",
    "title": "Marvel Holiday Special #1992",
    "era": "the-90s",
-   "arc": "marvel-holiday-special-1992-1994",
+   "arc": "marvel-holiday-special-1992",
    "date": {
     "cover": "1993-01",
     "onsale": "1992-11-10",
-    "source": "Marvel Database, \"Marvel Holiday Special Vol 1 1992\" (rev 11009148, fetched 2026-12-26): cover January 1993; Marvel Database, \"Marvel Holiday Special Vol 1 1992\" (rev 11009148, fetched 2026-12-26): release date November 10, 1992; on sale 1992-11-10: one source (Marvel Database)"
+    "source": "Marvel Database, \"Marvel Holiday Special Vol 1 1992\" (rev 11009148, fetched 2026-12-27): cover January 1993; Marvel Database, \"Marvel Holiday Special Vol 1 1992\" (rev 11009148, fetched 2026-12-27): release date November 10, 1992; on sale 1992-11-10: one source (Marvel Database)"
    },
    "credits": {
     "writers": [
@@ -6377,7 +6377,7 @@
    "date": {
     "cover": "1993-01",
     "onsale": "1993-06-22",
-    "source": "Marvel Database, \"Marvel Swimsuit Special Vol 1 2\" (rev 10782184, fetched 2026-12-26): cover Jan 1993; Marvel Database, \"Marvel Swimsuit Special Vol 1 2\" (rev 10782184, fetched 2026-12-26): release date June 22, 1993; Grand Comics Database, \"Marvel Swimsuit Special (1992 series) #2\" (https://www.comics.org/issue/2570703/, fetched 2026-12-26): on sale 1993-06-22; on sale 1993-06-22: both sources agree"
+    "source": "Marvel Database, \"Marvel Swimsuit Special Vol 1 2\" (rev 10782184, fetched 2026-12-27): cover Jan 1993; Marvel Database, \"Marvel Swimsuit Special Vol 1 2\" (rev 10782184, fetched 2026-12-27): release date June 22, 1993; Grand Comics Database, \"Marvel Swimsuit Special (1992 series) #2\" (https://www.comics.org/issue/2570703/, fetched 2026-12-26): on sale 1993-06-22; on sale 1993-06-22: both sources agree"
    },
    "credits": {
     "writers": [
@@ -10519,43 +10519,7 @@
    "complete": {
     "source": "John, 21 Dec: every issue from another hero's book added as an extra is Complete only (T-X9); Form 3 Q4: Every other first appearance the research finds"
    },
-   "seq": 1400
-  },
-  {
-   "issueId": "marvel-holiday-special-1991-1993",
-   "series": "Marvel Holiday Special",
-   "vol": "1991",
-   "num": "1993",
-   "title": "Marvel Holiday Special #1993",
-   "era": "the-90s",
-   "arc": "marvel-holiday-special-1992-1994",
-   "date": {
-    "cover": "1994-01",
-    "onsale": "1993-11-16",
-    "source": "Marvel Database, \"Marvel Holiday Special Vol 1 1993\" (rev 11009149, fetched 2026-12-26): cover January 1994; Marvel Database, \"Marvel Holiday Special Vol 1 1993\" (rev 11009149, fetched 2026-12-26): release date November 16, 1993; on sale 1993-11-16: one source (Marvel Database)"
-   },
-   "credits": {
-    "writers": [
-     "Steven Grant",
-     "Howard Chaykin",
-     "Barry Dutter",
-     "Scott Lobdell",
-     "Ann Nocenti",
-     "Peter David"
-    ],
-    "artists": [
-     "Pat Broderick",
-     "Howard Chaykin",
-     "Marie Severin",
-     "Dennis Jensen",
-     "Tom Grindberg",
-     "Ron Lim"
-    ]
-   },
-   "complete": {
-    "source": "John, 21 Dec: every issue from another hero's book added as an extra is Complete only (default S5-D2: a tagged Marvel-wide special is such a book) (T-X9); John, 26 Dec (Repeated events, rule 3): a tagged book X-Men lacks, with an X-Men member in a new story (repeated-events.json): Holiday Specials"
-   },
-   "seq": 900
+   "seq": 1300
   },
   {
    "issueId": "marvel-swimsuit-special-1992-3",
@@ -10568,7 +10532,7 @@
    "date": {
     "cover": "1994-01",
     "onsale": "1994-06-21",
-    "source": "Marvel Database, \"Marvel Swimsuit Special Vol 1 3\" (rev 10111709, fetched 2026-12-26): cover January 1994; Marvel Database, \"Marvel Swimsuit Special Vol 1 3\" (rev 10111709, fetched 2026-12-26): release date June 21, 1994; on sale 1994-06-21: one source (Marvel Database)"
+    "source": "Marvel Database, \"Marvel Swimsuit Special Vol 1 3\" (rev 10111709, fetched 2026-12-27): cover January 1994; Marvel Database, \"Marvel Swimsuit Special Vol 1 3\" (rev 10111709, fetched 2026-12-27): release date June 21, 1994; on sale 1994-06-21: one source (Marvel Database)"
    },
    "credits": {
     "artists": [
@@ -10623,7 +10587,7 @@
    "complete": {
     "source": "John, 21 Dec: every issue from another hero's book added as an extra is Complete only (default S5-D2: a tagged Marvel-wide special is such a book) (T-X9); John, 26 Dec (Repeated events, rule 3): a tagged book X-Men lacks, with an X-Men member in a new story (repeated-events.json): Swimsuit Specials"
    },
-   "seq": 1300
+   "seq": 1200
   },
   {
    "issueId": "new-warriors-1990-43",
@@ -10650,7 +10614,7 @@
    "complete": {
     "source": "John, 21 Dec: every issue from another hero's book added as an extra is Complete only (by the same rule, S3-D1) (T-X9); Form 3 Q6: Firestar (1986) and the New Warriors (1990-96)"
    },
-   "seq": 1100
+   "seq": 1000
   },
   {
    "issueId": "x-men-1991-28",
@@ -10673,7 +10637,7 @@
      "Andy Kubert"
     ]
    },
-   "seq": 1000
+   "seq": 900
   },
   {
    "issueId": "real-heroes-1994-1",
@@ -10698,7 +10662,7 @@
    "complete": {
     "source": "John, 21 Dec: every issue from another hero's book added as an extra is Complete only (T-X9); Form 4 Q3: Major guest stories (not cameos) for each of your 31 characters, as the research finds them"
    },
-   "seq": 1500
+   "seq": 1400
   },
   {
    "issueId": "x-force-1991-30",
@@ -10721,7 +10685,7 @@
      "Tony Daniel"
     ]
    },
-   "seq": 1200
+   "seq": 1100
   },
   {
    "issueId": "real-heroes-1994-2",
@@ -10746,7 +10710,7 @@
    "complete": {
     "source": "John, 21 Dec: every issue from another hero's book added as an extra is Complete only (T-X9); Form 4 Q3: Major guest stories (not cameos) for each of your 31 characters, as the research finds them"
    },
-   "seq": 1600
+   "seq": 1500
   },
   {
    "issueId": "wolverine-the-nuke-hunters-1994-4",
@@ -10768,7 +10732,7 @@
      "Dan Day"
     ]
    },
-   "seq": 1700
+   "seq": 1600
   },
   {
    "issueId": "cable-1993-8",
@@ -14346,11 +14310,11 @@
    "num": "1994",
    "title": "Marvel Holiday Special #1994",
    "era": "the-90s",
-   "arc": "marvel-holiday-special-1992-1994",
+   "arc": "marvel-holiday-special-1994",
    "date": {
     "cover": "1994-12",
     "onsale": "1994-11-15",
-    "source": "Marvel Database, \"Marvel Holiday Special Vol 1 1994\" (rev 10688992, fetched 2026-12-26): cover December 1994; Marvel Database, \"Marvel Holiday Special Vol 1 1994\" (rev 10688992, fetched 2026-12-26): release date November 15, 1994; on sale 1994-11-15: one source (Marvel Database)"
+    "source": "Marvel Database, \"Marvel Holiday Special Vol 1 1994\" (rev 10688992, fetched 2026-12-27): cover December 1994; Marvel Database, \"Marvel Holiday Special Vol 1 1994\" (rev 10688992, fetched 2026-12-27): release date November 15, 1994; on sale 1994-11-15: one source (Marvel Database)"
    },
    "credits": {
     "writers": [
@@ -16791,7 +16755,7 @@
    "date": {
     "cover": "1995-12",
     "onsale": "1995-09-07",
-    "source": "Marvel Database, \"Marvel Swimsuit Special Vol 1 4\" (rev 11278488, fetched 2026-12-26): cover December 1995; Marvel Database, \"Marvel Swimsuit Special Vol 1 4\" (rev 11278488, fetched 2026-12-26): release date September 7, 1995; Grand Comics Database, \"Marvel Swimsuit Special (1992 series) #4\" (https://www.comics.org/issue/2570705/, fetched 2026-12-26): on sale 1995-09-07; on sale 1995-09-07: both sources agree"
+    "source": "Marvel Database, \"Marvel Swimsuit Special Vol 1 4\" (rev 11278488, fetched 2026-12-27): cover December 1995; Marvel Database, \"Marvel Swimsuit Special Vol 1 4\" (rev 11278488, fetched 2026-12-27): release date September 7, 1995; Grand Comics Database, \"Marvel Swimsuit Special (1992 series) #4\" (https://www.comics.org/issue/2570705/, fetched 2026-12-26): on sale 1995-09-07; on sale 1995-09-07: both sources agree"
    },
    "credits": {
     "writers": [
@@ -22036,7 +22000,7 @@
    "date": {
     "cover": "1996-12",
     "onsale": "1996-12-04",
-    "source": "Marvel Database, \"Marvel Holiday Special Vol 1 1996\" (rev 11009150, fetched 2026-12-26): cover December 1996; Marvel Database, \"Marvel Holiday Special Vol 1 1996\" (rev 11009150, fetched 2026-12-26): release date December 4, 1996; on sale 1996-12-04: one source (Marvel Database)"
+    "source": "Marvel Database, \"Marvel Holiday Special Vol 1 1996\" (rev 11009150, fetched 2026-12-27): cover December 1996; Marvel Database, \"Marvel Holiday Special Vol 1 1996\" (rev 11009150, fetched 2026-12-27): release date December 4, 1996; on sale 1996-12-04: one source (Marvel Database)"
    },
    "credits": {
     "writers": [

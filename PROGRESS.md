@@ -25,7 +25,7 @@ approved plan and John's answers are Research-Repo `sessions/2026-12-16-x-men-1/
   - **`c8cd615`:** template PR ASIMKARD/Pull-List-template#30 (every event file stage 4 changed, and Hellfire
     Gala in five), merged at 13:57 UTC on 26 Dec; its 57 event files are this repo's, byte for byte.
 
-## Where it stands (26 Dec, 20:25 UTC): stage 4 live as v4; stage 5, The 90s, built, its PR open
+## Where it stands (27 Dec, 02:44 UTC): stage 4 live as v4; stage 5, The 90s, built with John's answers, its PR open
 
 **Stage 4 is merged and live as v4.** John merged X-Men PR #3 (https://github.com/ASIMKARD/X-men/pull/3) at 13:28 UTC on
 26 Dec, as `c621429`.
@@ -43,37 +43,44 @@ approved plan and John's answers are Research-Repo `sessions/2026-12-16-x-men-1/
   differs is X-Men's own (its data, docs, icons, manifest and the build's stamps).
 - The branch `claude/x-men-code-1` restarted from `main` `c621429` for stage 5.
 
-**Stage 5, The 90s (26 Dec): built on GCD's dates, every gate green; its pull request is ASIMKARD/X-men#4.** The rules are the
+**Stage 5, The 90s (26–27 Dec): built on GCD's dates with John's answers of 27 Dec, every gate green; its pull request is
+ASIMKARD/X-men#4.** The rules are the
 stage 4 ones (S4-D1 to S4-D10), the order rule's ("where 4+ of these sources agree on an order and none disagrees, follow
 it with a cited place") and Repeated events rule 3. Research-Repo `README.md`, "Stage 5", has the counts.
-- **Rows** (Research-Repo `stage-rows.json`): 952 new issues, read from Marvel Database. 6 have a year alone there and on
+- **Rows** (Research-Repo `stage-rows.json`): 951 new issues, read from Marvel Database. 6 have a year alone there and on
   GCD, so they are left out and listed. The types follow S4-D1 with the type X-Men gives books like them (default
   S5-D1). Marvel Comics Presents #85 is built here, as S4-D8 carried it, and joins "Blood Hungry" (#85–92).
-- **Repeated events rule 3** adds 9: Marvel Swimsuit Special #1–4 and Marvel Holiday Special 1991–94 and 1996, each with an
-  X-Men member in a new story by Marvel Database's appearance lists (defaults S5-D2, S5-D3, S5-D4).
+- **Repeated events rule 3** adds 8: Marvel Swimsuit Special #1–4 and Marvel Holiday Special 1991, 1992, 1994 and 1996,
+  each with an X-Men member in a new story by Marvel Database's appearance lists (S5-D2, S5-D3). **S5-D4 (John, 27 Dec):
+  "S5-D4 Change answer to B Kepp firestar issue":** a book counts only through a member who had joined the X-Men by its
+  date, so Marvel Holiday Special 1993 (Spider-Man alone) is left out; 1992, the Firestar issue, is kept
+  (Research-Repo `scripts/repeated_events.py`, `LATE_ONLY`). Later stages apply B to every rule 3 book.
 - **Dates:** GCD's on-sale dates in four runs; 40 of the 45 90s volumes GCD's search missed are placed by hand
   (Research-Repo `gcd-series.json`). 5 keep Marvel Database's dates alone.
 - **Wizard's half issues** (Wolverine, X-Men (1991) and Generation X #½) are numbers below 1, as #-1 and #0 already are
   (Green Lantern's rule), so the per-series number check passes over them.
-- **Blurbs:** 161 of the 290 new arcs, 22 from the arc's first issue with a synopsis (S4-D6). 129 have no issue with a
+- **Blurbs:** 161 of the 291 new arcs, 22 from the arc's first issue with a synopsis (S4-D6). 130 have no issue with a
   story synopsis on Marvel Database, and are listed.
 - **The order rule** (Research-Repo `order-rule-the-90s.md`): 9 events, 689 pairs some source reads the other way, none
   with 4 sources agreeing. 20 have 3 agreeing and none disagreeing; X-Men's order stays.
-- **The build:** v5, build `9d64b18a9f78`, 6109 rows (6007 checkable), 12 eras, 47 events.
-- **Gates:** `--check` fresh; harness 2218 assertions, 0 failed; layout suite 752 assertions, 0 failed (68 minutes locally); the verify gate passes (22
+- **The build:** v5, build `4bdc13faaa04`, 6108 rows (6006 checkable), 12 eras, 47 events.
+- **Gates:** `--check` fresh; harness 2218 assertions, 0 failed; layout suite 752 assertions, 0 failed (48 minutes locally); the verify gate passes (22
   warnings); the upgrade proof from v1 in Chromium, 53 checks, 0 failed (Research-Repo `proofs/upgrade-v1-stage5.json`).
 - **Template PRs open, for John:**
-  - ASIMKARD/Pull-List-template#32, T-X13 (S5-D5's default): 45-root checks the list one era at a time, plus the whole
-    list once. On the trial build CI's layout suite took 114 to 140 of the job's 180 minutes in three runs (v4's data:
-    47 to 70), 90 to 107 of them in that sweep (Research-Repo `proofs/ci-time-stage5.json`). Its CI passed. This repo copies `test/layout/45-root.test.js` once it is merged.
-  - ASIMKARD/Pull-List-template#33: the seven event files stage 5 changes, byte for byte (S4-D15).
-- **Questions** (Research-Repo `stage5-questions.md`), asked together with the default used for each: S5-D1 the 90s'
-  types; S5-D2 rule 3's books EVENT, optional, Complete only; S5-D3 a cameo counts, a mention doesn't; S5-D4 keep Marvel
-  Holiday Special 1992 and 1993; S5-D5 T-X13.
+  - ASIMKARD/Pull-List-template#32, T-X13 (**S5-D5, John: "T-X13, era by era (Recommended)"**): 45-root checks the
+    list one era at a time, plus the whole list once. Stage 5's PR passed CI in 68 and 76 minutes (the trial build's
+    three runs at once: 114 to 140; v4's data: 47 to 70), 43 to 51 of them in that sweep (Research-Repo
+    `proofs/ci-time-stage5.json`). Its CI passed. This repo copies `test/layout/45-root.test.js` once it is merged.
+  - ASIMKARD/Pull-List-template#33: the seven event files stage 5 changes, byte for byte (S4-D15), updated for S5-D4
+    (`044ac14`).
+- **John's answers (27 Dec,** Research-Repo `stage5-questions.md`): S5-D1 "Like X-Men's (Recommended)"; S5-D2 "Complete
+  only (Recommended)"; S5-D3 "Member, cameo counts (Recommended)"; S5-D4 "S5-D4 Change answer to B Kepp firestar issue"
+  (built in, above); S5-D5 "T-X13, era by era (Recommended)".
 
-**Where the next step begins:** John's answers to S5-D1–S5-D5 and his merges. A changed answer is rebuilt from
-Research-Repo `scripts/build_stage1.py` (S5-D1: `VOL_TYPE_90S`; S5-D2 and S5-D3: `scripts/repeated_events.py`), then every
-gate again. After the merge: every live file by hash and the tag `v5`. Then stage 6, Morrison and the 2000s.
+**Where the next step begins:** John's merges: X-Men #4, then template #32 (T-X13) and #33 (the event files). After the
+X-Men merge: every live file by hash and the tag `v5`. Once #32 is merged, copy `test/layout/45-root.test.js` here and
+record the template commit. Then stage 6, Morrison and the 2000s, where S5-D4's B applies to every rule 3 book: a member
+counts only if they had joined the X-Men by the book's date.
 
 ## Stage 4 (26 Dec): the Claremont era, with every answer of John's; merged as v4
 
@@ -405,16 +412,8 @@ reaches `main` only through a pull request John merges.
 
 ## Where the next step begins
 
-**Stage 5, The 90s, is under way:** its rows, Repeated events rule 3, the blurbs, the order rule and a trial build are
-done (the top of this file). What's next:
-1. **GCD** for the added issues' on-sale dates (Research-Repo `scripts/gcd_dates.py`), one stream, 12 s apart, in
-   110-minute runs that end cleanly (exit 3: run it again). Then `scripts/gcd_find.py` for any volume GCD's search
-   missed (`GCD_FIND_STAGE=5`).
-2. **`dates.py` and the build** (below), then `stage_blurbs.py the-90s /home/user/x-men`, `order_rule.py the-90s`, the
-   reports, `stage5_questions.py`, the gates, the upgrade proof and the phone page; then the stage 5 pull request and
-   the end-of-stage form (S5-D1 to S5-D4).
-3. **The event files stage 5 changes** go to the template as their own PR (S4-D15): Age of Apocalypse, Apocalypse: The
-   Twelve, Legion Quest, Magneto War, Onslaught, Secret Wars (2015) and X-Cutioner's Song.
+**Stage 5, The 90s, is built with John's answers and waits for his merge** (the top of this file). After it: every live
+file by hash, the tag `v5`, T-X13 copied once template #32 is merged, then stage 6.
 
 The rebuild, from Research-Repo `sessions/2026-12-16-x-men-1`:
 - `ORDER_CACHE=… python3 -I scripts/order_check.py` (only when a source page changes; it writes

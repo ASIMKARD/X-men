@@ -8996,8 +8996,8 @@
    "year": "1991"
   },
   {
-   "id": "marvel-holiday-special-1992-1994",
-   "name": "Marvel Holiday Special #1992–1994",
+   "id": "marvel-holiday-special-1992",
+   "name": "Marvel Holiday Special #1992",
    "era": "the-90s",
    "strands": [
     "X-Men"
@@ -9006,6 +9006,18 @@
    "mo": "O",
    "tier": "Everything",
    "year": "1993"
+  },
+  {
+   "id": "marvel-holiday-special-1994",
+   "name": "Marvel Holiday Special #1994",
+   "era": "the-90s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "1994"
   },
   {
    "id": "marvel-holiday-special-1996",
