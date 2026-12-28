@@ -1594,7 +1594,7 @@
     ],
     "artists": [
      "Ben Oliver",
-     "Jerome Opena"
+     "Jerome Opeña"
     ]
    },
    "seq": 200
@@ -4451,7 +4451,7 @@
      "Gregg Hurwitz"
     ],
     "artists": [
-     "Jerome Opena"
+     "Jerome Opeña"
     ]
    },
    "seq": 800
@@ -8453,7 +8453,7 @@
      "Brian Reed"
     ],
     "artists": [
-     "Sergio Arino"
+     "Sergio Ariño"
     ]
    },
    "complete": {
@@ -9245,6 +9245,7 @@
      "Alan Davis"
     ]
    },
+   "type": "EVENT",
    "seq": 1200
   },
   {
@@ -11884,7 +11885,7 @@
     "artists": [
      "Paco Medina",
      "David Lapham",
-     "Jerome Opena",
+     "Jerome Opeña",
      "Denys Cowan",
      "Peter Bagge",
      "Howard Chaykin",
@@ -14281,7 +14282,7 @@
      "Rick Remender"
     ],
     "artists": [
-     "Jerome Opena"
+     "Jerome Opeña"
     ]
    },
    "legacy": {
@@ -14421,7 +14422,7 @@
      "Rick Remender"
     ],
     "artists": [
-     "Jerome Opena"
+     "Jerome Opeña"
     ]
    },
    "legacy": {
@@ -14560,7 +14561,7 @@
      "Rick Remender"
     ],
     "artists": [
-     "Jerome Opena"
+     "Jerome Opeña"
     ]
    },
    "legacy": {
@@ -14730,7 +14731,7 @@
      "Rick Remender"
     ],
     "artists": [
-     "Jerome Opena"
+     "Jerome Opeña"
     ]
    },
    "note": "Fantomex executes a child Apocalypse",
@@ -15981,7 +15982,7 @@
      "Rick Remender"
     ],
     "artists": [
-     "Jerome Opena"
+     "Jerome Opeña"
     ]
    },
    "legacy": {
@@ -16008,7 +16009,7 @@
      "Rick Remender"
     ],
     "artists": [
-     "Jerome Opena"
+     "Jerome Opeña"
     ]
    },
    "legacy": {
@@ -16175,7 +16176,7 @@
      "Rick Remender"
     ],
     "artists": [
-     "Jerome Opena"
+     "Jerome Opeña"
     ]
    },
    "legacy": {
@@ -16202,7 +16203,7 @@
      "Rick Remender"
     ],
     "artists": [
-     "Jerome Opena"
+     "Jerome Opeña"
     ]
    },
    "legacy": {
@@ -16397,7 +16398,7 @@
      "Rick Remender"
     ],
     "artists": [
-     "Jerome Opena",
+     "Jerome Opeña",
      "Esad Ribić"
     ]
    },
@@ -21125,7 +21126,7 @@
      "Skottie Young"
     ],
     "artists": [
-     "Ramon Perez"
+     "Ramón Pérez"
     ]
    },
    "flags": [
@@ -22504,7 +22505,7 @@
     ],
     "artists": [
      "Carlos Rodriguez",
-     "Sergio Arino",
+     "Sergio Ariño",
      "Antonio Fuso"
     ]
    },
@@ -22631,7 +22632,7 @@
      "Roland Boschi"
     ]
    },
-   "type": "EVENT",
+   "type": "SOLO",
    "seq": 200
   },
   {
@@ -22793,7 +22794,7 @@
     ],
     "artists": [
      "Carlos Rodriguez",
-     "Sergio Arino"
+     "Sergio Ariño"
     ]
    },
    "seq": 2100
@@ -22962,7 +22963,7 @@
      "Roland Boschi"
     ]
    },
-   "type": "EVENT",
+   "type": "SOLO",
    "seq": 200
   },
   {
@@ -23170,7 +23171,7 @@
     ],
     "artists": [
      "Carlos Rodriguez",
-     "Sergio Arino"
+     "Sergio Ariño"
     ]
    },
    "seq": 2500
@@ -23594,7 +23595,7 @@
      "Roland Boschi"
     ]
    },
-   "type": "EVENT",
+   "type": "SOLO",
    "seq": 200
   },
   {
