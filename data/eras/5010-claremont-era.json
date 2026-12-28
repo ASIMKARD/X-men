@@ -14916,7 +14916,11 @@
      "Paul Chadwick"
     ]
    },
-   "seq": 300
+   "seq": 300,
+   "place": {
+    "before": "alpha-flight-1983-28",
+    "source": "John, 27 Dec, S6-D3: \"The order rule\"; John, 26 Dec: \"In each later stage, where 4+ of these sources agree on an order and none disagrees, follow it with a cited place.\" Dazzler (1981) #40 before Alpha Flight (1983) #28: 4 agree (Comic Book Reading Orders, Comic Book Treasury, Marvel Guides, Marvel Database), none disagrees. Comic Book Reading Orders: https://comicbookreadingorders.com/marvel/events/secret-wars-ii-reading-order/ (fetched 2026-12-18). Comic Book Treasury: https://www.comicbooktreasury.com/secret-wars-ii-reading-order-marvel/ (fetched 2026-12-26). Marvel Guides: https://marvelguides.com/secret-wars-2-reading-order (fetched 2026-12-26). Marvel Database: Marvel Database, \"Secret Wars II\" (revision 10576671): its Part list."
+   }
   },
   {
    "issueId": "longshot-1985-3",
@@ -15478,7 +15482,11 @@
    },
    "era": "claremont-era",
    "arc": "secret-wars-ii-tie-ins",
-   "seq": 700
+   "seq": 700,
+   "place": {
+    "before": "doctor-strange-1974-74",
+    "source": "John, 27 Dec, S6-D3: \"The order rule\"; John, 26 Dec: \"In each later stage, where 4+ of these sources agree on an order and none disagrees, follow it with a cited place.\" Thing (1983) #30 before Doctor Strange (1974) #74: 4 agree (Comic Book Reading Orders, Comic Book Treasury, Marvel Guides, Marvel Database), none disagrees. Comic Book Reading Orders: https://comicbookreadingorders.com/marvel/events/secret-wars-ii-reading-order/ (fetched 2026-12-18). Comic Book Treasury: https://www.comicbooktreasury.com/secret-wars-ii-reading-order-marvel/ (fetched 2026-12-26). Marvel Guides: https://marvelguides.com/secret-wars-2-reading-order (fetched 2026-12-26). Marvel Database: Marvel Database, \"Secret Wars II\" (revision 10576671): its Part list."
+   }
   },
   {
    "issueId": "uncanny-x-men-1981-200",
@@ -16044,7 +16052,11 @@
    },
    "era": "claremont-era",
    "arc": "secret-wars-ii-tie-ins",
-   "seq": 1500
+   "seq": 1500,
+   "place": {
+    "before": "power-man-and-iron-fist-1981-121",
+    "source": "John, 27 Dec, S6-D3: \"The order rule\"; John, 26 Dec: \"In each later stage, where 4+ of these sources agree on an order and none disagrees, follow it with a cited place.\" Thor #363 before Power Man and Iron Fist (1981) #121: 4 agree (Comic Book Reading Orders, Comic Book Treasury, Marvel Guides, Marvel Database), none disagrees. Comic Book Reading Orders: https://comicbookreadingorders.com/marvel/events/secret-wars-ii-reading-order/ (fetched 2026-12-18). Comic Book Treasury: https://www.comicbooktreasury.com/secret-wars-ii-reading-order-marvel/ (fetched 2026-12-26). Marvel Guides: https://marvelguides.com/secret-wars-2-reading-order (fetched 2026-12-26). Marvel Database: Marvel Database, \"Secret Wars II\" (revision 10576671): its Part list."
+   }
   },
   {
    "issueId": "longshot-1985-6",
@@ -16429,7 +16441,11 @@
    },
    "era": "claremont-era",
    "arc": "secret-wars-ii-tie-ins",
-   "seq": 700
+   "seq": 700,
+   "place": {
+    "before": "avengers-1963-265",
+    "source": "John, 27 Dec, S6-D3: \"The order rule\"; John, 26 Dec: \"In each later stage, where 4+ of these sources agree on an order and none disagrees, follow it with a cited place.\" Amazing Spider-Man (1963) #274 before Avengers (1963) #265: 4 agree (Comic Book Reading Orders, Comic Book Treasury, Marvel Guides, Marvel Database), none disagrees. Comic Book Reading Orders: https://comicbookreadingorders.com/marvel/events/secret-wars-ii-reading-order/ (fetched 2026-12-18). Comic Book Treasury: https://www.comicbooktreasury.com/secret-wars-ii-reading-order-marvel/ (fetched 2026-12-26). Marvel Guides: https://marvelguides.com/secret-wars-2-reading-order (fetched 2026-12-26). Marvel Database: Marvel Database, \"Secret Wars II\" (revision 10576671): its Part list."
+   }
   },
   {
    "issueId": "x-factor-1986-2",
@@ -18079,8 +18095,8 @@
    "era": "claremont-era",
    "arc": "mutant-massacre-tie-ins",
    "place": {
-    "after": "uncanny-x-men-1981-212",
-    "source": "John, 26 Dec, S4-D12: \"A (sources split 3-2, so its own release date decides: 23 Sep 1986, before UXM #213's 7 Oct)\" Daredevil #238 on sale 1986-09-02 (Marvel Database, \"Daredevil Vol 1 238\" (rev 11310396, fetched 2026-12-18): release date September 23, 1986; Grand Comics Database, \"Daredevil (1964 series) #238\" (https://www.comics.org/issue/42385/, fetched 2026-12-18): on sale 1986-09-02); Uncanny X-Men #212 on sale 1986-09-09 (Marvel Database, \"Uncanny X-Men Vol 1 212\" (rev 11334234, fetched 2026-12-16): release date September 9, 1986); Uncanny X-Men #213 on sale 1986-09-16 (Marvel Database, \"Uncanny X-Men Vol 1 213\" (rev 11334235, fetched 2026-12-16): release date October 7, 1986; Grand Comics Database, \"The Uncanny X-Men (1981 series) #213\" (https://www.comics.org/issue/42401/, fetched 2026-12-17): on sale 1986-09-16). John, 26 Dec (order check, item 3): \"Daredevil #238 after UXM #212.\" Checked against the seven sources: Daredevil #238 after Uncanny X-Men #212: 4 agree (Comic Book Reading Orders, Crushing Krisis, Marvel Guides, Marvel Database). Daredevil #238 after Uncanny X-Men #213: 3 agree (Comic Book Reading Orders, Marvel Guides, Marvel Database), 1 disagrees (Crushing Krisis). Pages: Comic Book Reading Orders, https://comicbookreadingorders.com/marvel/events/mutant-massacre-reading-order/ (fetched 2026-12-18); Crushing Krisis, https://crushingkrisis.com/crushing-comics-guide-collecting-marvel-comic-books/x-men-reading-order-guide/x-men-reading-order-guide-era-04/ (fetched 2026-12-26); Marvel Guides, https://marvelguides.com/modern-age-part-3-reading-order (fetched 2026-12-26); Marvel Database, https://marvel.fandom.com/wiki/Mutant_Massacre?oldid=11073534 (revision 11073534). Comic Book Herald refuses automated requests (403, 18 and 26 Dec), not tried any other way; the other sources are silent. Each source's lines: Research-Repo, sessions/2026-12-16-x-men-1/order-check-stage4.json"
+    "before": "uncanny-x-men-1981-213",
+    "source": "John, 27 Dec: \"Two order fixes for stage 6, each a cited place: (1) Daredevil #238 reads just before Uncanny X-Men #213, after Power Pack #27, Thor #374 and X-Factor #11 (CBRO, Comic Book Herald, Crushing Krisis and Marvel Guides all read those before it; Crushing Krisis and Comic Book Herald put it right before #213). ...\" Read here: Comic Book Reading Orders, https://comicbookreadingorders.com/marvel/events/mutant-massacre-reading-order/ (fetched 2026-12-18): New Mutants #46, Thor #373, Power Pack #27, Uncanny X-Men #212, Thor #374, X-Factor #11, Uncanny X-Men #213 and then Daredevil #238. Crushing Krisis, https://crushingkrisis.com/crushing-comics-guide-collecting-marvel-comic-books/x-men-reading-order-guide/x-men-reading-order-guide-era-04/ (fetched 2026-12-26 and 2026-12-27): Power Pack #27, New Mutants #46, Thor #373-374, Uncanny X-Men #212, Daredevil #238, X-Factor #11 and then Uncanny X-Men #213-214. Marvel Guides, https://marvelguides.com/modern-age-part-3-reading-order (fetched 2026-12-26): New Mutants #46, Power Pack #27, Uncanny X-Men #212, Thor #374, X-Factor #11, Uncanny X-Men #213-214 and then Daredevil #236-247. Marvel Database, \"Mutant Massacre\" (revision 11073534), its Part list: New Mutants #46 Part 5, Power Pack #27 Part 7, Uncanny X-Men #212 Part 8, Thor #374 Part 9, X-Factor #11 Part 10, Uncanny X-Men #213 Part 11; Daredevil #238 is not in it, its page cited only after the main Mutant Massacre. Comic Book Herald: not read (it answers this user agent with 403, 18 and 26 Dec; not tried any other way)."
    },
    "seq": 300
   },

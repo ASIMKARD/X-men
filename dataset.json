@@ -161,8 +161,11 @@
   "Gurihiru",
   "Jock",
   "Lewis",
+  "Nelson",
   "Pacella",
-  "Pedi"
+  "Pedi",
+  "Udon",
+  "X"
  ],
  "arcs": [
   {
@@ -11020,6 +11023,2324 @@
    "mo": "O",
    "tier": "Everything",
    "year": "1996"
+  },
+  {
+   "id": "marvel-knights-4-impossible-things-happen-every-day",
+   "name": "Marvel Knights 4: Impossible Things Happen Every Day",
+   "era": "morrison-and-the-2000s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2005",
+   "blurb": "Sue Richards wakes alone again, to a note from Reed saying he is working."
+  },
+  {
+   "id": "dead-mans-switch",
+   "name": "Dead Man's Switch",
+   "era": "morrison-and-the-2000s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SOLO",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2002",
+   "blurb": "An amnesiac with an X-shaped scar turns up at Sandi Brandenberg's door, and she suspects he is Deadpool."
+  },
+  {
+   "id": "agent-x-7",
+   "name": "Agent X #7",
+   "era": "morrison-and-the-2000s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SOLO",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2003",
+   "blurb": "Alex Hayden recovers Marie Antoinette's stolen underwear for a client, then proposes making Agency X legitimate."
+  },
+  {
+   "id": "hold-that-ghost",
+   "name": "Hold That Ghost",
+   "era": "morrison-and-the-2000s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SOLO",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2003",
+   "blurb": "Alex's next contract: kill Christine Gallhager's father, who happens to be invisible."
+  },
+  {
+   "id": "agent-x-10-12",
+   "name": "Agent X #10–12",
+   "era": "morrison-and-the-2000s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SOLO",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2003",
+   "blurb": "Home from a painful job to find Taskmaster drunk on his couch, Alex is called by Sandi to help finish a contract."
+  },
+  {
+   "id": "deadpool-walkin",
+   "name": "Deadpool Walkin'",
+   "era": "morrison-and-the-2000s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SOLO",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2003",
+   "blurb": "Hired to chauffeur Higashi, Alex and Taskmaster meet someone they thought was dead."
+  },
+  {
+   "id": "you-gotta-be-kiddin-me",
+   "name": "You Gotta Be Kiddin' Me!",
+   "era": "morrison-and-the-2000s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SPIN-OFF",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2004"
+  },
+  {
+   "id": "waxing-poetic",
+   "name": "Waxing Poetic",
+   "era": "morrison-and-the-2000s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SPIN-OFF",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2004"
+  },
+  {
+   "id": "days-of-future-present-past-participle",
+   "name": "Days of Future Present, Past Participle!",
+   "era": "morrison-and-the-2000s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SPIN-OFF",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2005"
+  },
+  {
+   "id": "avengers-assemble-morrison-and-the-2000s",
+   "name": "Avengers Assemble",
+   "era": "morrison-and-the-2000s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2002",
+   "blurb": "With most Avengers away, a reserve team with the Beast answers an emergency in downtown St. Louis."
+  },
+  {
+   "id": "avengers-disassembled",
+   "name": "Avengers: Disassembled",
+   "era": "morrison-and-the-2000s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2004",
+   "blurb": "Hawkeye, Ant-Man, the Wasp, Captain Britain and She-Hulk share breakfast at Avengers Mansion."
+  },
+  {
+   "id": "avengers-disassembled-morrison-and-the-2000s",
+   "name": "Avengers Disassembled",
+   "era": "morrison-and-the-2000s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2004",
+   "blurb": "Iron Man is told he must give up his post as Secretary of Defense after his outburst at the United Nations."
+  },
+  {
+   "id": "avengers-finale",
+   "name": "Avengers: Finale",
+   "era": "morrison-and-the-2000s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2005",
+   "blurb": "In the ruins of their mansion, the Avengers mourn, and Iron Man says he can no longer fund them."
+  },
+  {
+   "id": "avengers-the-initiative-basic-training",
+   "name": "Avengers: The Initiative: Basic Training",
+   "era": "morrison-and-the-2000s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2007",
+   "blurb": "Flying home from training, Hardball sees Komodo in her human form, and she panics."
+  },
+  {
+   "id": "black-panther-the-bride",
+   "name": "Black Panther: The Bride",
+   "era": "morrison-and-the-2000s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2006",
+   "blurb": "Black Panther and Storm marry, but Iron Man and Captain America, split over registration, both walk out."
+  },
+  {
+   "id": "black-panther-civil-war",
+   "name": "Black Panther: Civil War",
+   "era": "morrison-and-the-2000s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2006",
+   "blurb": "After a Thor clone destroys the Wakandan embassy, Black Panther tells Iron Man it could be considered an act of war."
+  },
+  {
+   "id": "two-plus-two",
+   "name": "Two Plus Two",
+   "era": "morrison-and-the-2000s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2007"
+  },
+  {
+   "id": "black-panther-four-the-hard-way",
+   "name": "Black Panther: Four the Hard Way",
+   "era": "morrison-and-the-2000s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2007",
+   "blurb": "Stranded on a Skrull world, the Fantastic Four, Black Panther and Storm face zombie super-beings with the Power Cosmic."
+  },
+  {
+   "id": "black-panther-little-green-men",
+   "name": "Black Panther: Little Green Men",
+   "era": "morrison-and-the-2000s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2007"
+  },
+  {
+   "id": "brotherhood",
+   "name": "Brotherhood",
+   "era": "morrison-and-the-2000s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SPIN-OFF",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2001"
+  },
+  {
+   "id": "captain-america-morrison-and-the-2000s",
+   "name": "Captain America",
+   "era": "morrison-and-the-2000s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2002",
+   "blurb": "Fired on Christmas Eve, Lloyd Grunell hides the news from a family already drowning in bills."
+  },
+  {
+   "id": "captain-universe-x-23",
+   "name": "Captain Universe: X-23",
+   "era": "morrison-and-the-2000s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SOLO",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2006",
+   "blurb": "The Uni-Power possesses the runaway X-23, who teams with the Scorpion to stop A.I.M.'s research."
+  },
+  {
+   "id": "chamber",
+   "name": "Chamber",
+   "era": "morrison-and-the-2000s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SOLO",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2002"
+  },
+  {
+   "id": "civil-war-x-men",
+   "name": "Civil War: X-Men",
+   "era": "morrison-and-the-2000s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2006",
+   "blurb": "As the 198 riot, Domino and Shatterstar strike at the soldiers guarding them, while Valerie Cooper calls mutants law-abiding."
+  },
+  {
+   "id": "wolverine-and-black-cat-claws",
+   "name": "Wolverine & Black Cat: Claws",
+   "era": "morrison-and-the-2000s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "MINI",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2006",
+   "blurb": "Black Cat rebuffs a flirting Spider-Man and goes after a magic gem, while Logan needs Emma Frost to get through airport security."
+  },
+  {
+   "id": "cyclops",
+   "name": "Cyclops",
+   "era": "morrison-and-the-2000s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SOLO",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2001",
+   "blurb": "Sent away by Professor X for a break from the X-Men, Cyclops rides off alone on his motorcycle."
+  },
+  {
+   "id": "deadpool-gli-summer-fun-spectacular",
+   "name": "Deadpool/GLI - Summer Fun Spectacular",
+   "era": "morrison-and-the-2000s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SOLO",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2007"
+  },
+  {
+   "id": "mr-m",
+   "name": "Mr. M",
+   "era": "morrison-and-the-2000s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SOLO",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2004",
+   "blurb": "In Mutant Town, overwhelmed officers Izzy Ortega and Gus Kucharsky police New York's mutant district."
+  },
+  {
+   "id": "underground",
+   "name": "Underground",
+   "era": "morrison-and-the-2000s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SPIN-OFF",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2003"
+  },
+  {
+   "id": "one-of-us",
+   "name": "One of Us",
+   "era": "morrison-and-the-2000s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SOLO",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2005"
+  },
+  {
+   "id": "x-men-domino-morrison-and-the-2000s",
+   "name": "X-Men: Domino",
+   "era": "morrison-and-the-2000s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SOLO",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2003",
+   "blurb": "Back in freelance mercenary work, Domino scales a Hong Kong skyscraper and fights her way to her target."
+  },
+  {
+   "id": "elektra-and-wolverine-the-redeemer",
+   "name": "Elektra and Wolverine: The Redeemer",
+   "era": "morrison-and-the-2000s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "MINI",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2002"
+  },
+  {
+   "id": "higher-learning",
+   "name": "Higher Learning",
+   "era": "morrison-and-the-2000s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SOLO",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2003",
+   "blurb": "Young Emma Frost, her wealthy Boston family's disappointment, suffers bullies, a cruel father and searing migraines."
+  },
+  {
+   "id": "mind-games",
+   "name": "Mind Games",
+   "era": "morrison-and-the-2000s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SOLO",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2004"
+  },
+  {
+   "id": "bloom-part",
+   "name": "Bloom Part",
+   "era": "morrison-and-the-2000s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SOLO",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2004"
+  },
+  {
+   "id": "emma-frost-bloom",
+   "name": "Emma Frost: Bloom",
+   "era": "morrison-and-the-2000s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SOLO",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2005"
+  },
+  {
+   "id": "forging-the-sword",
+   "name": "Forging the Sword",
+   "era": "morrison-and-the-2000s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SPIN-OFF",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2004",
+   "blurb": "After Magneto's apparent death, Professor X goes alone into ruined, quarantined Genosha to find who survived."
+  },
+  {
+   "id": "food-fight",
+   "name": "Food Fight",
+   "era": "morrison-and-the-2000s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SPIN-OFF",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2004",
+   "blurb": "When X-Corps branches around the Indian Ocean are attacked, Professor X goes to each in astral form."
+  },
+  {
+   "id": "saturday-night-fever",
+   "name": "Saturday Night Fever",
+   "era": "morrison-and-the-2000s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SPIN-OFF",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2005",
+   "blurb": "Professor X's team starts rebuilding Genosha, and he asks Unus for help."
+  },
+  {
+   "id": "the-devils-own",
+   "name": "The Devil's Own",
+   "era": "morrison-and-the-2000s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SPIN-OFF",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2005",
+   "blurb": "As White Queen of the Hellfire Club, \"Courtney Ross\" sends Viper to take Zanzibar in a play for Genosha."
+  },
+  {
+   "id": "fallen-son-the-death-of-captain-america",
+   "name": "Fallen Son: The Death of Captain America",
+   "era": "morrison-and-the-2000s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2007",
+   "blurb": "Wolverine presses the Winter Soldier on whether Captain America might have survived the courthouse shooting."
+  },
+  {
+   "id": "civil-war-fantastic-four",
+   "name": "Civil War: Fantastic Four",
+   "era": "morrison-and-the-2000s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2007",
+   "blurb": "After the Civil War, the Thing and the Human Torch watch a documentary on the Fantastic Four with Valeria and Franklin."
+  },
+  {
+   "id": "reconstruction",
+   "name": "Reconstruction",
+   "era": "morrison-and-the-2000s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2007",
+   "blurb": "A mysterious alien hides in Earth's solar system as Stardust, herald of Galactus, hunts it."
+  },
+  {
+   "id": "house-of-cards",
+   "name": "House of Cards",
+   "era": "morrison-and-the-2000s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SOLO",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2004",
+   "blurb": "Remy runs a con on the way to the Penrose house, with Dan Down hauling two cans of gas."
+  },
+  {
+   "id": "hath-no-fury",
+   "name": "Hath No Fury",
+   "era": "morrison-and-the-2000s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SOLO",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2005"
+  },
+  {
+   "id": "gambit-hath-no-fury",
+   "name": "Gambit: Hath No Fury",
+   "era": "morrison-and-the-2000s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SOLO",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2005",
+   "blurb": "A jewel thief called Bandit strikes New Orleans as Detective Noreen Tanaka's vendetta against Gambit begins."
+  },
+  {
+   "id": "giant-size-avengers",
+   "name": "Giant-Size Avengers",
+   "era": "morrison-and-the-2000s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2008"
+  },
+  {
+   "id": "planet-hulk",
+   "name": "Planet Hulk",
+   "era": "morrison-and-the-2000s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2006",
+   "blurb": "Years ago, the Champions are honoured at UCLA for freeing the United States from Doctor Doom's mind control."
+  },
+  {
+   "id": "giant-size-wolverine",
+   "name": "Giant-Size Wolverine",
+   "era": "morrison-and-the-2000s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SOLO",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2006",
+   "blurb": "After downing a Hydra robot 85,000 feet up, Wolverine crashes, broken, into a Nebraska cornfield."
+  },
+  {
+   "id": "giant-size-x-men-morrison-and-the-2000s",
+   "name": "Giant-Size X-Men",
+   "era": "morrison-and-the-2000s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "MAIN",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2005"
+  },
+  {
+   "id": "hulk-wolverine-6-hours",
+   "name": "Hulk/Wolverine: 6 Hours",
+   "era": "morrison-and-the-2000s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "MINI",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2003",
+   "blurb": "Wolverine seeks quiet at his Quebec cabin as a sullen teenager boards a charter flight north."
+  },
+  {
+   "id": "iceman-morrison-and-the-2000s",
+   "name": "Iceman",
+   "era": "morrison-and-the-2000s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SOLO",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2001"
+  },
+  {
+   "id": "identity-disc",
+   "name": "Identity Disc",
+   "era": "morrison-and-the-2000s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2004",
+   "blurb": "In 1984, at a Nevada gas station, Adrian Toomes's wife refuses to keep running with him."
+  },
+  {
+   "id": "warbound",
+   "name": "Warbound",
+   "era": "morrison-and-the-2000s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2007",
+   "blurb": "Amadeus Cho's Renegades watch the Hulk defeat Doctor Strange, and Angel insists they go in and stop him."
+  },
+  {
+   "id": "jubilee",
+   "name": "Jubilee",
+   "era": "morrison-and-the-2000s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SOLO",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2004",
+   "blurb": "Jubilee catches her principal kissing his assistant and trades her silence for freedom from counseling duty."
+  },
+  {
+   "id": "marvel-comics-presents-1",
+   "name": "Marvel Comics Presents #1",
+   "era": "morrison-and-the-2000s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2007"
+  },
+  {
+   "id": "marvel-comics-presents-3",
+   "name": "Marvel Comics Presents #3",
+   "era": "morrison-and-the-2000s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2008"
+  },
+  {
+   "id": "marvel-comics-presents-5",
+   "name": "Marvel Comics Presents #5",
+   "era": "morrison-and-the-2000s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2008"
+  },
+  {
+   "id": "marvel-holiday-special-2004",
+   "name": "Marvel Holiday Special 2004",
+   "era": "morrison-and-the-2000s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2005"
+  },
+  {
+   "id": "marvel-holiday-special-2005",
+   "name": "Marvel Holiday Special 2005",
+   "era": "morrison-and-the-2000s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2006",
+   "blurb": "Giganto snatches a department-store Santa and drags him down to Subterranea to be judged by the Moloids."
+  },
+  {
+   "id": "marvel-holiday-special-2006",
+   "name": "Marvel Holiday Special 2006",
+   "era": "morrison-and-the-2000s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2007",
+   "blurb": "Joel's New Year's date turns out to work for A.I.M., at a party full of villains and, at midnight, a rampaging Hulk."
+  },
+  {
+   "id": "marvel-holiday-special-2007",
+   "name": "Marvel Holiday Special 2007",
+   "era": "morrison-and-the-2000s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2008"
+  },
+  {
+   "id": "golden-child",
+   "name": "Golden Child",
+   "era": "morrison-and-the-2000s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2005",
+   "blurb": "Wolverine tells Cyclops he has the scent of the one they're after, while Spider-Man runs late."
+  },
+  {
+   "id": "marvel-team-up-19",
+   "name": "Marvel Team-Up #19",
+   "era": "morrison-and-the-2000s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2006"
+  },
+  {
+   "id": "mekanix",
+   "name": "Mekanix",
+   "era": "morrison-and-the-2000s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SOLO",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2002"
+  },
+  {
+   "id": "morlocks",
+   "name": "Morlocks",
+   "era": "morrison-and-the-2000s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SPIN-OFF",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2002"
+  },
+  {
+   "id": "muties",
+   "name": "Muties",
+   "era": "morrison-and-the-2000s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "MINI",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2002",
+   "blurb": "Jared, a bullied boy genius with a neglectful father, pins his hopes on his friend Dunk."
+  },
+  {
+   "id": "mystic-arcana-magik",
+   "name": "Mystic Arcana: Magik",
+   "era": "morrison-and-the-2000s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SOLO",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2007",
+   "blurb": "Magik and Mirage are stranded in ancient Egypt after a teleport goes wrong, as Ian McNee is sent to help a magician there."
+  },
+  {
+   "id": "dead-drop-gorgeous",
+   "name": "Dead Drop Gorgeous",
+   "era": "morrison-and-the-2000s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SOLO",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2003",
+   "blurb": "A spy carrying a stolen data disc is burned to death by the pyrokinetic arms dealer Steinbeck."
+  },
+  {
+   "id": "tinker-tailor-mutant-spy",
+   "name": "Tinker, Tailor, Mutant, Spy",
+   "era": "morrison-and-the-2000s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SOLO",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2003"
+  },
+  {
+   "id": "makers-mark",
+   "name": "Maker's Mark",
+   "era": "morrison-and-the-2000s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SOLO",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2004",
+   "blurb": "Mystique and Forge argue in a diner until news of a kidnapped mutant boy sends her hunting."
+  },
+  {
+   "id": "mystique-tinker-tailor-mutant-spy",
+   "name": "Mystique: Tinker, Tailor, Mutant, Spy",
+   "era": "morrison-and-the-2000s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SOLO",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2004"
+  },
+  {
+   "id": "unnatural",
+   "name": "Unnatural",
+   "era": "morrison-and-the-2000s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SOLO",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2004"
+  },
+  {
+   "id": "mystique-quiet",
+   "name": "Mystique: Quiet",
+   "era": "morrison-and-the-2000s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SOLO",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2004"
+  },
+  {
+   "id": "quiet",
+   "name": "Quiet",
+   "era": "morrison-and-the-2000s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SOLO",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2004"
+  },
+  {
+   "id": "wannabe",
+   "name": "Wannabe",
+   "era": "morrison-and-the-2000s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SPIN-OFF",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2003",
+   "blurb": "Kiden Nixon's story begins with a four-year-old's visit to her police officer father."
+  },
+  {
+   "id": "new-avengers-annual-1",
+   "name": "New Avengers Annual #1",
+   "era": "morrison-and-the-2000s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2006",
+   "blurb": "At a secret Hydra facility, A.I.M. scientists rebuild the disfigured Yelena Belova with Super-Adaptoid biology."
+  },
+  {
+   "id": "the-trust",
+   "name": "The Trust",
+   "era": "morrison-and-the-2000s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2007",
+   "blurb": "The New Avengers fly home from Japan in silence with the body of the Skrull who led the Hand."
+  },
+  {
+   "id": "breakout",
+   "name": "Breakout!",
+   "era": "morrison-and-the-2000s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2005",
+   "blurb": "Stranded in the Savage Land, Iron Man brings down a T. rex by flying into its jaws."
+  },
+  {
+   "id": "the-sentry",
+   "name": "The Sentry",
+   "era": "morrison-and-the-2000s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2005",
+   "blurb": "Spider-Woman reports a Raft fugitive outside Long Island, and the New Avengers go after him without Iron Man."
+  },
+  {
+   "id": "new-avengers-secrets-and-lies",
+   "name": "New Avengers: Secrets & Lies",
+   "era": "morrison-and-the-2000s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2006",
+   "blurb": "From her desk at the Daily Bugle, reporter Kat Farrell sees a building light up."
+  },
+  {
+   "id": "the-collective",
+   "name": "The Collective",
+   "era": "morrison-and-the-2000s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2006",
+   "blurb": "In Detroit, Luke Cage tells two truanting kids to go to school, and drug dealers mistake him for one of their own."
+  },
+  {
+   "id": "revolution",
+   "name": "Revolution",
+   "era": "morrison-and-the-2000s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2007",
+   "blurb": "Doctor Strange teleports the New Avengers and the rescued Maya Lopez to Tokyo, still in danger from the Hand."
+  },
+  {
+   "id": "new-excalibur-4-9",
+   "name": "New Excalibur #4–9",
+   "era": "morrison-and-the-2000s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SPIN-OFF",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2006"
+  },
+  {
+   "id": "the-last-days-of-camelot",
+   "name": "The Last Days of Camelot",
+   "era": "morrison-and-the-2000s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SPIN-OFF",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2006"
+  },
+  {
+   "id": "unredeemed",
+   "name": "Unredeemed",
+   "era": "morrison-and-the-2000s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SPIN-OFF",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2007"
+  },
+  {
+   "id": "fallen-friend",
+   "name": "Fallen Friend",
+   "era": "morrison-and-the-2000s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SPIN-OFF",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2007"
+  },
+  {
+   "id": "new-excalibur-18-24",
+   "name": "New Excalibur #18–24",
+   "era": "morrison-and-the-2000s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SPIN-OFF",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2007"
+  },
+  {
+   "id": "new-mutants-back-to-school",
+   "name": "New Mutants: Back to School",
+   "era": "morrison-and-the-2000s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SPIN-OFF",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2003",
+   "blurb": "In Caracas, young Sofia Mantega overhears that her mother has been killed in a riot."
+  },
+  {
+   "id": "the-ties-that-bind",
+   "name": "The Ties that Bind",
+   "era": "morrison-and-the-2000s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SPIN-OFF",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2004",
+   "blurb": "Josh Foley writes home about the Xavier Institute and hears over lunch what has happened to Jean."
+  },
+  {
+   "id": "new-mutants-13",
+   "name": "New Mutants #13",
+   "era": "morrison-and-the-2000s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SPIN-OFF",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2004",
+   "blurb": "Justin Pierce visits his uncle Donald at the Cage, where Donald is offered a deal to testify against Kevin Ford."
+  },
+  {
+   "id": "a-bright-new-mourning",
+   "name": "A Bright New Mourning",
+   "era": "morrison-and-the-2000s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "MAIN",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2004"
+  },
+  {
+   "id": "choosing-sides",
+   "name": "Choosing Sides",
+   "era": "morrison-and-the-2000s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SPIN-OFF",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2004",
+   "blurb": "A new semester opens at the rebuilt Xavier Institute, with Cyclops and Emma Frost as co-headmasters."
+  },
+  {
+   "id": "haunted",
+   "name": "Haunted",
+   "era": "morrison-and-the-2000s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SPIN-OFF",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2005"
+  },
+  {
+   "id": "too-much-information",
+   "name": "Too Much Information",
+   "era": "morrison-and-the-2000s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SPIN-OFF",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2005"
+  },
+  {
+   "id": "new-x-men-academy-x-the-complete-collection",
+   "name": "New X-Men: Academy X - The Complete Collection",
+   "era": "morrison-and-the-2000s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SPIN-OFF",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2005"
+  },
+  {
+   "id": "new-x-men-hellions",
+   "name": "New X-Men: Hellions",
+   "era": "morrison-and-the-2000s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SPIN-OFF",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2005"
+  },
+  {
+   "id": "nightcrawler-morrison-and-the-2000s",
+   "name": "Nightcrawler",
+   "era": "morrison-and-the-2000s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SOLO",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2002"
+  },
+  {
+   "id": "the-devil-inside",
+   "name": "The Devil Inside",
+   "era": "morrison-and-the-2000s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SOLO",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2004"
+  },
+  {
+   "id": "ghosts-on-the-tracks",
+   "name": "Ghosts on the Tracks",
+   "era": "morrison-and-the-2000s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SOLO",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2005"
+  },
+  {
+   "id": "the-winding-way",
+   "name": "The Winding Way",
+   "era": "morrison-and-the-2000s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SOLO",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2005"
+  },
+  {
+   "id": "nightcrawler-the-winding-way",
+   "name": "Nightcrawler: The Winding Way",
+   "era": "morrison-and-the-2000s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SOLO",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2006"
+  },
+  {
+   "id": "onslaught-reborn",
+   "name": "Onslaught Reborn",
+   "era": "morrison-and-the-2000s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SOLO",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2007",
+   "blurb": "Onslaught attacks Bucky and Franklin until Captain America and the Avengers fight back, and Thor duels the Hulk."
+  },
+  {
+   "id": "ororo-before-the-storm",
+   "name": "Ororo: Before the Storm",
+   "era": "morrison-and-the-2000s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SOLO",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2005",
+   "blurb": "Young thief Ororo stays behind to save a trapped friend when a raid on a food warehouse goes wrong."
+  },
+  {
+   "id": "confederacy-of-dunces",
+   "name": "Confederacy of Dunces",
+   "era": "morrison-and-the-2000s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2003",
+   "blurb": "Spider-Man, Wolverine and Daredevil meet on a rooftop and decide it's time to bring down the Punisher."
+  },
+  {
+   "id": "rogue-morrison-and-the-2000s",
+   "name": "Rogue",
+   "era": "morrison-and-the-2000s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SOLO",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2001"
+  },
+  {
+   "id": "going-rogue",
+   "name": "Going Rogue",
+   "era": "morrison-and-the-2000s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SOLO",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2004"
+  },
+  {
+   "id": "forget-me-not",
+   "name": "Forget-Me-Not",
+   "era": "morrison-and-the-2000s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SOLO",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2005"
+  },
+  {
+   "id": "sabretooth-open-season",
+   "name": "Sabretooth: Open Season",
+   "era": "morrison-and-the-2000s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SOLO",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2004"
+  },
+  {
+   "id": "sabretooth-mary-shelley-overdrive",
+   "name": "Sabretooth: Mary Shelley Overdrive",
+   "era": "morrison-and-the-2000s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SOLO",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2002"
+  },
+  {
+   "id": "sensational-spider-man",
+   "name": "Sensational Spider-Man",
+   "era": "morrison-and-the-2000s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2007",
+   "blurb": "Black Cat sets out to avenge Peter's beating by the Rhino, with her lover Puma tracking him down."
+  },
+  {
+   "id": "sentinel-squad-o-n-e",
+   "name": "Sentinel Squad O*N*E",
+   "era": "morrison-and-the-2000s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SPIN-OFF",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2006"
+  },
+  {
+   "id": "sentinel",
+   "name": "Sentinel",
+   "era": "morrison-and-the-2000s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SOLO",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2003",
+   "blurb": "Outcast teenager Juston Seyfert doesn't know a crashed Sentinel is repairing itself in his father's salvage yard."
+  },
+  {
+   "id": "she-hulk",
+   "name": "She-Hulk",
+   "era": "morrison-and-the-2000s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2005",
+   "blurb": "An armored alien visits the Watcher Zoma at the outer rim, seeking his aid in a cause he calls just."
+  },
+  {
+   "id": "cable-soldier-x",
+   "name": "Cable: Soldier X",
+   "era": "morrison-and-the-2000s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SOLO",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2002"
+  },
+  {
+   "id": "rebels-freaks-and-prophets",
+   "name": "Rebels, Freaks & Prophets",
+   "era": "morrison-and-the-2000s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SOLO",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2003"
+  },
+  {
+   "id": "dead-ends",
+   "name": "Dead Ends",
+   "era": "morrison-and-the-2000s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SOLO",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2003"
+  },
+  {
+   "id": "spider-man-and-wolverine",
+   "name": "Spider-Man and Wolverine",
+   "era": "morrison-and-the-2000s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "MINI",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2003",
+   "blurb": "Nick Fury lures Spider-Man to a rooftop with photos of his double life, because he needs him."
+  },
+  {
+   "id": "starjammers-morrison-and-the-2000s",
+   "name": "Starjammers",
+   "era": "morrison-and-the-2000s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SPIN-OFF",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2004"
+  },
+  {
+   "id": "storm",
+   "name": "Storm",
+   "era": "morrison-and-the-2000s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SOLO",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2006",
+   "blurb": "Twelve-year-old Ororo, goaded by fellow thieves into stealing a tourist's camera, must use her powers to escape."
+  },
+  {
+   "id": "the-end-of-history",
+   "name": "The End of History",
+   "era": "morrison-and-the-2000s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "MAIN",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2004",
+   "blurb": "Emma Frost faces Marvel Girl's fastballs in the ninth inning of an X-Men baseball game."
+  },
+  {
+   "id": "uncanny-x-men-the-new-age-the-end-of-history",
+   "name": "Uncanny X-Men: The New Age: The End of History",
+   "era": "morrison-and-the-2000s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "MAIN",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2004"
+  },
+  {
+   "id": "uncanny-x-men-the-new-age-the-cruelest-cut",
+   "name": "Uncanny X-Men: The New Age: The Cruelest Cut",
+   "era": "morrison-and-the-2000s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "MAIN",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2004",
+   "blurb": "After a Danger Room pirate fight, Nightcrawler kisses Rachel, who reads in his mind a waltz with Storm."
+  },
+  {
+   "id": "chasing-hellfire",
+   "name": "Chasing Hellfire!",
+   "era": "morrison-and-the-2000s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "MAIN",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2005",
+   "blurb": "Tracking the missing Sage to the House of Hellfire, the X-Men take Emma Frost as their guide."
+  },
+  {
+   "id": "worlds-end",
+   "name": "World's End",
+   "era": "morrison-and-the-2000s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "MAIN",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2005"
+  },
+  {
+   "id": "uncanny-x-men-the-new-age-on-ice",
+   "name": "Uncanny X-Men: The New Age: On Ice",
+   "era": "morrison-and-the-2000s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "MAIN",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2005"
+  },
+  {
+   "id": "season-of-the-witch",
+   "name": "Season of the Witch",
+   "era": "morrison-and-the-2000s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "MAIN",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2005",
+   "blurb": "A flash of light hits the X-Men fighting pirates in West Africa, and Rachel and Psylocke are sent to the White Hot Room."
+  },
+  {
+   "id": "greys-end",
+   "name": "Grey's End",
+   "era": "morrison-and-the-2000s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "MAIN",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2006",
+   "blurb": "Sneaking past the Sentinels at the institute, Rachel visits her grandparents John and Elaine Grey."
+  },
+  {
+   "id": "wandring-star",
+   "name": "Wand'ring Star",
+   "era": "morrison-and-the-2000s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "MAIN",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2006",
+   "blurb": "In the African desert, Wolverine and Storm find a mutant's body ringed with hidden landmines."
+  },
+  {
+   "id": "the-first-foursaken",
+   "name": "The First FourSaken",
+   "era": "morrison-and-the-2000s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "MAIN",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2006",
+   "blurb": "In Kenya, Storm routs a militia hunting mutants in a village and goes looking for their leader."
+  },
+  {
+   "id": "weapon-x-the-draft",
+   "name": "Weapon X: The Draft",
+   "era": "morrison-and-the-2000s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SPIN-OFF",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2002",
+   "blurb": "The Director takes stock of the Weapon X Program's mutant agents and decides it needs new recruits."
+  },
+  {
+   "id": "hunt-for-sabretooth",
+   "name": "Hunt for Sabretooth",
+   "era": "morrison-and-the-2000s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SPIN-OFF",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2002",
+   "blurb": "Weapon X's new team takes down the Zodiac, while Sabretooth wrecks the program's teleport gates and kills Locus."
+  },
+  {
+   "id": "weapon-x-14",
+   "name": "Weapon X #14",
+   "era": "morrison-and-the-2000s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SPIN-OFF",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2003"
+  },
+  {
+   "id": "defection",
+   "name": "Defection",
+   "era": "morrison-and-the-2000s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SPIN-OFF",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2003",
+   "blurb": "Heartbroken over Husk and Archangel, Chamber lashes out at a bar until Wolverine knocks him out."
+  },
+  {
+   "id": "countdown-to-zero",
+   "name": "Countdown to Zero",
+   "era": "morrison-and-the-2000s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SPIN-OFF",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2004"
+  },
+  {
+   "id": "weapon-x-22",
+   "name": "Weapon X #22",
+   "era": "morrison-and-the-2000s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SPIN-OFF",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2004"
+  },
+  {
+   "id": "war-of-the-programs",
+   "name": "War of the Programs",
+   "era": "morrison-and-the-2000s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SPIN-OFF",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2004"
+  },
+  {
+   "id": "man-and-monster",
+   "name": "Man and Monster",
+   "era": "morrison-and-the-2000s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SPIN-OFF",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2004"
+  },
+  {
+   "id": "weapon-x-the-draft-agent-zero",
+   "name": "Weapon X: The Draft - Agent Zero",
+   "era": "morrison-and-the-2000s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SOLO",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2002"
+  },
+  {
+   "id": "weapon-x-the-draft-kane",
+   "name": "Weapon X: The Draft - Kane",
+   "era": "morrison-and-the-2000s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SOLO",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2002"
+  },
+  {
+   "id": "weapon-x-the-draft-marrow",
+   "name": "Weapon X: The Draft - Marrow",
+   "era": "morrison-and-the-2000s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SOLO",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2002",
+   "blurb": "To prove herself to Weapon X, Marrow must kill D'Gard, her old comrade from Gene Nation."
+  },
+  {
+   "id": "weapon-x-the-draft-sauron",
+   "name": "Weapon X: The Draft - Sauron",
+   "era": "morrison-and-the-2000s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SOLO",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2002"
+  },
+  {
+   "id": "weapon-x-the-draft-wild-child",
+   "name": "Weapon X: The Draft - Wild Child",
+   "era": "morrison-and-the-2000s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SOLO",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2002",
+   "blurb": "Wild Child breaks Aurora out of a mental institution to recruit her, torn between the program and a life with her."
+  },
+  {
+   "id": "wisdom",
+   "name": "Wisdom",
+   "era": "morrison-and-the-2000s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SOLO",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2007",
+   "blurb": "With fairy attacks across Britain and a minister's baby taken by Oberon, MI13 is sent to Avalon."
+  },
+  {
+   "id": "wolverine-annual-morrison-and-the-2000s",
+   "name": "Wolverine Annual",
+   "era": "morrison-and-the-2000s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SOLO",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2002"
+  },
+  {
+   "id": "wolverine-soultaker",
+   "name": "Wolverine Soultaker",
+   "era": "morrison-and-the-2000s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SOLO",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2005"
+  },
+  {
+   "id": "wolverine-captain-america",
+   "name": "Wolverine/Captain America",
+   "era": "morrison-and-the-2000s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "MINI",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2004"
+  },
+  {
+   "id": "wolverine-doop",
+   "name": "Wolverine/Doop",
+   "era": "morrison-and-the-2000s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "MINI",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2003"
+  },
+  {
+   "id": "wolverine-hulk",
+   "name": "Wolverine/Hulk",
+   "era": "morrison-and-the-2000s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "MINI",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2002",
+   "blurb": "His vintage plane failing over New Mexico's mountains, Wolverine crash-lands in the snow."
+  },
+  {
+   "id": "wolverine-punisher",
+   "name": "Wolverine/Punisher",
+   "era": "morrison-and-the-2000s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "MINI",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2004",
+   "blurb": "Deep in the South American jungle, the Punisher stumbles on a hidden refuge for the criminals he has hunted."
+  },
+  {
+   "id": "wolverine-firebreak",
+   "name": "Wolverine: Firebreak",
+   "era": "morrison-and-the-2000s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SOLO",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2008"
+  },
+  {
+   "id": "wolverine-netsuke",
+   "name": "Wolverine: Netsuke",
+   "era": "morrison-and-the-2000s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SOLO",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2002",
+   "blurb": "Drawn by Mariko's spirit to the Yashida home, Wolverine finds a netsuke that hurls him into feudal Japan."
+  },
+  {
+   "id": "wolverine-snikt",
+   "name": "Wolverine: Snikt!",
+   "era": "morrison-and-the-2000s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SOLO",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2003"
+  },
+  {
+   "id": "wolverine-xisle",
+   "name": "Wolverine: Xisle",
+   "era": "morrison-and-the-2000s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SOLO",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2003",
+   "blurb": "At an art gallery with Amiko, Logan takes a dislike to Howard Pyle's painting \"Marooned\"."
+  },
+  {
+   "id": "world-war-hulk-2",
+   "name": "World War Hulk #2",
+   "era": "morrison-and-the-2000s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2007",
+   "blurb": "Iron Fist begs Doctor Strange to stop the Hulk's rampage, and Strange refuses to exile him again."
+  },
+  {
+   "id": "world-war-hulk-4-5",
+   "name": "World War Hulk #4–5",
+   "era": "morrison-and-the-2000s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2007",
+   "blurb": "Channeling the demon Zom, Doctor Strange battles the Hulk's Warbound in Madison Square Garden."
+  },
+  {
+   "id": "world-war-hulk-x-men",
+   "name": "World War Hulk: X-Men",
+   "era": "morrison-and-the-2000s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2007",
+   "blurb": "Professor X reports to Iron Man on the X-Men's encounter with the Shi'ar, and Stark asks about the Hulk."
+  },
+  {
+   "id": "x-factor",
+   "name": "X-Factor",
+   "era": "morrison-and-the-2000s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SPIN-OFF",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2002"
+  },
+  {
+   "id": "x-force-1-morrison-and-the-2000s",
+   "name": "X-Force #1",
+   "era": "morrison-and-the-2000s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SPIN-OFF",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2004"
+  },
+  {
+   "id": "x-force-shatterstar",
+   "name": "X-Force: Shatterstar",
+   "era": "morrison-and-the-2000s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SOLO",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2004"
+  },
+  {
+   "id": "x-force-3-6",
+   "name": "X-Force #3–6",
+   "era": "morrison-and-the-2000s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SPIN-OFF",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2004"
+  },
+  {
+   "id": "x-men-unlimited-morrison-and-the-2000s",
+   "name": "X-Men Unlimited",
+   "era": "morrison-and-the-2000s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SPIN-OFF",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2001",
+   "blurb": "Lying low at a New Mexico rodeo, the Blob loses his temper when local cowboys pick on a boy."
+  },
+  {
+   "id": "day-of-the-atom",
+   "name": "Day of the Atom",
+   "era": "morrison-and-the-2000s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "MAIN",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2004",
+   "blurb": "A new team of X-Men, uneasy with each other and with the Juggernaut, is sent to China."
+  },
+  {
+   "id": "heroes-and-villains",
+   "name": "Heroes and Villains",
+   "era": "morrison-and-the-2000s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "MAIN",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2004",
+   "blurb": "The X-Men stop a new Brotherhood but take a beating, and Iceman wants to know where the Juggernaut was."
+  },
+  {
+   "id": "x-men-day-of-the-atom",
+   "name": "X-Men: Day of the Atom",
+   "era": "morrison-and-the-2000s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "MAIN",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2005",
+   "blurb": "The X-Men spend Christmas with a family they saved from a car accident."
+  },
+  {
+   "id": "golgotha",
+   "name": "Golgotha",
+   "era": "morrison-and-the-2000s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "MAIN",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2005"
+  },
+  {
+   "id": "bizarre-love-triangle",
+   "name": "Bizarre Love Triangle",
+   "era": "morrison-and-the-2000s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "MAIN",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2005"
+  },
+  {
+   "id": "wild-kingdom",
+   "name": "Wild Kingdom",
+   "era": "morrison-and-the-2000s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "MAIN",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2005"
+  },
+  {
+   "id": "blood-of-apocalypse",
+   "name": "Blood of Apocalypse",
+   "era": "morrison-and-the-2000s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "MAIN",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2006"
+  },
+  {
+   "id": "supernovas",
+   "name": "Supernovas",
+   "era": "morrison-and-the-2000s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "MAIN",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2006",
+   "blurb": "The Beast studies a man who collapsed at the mansion gates though he had been dead for days, something grown in his brain."
+  },
+  {
+   "id": "primary-infection",
+   "name": "Primary Infection",
+   "era": "morrison-and-the-2000s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "MAIN",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2007"
+  },
+  {
+   "id": "red-data",
+   "name": "Red Data",
+   "era": "morrison-and-the-2000s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "MAIN",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2007",
+   "blurb": "The X-Men take Rogue to Cable's island, Providence, hoping to cure her Strain 88 infection."
+  },
+  {
+   "id": "x-men-fantastic-four",
+   "name": "X-Men/Fantastic Four",
+   "era": "morrison-and-the-2000s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "MINI",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2005",
+   "blurb": "NASA loses contact with its Simulacra space station moments before an explosion tears it apart."
+  },
+  {
+   "id": "x-men-age-of-apocalypse-one-shot",
+   "name": "X-Men: Age of Apocalypse One Shot",
+   "era": "morrison-and-the-2000s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2005",
+   "blurb": "In Wakanda, the X-Men fight a new Sentinel while Colossus sits the battle out, and then he leaves them."
+  },
+  {
+   "id": "x-men-age-of-apocalypse-twilight",
+   "name": "X-Men: Age of Apocalypse: Twilight",
+   "era": "morrison-and-the-2000s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2005",
+   "blurb": "Magneto, now Acting Director of Mutant Affairs, takes charge of hunting down Apocalypse's surviving allies."
+  },
+  {
+   "id": "x-men-apocalypse-vs-dracula",
+   "name": "X-Men: Apocalypse vs. Dracula",
+   "era": "morrison-and-the-2000s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "MINI",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2006",
+   "blurb": "Romania, 1459: Dracula's victorious army meets the Dark Riders, and War himself defeats him."
+  },
+  {
+   "id": "x-men-colossus-bloodline",
+   "name": "X-Men: Colossus Bloodline",
+   "era": "morrison-and-the-2000s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "MINI",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2005"
+  },
+  {
+   "id": "x-men-die-by-the-sword",
+   "name": "X-Men: Die by the Sword",
+   "era": "morrison-and-the-2000s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "MINI",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2007"
+  },
+  {
+   "id": "x-men-emperor-vulcan",
+   "name": "X-Men: Emperor Vulcan",
+   "era": "morrison-and-the-2000s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "MINI",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2007",
+   "blurb": "The Starjammers seize a Shi'ar Warbird as Vulcan struggles to rule the empire he took."
+  },
+  {
+   "id": "x-men-kitty-pryde-shadow-and-flame",
+   "name": "X-Men: Kitty Pryde - Shadow & Flame",
+   "era": "morrison-and-the-2000s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "MINI",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2005",
+   "blurb": "At Japan's Department of Supernatural Sciences, Ryoko insists Kitty Pryde can still help them."
+  },
+  {
+   "id": "x-men-phoenix-warsong",
+   "name": "X-Men: Phoenix - Warsong",
+   "era": "morrison-and-the-2000s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "MINI",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2006",
+   "blurb": "A half-familiar voice draws the Stepford Cuckoos to a cemetery at night, where they rise into the air."
+  },
+  {
+   "id": "x-men-phoenix-endsong",
+   "name": "X-Men: Phoenix Endsong",
+   "era": "morrison-and-the-2000s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "MINI",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2005",
+   "blurb": "Reborn incomplete and hungry, the Phoenix Force survives a Shi'ar attack as a spark and wakes Quentin Quire."
+  },
+  {
+   "id": "x-statix-presents-dead-girl",
+   "name": "X-Statix Presents: Dead Girl",
+   "era": "morrison-and-the-2000s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SOLO",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2006"
+  },
+  {
+   "id": "x-treme-x-men-savage-land",
+   "name": "X-Treme X-Men: Savage Land",
+   "era": "morrison-and-the-2000s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SPIN-OFF",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2001"
+  },
+  {
+   "id": "x-treme-x-pose",
+   "name": "X-Treme X-Pose",
+   "era": "morrison-and-the-2000s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SPIN-OFF",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2003"
   },
   {
    "id": "secret-wars-1984-tie-ins",
