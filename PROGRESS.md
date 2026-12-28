@@ -27,8 +27,58 @@ approved plan and John's answers are Research-Repo `sessions/2026-12-16-x-men-1/
   - **`5e35bca`:** John merged template PR ASIMKARD/Pull-List-template#32 at 09:15 UTC on 27 Dec: T-X13 (`79f0500`,
     `a7d32ee`; S5-D5, John: "T-X13, era by era (Recommended)"). Its one shared file, `test/layout/45-root.test.js`, is
     copied here byte for byte (27 Dec).
+  - **`8009795`, `6bfa553`:** John merged template PRs #33 (the event masters after stage 5) and #34 (after stage 6) at
+    01:28 UTC on 28 Dec. Template `main`'s 57 event files equal this repo's `main` byte for byte (checked 28 Dec).
 
-## Where it stands (27 Dec, 12:48 UTC): stage 5 live as v5; T-X13 copied; stage 6 built, every gate green
+## Where it stands (28 Dec): stage 7, the Utopia era, built as v7 with John's answers; every gate passed; waiting for John
+
+**Stage 7 adds the Utopia era** (cover months April 2008 to November 2012), worked through on defaults and asked
+together at the end (John, 20 Dec). The research, scripts and reports are Research-Repo `sessions/2026-12-16-x-men-1`
+("Stage 7").
+- **The build** (`a6ef0f97fd12`, v7, with John's answers of 28 Dec): 7,535 rows (7,433 checkable), 12 eras, 47 events, 1,741 creators.
+  - 770 rows added (604 Essential, 166 Complete only), 275 arcs: the plan's 746, 8 from Repeated events rule 3 (Marvel
+    Holiday Special 2011, Age of Apocalypse (2012) #1-7), and 16 event chapters that join a run added here (S4-D7).
+  - 404 rows already here changed: 331 by `seq` alone, 71 by a creator's spelling (S7-D6), and Wolverine and the X-Men
+    #9 and #16 by the order rule's cited places (S6-D3). 4 stage 6 arcs change type (S7-D5). No row is removed and no
+    existing id, title or date changes.
+  - Dates: GCD's on-sale dates where GCD has the issue (7,388 of 7,450 rows with a GCD issue); 10 Marvel digital comics
+    GCD doesn't hold keep Marvel Database's dates.
+  - 149 new arcs have a blurb (S3-D7, S4-D6); 126 have no synopsis on Marvel Database.
+- **The order rule** in the era's 6 events: 250 orders 4+ sources agree on with none against, all kept. Four cited
+  places put Avengers vs. X-Men's rows in the sources' order: Wolverine and the X-Men #9 before Avengers vs. X-Men #2,
+  X-Men Legacy #267 before Avengers vs. X-Men #4, X-Men Legacy #270 before Wolverine and the X-Men #14, Wolverine and
+  the X-Men #16 before Avengers vs. X-Men #11.
+- **Event files:** Messiah War, Utopia, Necrosha, Second Coming, Avengers vs. X-Men and Fall of the House of X change
+  (chapter `seq`, Avengers vs. X-Men's order, and S7-D6's accented names). Their master copy is in template PR
+  ASIMKARD/Pull-List-template#35 (S4-D15).
+- **Gates** on `a6ef0f97fd12`: `--check` fresh; harness 2218, 0 failed; the verify gate passes (26 warnings); the
+  upgrade proof from v1 in Chromium, 53 checks, 0 failed; the layout suite (on a copy of this tree), 753 assertions, 0 failed, in 35 minutes. On the first build (`749fa70d8408`, `850678e`)
+  every gate passed too, and CI passed twice.
+- **John's answers (28 Dec)** (Research-Repo `stage7-questions.md`), built in:
+  - S7-D1 "Any with a member": every Marvel Free Comic Book Day book of 2008-12 goes through rule 3's appearance check;
+    none adds a row (no X-Men member in a new story, reprints only, or no member by its date).
+  - S7-D2 "No story, leave out (Recommended)"; S7-D4 "MAIN (Recommended)": as built.
+  - S7-D3 "SOLO if one character": Dark Reign: The List - Wolverine, Fear Itself: Deadpool and Fear Itself: Wolverine
+    are SOLO.
+  - S7-D5 "SOLO too": X-Men: Colossus Bloodline, Kitty Pryde - Shadow & Flame, Phoenix Endsong and Emperor Vulcan are
+    SOLO.
+  - S7-D6, a standing rule: "when two spellings of a creator differ only by accents, the accented one wins, whatever the
+    row counts". George Pérez, José Ladrönn, Daniel Acuña, Jerome Opeña, Ramón Pérez and Manny Galàn on every row.
+
+## Stage 6 live as v6 (28 Dec, 01:32 UTC)
+
+**Stage 6 is merged and live as v6.** John merged X-Men PR #5 (https://github.com/ASIMKARD/X-men/pull/5) at 01:28 UTC on
+28 Dec, as `92b33cc`.
+- The merge's tree is exactly that of `203dead`, the commit every gate and CI ran on (runs passed twice: harness 2218 and
+  layout 753, 0 failed, 52 minutes each).
+- `version-tag.yml` tagged it `v6` (build `cf60c2db6937`). `v1` stays at `663fe46`, John's rollback.
+- Every live file, by hash (Research-Repo `proofs/live-v6.json`): all 312 files GitHub Pages serves match their blob's
+  SHA-256; the two not served are the workflow files.
+- In Chromium the live page opens as v6, build `cf60c2db6937`; its worker controls the page, its only cache is
+  `x-men-cf60c2db6937`, and no script error is logged (`proofs/live-v6-page.json`).
+- The branch `claude/x-men-code-1` restarted from `main` `92b33cc` for stage 7.
+
+## Stage 5 live, T-X13 copied, and stage 6 (27 Dec): Morrison and the 2000s, with John's answers; merged as v6
 
 **Stage 5 is merged and live as v5.** John merged X-Men PR #4 (https://github.com/ASIMKARD/X-men/pull/4) at 09:15 UTC on
 27 Dec, as `9c8746a`.
@@ -474,8 +524,9 @@ reaches `main` only through a pull request John merges.
 
 ## Where the next step begins
 
-**Stage 6, Morrison and the 2000s, is built with John's answers and waits for his merges** (the top of this file). After
-them: every live file by hash, the tag `v6`, then stage 7, the Utopia era (add `utopia-era` to `RULE_ERAS`).
+**Stage 7, the Utopia era, begins** (the top of this file). Its rows (Research-Repo `scripts/repeated_events.py
+utopia-era`, then `scripts/stage_rows.py utopia-era`), GCD's dates, the build (add `utopia-era` to `RULE_ERAS` in
+`scripts/build_stage1.py`), blurbs, the order rule, the reports, every gate, the phone page and its PR.
 
 The rebuild, from Research-Repo `sessions/2026-12-16-x-men-1`:
 - `ORDER_CACHE=… python3 -I scripts/order_check.py` (only when a source page changes; it writes

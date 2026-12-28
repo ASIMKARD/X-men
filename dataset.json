@@ -13237,7 +13237,7 @@
    "strands": [
     "X-Men"
    ],
-   "type": "MINI",
+   "type": "SOLO",
    "mo": "O",
    "tier": "Everything",
    "year": "2005"
@@ -13261,7 +13261,7 @@
    "strands": [
     "X-Men"
    ],
-   "type": "MINI",
+   "type": "SOLO",
    "mo": "O",
    "tier": "Everything",
    "year": "2007",
@@ -13274,7 +13274,7 @@
    "strands": [
     "X-Men"
    ],
-   "type": "MINI",
+   "type": "SOLO",
    "mo": "O",
    "tier": "Everything",
    "year": "2005",
@@ -13300,7 +13300,7 @@
    "strands": [
     "X-Men"
    ],
-   "type": "MINI",
+   "type": "SOLO",
    "mo": "O",
    "tier": "Everything",
    "year": "2005",
@@ -13341,6 +13341,3455 @@
    "mo": "O",
    "tier": "Everything",
    "year": "2003"
+  },
+  {
+   "id": "age-of-apocalypse-the-x-terminated",
+   "name": "Age of Apocalypse: The X-Terminated",
+   "era": "utopia-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2012",
+   "blurb": "In a world born of the Age of Apocalypse, Harper Simmons recalls mutants' rule under Apocalypse and humanity's war against it."
+  },
+  {
+   "id": "age-of-apocalypse-weapon-omega",
+   "name": "Age of Apocalypse: Weapon Omega",
+   "era": "utopia-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2012",
+   "blurb": "Undercover as a human, Deadeye finds her workplace empty: everyone is listening to Penance's sermon."
+  },
+  {
+   "id": "age-of-x-alpha",
+   "name": "Age of X: Alpha",
+   "era": "utopia-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "MINI",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2011",
+   "blurb": "In this reality's Alcatraz, where being a mutant means death, Arcade makes Scott Summers execute his fellow prisoners."
+  },
+  {
+   "id": "age-of-x-universe",
+   "name": "Age of X: Universe",
+   "era": "utopia-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "MINI",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2011"
+  },
+  {
+   "id": "alpha-flight-by-greg-pak-and-fred-van-lente",
+   "name": "Alpha Flight by Greg Pak & Fred Van Lente",
+   "era": "utopia-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SPIN-OFF",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2011"
+  },
+  {
+   "id": "amazing-spider-man-555",
+   "name": "Amazing Spider-Man #555",
+   "era": "utopia-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2008",
+   "blurb": "Over breakfast at the Sanctum Sanctorum, Wolverine finds a newspaper story on serial killings in the city."
+  },
+  {
+   "id": "amazing-spider-man-611",
+   "name": "Amazing Spider-Man #611",
+   "era": "utopia-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2010"
+  },
+  {
+   "id": "amazing-spider-man-extra",
+   "name": "Amazing Spider-Man: Extra!",
+   "era": "utopia-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2009",
+   "blurb": "Anti-Venom learns that Martin Li is also Mister Negative."
+  },
+  {
+   "id": "angel-revelations",
+   "name": "Angel: Revelations",
+   "era": "utopia-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SOLO",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2008",
+   "blurb": "A man in black visits a farm girl whose hands bleed with stigmata as her prophecies begin."
+  },
+  {
+   "id": "astonishing-spider-man-and-wolverine",
+   "name": "Astonishing Spider-Man & Wolverine",
+   "era": "utopia-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "MINI",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2010",
+   "blurb": "65 million years ago, a bearded Peter Parker sees through his telescope an asteroid heading for Earth."
+  },
+  {
+   "id": "astonishing-tales-wolverine-punisher",
+   "name": "Astonishing Tales: Wolverine/Punisher",
+   "era": "utopia-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "MINI",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2008"
+  },
+  {
+   "id": "ghost-box",
+   "name": "Ghost Box",
+   "era": "utopia-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "MAIN",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2008",
+   "blurb": "With their old base destroyed, the X-Men settle in San Francisco to build a new haven for the few mutants left."
+  },
+  {
+   "id": "exogenetic",
+   "name": "eXogenetic",
+   "era": "utopia-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "MAIN",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2009"
+  },
+  {
+   "id": "monstrous",
+   "name": "Monstrous",
+   "era": "utopia-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "MAIN",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2011"
+  },
+  {
+   "id": "meanwhile",
+   "name": "Meanwhile",
+   "era": "utopia-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "MAIN",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2011"
+  },
+  {
+   "id": "astonishing-x-men-children-of-the-brood",
+   "name": "Astonishing X-Men: Children of the Brood",
+   "era": "utopia-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "MAIN",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2011"
+  },
+  {
+   "id": "exalted",
+   "name": "Exalted",
+   "era": "utopia-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "MAIN",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2012"
+  },
+  {
+   "id": "astonishing-x-men-northstar",
+   "name": "Astonishing X-Men: Northstar",
+   "era": "utopia-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "MAIN",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2012"
+  },
+  {
+   "id": "astonishing-x-men-weaponized",
+   "name": "Astonishing X-Men: Weaponized",
+   "era": "utopia-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "MAIN",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2012",
+   "blurb": "An explosion at one of Susan Hatchi's plants in Georgia buries a team of X-Men under tons of rubble."
+  },
+  {
+   "id": "astonishing-x-men-ghost-boxes",
+   "name": "Astonishing X-Men: Ghost Boxes",
+   "era": "utopia-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "MAIN",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2008"
+  },
+  {
+   "id": "astonishing-x-men-xenogenesis",
+   "name": "Astonishing X-Men: Xenogenesis",
+   "era": "utopia-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "MAIN",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2010"
+  },
+  {
+   "id": "avengers-academy-permanent-record",
+   "name": "Avengers Academy: Permanent Record",
+   "era": "utopia-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2010",
+   "blurb": "At dinner in the Infinite Mansion the trainees tease Reptil about never having kissed a girl."
+  },
+  {
+   "id": "avengers-vs-x-men-avengers-academy",
+   "name": "Avengers vs. X-Men: Avengers Academy",
+   "era": "utopia-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2012",
+   "blurb": "The Avengers bring the mutant children left on Utopia to Avengers Academy, to keep them out of the war."
+  },
+  {
+   "id": "final-exam",
+   "name": "Final Exam",
+   "era": "utopia-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2012",
+   "blurb": "Mettle and Hazmat can't enjoy the beach in their unusual bodies, until Briggs calls to say he has found a cure."
+  },
+  {
+   "id": "avengers-annual-utopia-era",
+   "name": "Avengers Annual",
+   "era": "utopia-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2012",
+   "blurb": "Seconds after Wonder Man's Revengers devastate the New Avengers, Steve Rogers sees the video of the attack."
+  },
+  {
+   "id": "avengers-origins-the-scarlet-witch-and-quicksilver",
+   "name": "Avengers Origins: The Scarlet Witch & Quicksilver",
+   "era": "utopia-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2012",
+   "blurb": "In Eastern Europe, Pietro and Wanda Maximoff travel with a Roma band, Wanda plagued by nightmares."
+  },
+  {
+   "id": "earths-mightiest-super-heroes",
+   "name": "Earth's Mightiest Super Heroes",
+   "era": "utopia-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2010"
+  },
+  {
+   "id": "avengers-the-childrens-crusade-young-avengers",
+   "name": "Avengers: The Children's Crusade - Young Avengers",
+   "era": "utopia-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2011",
+   "blurb": "On the future planet Moord, Iron Lad fights his older self, Kang the Conqueror."
+  },
+  {
+   "id": "avengers-the-childrens-crusade",
+   "name": "Avengers: The Children's Crusade",
+   "era": "utopia-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2010",
+   "blurb": "The Young Avengers take on the Sons of the Serpent."
+  },
+  {
+   "id": "avenging-spider-man",
+   "name": "Avenging Spider-Man",
+   "era": "utopia-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2012",
+   "blurb": "Hypno-Hustler hires Deadpool to hypnotize Spider-Man into breaking him out of jail."
+  },
+  {
+   "id": "black-panther-back-to-africa",
+   "name": "Black Panther: Back to Africa",
+   "era": "utopia-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2008"
+  },
+  {
+   "id": "see-wakanda-and-die",
+   "name": "See Wakanda and Die",
+   "era": "utopia-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2008",
+   "blurb": "The Skrulls reach Wakanda's border to find their sleeper agents' heads on pikes, and attack anyway."
+  },
+  {
+   "id": "captain-britain-and-mi13-annual",
+   "name": "Captain Britain and MI13 Annual",
+   "era": "utopia-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2009"
+  },
+  {
+   "id": "the-guns-of-avalon",
+   "name": "The Guns of Avalon",
+   "era": "utopia-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2008",
+   "blurb": "Pete Wisdom stops \"Mortimer Grimsdale\" from executing John the Skrull in an MI13 cell."
+  },
+  {
+   "id": "hell-comes-to-birmingham",
+   "name": "Hell Comes to Birmingham",
+   "era": "utopia-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2008"
+  },
+  {
+   "id": "vampire-state",
+   "name": "Vampire State",
+   "era": "utopia-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2009"
+  },
+  {
+   "id": "carnage-u-s-a-1-2",
+   "name": "Carnage, U.S.A. #1–2",
+   "era": "utopia-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2012",
+   "blurb": "An ordinary morning in Doverton, Colorado."
+  },
+  {
+   "id": "carnage-u-s-a-4",
+   "name": "Carnage, U.S.A. #4",
+   "era": "utopia-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2012",
+   "blurb": "At the Ralsby estate, Spider-Man tries to convince the survivors they can't hide behind their walls while Doverton falls."
+  },
+  {
+   "id": "chaos-war-alpha-flight",
+   "name": "Chaos War: Alpha Flight",
+   "era": "utopia-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2011"
+  },
+  {
+   "id": "chaos-war-x-men",
+   "name": "Chaos War: X-Men",
+   "era": "utopia-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2011"
+  },
+  {
+   "id": "daken-dark-wolverine-empire",
+   "name": "Daken: Dark Wolverine - Empire",
+   "era": "utopia-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SOLO",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2010",
+   "blurb": "In San Francisco, Daken walks between two protests, for mutant rights and against them, to a fortune teller's shop."
+  },
+  {
+   "id": "daken-dark-wolverine-vs-x-23-collision",
+   "name": "Daken: Dark Wolverine vs. X-23: Collision",
+   "era": "utopia-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SOLO",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2011"
+  },
+  {
+   "id": "daken-dark-wolverine-big-break",
+   "name": "Daken: Dark Wolverine - Big Break",
+   "era": "utopia-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SOLO",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2011"
+  },
+  {
+   "id": "big-break",
+   "name": "Big Break",
+   "era": "utopia-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SOLO",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2011"
+  },
+  {
+   "id": "moonwalk",
+   "name": "Moonwalk",
+   "era": "utopia-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SOLO",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2011"
+  },
+  {
+   "id": "pride-comes",
+   "name": "Pride Comes...",
+   "era": "utopia-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SOLO",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2011"
+  },
+  {
+   "id": "daken-dark-wolverine-no-more-heroes",
+   "name": "Daken: Dark Wolverine - No More Heroes",
+   "era": "utopia-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SOLO",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2012",
+   "blurb": "In Los Angeles, Daken finally finds Count Nefaria, the crime lord he has been hunting."
+  },
+  {
+   "id": "dark-avengers-annual",
+   "name": "Dark Avengers Annual",
+   "era": "utopia-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2010",
+   "blurb": "Noh-Varr, gone from Osborn's Avengers, tries to work out what he is meant to do on Earth."
+  },
+  {
+   "id": "dark-avengers-assemble",
+   "name": "Dark Avengers: Assemble",
+   "era": "utopia-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2009",
+   "blurb": "In 690 A.D., Morgan le Fay scries for the man who betrayed her, Doctor Doom."
+  },
+  {
+   "id": "dark-reign",
+   "name": "Dark Reign",
+   "era": "utopia-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2009",
+   "blurb": "Dormammu presses the Hood, who can't find Doctor Strange."
+  },
+  {
+   "id": "dark-avengers-7-8",
+   "name": "Dark Avengers #7–8",
+   "era": "utopia-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2009",
+   "blurb": "Dark Beast's Omega Machine eats away at Hank McCoy, while Xavier tries to give him hope."
+  },
+  {
+   "id": "dark-avengers-molecule-man",
+   "name": "Dark Avengers: Molecule Man",
+   "era": "utopia-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2009",
+   "blurb": "Osborn hides in his vault from Victoria Hand and the Secretary of Defense, then calls for help."
+  },
+  {
+   "id": "siege-dark-avengers",
+   "name": "Siege: Dark Avengers",
+   "era": "utopia-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2010",
+   "blurb": "1600 BCE: Moses warns the Hebrew slaves of the last plague as dark tendrils gather over Egypt."
+  },
+  {
+   "id": "dark-reign-the-cabal",
+   "name": "Dark Reign: The Cabal",
+   "era": "utopia-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2009"
+  },
+  {
+   "id": "list",
+   "name": "List",
+   "era": "utopia-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SOLO",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2009",
+   "blurb": "After their war with Norman Osborn and his Dark Avengers, the X-Men leave San Francisco."
+  },
+  {
+   "id": "the-prince",
+   "name": "The Prince",
+   "era": "utopia-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SOLO",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2009",
+   "blurb": "Daken asks the Fantastic Four to help him leave the Avengers, while Bullseye sets out to prove he's betraying Osborn."
+  },
+  {
+   "id": "my-hero",
+   "name": "My Hero",
+   "era": "utopia-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SOLO",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2009"
+  },
+  {
+   "id": "daken-dark-wolverine-punishment",
+   "name": "Daken: Dark Wolverine - Punishment",
+   "era": "utopia-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SOLO",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2010"
+  },
+  {
+   "id": "godlike",
+   "name": "Godlike",
+   "era": "utopia-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SOLO",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2010"
+  },
+  {
+   "id": "reckoning",
+   "name": "Reckoning",
+   "era": "utopia-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SOLO",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2010"
+  },
+  {
+   "id": "punishment",
+   "name": "Punishment",
+   "era": "utopia-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SOLO",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2010",
+   "blurb": "In Japan, Frank Castle hunts Daken, who is searching for Muramasa."
+  },
+  {
+   "id": "journey-to-the-center-of-the-goblin",
+   "name": "Journey to the Center of the Goblin",
+   "era": "utopia-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SPIN-OFF",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2010"
+  },
+  {
+   "id": "deadpool-and-cable",
+   "name": "Deadpool & Cable",
+   "era": "utopia-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "MINI",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2011"
+  },
+  {
+   "id": "deadpool-family",
+   "name": "Deadpool Family",
+   "era": "utopia-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SOLO",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2011",
+   "blurb": "Lady Deadpool and her Deadpool kin return in three stories."
+  },
+  {
+   "id": "deadpool-team-up",
+   "name": "Deadpool Team-Up",
+   "era": "utopia-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SOLO",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2010",
+   "blurb": "Scavenging in Asgard, Deadpool meets Dr. Curtis Nolan, who lets the spirit Den Vakre possess him."
+  },
+  {
+   "id": "deadpool-games-of-death",
+   "name": "Deadpool: Games of Death",
+   "era": "utopia-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SOLO",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2009",
+   "blurb": "Hired to find a rich man's son, Deadpool enters Pain Factor, an illegal game show to the death."
+  },
+  {
+   "id": "head-trip",
+   "name": "Head Trip",
+   "era": "utopia-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SOLO",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2009",
+   "blurb": "Sent by A.I.M. to the Savage Land for a \"package\", Deadpool finds his zombie counterpart's head."
+  },
+  {
+   "id": "deadpool-merc-with-a-mouth-7-13",
+   "name": "Deadpool: Merc with a Mouth #7–13",
+   "era": "utopia-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SOLO",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2010",
+   "blurb": "Doctor Voodoo opens a portal to send Headpool home, and Deadpool meets zombie heroes on the other side."
+  },
+  {
+   "id": "deadpool-suicide-kings",
+   "name": "Deadpool: Suicide Kings",
+   "era": "utopia-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SOLO",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2009",
+   "blurb": "Answering an ad for a merc, Deadpool is framed as a terrorist by a billionaire's son."
+  },
+  {
+   "id": "doctor-voodoo-avenger-of-the-supernatural",
+   "name": "Doctor Voodoo: Avenger of the Supernatural",
+   "era": "utopia-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2010"
+  },
+  {
+   "id": "doomwar",
+   "name": "Doomwar",
+   "era": "utopia-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2010",
+   "blurb": "Two days after the Desturi take Wakanda, Storm is put on trial for crimes against humanity."
+  },
+  {
+   "id": "eternals-to-slay-a-god",
+   "name": "Eternals: To Slay a God",
+   "era": "utopia-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2008"
+  },
+  {
+   "id": "hulk-fall-of-the-hulks-the-savage-she-hulks",
+   "name": "Hulk: Fall of the Hulks: The Savage She-Hulks",
+   "era": "utopia-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2010",
+   "blurb": "Thrown off the Intelligencia's Helicarrier, She-Hulk and Lyra crash down on the Hulked-Out A.I.Marines assaulting Washington."
+  },
+  {
+   "id": "fear-itself-1-2",
+   "name": "Fear Itself #1–2",
+   "era": "utopia-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2011",
+   "blurb": "A protest at Ground Zero turns into a riot as Steve Rogers and Sharon Carter try to calm it."
+  },
+  {
+   "id": "fear-itself-6-7",
+   "name": "Fear Itself #6–7",
+   "era": "utopia-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2011",
+   "blurb": "The Avengers carry an exhausted Thor to Asgard to heal, while the New Avengers stay behind."
+  },
+  {
+   "id": "fear-itself-deadpool",
+   "name": "Fear Itself: Deadpool",
+   "era": "utopia-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SOLO",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2011"
+  },
+  {
+   "id": "fear-itself-the-home-front",
+   "name": "Fear Itself: The Home Front",
+   "era": "utopia-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2011"
+  },
+  {
+   "id": "fear-itself-the-worthy",
+   "name": "Fear Itself: The Worthy",
+   "era": "utopia-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2011"
+  },
+  {
+   "id": "fear-itself-uncanny-x-force-the-deep",
+   "name": "Fear Itself: Uncanny X-Force/The Deep",
+   "era": "utopia-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2011",
+   "blurb": "A suicide bomber strikes an airport, and as the Worthy wreak havoc, Archangel shows Wolverine something."
+  },
+  {
+   "id": "fear-itself-wolverine-new-mutants",
+   "name": "Fear Itself: Wolverine/New Mutants",
+   "era": "utopia-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SPIN-OFF",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2011",
+   "blurb": "As the Serpent's chaos spreads, Wolverine calms New York by swiftly beating the Scarecrow."
+  },
+  {
+   "id": "first-x-men",
+   "name": "First X-Men",
+   "era": "utopia-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "MINI",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2012"
+  },
+  {
+   "id": "free-comic-book-day-2008-x-men",
+   "name": "Free Comic Book Day 2008 X-Men",
+   "era": "utopia-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "MINI",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2008"
+  },
+  {
+   "id": "free-comic-book-day-2009-wolverine-origin-of-an-x-man",
+   "name": "Free Comic Book Day 2009 (Wolverine: Origin of an X-Man)",
+   "era": "utopia-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SOLO",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2009"
+  },
+  {
+   "id": "free-comic-book-day-2009-avengers",
+   "name": "Free Comic Book Day 2009 Avengers",
+   "era": "utopia-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2009",
+   "blurb": "Thor and both the New and Dark Avengers join forces against the frost giant Ymir."
+  },
+  {
+   "id": "once-a-thief",
+   "name": "Once A Thief...",
+   "era": "utopia-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SOLO",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2012"
+  },
+  {
+   "id": "gambit-once-a-thief",
+   "name": "Gambit: Once a Thief",
+   "era": "utopia-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SOLO",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2012",
+   "blurb": "Seeking distraction, Remy LeBeau sets off with a mysterious woman on a reckless trip that turns dangerous."
+  },
+  {
+   "id": "gambit-from-the-marvel-vault",
+   "name": "Gambit: From the Marvel Vault",
+   "era": "utopia-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SOLO",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2011"
+  },
+  {
+   "id": "giant-size-astonishing-x-men",
+   "name": "Giant-Size Astonishing X-Men",
+   "era": "utopia-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "MAIN",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2010"
+  },
+  {
+   "id": "heroic-age-x-men",
+   "name": "Heroic Age: X-Men",
+   "era": "utopia-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "MINI",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2011"
+  },
+  {
+   "id": "hulk-smash-avengers",
+   "name": "Hulk Smash Avengers",
+   "era": "utopia-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2012",
+   "blurb": "Brought aboard an alien spaceship, the Hulk breaks free rather than be tested."
+  },
+  {
+   "id": "hulk-team-up",
+   "name": "Hulk Team-Up",
+   "era": "utopia-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2009",
+   "blurb": "Harpy robots wake in the ruins of Gamma Base, as Warren Worthington meets an old friend in San Francisco."
+  },
+  {
+   "id": "hulk-red-and-green",
+   "name": "Hulk: Red & Green",
+   "era": "utopia-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2009",
+   "blurb": "With Wendigo loose in Las Vegas, Ms. Marvel, Moon Knight, the Sentry and the Hulk stop fighting each other."
+  },
+  {
+   "id": "hulk-hulk-vs-x-force",
+   "name": "Hulk: Hulk vs. X-Force",
+   "era": "utopia-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2009",
+   "blurb": "Through her sniper scope, Domino watches Doc Samson meet a man, and follows him."
+  },
+  {
+   "id": "code-red",
+   "name": "Code Red",
+   "era": "utopia-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2009",
+   "blurb": "The Red Hulk forms Code Red to capture Domino, who saw him transform."
+  },
+  {
+   "id": "hulk-world-war-hulks",
+   "name": "Hulk: World War Hulks",
+   "era": "utopia-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2010",
+   "blurb": "Above Washington, the Intelligencia's Hulked-out X-Men, Fantastic Four and Avengers swarm their one-time ally, the Red Hulk."
+  },
+  {
+   "id": "hulked-out-heroes",
+   "name": "Hulked-Out Heroes",
+   "era": "utopia-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2010",
+   "blurb": "Hulkpool takes a time machine to go back and kill Deadpool."
+  },
+  {
+   "id": "iceman-and-angel",
+   "name": "Iceman and Angel",
+   "era": "utopia-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "MINI",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2011",
+   "blurb": "Iceman and Angel stop Goom destroying the city, and learn what he is looking for."
+  },
+  {
+   "id": "incredible-hulk-fall-of-the-hulks",
+   "name": "Incredible Hulk: Fall of the Hulks",
+   "era": "utopia-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2010",
+   "blurb": "The Leader and M.O.D.O.K. hold a dulled Doctor Doom prisoner, set on revenge against Bruce Banner."
+  },
+  {
+   "id": "stay-angry",
+   "name": "Stay Angry!",
+   "era": "utopia-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2012",
+   "blurb": "S.H.I.E.L.D. sends Wolverine and the Thing to Antarctica."
+  },
+  {
+   "id": "the-iron-age",
+   "name": "The Iron Age",
+   "era": "utopia-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2011"
+  },
+  {
+   "id": "iron-man-kiss-and-kill",
+   "name": "Iron Man: Kiss and Kill",
+   "era": "utopia-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2010"
+  },
+  {
+   "id": "last-defenders",
+   "name": "Last Defenders",
+   "era": "utopia-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2008"
+  },
+  {
+   "id": "logan",
+   "name": "Logan",
+   "era": "utopia-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SOLO",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2008"
+  },
+  {
+   "id": "magneto-utopia-era",
+   "name": "Magneto",
+   "era": "utopia-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SOLO",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2011"
+  },
+  {
+   "id": "magneto-not-a-hero",
+   "name": "Magneto: Not a Hero",
+   "era": "utopia-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SOLO",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2012"
+  },
+  {
+   "id": "marvel-comics-presents-7-8",
+   "name": "Marvel Comics Presents #7–8",
+   "era": "utopia-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2008"
+  },
+  {
+   "id": "marvel-comics-presents-10",
+   "name": "Marvel Comics Presents #10",
+   "era": "utopia-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2008"
+  },
+  {
+   "id": "marvel-comics-presents-12",
+   "name": "Marvel Comics Presents #12",
+   "era": "utopia-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2008"
+  },
+  {
+   "id": "marvel-girl",
+   "name": "Marvel Girl",
+   "era": "utopia-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SOLO",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2011"
+  },
+  {
+   "id": "marvel-holiday-special-2011",
+   "name": "Marvel Holiday Special 2011",
+   "era": "utopia-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2012",
+   "blurb": "Spider-Man tackles the escaped Coldheart in an alley as she runs off with a bag of money."
+  },
+  {
+   "id": "marvels-eye-of-the-camera",
+   "name": "Marvels: Eye of the Camera",
+   "era": "utopia-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2009",
+   "blurb": "Promoting his book Marvels, Phil Sheldon says he wants to show how super-heroes have been mistreated."
+  },
+  {
+   "id": "mighty-avengers-earths-mightiest",
+   "name": "Mighty Avengers: Earth's Mightiest",
+   "era": "utopia-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2009",
+   "blurb": "The Cabal meets on the psychic plane Emma Frost provides, and airs its grievances."
+  },
+  {
+   "id": "ms-marvel-dark-reign",
+   "name": "Ms. Marvel: Dark Reign",
+   "era": "utopia-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2009",
+   "blurb": "H.A.M.M.E.R. agents interrupt Deadpool's raid on Thunderbolts Mountain for jars of baby M.O.D.O.K.s."
+  },
+  {
+   "id": "ms-marvel-best-you-can-be",
+   "name": "Ms. Marvel: Best you can be",
+   "era": "utopia-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2010"
+  },
+  {
+   "id": "nyx-no-way-home",
+   "name": "NYX: No Way Home",
+   "era": "utopia-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SPIN-OFF",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2008"
+  },
+  {
+   "id": "royal-blood",
+   "name": "Royal Blood",
+   "era": "utopia-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SOLO",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2010"
+  },
+  {
+   "id": "namor-the-first-mutant-5-11",
+   "name": "Namor: The First Mutant #5–11",
+   "era": "utopia-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SOLO",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2011",
+   "blurb": "Dr. Nemesis finds that the Atlantean amulet has changed Loa's body for good."
+  },
+  {
+   "id": "x-men-nation-x",
+   "name": "X-Men: Nation X",
+   "era": "utopia-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "MINI",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2010",
+   "blurb": "Jubilee comes to San Francisco, torn about facing her old teammates, Wolverine most of all."
+  },
+  {
+   "id": "nation-x-x-factor",
+   "name": "Nation X: X-Factor",
+   "era": "utopia-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SPIN-OFF",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2010"
+  },
+  {
+   "id": "new-avengers-annual",
+   "name": "New Avengers Annual",
+   "era": "utopia-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2010",
+   "blurb": "Clint Barton wakes naked and cuffed before the Dark Avengers, Osborn taunting him."
+  },
+  {
+   "id": "new-avengers-finale",
+   "name": "New Avengers Finale",
+   "era": "utopia-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2010",
+   "blurb": "On the run with the depowered Hood, Madame Masque turns to her father, Count Nefaria, for help."
+  },
+  {
+   "id": "new-avengers-secret-invasion-book-one",
+   "name": "New Avengers: Secret Invasion Book One",
+   "era": "utopia-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2008",
+   "blurb": "Luke Cage can't find Jessica Jones at her office and realizes she must be at Avengers Tower."
+  },
+  {
+   "id": "secret-invasion",
+   "name": "Secret Invasion",
+   "era": "utopia-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2009",
+   "blurb": "Weeks before, Luke Cage struggles with his baby daughter's diaper as Jessica urges him to talk to her."
+  },
+  {
+   "id": "new-avengers-power",
+   "name": "New Avengers: Power",
+   "era": "utopia-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2009",
+   "blurb": "After the Skrull battle, Captain America's whispered message passes from hero to hero."
+  },
+  {
+   "id": "new-avengers-powerloss",
+   "name": "New Avengers: Powerloss",
+   "era": "utopia-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2009",
+   "blurb": "After the New Avengers escape his trap, the Hood berates his gang."
+  },
+  {
+   "id": "possession",
+   "name": "Possession",
+   "era": "utopia-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2010",
+   "blurb": "Doctor Strange finds Daimon Hellstrom, who warns that Earth's mystical barriers are weakening and something has broken through."
+  },
+  {
+   "id": "new-avengers-by-brian-michael-bendis-vol-2",
+   "name": "New Avengers by Brian Michael Bendis Vol. 2",
+   "era": "utopia-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2011",
+   "blurb": "Luke Cage learns that repairing Avengers Mansion will cost far more than he can pay himself."
+  },
+  {
+   "id": "new-avengers-by-brian-michael-bendis-the-complete-collection-vol-6",
+   "name": "New Avengers by Brian Michael Bendis: The Complete Collection Vol. 6",
+   "era": "utopia-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2011",
+   "blurb": "In a recorded interview, Mockingbird reflects on her place among the Avengers and her second chance."
+  },
+  {
+   "id": "new-avengers-by-brian-michael-bendis-vol-3",
+   "name": "New Avengers by Brian Michael Bendis Vol. 3",
+   "era": "utopia-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2011",
+   "blurb": "Locked in the Raft, Norman Osborn is tormented by his Green Goblin self."
+  },
+  {
+   "id": "return-of-the-legion",
+   "name": "Return of the Legion",
+   "era": "utopia-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SPIN-OFF",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2009",
+   "blurb": "In Colorado, Karma visits a little girl, Marci, playing with a doll."
+  },
+  {
+   "id": "new-mutants-return-of-legion",
+   "name": "New Mutants: Return of Legion",
+   "era": "utopia-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SPIN-OFF",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2009",
+   "blurb": "Two H.A.M.M.E.R. drones chasing an unknown object are taken over by Warlock."
+  },
+  {
+   "id": "new-mutants-necrosha",
+   "name": "New Mutants: Necrosha",
+   "era": "utopia-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SPIN-OFF",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2010",
+   "blurb": "Scientists watching a portal to a dimension that consumes heat see something about to come through."
+  },
+  {
+   "id": "fall-of-the-new-mutants",
+   "name": "Fall of the New Mutants",
+   "era": "utopia-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SPIN-OFF",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2010"
+  },
+  {
+   "id": "new-mutants-fall-of-the-new-mutants",
+   "name": "New Mutants: Fall of the New Mutants",
+   "era": "utopia-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SPIN-OFF",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2010"
+  },
+  {
+   "id": "rise-of-the-new-mutants",
+   "name": "Rise of the New Mutants",
+   "era": "utopia-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SPIN-OFF",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2011",
+   "blurb": "Pixie, Karma and Magik return to Utopia as General Ulysses turns the Bloodstone Amulet on Limbo's demons."
+  },
+  {
+   "id": "new-mutants-22-24",
+   "name": "New Mutants #22–24",
+   "era": "utopia-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SPIN-OFF",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2011",
+   "blurb": "Legacy begs Magneto to let her see Kate Pryde, and kisses Madison Jeffries to borrow his power."
+  },
+  {
+   "id": "unfinished-business",
+   "name": "Unfinished Business",
+   "era": "utopia-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SPIN-OFF",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2011",
+   "blurb": "Wolverine leads Colossus and the New Mutants to a San Francisco auto plant where a fragment of a Nimrod Sentinel has turned up."
+  },
+  {
+   "id": "new-mutants-unfinished-business",
+   "name": "New Mutants: Unfinished Business",
+   "era": "utopia-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SPIN-OFF",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2011"
+  },
+  {
+   "id": "new-mutants-a-date-with-the-devil",
+   "name": "New Mutants: A Date with the Devil",
+   "era": "utopia-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SPIN-OFF",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2012",
+   "blurb": "Dani Moonstar gathers Nate Grey, Magma, Sunspot, Cypher and Warlock."
+  },
+  {
+   "id": "new-mutants-de-animator",
+   "name": "New Mutants: De-Animator",
+   "era": "utopia-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SPIN-OFF",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2012",
+   "blurb": "After a nightmare of the Ani-Mator, Cypher becomes sure he must return to Paradise."
+  },
+  {
+   "id": "journey-into-mystery-new-mutants-exiled",
+   "name": "Journey Into Mystery/New Mutants: Exiled",
+   "era": "utopia-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SPIN-OFF",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2012",
+   "blurb": "In San Francisco, the New Mutants and Kid Loki talk over the history of Sigurd's spell."
+  },
+  {
+   "id": "fear-the-future",
+   "name": "Fear the Future",
+   "era": "utopia-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SPIN-OFF",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2012",
+   "blurb": "In an abandoned Maine amusement park, the New Mutants fight a horde of small demons."
+  },
+  {
+   "id": "fight-the-future",
+   "name": "Fight the Future",
+   "era": "utopia-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SPIN-OFF",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2012",
+   "blurb": "After facing the True/Friend, the New Mutants of another world relax together."
+  },
+  {
+   "id": "onslaught-unleashed",
+   "name": "Onslaught Unleashed",
+   "era": "utopia-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SOLO",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2011"
+  },
+  {
+   "id": "origins-of-siege",
+   "name": "Origins of Siege",
+   "era": "utopia-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2010"
+  },
+  {
+   "id": "a-girl-called-hope",
+   "name": "A Girl Called Hope",
+   "era": "utopia-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SOLO",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2010"
+  },
+  {
+   "id": "rampaging-wolverine",
+   "name": "Rampaging Wolverine",
+   "era": "utopia-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SOLO",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2009"
+  },
+  {
+   "id": "s-w-o-r-d-utopia-era",
+   "name": "S.W.O.R.D.",
+   "era": "utopia-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SPIN-OFF",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2010",
+   "blurb": "From her cell, Abigail Brand urges the Beast to stop Gyrich's plan to purge all aliens from Earth."
+  },
+  {
+   "id": "secret-invasion-dark-reign",
+   "name": "Secret Invasion: Dark Reign",
+   "era": "utopia-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2009",
+   "blurb": "Emma Frost wakes from a nightmare to Thunderbolts agents come to take her to Norman Osborn."
+  },
+  {
+   "id": "secret-invasion-x-men",
+   "name": "Secret Invasion: X-Men",
+   "era": "utopia-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2008",
+   "blurb": "The Skrull fleet takes San Francisco, and is shocked to find the X-Men living there."
+  },
+  {
+   "id": "nick-fury-agent-of-nothing",
+   "name": "Nick Fury: Agent of Nothing",
+   "era": "utopia-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2009",
+   "blurb": "In the Australian desert, Quake and the Druid search for Eden Fesi."
+  },
+  {
+   "id": "shadowland-4",
+   "name": "Shadowland #4",
+   "era": "utopia-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2010",
+   "blurb": "As Hell's Kitchen tears itself apart, Elektra finds a hidden tunnel into Shadowland."
+  },
+  {
+   "id": "shadowland",
+   "name": "Shadowland",
+   "era": "utopia-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2011",
+   "blurb": "Riots spread through Hell's Kitchen, and Foggy Nelson tries to climb Shadowland."
+  },
+  {
+   "id": "she-hulk-cosmic-collision",
+   "name": "She-Hulk: Cosmic Collision",
+   "era": "utopia-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2009",
+   "blurb": "On the planet Yor, a powerful woman called Unum kills its greatest heroine and her daughter, then heads for the stars."
+  },
+  {
+   "id": "magnum-opus",
+   "name": "Magnum Opus",
+   "era": "utopia-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2009",
+   "blurb": "The Thunderbolts capture Taskmaster dressed as Deadpool, and Norman Osborn demands Deadpool's head."
+  },
+  {
+   "id": "uncanny-x-force",
+   "name": "Uncanny X-Force",
+   "era": "utopia-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SPIN-OFF",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2011",
+   "blurb": "Gateway warns Deadpool that Lady Deathstrike's Reavers plan to attack Utopia, and X-Force takes it on."
+  },
+  {
+   "id": "uncanny-x-men-annual",
+   "name": "Uncanny X-Men Annual",
+   "era": "utopia-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "MAIN",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2009",
+   "blurb": "Years ago, cloaked figures slip into a Hellfire Club party watched over by Sebastian Shaw."
+  },
+  {
+   "id": "lovelorn",
+   "name": "Lovelorn",
+   "era": "utopia-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "MAIN",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2009",
+   "blurb": "Grieving for Shadowcat, Colossus shuts himself away in his armored form until Cyclops and Emma confront him."
+  },
+  {
+   "id": "sisterhood",
+   "name": "Sisterhood",
+   "era": "utopia-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "MAIN",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2009",
+   "blurb": "Madelyne's Sisterhood offers Regan her father back, and snatches a coffin in Tokyo."
+  },
+  {
+   "id": "uncanny-x-men-by-matt-fraction-the-complete-collection-vol-2",
+   "name": "Uncanny X-Men by Matt Fraction: The Complete Collection Vol. 2",
+   "era": "utopia-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "MAIN",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2009",
+   "blurb": "The X-Club, Angel and Psylocke plan a trip back to 1906 to take DNA from Dr. Nemesis's parents."
+  },
+  {
+   "id": "uncanny-x-men-by-matt-fraction-the-complete-collection-vol-3",
+   "name": "Uncanny X-Men by Matt Fraction: The Complete Collection Vol. 3",
+   "era": "utopia-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "MAIN",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2010",
+   "blurb": "Magneto pulls the giant bullet carrying Kitty Pryde through space toward Earth."
+  },
+  {
+   "id": "quarantine",
+   "name": "Quarantine",
+   "era": "utopia-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "MAIN",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2011",
+   "blurb": "With Anole and many others on Utopia sick with the HX-N1 virus, Cyclops puts the island under quarantine."
+  },
+  {
+   "id": "uncanny-x-men-by-kieron-gillen-the-complete-collection",
+   "name": "Uncanny X-Men by Kieron Gillen: The Complete Collection",
+   "era": "utopia-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "MAIN",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2011",
+   "blurb": "Two reporters fly to Utopia to interview Magneto, the X-Men's newest member, as A.I.M. hands over a mysterious device."
+  },
+  {
+   "id": "breaking-point",
+   "name": "Breaking Point",
+   "era": "utopia-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "MAIN",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2011",
+   "blurb": "Colossus and Kitty help Namor beat a mantis-shrimp robot, then ask Dr. Rao why Kitty can't stay solid."
+  },
+  {
+   "id": "fear-itself-uncanny-x-men",
+   "name": "Fear Itself: Uncanny X-Men",
+   "era": "utopia-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "MAIN",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2011",
+   "blurb": "Kuurth picks a herald at a gas station, while Sadie Sinclair asks whether Cyclops is why the Worthy have spared San Francisco."
+  },
+  {
+   "id": "uncanny-x-men-the-heroic-age",
+   "name": "Uncanny X-Men: The Heroic Age",
+   "era": "utopia-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "MAIN",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2010",
+   "blurb": "Leaving the X-Men over Cyclops' militant leadership, the Beast is stood up in Los Angeles and meets Molly Hayes of the Runaways."
+  },
+  {
+   "id": "killed-not-dead",
+   "name": "Killed, Not Dead",
+   "era": "utopia-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2010",
+   "blurb": "Moon Knight answers a hospital's panic alarm and finds the staff struck down and a slice of pizza at the door."
+  },
+  {
+   "id": "war-of-kings",
+   "name": "War of Kings",
+   "era": "utopia-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2009",
+   "blurb": "Chased by a Shi'ar super-destroyer, the Starjammer races for Kree space."
+  },
+  {
+   "id": "wolverine-and-black-cat-claws-2",
+   "name": "Wolverine & Black Cat: Claws 2",
+   "era": "utopia-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "MINI",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2011"
+  },
+  {
+   "id": "wolverine-art-appreciation",
+   "name": "Wolverine Art Appreciation",
+   "era": "utopia-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SOLO",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2009"
+  },
+  {
+   "id": "wolverine-and-jubilee-curse-of-the-mutants",
+   "name": "Wolverine and Jubilee: Curse of the Mutants",
+   "era": "utopia-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "MINI",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2011"
+  },
+  {
+   "id": "wolverine-vs-thor",
+   "name": "Wolverine vs. Thor",
+   "era": "utopia-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "MINI",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2009"
+  },
+  {
+   "id": "wolverine-deadpool-the-decoy",
+   "name": "Wolverine/Deadpool: The Decoy",
+   "era": "utopia-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "MINI",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2011",
+   "blurb": "Wolverine and Deadpool, made killers by Weapon X, reunite for an afternoon of slicing up a giant robot."
+  },
+  {
+   "id": "wolverine-hercules-myths-monsters-and-mutants",
+   "name": "Wolverine/Hercules: Myths, Monsters & Mutants",
+   "era": "utopia-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "MINI",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2011"
+  },
+  {
+   "id": "wolverine-agent-of-atlas",
+   "name": "Wolverine: Agent of Atlas",
+   "era": "utopia-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "MINI",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2008",
+   "blurb": "On a mission in Cuba, Logan is caught at gunpoint by Jimmy Woo, Gorilla Man and M-11."
+  },
+  {
+   "id": "wolverine-carni-brawl",
+   "name": "Wolverine: Carni-Brawl",
+   "era": "utopia-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SOLO",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2010"
+  },
+  {
+   "id": "wolverine-chop-shop",
+   "name": "Wolverine: Chop Shop",
+   "era": "utopia-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SOLO",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2009"
+  },
+  {
+   "id": "wolverine-dangerous-games",
+   "name": "Wolverine: Dangerous Games",
+   "era": "utopia-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SOLO",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2008"
+  },
+  {
+   "id": "wolverine-debt-of-death",
+   "name": "Wolverine: Debt of Death",
+   "era": "utopia-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SOLO",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2011"
+  },
+  {
+   "id": "wolverine-development-hell",
+   "name": "Wolverine: Development Hell",
+   "era": "utopia-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SOLO",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2010"
+  },
+  {
+   "id": "wolverine-flies-to-a-spider",
+   "name": "Wolverine: Flies to a Spider",
+   "era": "utopia-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SOLO",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2009",
+   "blurb": "After a second-grader is caught in gang gunfire, Wolverine goes after the whole gang, one by one."
+  },
+  {
+   "id": "wolverine-hunger",
+   "name": "Wolverine: Hunger",
+   "era": "utopia-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SOLO",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2009"
+  },
+  {
+   "id": "wolverine-killing-made-simple",
+   "name": "Wolverine: Killing Made Simple",
+   "era": "utopia-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SOLO",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2008",
+   "blurb": "Trying to save Trance from Nanny and the Orphan Maker, Wolverine explains all the gruesome ways he can be killed."
+  },
+  {
+   "id": "wolverine-manifest-destiny",
+   "name": "Wolverine: Manifest Destiny",
+   "era": "utopia-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SOLO",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2008"
+  },
+  {
+   "id": "wolverine-mr-x",
+   "name": "Wolverine: Mr. X",
+   "era": "utopia-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SOLO",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2010"
+  },
+  {
+   "id": "wolverine-one-night-only",
+   "name": "Wolverine: One Night Only",
+   "era": "utopia-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SOLO",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2009",
+   "blurb": "For one night a year, copy clerk Chetfield Murray is Wolverine's best friend."
+  },
+  {
+   "id": "wolverine-revolver",
+   "name": "Wolverine: Revolver",
+   "era": "utopia-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SOLO",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2009"
+  },
+  {
+   "id": "wolverine-road-to-hell",
+   "name": "Wolverine: Road to Hell",
+   "era": "utopia-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SOLO",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2010"
+  },
+  {
+   "id": "wolverine-saudade",
+   "name": "Wolverine: Saudade",
+   "era": "utopia-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SOLO",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2008"
+  },
+  {
+   "id": "wolverine-savage",
+   "name": "Wolverine: Savage",
+   "era": "utopia-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SOLO",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2010"
+  },
+  {
+   "id": "wolverine-switchback",
+   "name": "Wolverine: Switchback",
+   "era": "utopia-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SOLO",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2009"
+  },
+  {
+   "id": "wolverine-the-amazing-immortal-man-and-other-bloody-tales",
+   "name": "Wolverine: The Amazing Immortal Man & Other Bloody Tales",
+   "era": "utopia-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SOLO",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2008",
+   "blurb": "Kansas, the 1930s: Logan is a circus attraction, the amazing immortal man who survives any wound."
+  },
+  {
+   "id": "wolverine-the-anniversary",
+   "name": "Wolverine: The Anniversary",
+   "era": "utopia-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SOLO",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2009"
+  },
+  {
+   "id": "contagion",
+   "name": "Contagion",
+   "era": "utopia-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SOLO",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2011",
+   "blurb": "After a night at a San Francisco biker bar, Logan wakes naked and chained, made to fight a chemical-bath freak called Griz."
+  },
+  {
+   "id": "broken-quarantine",
+   "name": "Broken Quarantine",
+   "era": "utopia-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SOLO",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2011"
+  },
+  {
+   "id": "wolverine-the-dust-from-above",
+   "name": "Wolverine: The Dust From Above",
+   "era": "utopia-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SOLO",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2010"
+  },
+  {
+   "id": "wolverine-under-the-boardwalk",
+   "name": "Wolverine: Under The Boardwalk",
+   "era": "utopia-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SOLO",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2010"
+  },
+  {
+   "id": "wolverine-wendigo",
+   "name": "Wolverine: Wendigo!",
+   "era": "utopia-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SOLO",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2010"
+  },
+  {
+   "id": "wolverine-worst-there-is",
+   "name": "Wolverine: Worst There Is",
+   "era": "utopia-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SOLO",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2010"
+  },
+  {
+   "id": "world-war-hulks",
+   "name": "World War Hulks",
+   "era": "utopia-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2010",
+   "blurb": "A-Bomb and the Harpy try to stop Ulik the Troll after his drinking binge derails a train out of Telluride."
+  },
+  {
+   "id": "world-war-hulks-captain-america-vs-wolverine",
+   "name": "World War Hulks: Captain America vs Wolverine",
+   "era": "utopia-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2010",
+   "blurb": "Turned into Hulks by the Intelligencia, Wolverine and Captain America crash into the streets of Washington and fight."
+  },
+  {
+   "id": "world-war-hulks-spider-man-vs-thor",
+   "name": "World War Hulks: Spider-Man vs Thor",
+   "era": "utopia-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2010",
+   "blurb": "Turned into Hulks, Thor and Spider-Man crash down in Washington to help A-Bomb and Skaar against the A.I.Marines."
+  },
+  {
+   "id": "x-23-the-complete-collection",
+   "name": "X-23: The Complete Collection",
+   "era": "utopia-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SOLO",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2010",
+   "blurb": "On a mission with Logan and Jubilee, X-23 follows a scent through New York to her old friends."
+  },
+  {
+   "id": "the-killing-dream",
+   "name": "The Killing Dream",
+   "era": "utopia-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SOLO",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2010"
+  },
+  {
+   "id": "songs-of-the-orphan-child",
+   "name": "Songs of the Orphan Child",
+   "era": "utopia-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SOLO",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2011",
+   "blurb": "Hitchhiking, X-23 meets a beaten girl, Alice, in a diner, and later finds her murdered."
+  },
+  {
+   "id": "touching-darkness",
+   "name": "Touching Darkness",
+   "era": "utopia-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SOLO",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2011"
+  },
+  {
+   "id": "chaos-theory",
+   "name": "Chaos Theory",
+   "era": "utopia-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SOLO",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2011"
+  },
+  {
+   "id": "misadventures-in-babysitting",
+   "name": "Misadventures In Babysitting",
+   "era": "utopia-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SOLO",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2012",
+   "blurb": "At the Jean Grey School, Wolverine confronts Julian Keller, bitter and withdrawn since losing his hands."
+  },
+  {
+   "id": "girls-night-out",
+   "name": "Girls Night Out",
+   "era": "utopia-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SOLO",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2012",
+   "blurb": "At the Jean Grey School, X-23 and Jubilee join Iceman and Gambit in a football game."
+  },
+  {
+   "id": "we-do-science",
+   "name": "We Do Science",
+   "era": "utopia-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SPIN-OFF",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2012"
+  },
+  {
+   "id": "x-factor-special-layla-miller",
+   "name": "X-Factor Special: Layla Miller",
+   "era": "utopia-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SOLO",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2008"
+  },
+  {
+   "id": "x-factor-28",
+   "name": "X-Factor #28",
+   "era": "utopia-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SPIN-OFF",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2008",
+   "blurb": "Siryn confesses to a priest that she is pregnant with Madrox's child, while Madrox and Rahne fight over her leaving."
+  },
+  {
+   "id": "the-only-game-in-town",
+   "name": "The Only Game in Town",
+   "era": "utopia-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SPIN-OFF",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2008"
+  },
+  {
+   "id": "x-factor-31-32",
+   "name": "X-Factor #31–32",
+   "era": "utopia-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SPIN-OFF",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2008"
+  },
+  {
+   "id": "he-loves-you",
+   "name": "He Loves You",
+   "era": "utopia-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SPIN-OFF",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2008",
+   "blurb": "\"Longshot\" baits Darwin about Detroit to test his luck, and an angered man attacks."
+  },
+  {
+   "id": "x-factor-35-50",
+   "name": "X-Factor #35–50",
+   "era": "utopia-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SPIN-OFF",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2008",
+   "blurb": "In Detroit, Rictor finds a news story about the gunman who attacked one of Madrox's dupes before killing himself."
+  },
+  {
+   "id": "the-invisible-woman-has-vanished",
+   "name": "The Invisible Woman Has Vanished!",
+   "era": "utopia-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SPIN-OFF",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2010"
+  },
+  {
+   "id": "x-factor-203-224",
+   "name": "X-Factor #203–224",
+   "era": "utopia-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SPIN-OFF",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2010",
+   "blurb": "The MRD raids X-Factor's empty headquarters, and Bastion orders a street search with DNA detectors."
+  },
+  {
+   "id": "x-factor-224-1",
+   "name": "X-Factor #224.1",
+   "era": "utopia-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SPIN-OFF",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2011"
+  },
+  {
+   "id": "x-factor-225-228",
+   "name": "X-Factor #225–228",
+   "era": "utopia-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SPIN-OFF",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2011"
+  },
+  {
+   "id": "they-keep-killing-madrox",
+   "name": "They Keep Killing Madrox",
+   "era": "utopia-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SPIN-OFF",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2012"
+  },
+  {
+   "id": "x-factor-232-240",
+   "name": "X-Factor #232–240",
+   "era": "utopia-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SPIN-OFF",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2012",
+   "blurb": "Tired of Wolfsbane's gloom, Banshee and Polaris take her on a road trip to Vermont to see the Rev. John Maddox."
+  },
+  {
+   "id": "breaking-points",
+   "name": "Breaking Points",
+   "era": "utopia-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SPIN-OFF",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2012",
+   "blurb": "Deathlok, Dormammu and Vanora tire of waiting on the abandoned movie set where Tryp left them."
+  },
+  {
+   "id": "x-force-sex-and-violence",
+   "name": "X-Force: Sex and Violence",
+   "era": "utopia-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SPIN-OFF",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2010",
+   "blurb": "On Alcatraz, a wounded Domino spits two teeth into a sink and asks Elixir to heal her."
+  },
+  {
+   "id": "x-infernus",
+   "name": "X-Infernus",
+   "era": "utopia-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "MINI",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2009",
+   "blurb": "Colossus demands Cyclops help his sister in Limbo, while Nightcrawler tests Pixie's teleporting."
+  },
+  {
+   "id": "x-men-origins-beast",
+   "name": "X-Men Origins: Beast",
+   "era": "utopia-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SOLO",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2008"
+  },
+  {
+   "id": "x-men-origins-colossus",
+   "name": "X-Men Origins: Colossus",
+   "era": "utopia-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SOLO",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2008",
+   "blurb": "In the wastes of Siberia, young Piotr Rasputin discovers his powers and becomes the KGB's target."
+  },
+  {
+   "id": "x-men-origins-cyclops",
+   "name": "X-Men Origins: Cyclops",
+   "era": "utopia-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SOLO",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2010"
+  },
+  {
+   "id": "x-men-origins-deadpool",
+   "name": "X-Men Origins: Deadpool",
+   "era": "utopia-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SOLO",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2010"
+  },
+  {
+   "id": "x-men-origins-emma-frost",
+   "name": "X-Men Origins: Emma Frost",
+   "era": "utopia-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SOLO",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2010"
+  },
+  {
+   "id": "x-men-origins-gambit-utopia-era",
+   "name": "X-Men Origins: Gambit",
+   "era": "utopia-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SOLO",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2009",
+   "blurb": "Gambit meets and marries Belladonna Boudreaux, duels Julien, and is exiled from New Orleans."
+  },
+  {
+   "id": "x-men-origins-iceman",
+   "name": "X-Men Origins: Iceman",
+   "era": "utopia-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SOLO",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2010"
+  },
+  {
+   "id": "x-men-origins-jean-grey",
+   "name": "X-Men Origins: Jean Grey",
+   "era": "utopia-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SOLO",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2008",
+   "blurb": "Professor Xavier visits the Greys about their daughter Jean, whose psychic powers came through trauma."
+  },
+  {
+   "id": "x-men-origins-sabretooth",
+   "name": "X-Men Origins: Sabretooth",
+   "era": "utopia-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SOLO",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2009",
+   "blurb": "On Victor Creed's birthday, his mother finds him crouched over his brother's body."
+  },
+  {
+   "id": "x-men-origins-wolverine",
+   "name": "X-Men Origins: Wolverine",
+   "era": "utopia-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SOLO",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2009"
+  },
+  {
+   "id": "x-men-1-6",
+   "name": "X-Men #1–6",
+   "era": "utopia-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "MAIN",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2010",
+   "blurb": "A vampire suicide bomber goes off in Union Square, and Dr. Nemesis finds Jubilee infected with vampire blood."
+  },
+  {
+   "id": "to-serve-and-protect",
+   "name": "To Serve and Protect",
+   "era": "utopia-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "MAIN",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2011",
+   "blurb": "Hunting a reptile monster in New York's sewers, Wolverine, Emma Frost, Storm and Gambit find corpses and meet Spider-Man."
+  },
+  {
+   "id": "x-men-11",
+   "name": "X-Men #11",
+   "era": "utopia-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "MAIN",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2011"
+  },
+  {
+   "id": "first-to-last",
+   "name": "First to Last",
+   "era": "utopia-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "MAIN",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2011"
+  },
+  {
+   "id": "x-men-15-1",
+   "name": "X-Men #15.1",
+   "era": "utopia-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "MAIN",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2011",
+   "blurb": "At an elderly woman's bedside, Dani Moonstar finds she is in a coma and asks to seal her in a room of cinder blocks."
+  },
+  {
+   "id": "betrayal-in-the-bermuda-triangle",
+   "name": "Betrayal In The Bermuda Triangle",
+   "era": "utopia-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "MAIN",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2011"
+  },
+  {
+   "id": "x-men-20-29",
+   "name": "X-Men #20–29",
+   "era": "utopia-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "MAIN",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2012"
+  },
+  {
+   "id": "blank-generation",
+   "name": "Blank Generation",
+   "era": "utopia-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "MAIN",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2012"
+  },
+  {
+   "id": "x-men-32-33",
+   "name": "X-Men #32–33",
+   "era": "utopia-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "MAIN",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2012"
+  },
+  {
+   "id": "subterraneans",
+   "name": "Subterraneans",
+   "era": "utopia-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "MAIN",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2012",
+   "blurb": "A stolen sample of proto-mutant DNA is passed from courier to courier until it reaches a hidden submarine."
+  },
+  {
+   "id": "human-being",
+   "name": "Human Being",
+   "era": "utopia-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "MAIN",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2012",
+   "blurb": "At JFK Airport, the Mossad agent Sabra spots a man among the incoming passengers."
+  },
+  {
+   "id": "x-men-vs-agents-of-atlas",
+   "name": "X-Men vs. Agents of Atlas",
+   "era": "utopia-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "MINI",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2009"
+  },
+  {
+   "id": "x-men-vs-hulk",
+   "name": "X-Men vs. Hulk",
+   "era": "utopia-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "MINI",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2009",
+   "blurb": "Wolverine brings Storm and Nightcrawler to the Adirondacks to see what the younger X-Men are made of."
+  },
+  {
+   "id": "x-men-spider-man",
+   "name": "X-Men/Spider-Man",
+   "era": "utopia-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "MINI",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2009",
+   "blurb": "Escaping Mister Sinister's trap, the X-Men find his files on cloning Spider-Man and Carnage."
+  },
+  {
+   "id": "x-men-curse-of-the-mutants-blade",
+   "name": "X-Men: Curse of the Mutants - Blade",
+   "era": "utopia-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SOLO",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2010"
+  },
+  {
+   "id": "x-men-curse-of-the-mutants-smoke-and-blood",
+   "name": "X-Men: Curse of the Mutants - Smoke & Blood",
+   "era": "utopia-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "MINI",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2010"
+  },
+  {
+   "id": "x-men-curse-of-the-mutants-storm-and-gambit",
+   "name": "X-Men: Curse of the Mutants - Storm & Gambit",
+   "era": "utopia-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "MINI",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2010"
+  },
+  {
+   "id": "x-men-curse-of-the-mutants-x-men-vs-vampires",
+   "name": "X-Men: Curse of the Mutants - X-Men vs. Vampires",
+   "era": "utopia-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "MINI",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2010",
+   "blurb": "Searching for Jubilee, Husk lets vampires bite her, and they find her skin is wood."
+  },
+  {
+   "id": "x-men-divided-we-stand",
+   "name": "X-Men: Divided We Stand",
+   "era": "utopia-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "MINI",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2008",
+   "blurb": "The Beast returns to the ruins of the Xavier Institute for one last goodbye."
+  },
+  {
+   "id": "x-men-kingbreaker",
+   "name": "X-Men: Kingbreaker",
+   "era": "utopia-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "MINI",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2009"
+  },
+  {
+   "id": "devil-at-the-crossroads",
+   "name": "Devil at the Crossroads",
+   "era": "utopia-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SPIN-OFF",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2009"
+  },
+  {
+   "id": "x-men-legacy-260-1",
+   "name": "X-Men: Legacy #260.1",
+   "era": "utopia-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SPIN-OFF",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2012"
+  },
+  {
+   "id": "lost-tribes",
+   "name": "Lost Tribes",
+   "era": "utopia-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SPIN-OFF",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2012"
+  },
+  {
+   "id": "x-men-legacy-263-274",
+   "name": "X-Men: Legacy #263–274",
+   "era": "utopia-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SPIN-OFF",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2012",
+   "blurb": "At a Jean Grey School staff meeting, Rachel Summers and Iceman reveal their plan to join Cyclops."
+  },
+  {
+   "id": "magneto-testament",
+   "name": "Magneto: Testament",
+   "era": "utopia-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SOLO",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2008",
+   "blurb": "Nine-year-old Max Eisenhardt helps his father in his jewelry workshop in Germany."
+  },
+  {
+   "id": "x-men-manifest-destiny-nightcrawler",
+   "name": "X-Men: Manifest Destiny Nightcrawler",
+   "era": "utopia-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SOLO",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2009",
+   "blurb": "Invited to a new Nightcrawler museum in his German hometown, Kurt quits the X-Men and goes home."
+  },
+  {
+   "id": "kill-or-cure",
+   "name": "Kill or Cure",
+   "era": "utopia-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "MINI",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2008"
+  },
+  {
+   "id": "x-men-odd-men-out",
+   "name": "X-Men: Odd Men Out",
+   "era": "utopia-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "MINI",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2008"
+  },
+  {
+   "id": "x-men-original-sin",
+   "name": "X-Men: Original Sin",
+   "era": "utopia-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "MINI",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2008",
+   "blurb": "Walking through San Francisco, Logan recalls first meeting Charles Xavier as a new recruit."
+  },
+  {
+   "id": "pixie-strikes-back",
+   "name": "Pixie: Strikes Back!",
+   "era": "utopia-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SOLO",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2010"
+  },
+  {
+   "id": "x-men-prelude-to-schism",
+   "name": "X-Men: Prelude to Schism",
+   "era": "utopia-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "MINI",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2011"
+  },
+  {
+   "id": "x-men-sword-of-the-braddocks",
+   "name": "X-Men: Sword of the Braddocks",
+   "era": "utopia-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "MINI",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2009"
+  },
+  {
+   "id": "x-dudes",
+   "name": "X-Dudes!",
+   "era": "utopia-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "MINI",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2011"
+  },
+  {
+   "id": "x-men-worlds-apart",
+   "name": "X-Men: Worlds Apart",
+   "era": "utopia-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "MINI",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2008",
+   "blurb": "In the Morlock Tunnels, Cyclops questions Storm about her loyalty, split between Wakanda and the X-Men."
+  },
+  {
+   "id": "x-treme-x-men-xavier-must-die",
+   "name": "X-Treme X-Men: Xavier Must Die",
+   "era": "utopia-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SPIN-OFF",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2012",
+   "blurb": "On a parallel Earth, the X-Treme X-Men save a doomed planet with the heads of a hundred alternate Charles Xaviers."
+  },
+  {
+   "id": "x-women",
+   "name": "X-Women",
+   "era": "utopia-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "MINI",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2010",
+   "blurb": "Rogue invites Storm, Psylocke, Marvel Girl and Shadowcat to her Greek villa, where Marvel Girl is kidnapped."
+  },
+  {
+   "id": "young-x-men-final-genesis",
+   "name": "Young X-Men: Final Genesis",
+   "era": "utopia-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SPIN-OFF",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2008",
+   "blurb": "Cyclops builds a new team from the scattered New X-Men, as Blindfold foresees a battle with Donald Pierce."
+  },
+  {
+   "id": "young-x-men-book-of-revelations",
+   "name": "Young X-Men: Book of Revelations",
+   "era": "utopia-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SPIN-OFF",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2008",
+   "blurb": "Sunspot and Moonstar confront Cyclops about the \"secret\" X-Man, Cipher."
+  },
+  {
+   "id": "the-y-men",
+   "name": "The Y-Men",
+   "era": "utopia-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SPIN-OFF",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2009"
+  },
+  {
+   "id": "end-of-days",
+   "name": "End of Days",
+   "era": "utopia-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SPIN-OFF",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2009",
+   "blurb": "Rockslide nearly beats Donald Pierce to death until Wolverine stops him, and after Dust's death the team wants to disband."
   },
   {
    "id": "secret-wars-1984-tie-ins",
