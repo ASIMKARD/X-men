@@ -109,7 +109,7 @@
     "key": "BEN||Deadpool (2008) #60",
     "arc": "BEN||Deadpool (2008): Daniel Way"
    },
-   "seq": 600
+   "seq": 2200
   },
   {
    "issueId": "deadpool-2008-61",
@@ -136,7 +136,7 @@
     "key": "BEN||Deadpool (2008) #61",
     "arc": "BEN||Deadpool (2008): Daniel Way"
    },
-   "seq": 700
+   "seq": 2300
   },
   {
    "issueId": "deadpool-2008-62",
@@ -193,7 +193,7 @@
     "key": "BEN||Wolverine (2010) #304",
     "arc": "BEN||Wolverine (2010): Back in Japan"
    },
-   "seq": 900
+   "seq": 1700
   },
   {
    "issueId": "wolverine-2010-1000",
@@ -230,7 +230,7 @@
    "flags": [
     "SPECIAL_NUMBERING"
    ],
-   "seq": 700
+   "seq": 2400
   },
   {
    "issueId": "wolverine-and-the-x-men-2011-19",
@@ -367,7 +367,7 @@
     "key": "BEN||Wolverine (2010) #305",
     "arc": "BEN||Wolverine (2010): Back in Japan"
    },
-   "seq": 1000
+   "seq": 1800
   },
   {
    "issueId": "all-new-x-men-2013-1",
@@ -506,7 +506,7 @@
     "key": "BEN||Wolverine (2010) #306",
     "arc": "BEN||Wolverine (2010): Back in Japan"
    },
-   "seq": 900
+   "seq": 2200
   },
   {
    "issueId": "all-new-x-men-2013-2",
@@ -696,7 +696,7 @@
     "key": "BEN||Wolverine (2010) #307",
     "arc": "BEN||Wolverine (2010): Back in Japan"
    },
-   "seq": 1000
+   "seq": 2300
   },
   {
    "issueId": "deadpool-2013-3",
@@ -859,7 +859,7 @@
     "key": "BEN||Wolverine (2010) #308",
     "arc": "BEN||Wolverine (2010): Back in Japan"
    },
-   "seq": 800
+   "seq": 1900
   },
   {
    "issueId": "uncanny-x-men-2013-1",
@@ -1105,7 +1105,7 @@
     "key": "BEN||Wolverine (2010) #309",
     "arc": "BEN||Wolverine (2010): Back in Japan"
    },
-   "seq": 1100
+   "seq": 2100
   },
   {
    "issueId": "wolverine-2013-1",
@@ -1350,7 +1350,7 @@
     "key": "BEN||Wolverine (2010) #310",
     "arc": "BEN||Wolverine (2010): Back in Japan"
    },
-   "seq": 1200
+   "seq": 2200
   },
   {
    "issueId": "x-men-2013-1",
@@ -1649,7 +1649,7 @@
     "key": "BEN||Wolverine (2010) #311",
     "arc": "BEN||Wolverine (2010): Back in Japan"
    },
-   "seq": 900
+   "seq": 2600
   },
   {
    "issueId": "x-men-2013-2",
@@ -1950,7 +1950,7 @@
     "key": "BEN||Wolverine (2010) #312",
     "arc": "BEN||Wolverine (2010): Back in Japan"
    },
-   "seq": 1000
+   "seq": 2700
   },
   {
    "issueId": "x-men-2013-3",
@@ -2221,7 +2221,7 @@
     "key": "BEN||Wolverine (2010) #313",
     "arc": "BEN||Wolverine (2010): Back in Japan"
    },
-   "seq": 800
+   "seq": 2400
   },
   {
    "issueId": "x-men-2013-4",

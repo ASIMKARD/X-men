@@ -30,7 +30,34 @@ approved plan and John's answers are Research-Repo `sessions/2026-12-16-x-men-1/
   - **`8009795`, `6bfa553`:** John merged template PRs #33 (the event masters after stage 5) and #34 (after stage 6) at
     01:28 UTC on 28 Dec. Template `main`'s 57 event files equal this repo's `main` byte for byte (checked 28 Dec).
 
-## Where it stands (28 Dec, 01:32 UTC): stage 6 live as v6; stage 7, the Utopia era, begins
+## Where it stands (28 Dec): stage 7, the Utopia era, built as v7; every gate passed; waiting for John
+
+**Stage 7 adds the Utopia era** (cover months April 2008 to November 2012), worked through on defaults and asked
+together at the end (John, 20 Dec). The research, scripts and reports are Research-Repo `sessions/2026-12-16-x-men-1`
+("Stage 7").
+- **The build** (`749fa70d8408`, v7): 7,535 rows (7,433 checkable), 12 eras, 47 events, 1,741 creators.
+  - 770 rows added (604 Essential, 166 Complete only), 275 arcs: the plan's 746, 8 from Repeated events rule 3 (Marvel
+    Holiday Special 2011, Age of Apocalypse (2012) #1-7), and 16 event chapters that join a run added here (S4-D7).
+  - 341 rows already here changed: 339 by `seq` alone, and Wolverine and the X-Men #9 and #16 by the order rule's
+    cited places (S6-D3). No row is removed and no existing id or title changes.
+  - Dates: GCD's on-sale dates where GCD has the issue (7,388 of 7,450 rows with a GCD issue); 10 Marvel digital comics
+    GCD doesn't hold keep Marvel Database's dates.
+  - 149 new arcs have a blurb (S3-D7, S4-D6); 126 have no synopsis on Marvel Database.
+- **The order rule** in the era's 6 events: 250 orders 4+ sources agree on with none against, all kept. Four cited
+  places put Avengers vs. X-Men's rows in the sources' order: Wolverine and the X-Men #9 before Avengers vs. X-Men #2,
+  X-Men Legacy #267 before Avengers vs. X-Men #4, X-Men Legacy #270 before Wolverine and the X-Men #14, Wolverine and
+  the X-Men #16 before Avengers vs. X-Men #11.
+- **Event files:** Messiah War, Utopia, Necrosha, Second Coming and Avengers vs. X-Men change (chapter `seq`, and Avengers
+  vs. X-Men's order). Their master copy is in template PR ASIMKARD/Pull-List-template#35 (S4-D15).
+- **A live spelling stays** (default S7-D6): Marvel Database's new rows write "Daniel Acuna", which would have changed
+  11 live rows from "Daniel Acuña"; the build now keeps a spelling X-Men already shows.
+- **Gates** on `749fa70d8408`: `--check` fresh; harness 2218, 0 failed; the verify gate passes (26 warnings); the
+  upgrade proof from v1 in Chromium, 53 checks, 0 failed; the layout suite (on a copy of this tree), 753 assertions, 0 failed, in 33 minutes.
+- **Questions for John** (Research-Repo `stage7-questions.md`), each with the default used: S7-D1 Free Comic Book Day
+  counts its X-Men titles; S7-D2 a handbook has no story; S7-D3 a tie-in to another line's event is EVENT; S7-D4 X-Men
+  (2010) is MAIN; S7-D5 stage 6's X-Men-branded one-character series stay MINI; S7-D6 a live spelling stays.
+
+## Stage 6 live as v6 (28 Dec, 01:32 UTC)
 
 **Stage 6 is merged and live as v6.** John merged X-Men PR #5 (https://github.com/ASIMKARD/X-men/pull/5) at 01:28 UTC on
 28 Dec, as `92b33cc`.
