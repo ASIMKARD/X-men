@@ -30,7 +30,21 @@ approved plan and John's answers are Research-Repo `sessions/2026-12-16-x-men-1/
   - **`8009795`, `6bfa553`:** John merged template PRs #33 (the event masters after stage 5) and #34 (after stage 6) at
     01:28 UTC on 28 Dec. Template `main`'s 57 event files equal this repo's `main` byte for byte (checked 28 Dec).
 
-## Where it stands (28 Dec): stage 7, the Utopia era, built as v7 with John's answers; every gate passed; waiting for John
+## Where it stands (28 Dec, 15:10 UTC): stage 7 live as v7; stage 8, Bendis to IVX, begins
+
+**Stage 7 is merged and live as v7.** John merged X-Men PR #6 (https://github.com/ASIMKARD/X-men/pull/6) at 14:49 UTC on
+28 Dec, as `2f632ec`, and template PR #35 as `9abb6dd`.
+- The merge's tree is exactly that of `dd7020b`, the commit every gate and CI ran on (CI passed twice: harness 2218 and
+  layout 753, 0 failed, 41 and 68 minutes).
+- `version-tag.yml` tagged it `v7` (build `a6ef0f97fd12`). `v1` stays at `663fe46`, John's rollback.
+- Every live file, by hash (Research-Repo `proofs/live-v7.json`): all 312 files GitHub Pages serves match their blob's
+  SHA-256; the two not served are the workflow files.
+- In Chromium the live page opens as v7, build `a6ef0f97fd12`; its worker controls the page, its only cache is
+  `x-men-a6ef0f97fd12`, and no script error is logged (`proofs/live-v7-page.json`).
+- Template `main`'s event files equal this repo's `main` byte for byte.
+- The branch `claude/x-men-code-1` restarted from `main` `2f632ec` for stage 8.
+
+## Stage 7 (28 Dec): the Utopia era, built as v7 with John's answers; merged as v7
 
 **Stage 7 adds the Utopia era** (cover months April 2008 to November 2012), worked through on defaults and asked
 together at the end (John, 20 Dec). The research, scripts and reports are Research-Repo `sessions/2026-12-16-x-men-1`
