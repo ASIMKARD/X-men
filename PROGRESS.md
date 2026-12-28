@@ -27,8 +27,23 @@ approved plan and John's answers are Research-Repo `sessions/2026-12-16-x-men-1/
   - **`5e35bca`:** John merged template PR ASIMKARD/Pull-List-template#32 at 09:15 UTC on 27 Dec: T-X13 (`79f0500`,
     `a7d32ee`; S5-D5, John: "T-X13, era by era (Recommended)"). Its one shared file, `test/layout/45-root.test.js`, is
     copied here byte for byte (27 Dec).
+  - **`8009795`, `6bfa553`:** John merged template PRs #33 (the event masters after stage 5) and #34 (after stage 6) at
+    01:28 UTC on 28 Dec. Template `main`'s 57 event files equal this repo's `main` byte for byte (checked 28 Dec).
 
-## Where it stands (27 Dec, 12:48 UTC): stage 5 live as v5; T-X13 copied; stage 6 built, every gate green
+## Where it stands (28 Dec, 01:32 UTC): stage 6 live as v6; stage 7, the Utopia era, begins
+
+**Stage 6 is merged and live as v6.** John merged X-Men PR #5 (https://github.com/ASIMKARD/X-men/pull/5) at 01:28 UTC on
+28 Dec, as `92b33cc`.
+- The merge's tree is exactly that of `203dead`, the commit every gate and CI ran on (runs passed twice: harness 2218 and
+  layout 753, 0 failed, 52 minutes each).
+- `version-tag.yml` tagged it `v6` (build `cf60c2db6937`). `v1` stays at `663fe46`, John's rollback.
+- Every live file, by hash (Research-Repo `proofs/live-v6.json`): all 312 files GitHub Pages serves match their blob's
+  SHA-256; the two not served are the workflow files.
+- In Chromium the live page opens as v6, build `cf60c2db6937`; its worker controls the page, its only cache is
+  `x-men-cf60c2db6937`, and no script error is logged (`proofs/live-v6-page.json`).
+- The branch `claude/x-men-code-1` restarted from `main` `92b33cc` for stage 7.
+
+## Stage 5 live, T-X13 copied, and stage 6 (27 Dec): Morrison and the 2000s, with John's answers; merged as v6
 
 **Stage 5 is merged and live as v5.** John merged X-Men PR #4 (https://github.com/ASIMKARD/X-men/pull/4) at 09:15 UTC on
 27 Dec, as `9c8746a`.
@@ -474,8 +489,9 @@ reaches `main` only through a pull request John merges.
 
 ## Where the next step begins
 
-**Stage 6, Morrison and the 2000s, is built with John's answers and waits for his merges** (the top of this file). After
-them: every live file by hash, the tag `v6`, then stage 7, the Utopia era (add `utopia-era` to `RULE_ERAS`).
+**Stage 7, the Utopia era, begins** (the top of this file). Its rows (Research-Repo `scripts/repeated_events.py
+utopia-era`, then `scripts/stage_rows.py utopia-era`), GCD's dates, the build (add `utopia-era` to `RULE_ERAS` in
+`scripts/build_stage1.py`), blurbs, the order rule, the reports, every gate, the phone page and its PR.
 
 The rebuild, from Research-Repo `sessions/2026-12-16-x-men-1`:
 - `ORDER_CACHE=… python3 -I scripts/order_check.py` (only when a source page changes; it writes
