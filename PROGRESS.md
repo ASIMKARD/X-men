@@ -30,7 +30,7 @@ approved plan and John's answers are Research-Repo `sessions/2026-12-16-x-men-1/
   - **`8009795`, `6bfa553`:** John merged template PRs #33 (the event masters after stage 5) and #34 (after stage 6) at
     01:28 UTC on 28 Dec. Template `main`'s 57 event files equal this repo's `main` byte for byte (checked 28 Dec).
 
-## Where it stands (28 Dec, 15:10 UTC): stage 7 live as v7; stage 8, Bendis to IVX, begins
+## Where it stands (28 Dec, 14:54 UTC): stage 7 live as v7; stage 8, Bendis to IVX, begins
 
 **Stage 7 is merged and live as v7.** John merged X-Men PR #6 (https://github.com/ASIMKARD/X-men/pull/6) at 14:49 UTC on
 28 Dec, as `2f632ec`, and template PR #35 as `9abb6dd`.
