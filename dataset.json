@@ -158,12 +158,14 @@
   "CAFU",
   "ChrisCross",
   "D'Israeli",
+  "Esoteric",
   "Gurihiru",
   "Jock",
   "Lewis",
   "Nelson",
   "Pacella",
   "Pedi",
+  "Poobs",
   "Udon",
   "X"
  ],
@@ -11025,6 +11027,18 @@
    "year": "1996"
   },
   {
+   "id": "x-men-the-wedding-album",
+   "name": "X-Men: The Wedding Album",
+   "era": "the-90s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "1994"
+  },
+  {
    "id": "marvel-knights-4-impossible-things-happen-every-day",
    "name": "Marvel Knights 4: Impossible Things Happen Every Day",
    "era": "morrison-and-the-2000s",
@@ -18853,6 +18867,1293 @@
    "mo": "O",
    "tier": "Everything",
    "year": "2013"
+  },
+  {
+   "id": "astonishing-x-men-annual-resurrxion",
+   "name": "Astonishing X-Men Annual",
+   "era": "resurrxion",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "MAIN",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2018"
+  },
+  {
+   "id": "until-our-hearts-stop",
+   "name": "Until Our Hearts Stop",
+   "era": "resurrxion",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "MAIN",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2018"
+  },
+  {
+   "id": "avengers-unleashed-secret-empire",
+   "name": "Avengers: Unleashed: Secret Empire",
+   "era": "resurrxion",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2017"
+  },
+  {
+   "id": "klaw-stands-supreme",
+   "name": "Klaw Stands Supreme",
+   "era": "resurrxion",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2018"
+  },
+  {
+   "id": "we-are-the-streets",
+   "name": "We Are The Streets",
+   "era": "resurrxion",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2017"
+  },
+  {
+   "id": "black-panther-and-the-crew-we-are-the-streets",
+   "name": "Black Panther and the Crew: We are the Streets",
+   "era": "resurrxion",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2017"
+  },
+  {
+   "id": "black-panther-vs-deadpool",
+   "name": "Black Panther vs. Deadpool",
+   "era": "resurrxion",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "MINI",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2018"
+  },
+  {
+   "id": "cable-deadpool-annual",
+   "name": "Cable/Deadpool Annual",
+   "era": "resurrxion",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SPIN-OFF",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2018"
+  },
+  {
+   "id": "cosmic-ghost-rider-destroys-marvel-history",
+   "name": "Cosmic Ghost Rider Destroys Marvel History",
+   "era": "resurrxion",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2019"
+  },
+  {
+   "id": "dazzler-x-song",
+   "name": "Dazzler: X-Song",
+   "era": "resurrxion",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SOLO",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2018"
+  },
+  {
+   "id": "sins-of-the-father",
+   "name": "Sins of the Father",
+   "era": "resurrxion",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SOLO",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2019"
+  },
+  {
+   "id": "dead-man-logan-sins-of-the-father",
+   "name": "Dead Man Logan: Sins of the Father",
+   "era": "resurrxion",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SOLO",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2019"
+  },
+  {
+   "id": "welcome-back-logan",
+   "name": "Welcome Back, Logan",
+   "era": "resurrxion",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SOLO",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2019"
+  },
+  {
+   "id": "deadpool-and-the-mercs-for-money-resurrxion",
+   "name": "Deadpool & the Mercs for Money",
+   "era": "resurrxion",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SPIN-OFF",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2017"
+  },
+  {
+   "id": "deadpool-vs-the-punisher",
+   "name": "Deadpool vs. The Punisher",
+   "era": "resurrxion",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "MINI",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2017"
+  },
+  {
+   "id": "deadpool-assassin",
+   "name": "Deadpool: Assassin",
+   "era": "resurrxion",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SOLO",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2018",
+   "blurb": "Weasel berates Deadpool for angering the Assassins Guild, and the Guild comes after him."
+  },
+  {
+   "id": "deadpool-bad-blood",
+   "name": "Deadpool: Bad Blood",
+   "era": "resurrxion",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SOLO",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2017"
+  },
+  {
+   "id": "deadpool-secret-agent-deadpool",
+   "name": "Deadpool: Secret Agent Deadpool",
+   "era": "resurrxion",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SOLO",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2018",
+   "blurb": "Broke after months without work, Deadpool tries to save a valuable miniature pony from a kidnapper's truck."
+  },
+  {
+   "id": "domino-annual",
+   "name": "Domino Annual",
+   "era": "resurrxion",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SOLO",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2018"
+  },
+  {
+   "id": "killer-instinct",
+   "name": "Killer Instinct",
+   "era": "resurrxion",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SOLO",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2018"
+  },
+  {
+   "id": "soldier-of-fortune",
+   "name": "Soldier of Fortune",
+   "era": "resurrxion",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SOLO",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2018"
+  },
+  {
+   "id": "cold-war",
+   "name": "Cold War",
+   "era": "resurrxion",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SPIN-OFF",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2019"
+  },
+  {
+   "id": "campfire-song",
+   "name": "Campfire Song",
+   "era": "resurrxion",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2019"
+  },
+  {
+   "id": "free-comic-book-day-2018-avengers-captain-america",
+   "name": "Free Comic Book Day 2018 (Avengers/Captain America)",
+   "era": "resurrxion",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2018"
+  },
+  {
+   "id": "free-comic-book-day-2019-avengers-savage-avengers",
+   "name": "Free Comic Book Day 2019 (Avengers/Savage Avengers)",
+   "era": "resurrxion",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2019"
+  },
+  {
+   "id": "generations-phoenix-and-jean-grey",
+   "name": "Generations: Phoenix & Jean Grey",
+   "era": "resurrxion",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SOLO",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2017",
+   "blurb": "The young Jean Grey finds herself in the Vanishing Point, then on a beach in Italy."
+  },
+  {
+   "id": "generations-the-unworthy-thor-and-the-mighty-thor",
+   "name": "Generations: The Unworthy Thor & The Mighty Thor",
+   "era": "resurrxion",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2017"
+  },
+  {
+   "id": "generations-wolverine-and-all-new-wolverine",
+   "name": "Generations: Wolverine & All-New Wolverine",
+   "era": "resurrxion",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "MINI",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2017"
+  },
+  {
+   "id": "giant-size-x-statix",
+   "name": "Giant-Size X-Statix",
+   "era": "resurrxion",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SPIN-OFF",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2019"
+  },
+  {
+   "id": "guardians-of-the-galaxy",
+   "name": "Guardians of the Galaxy",
+   "era": "resurrxion",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2017"
+  },
+  {
+   "id": "hulkverines",
+   "name": "Hulkverines",
+   "era": "resurrxion",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "MINI",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2019"
+  },
+  {
+   "id": "hunt-for-wolverine",
+   "name": "Hunt for Wolverine",
+   "era": "resurrxion",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2018"
+  },
+  {
+   "id": "hunt-for-wolverine-adamantium-agenda",
+   "name": "Hunt for Wolverine: Adamantium Agenda",
+   "era": "resurrxion",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2018"
+  },
+  {
+   "id": "hunt-for-wolverine-claws-of-a-killer",
+   "name": "Hunt for Wolverine: Claws of a Killer",
+   "era": "resurrxion",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2018"
+  },
+  {
+   "id": "hunt-for-wolverine-dead-ends",
+   "name": "Hunt for Wolverine: Dead Ends",
+   "era": "resurrxion",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2018"
+  },
+  {
+   "id": "hunt-for-wolverine-mystery-in-madripoor",
+   "name": "Hunt for Wolverine: Mystery in Madripoor",
+   "era": "resurrxion",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2018"
+  },
+  {
+   "id": "hunt-for-wolverine-weapon-lost",
+   "name": "Hunt for Wolverine: Weapon Lost",
+   "era": "resurrxion",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2018"
+  },
+  {
+   "id": "infinity-wars",
+   "name": "Infinity Wars",
+   "era": "resurrxion",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2018",
+   "blurb": "Diamond Patch works out that Gamora has copied the whole universe into the Soul Gem."
+  },
+  {
+   "id": "infinity-wars-weapon-hex",
+   "name": "Infinity Wars: Weapon Hex",
+   "era": "resurrxion",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SOLO",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2018"
+  },
+  {
+   "id": "inhumans-once-and-future-kings",
+   "name": "Inhumans: Once and Future Kings",
+   "era": "resurrxion",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2017"
+  },
+  {
+   "id": "trauma",
+   "name": "Trauma",
+   "era": "resurrxion",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SOLO",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2018"
+  },
+  {
+   "id": "major-x",
+   "name": "Major X",
+   "era": "resurrxion",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SOLO",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2019"
+  },
+  {
+   "id": "vigil",
+   "name": "Vigil",
+   "era": "resurrxion",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2019"
+  },
+  {
+   "id": "merry-x-men-holiday-special",
+   "name": "Merry X-Men Holiday Special",
+   "era": "resurrxion",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "MINI",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2019"
+  },
+  {
+   "id": "monsters-unleashed-resurrxion",
+   "name": "Monsters Unleashed",
+   "era": "resurrxion",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2017"
+  },
+  {
+   "id": "moon-girl-and-devil-dinosaur-bad-buzz",
+   "name": "Moon Girl and Devil Dinosaur: Bad Buzz",
+   "era": "resurrxion",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2018"
+  },
+  {
+   "id": "mosaic-down-below",
+   "name": "Mosaic: Down Below",
+   "era": "resurrxion",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2017"
+  },
+  {
+   "id": "love-and-marriage",
+   "name": "Love & Marriage",
+   "era": "resurrxion",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "MINI",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2018"
+  },
+  {
+   "id": "mr-and-mrs-x-6",
+   "name": "Mr. and Mrs. X #6",
+   "era": "resurrxion",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "MINI",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2019"
+  },
+  {
+   "id": "gambit-and-rogue-forever",
+   "name": "Gambit & Rogue Forever",
+   "era": "resurrxion",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "MINI",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2019"
+  },
+  {
+   "id": "multiple-man",
+   "name": "Multiple Man",
+   "era": "resurrxion",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SOLO",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2018"
+  },
+  {
+   "id": "new-mutants-dead-souls",
+   "name": "New Mutants: Dead Souls",
+   "era": "resurrxion",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SPIN-OFF",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2018"
+  },
+  {
+   "id": "not-brand-echh-the-complete-collection",
+   "name": "Not Brand Echh: The Complete Collection",
+   "era": "resurrxion",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2018"
+  },
+  {
+   "id": "punisher-war-criminal",
+   "name": "Punisher: War Criminal",
+   "era": "resurrxion",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2018",
+   "blurb": "Captain Marvel's team comes for the Punisher at his safe house, and he opens with a flashbang."
+  },
+  {
+   "id": "quicksilver-no-surrender",
+   "name": "Quicksilver: No Surrender",
+   "era": "resurrxion",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2018"
+  },
+  {
+   "id": "return-of-wolverine",
+   "name": "Return of Wolverine",
+   "era": "resurrxion",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SOLO",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2018"
+  },
+  {
+   "id": "ring-of-fire",
+   "name": "Ring of Fire",
+   "era": "resurrxion",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "MINI",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2018"
+  },
+  {
+   "id": "secret-empire",
+   "name": "Secret Empire",
+   "era": "resurrxion",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2017",
+   "blurb": "In Greensboro, young Jason McAllister is dropped at a school named for a Hydra man, in Hydra's America."
+  },
+  {
+   "id": "secret-empire-brave-new-world",
+   "name": "Secret Empire: Brave New World",
+   "era": "resurrxion",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2017"
+  },
+  {
+   "id": "secret-empire-united-we-stand",
+   "name": "Secret Empire: United We Stand",
+   "era": "resurrxion",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2017"
+  },
+  {
+   "id": "to-begin-the-world-over-again",
+   "name": "To Begin The World Over Again",
+   "era": "resurrxion",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2017",
+   "blurb": "On the night Hydra took over America, a dome of darkness covered Manhattan, and Ms. Marvel could think of nothing to do."
+  },
+  {
+   "id": "if-trouble-must-come",
+   "name": "If Trouble Must Come",
+   "era": "resurrxion",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2017"
+  },
+  {
+   "id": "we-esteem-too-lightly",
+   "name": "We Esteem Too Lightly",
+   "era": "resurrxion",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2018"
+  },
+  {
+   "id": "shatterstar",
+   "name": "Shatterstar",
+   "era": "resurrxion",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SOLO",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2018"
+  },
+  {
+   "id": "spider-man-deadpool-16",
+   "name": "Spider-Man/Deadpool #16",
+   "era": "resurrxion",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "MINI",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2017"
+  },
+  {
+   "id": "itsy-bitsy-resurrxion",
+   "name": "Itsy Bitsy",
+   "era": "resurrxion",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "MINI",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2017"
+  },
+  {
+   "id": "no-laughing-matter",
+   "name": "No Laughing Matter",
+   "era": "resurrxion",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "MINI",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2017"
+  },
+  {
+   "id": "spider-man-deadpool-serious-business",
+   "name": "Spider-Man/Deadpool: Serious Business",
+   "era": "resurrxion",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "MINI",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2017",
+   "blurb": "Spider-Man wakes in Madripoor, trapped in Arcade's Murderworld with three other victims."
+  },
+  {
+   "id": "arms-race",
+   "name": "Arms Race",
+   "era": "resurrxion",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "MINI",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2018"
+  },
+  {
+   "id": "oldies",
+   "name": "Oldies",
+   "era": "resurrxion",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "MINI",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2018"
+  },
+  {
+   "id": "area-14",
+   "name": "Area 14",
+   "era": "resurrxion",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "MINI",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2018"
+  },
+  {
+   "id": "spider-man-deadpool-wlmd",
+   "name": "Spider-Man/Deadpool: WLMD",
+   "era": "resurrxion",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "MINI",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2018"
+  },
+  {
+   "id": "spider-man-deadpool-my-two-dads",
+   "name": "Spider-Man/Deadpool: My Two Dads",
+   "era": "resurrxion",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "MINI",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2018"
+  },
+  {
+   "id": "my-two-dads",
+   "name": "My Two Dads",
+   "era": "resurrxion",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "MINI",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2018"
+  },
+  {
+   "id": "road-trip",
+   "name": "Road Trip",
+   "era": "resurrxion",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "MINI",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2019"
+  },
+  {
+   "id": "manipulator",
+   "name": "Manipulator",
+   "era": "resurrxion",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "MINI",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2019"
+  },
+  {
+   "id": "typhoid-fever",
+   "name": "Typhoid Fever",
+   "era": "resurrxion",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2019"
+  },
+  {
+   "id": "the-forbidden-pla-nut",
+   "name": "The Forbidden Pla-Nut",
+   "era": "resurrxion",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2018"
+  },
+  {
+   "id": "uncanny-avengers-22-27",
+   "name": "Uncanny Avengers #22–27",
+   "era": "resurrxion",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2017"
+  },
+  {
+   "id": "stars-and-garters",
+   "name": "Stars and Garters",
+   "era": "resurrxion",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2017"
+  },
+  {
+   "id": "uncanny-x-men-annual-resurrxion",
+   "name": "Uncanny X-Men Annual",
+   "era": "resurrxion",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "MAIN",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2019",
+   "blurb": "Years ago Cyclops saved a young man's life; a decade later, a time-traveling Cable has him build a device."
+  },
+  {
+   "id": "uncanny-x-men-winters-end",
+   "name": "Uncanny X-Men: Winter's End",
+   "era": "resurrxion",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "MINI",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2019"
+  },
+  {
+   "id": "venom-and-x-men-poison-x",
+   "name": "Venom & X-Men: Poison-X",
+   "era": "resurrxion",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2018",
+   "blurb": "A symbiote bonds to Cyclops and shatters his visor, and he finds he can open crystal eyes anywhere on his body."
+  },
+  {
+   "id": "venomized",
+   "name": "Venomized",
+   "era": "resurrxion",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2018",
+   "blurb": "Eye-Boy spots five figures approaching the Xavier Institute, and Bling! sees something wrong with this X-Force."
+  },
+  {
+   "id": "wakanda-forever",
+   "name": "Wakanda Forever",
+   "era": "resurrxion",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2018"
+  },
+  {
+   "id": "war-of-the-realms-strikeforce-the-land-of-giants",
+   "name": "War of the Realms Strikeforce: The Land of Giants",
+   "era": "resurrxion",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2019"
+  },
+  {
+   "id": "war-of-the-realms-strikeforce-the-war-avengers",
+   "name": "War of the Realms Strikeforce: The War Avengers",
+   "era": "resurrxion",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2019",
+   "blurb": "Deadpool fights a swarm of lava sharks, complaining that they're ruining shark week."
+  },
+  {
+   "id": "war-of-the-realms",
+   "name": "War of the Realms",
+   "era": "resurrxion",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2019",
+   "blurb": "Before the war's last battle, Malekith sends Dark Elves to kill Odin in Asgard while he poses as Loki."
+  },
+  {
+   "id": "war-of-the-realms-uncanny-x-men",
+   "name": "War of the Realms: Uncanny X-Men",
+   "era": "resurrxion",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2019"
+  },
+  {
+   "id": "the-god-without-fear",
+   "name": "The God Without Fear",
+   "era": "resurrxion",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2019"
+  },
+  {
+   "id": "weapon-h-awol",
+   "name": "Weapon H: AWOL",
+   "era": "resurrxion",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SOLO",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2018"
+  },
+  {
+   "id": "weapon-h-war-for-weirdworld",
+   "name": "Weapon H: War for Weirdworld",
+   "era": "resurrxion",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SOLO",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2018"
+  },
+  {
+   "id": "weapons-of-mutant-destruction-alpha",
+   "name": "Weapons of Mutant Destruction: Alpha",
+   "era": "resurrxion",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2017"
+  },
+  {
+   "id": "wolverine-and-captain-america-weapon-plus",
+   "name": "Wolverine & Captain America: Weapon Plus",
+   "era": "resurrxion",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "MINI",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2019"
+  },
+  {
+   "id": "wolverine-vs-blade-special",
+   "name": "Wolverine vs. Blade Special",
+   "era": "resurrxion",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "MINI",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2019"
+  },
+  {
+   "id": "wolverine-exit-wounds",
+   "name": "Wolverine: Exit Wounds",
+   "era": "resurrxion",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SOLO",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2019",
+   "blurb": "At Experiment X, the Professor, Dr. Cornelius and Carol Hines watch false memories go into Logan's brain."
+  },
+  {
+   "id": "wolverine-infinity-watch",
+   "name": "Wolverine: Infinity Watch",
+   "era": "resurrxion",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SOLO",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2019"
+  },
+  {
+   "id": "sins-of-the-past-resurrxion",
+   "name": "Sins of the Past",
+   "era": "resurrxion",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SPIN-OFF",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2019"
+  },
+  {
+   "id": "x-force-5-6",
+   "name": "X-Force #5–6",
+   "era": "resurrxion",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SPIN-OFF",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2019"
+  },
+  {
+   "id": "the-counterfeit-king",
+   "name": "The Counterfeit King",
+   "era": "resurrxion",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SPIN-OFF",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2019"
+  },
+  {
+   "id": "degeneration",
+   "name": "Degeneration",
+   "era": "resurrxion",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SOLO",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2018"
+  },
+  {
+   "id": "x-men-blue-annual",
+   "name": "X-Men: Blue Annual",
+   "era": "resurrxion",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "MAIN",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2018",
+   "blurb": "On Klyntar, a space pirate hunts a family of symbiotes he was hired to capture."
+  },
+  {
+   "id": "x-men-gold-annual",
+   "name": "X-Men: Gold Annual",
+   "era": "resurrxion",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "MAIN",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2018"
+  },
+  {
+   "id": "x-men-red-annual",
+   "name": "X-Men: Red Annual",
+   "era": "resurrxion",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "MAIN",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2018"
+  },
+  {
+   "id": "x-men-the-exterminated",
+   "name": "X-Men: The Exterminated",
+   "era": "resurrxion",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "MINI",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2019"
+  },
+  {
+   "id": "x-men-the-wedding-special",
+   "name": "X-Men: The Wedding Special",
+   "era": "resurrxion",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "MINI",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2018"
   },
   {
    "id": "secret-wars-1984-tie-ins",

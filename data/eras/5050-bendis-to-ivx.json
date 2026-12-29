@@ -24898,11 +24898,11 @@
    "seq": 600
   },
   {
-   "issueId": "monsters-unleashed-2017-1",
+   "issueId": "monsters-unleashed-2017a-1",
    "series": "Monsters Unleashed",
-   "vol": "2017",
+   "vol": "2017a",
    "num": "1",
-   "title": "Monsters Unleashed (2017) #1",
+   "title": "Monsters Unleashed (2017A) #1",
    "era": "bendis-to-ivx",
    "arc": "monsters-unleashed",
    "date": {
@@ -24921,6 +24921,7 @@
    "complete": {
     "source": "John, 21 Dec: every issue from another hero's book added as an extra is Complete only (T-X9); Form 4 Q3: Major guest stories (not cameos) for each of your 31 characters, as the research finds them"
    },
+   "id": "monsters-unleashed-2017-1",
    "seq": 1100
   },
   {
@@ -25021,11 +25022,11 @@
    "seq": 1100
   },
   {
-   "issueId": "monsters-unleashed-2017-3",
+   "issueId": "monsters-unleashed-2017a-3",
    "series": "Monsters Unleashed",
-   "vol": "2017",
+   "vol": "2017a",
    "num": "3",
-   "title": "Monsters Unleashed (2017) #3",
+   "title": "Monsters Unleashed (2017A) #3",
    "era": "bendis-to-ivx",
    "arc": "monsters-unleashed",
    "date": {
@@ -25044,6 +25045,7 @@
    "complete": {
     "source": "John, 21 Dec: every issue from another hero's book added as an extra is Complete only (T-X9); Form 4 Q3: Major guest stories (not cameos) for each of your 31 characters, as the research finds them"
    },
+   "id": "monsters-unleashed-2017-3",
    "seq": 800
   },
   {
@@ -25119,11 +25121,11 @@
    "seq": 400
   },
   {
-   "issueId": "monsters-unleashed-2017-4",
+   "issueId": "monsters-unleashed-2017a-4",
    "series": "Monsters Unleashed",
-   "vol": "2017",
+   "vol": "2017a",
    "num": "4",
-   "title": "Monsters Unleashed (2017) #4",
+   "title": "Monsters Unleashed (2017A) #4",
    "era": "bendis-to-ivx",
    "arc": "monsters-unleashed",
    "date": {
@@ -25142,6 +25144,7 @@
    "complete": {
     "source": "John, 21 Dec: every issue from another hero's book added as an extra is Complete only (T-X9); Form 4 Q3: Major guest stories (not cameos) for each of your 31 characters, as the research finds them"
    },
+   "id": "monsters-unleashed-2017-4",
    "seq": 100
   },
   {
