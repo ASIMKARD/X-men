@@ -30,7 +30,7 @@ approved plan and John's answers are Research-Repo `sessions/2026-12-16-x-men-1/
   - **`8009795`, `6bfa553`:** John merged template PRs #33 (the event masters after stage 5) and #34 (after stage 6) at
     01:28 UTC on 28 Dec. Template `main`'s 57 event files equal this repo's `main` byte for byte (checked 28 Dec).
 
-## Where it stands (28 Dec): stage 8, Bendis to IVX, built as v8; every gate passed; waiting for John
+## Where it stands (29 Dec): stage 8, Bendis to IVX, built as v8; John's answers in; CI green; waiting for his merges
 
 **Stage 8 adds Bendis to IVX** (cover months December 2012 to May 2017), worked through on defaults and asked together
 at the end (John, 20 Dec). The research, scripts and reports are Research-Repo `sessions/2026-12-16-x-men-1` ("Stage 8").
@@ -55,8 +55,11 @@ at the end (John, 20 Dec). The research, scripts and reports are Research-Repo `
 - **The order rule** in the era's 4 events: 251 orders 4+ sources agree on, all X-Men's already.
 - **Gates** on `acf2ee7af5f9`: `--check` fresh; harness 2223 (2218 + T-X14's 5), 0 failed; the verify gate passes (26
   warnings); the upgrade proof from v1 in Chromium, 53 checks, 0 failed; the layout suite (on a copy of this tree), 753 assertions, 0 failed, in 44 minutes.
-- **Questions for John** (Research-Repo `stage8-questions.md`), each with the default used: S8-D1 Spider-Man/Deadpool
-  MINI; S8-D2 X-Men Prime (2017) MINI; S8-D3 Death of Wolverine's follow-ups MINI; S8-D4 T-X14's letter.
+- **CI on `72abca6`:** both runs passed, harness 2223 and layout 753, 0 failed each, in 69 and 61 minutes (Research-Repo
+  `proofs/ci-time-stage8.json`). Template #36 and #37 passed twice each.
+- **John's answers (29 Dec)** (Research-Repo `stage8-questions.md`): S8-D1 "MINI, a pairing (Recommended)", S8-D2 "MINI
+  (Recommended)", S8-D3 "MINI (Recommended)", S8-D4 "T-X14, a letter (Recommended)". Every default kept, so nothing is
+  rebuilt. Merge order: template #36 (T-X14), then template #37 and this repo's PR #7.
 
 ## Stage 7 live as v7 (28 Dec, 14:54 UTC)
 
