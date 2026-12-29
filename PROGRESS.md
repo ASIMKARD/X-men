@@ -34,7 +34,21 @@ approved plan and John's answers are Research-Repo `sessions/2026-12-16-x-men-1/
     take a letter after the year) and #37 (the event masters after stage 8) on 29 Dec. T-X14's five files and every
     event file equal this repo's `main` byte for byte (checked 29 Dec).
 
-## Where it stands (29 Dec): stage 9, ResurrXion, built as v9; John's answers in; CI green; waiting for his merges
+## Where it stands (29 Dec, 10:51 UTC): stage 9 live as v9; stage 10, the Krakoa era, begins
+
+**Stage 9 is merged and live as v9.** John merged X-Men PR #8 (https://github.com/ASIMKARD/X-men/pull/8) at 10:49 UTC on
+29 Dec, as `d174d16`, and template PR #38 (the stage 9 event masters, `d9e03f6`).
+- The merge's tree is exactly that of `21ab4c7`, the PR's last commit (CI passed twice on it, and twice on `718cdfb`, the
+  build: harness 2223 and layout 753, 0 failed).
+- `version-tag.yml` tagged it `v9` (build `6fbe886b8f6a`). `v1` stays at `663fe46`, John's rollback.
+- Every live file, by hash (Research-Repo `proofs/live-v9.json`): all 312 files GitHub Pages serves match their blob's
+  SHA-256; the two not served are the workflow files.
+- In Chromium the live page opens as v9, build `6fbe886b8f6a`; its worker controls the page, its only cache is
+  `x-men-6fbe886b8f6a`, and no script error is logged (`proofs/live-v9-page.json`).
+- **The template:** `main` at `d9e03f6`; every event file equals this repo's `main` byte for byte.
+- The branch `claude/x-men-code-1` restarted from `main` `d174d16` for stage 10.
+
+## Stage 9 (29 Dec): ResurrXion, built as v9 with John's answers; merged as v9
 
 **Stage 9 adds ResurrXion** (cover months June 2017 to September 2019), worked through on defaults and asked together at
 the end (John, 20 Dec). The research, scripts and reports are Research-Repo `sessions/2026-12-16-x-men-1` ("Stage 9").
