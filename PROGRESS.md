@@ -29,8 +29,27 @@ approved plan and John's answers are Research-Repo `sessions/2026-12-16-x-men-1/
     copied here byte for byte (27 Dec).
   - **`8009795`, `6bfa553`:** John merged template PRs #33 (the event masters after stage 5) and #34 (after stage 6) at
     01:28 UTC on 28 Dec. Template `main`'s 57 event files equal this repo's `main` byte for byte (checked 28 Dec).
+  - **`9abb6dd`:** template PR #35 (the event masters after stage 7), merged 14:49 UTC on 28 Dec.
+  - **`30c31e4`, `fda0cd4`:** John merged template PRs #36 (T-X14: two volumes of one series that start in the same year
+    take a letter after the year) and #37 (the event masters after stage 8) on 29 Dec. T-X14's five files and every
+    event file equal this repo's `main` byte for byte (checked 29 Dec).
 
-## Where it stands (29 Dec): stage 8, Bendis to IVX, built as v8; John's answers in; CI green; waiting for his merges
+## Where it stands (29 Dec, 03:33 UTC): stage 8 live as v8; stage 9, ResurrXion, begins
+
+**Stage 8 is merged and live as v8.** John merged X-Men PR #7 (https://github.com/ASIMKARD/X-men/pull/7) at 03:21 UTC on
+29 Dec, as `33d0e09`, and template PRs #36 (T-X14, `30c31e4`) and #37 (the stage 8 event masters, `fda0cd4`).
+- The merge's tree is exactly that of `969889f`, the PR's last commit (CI passed twice on it, and twice on `72abca6`, the
+  build: harness 2223 and layout 753, 0 failed).
+- `version-tag.yml` tagged it `v8` (build `acf2ee7af5f9`). `v1` stays at `663fe46`, John's rollback.
+- Every live file, by hash (Research-Repo `proofs/live-v8.json`): all 312 files GitHub Pages serves match their blob's
+  SHA-256; the two not served are the workflow files.
+- In Chromium the live page opens as v8, build `acf2ee7af5f9`; its worker controls the page, its only cache is
+  `x-men-acf2ee7af5f9`, and no script error is logged (`proofs/live-v8-page.json`).
+- **The template:** `main` at `fda0cd4`. T-X14's five files (`tools/build.py`, the two schemas, `10-schema` and
+  `30-identity`) and all 56 event files equal this repo's `main` byte for byte.
+- The branch `claude/x-men-code-1` restarted from `main` `33d0e09` for stage 9.
+
+## Stage 8 (28-29 Dec): Bendis to IVX, built as v8 with John's answers; merged as v8
 
 **Stage 8 adds Bendis to IVX** (cover months December 2012 to May 2017), worked through on defaults and asked together
 at the end (John, 20 Dec). The research, scripts and reports are Research-Repo `sessions/2026-12-16-x-men-1` ("Stage 8").
