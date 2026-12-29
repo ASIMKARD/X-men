@@ -166,6 +166,8 @@
   "Pacella",
   "Pedi",
   "Poobs",
+  "Rahzzah",
+  "Taboo",
   "Udon",
   "X"
  ],
@@ -14447,18 +14449,6 @@
    "year": "2011"
   },
   {
-   "id": "giant-size-astonishing-x-men",
-   "name": "Giant-Size Astonishing X-Men",
-   "era": "utopia-era",
-   "strands": [
-    "X-Men"
-   ],
-   "type": "MAIN",
-   "mo": "O",
-   "tier": "Everything",
-   "year": "2010"
-  },
-  {
    "id": "heroic-age-x-men",
    "name": "Heroic Age: X-Men",
    "era": "utopia-era",
@@ -20156,6 +20146,2127 @@
    "year": "2018"
   },
   {
+   "id": "2020-iwolverine",
+   "name": "2020 iWolverine",
+   "era": "krakoa-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SOLO",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2020",
+   "blurb": "Albert, the android Wolverine, hunts Donald Pierce; Yakuza take him for the real Logan, and Tyger Tyger gives him Pierce's address."
+  },
+  {
+   "id": "absolute-carnage-vs-deadpool",
+   "name": "Absolute Carnage vs. Deadpool",
+   "era": "krakoa-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2019",
+   "blurb": "Spider-Man flees a crowd of his own enemies, the guests at a surprise birthday party Deadpool threw him on a day that isn't his birthday."
+  },
+  {
+   "id": "absolute-carnage-avengers",
+   "name": "Absolute Carnage: Avengers",
+   "era": "krakoa-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2019"
+  },
+  {
+   "id": "alligator-loki-infinity-comic",
+   "name": "Alligator Loki Infinity Comic",
+   "era": "krakoa-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2023"
+  },
+  {
+   "id": "alpha-flight-true-north",
+   "name": "Alpha Flight: True North",
+   "era": "krakoa-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SPIN-OFF",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2019"
+  },
+  {
+   "id": "amazing-fantasy-infinity-comic",
+   "name": "Amazing Fantasy Infinity Comic",
+   "era": "krakoa-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2021"
+  },
+  {
+   "id": "amazing-spider-man",
+   "name": "Amazing Spider-Man",
+   "era": "krakoa-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2022",
+   "blurb": "At Krakoa's Hellfire Gala, Cypher tells Spider-Man that Mary Jane has sent an SOS: she is Moira MacTaggert's hostage."
+  },
+  {
+   "id": "astonishing-iceman",
+   "name": "Astonishing Iceman",
+   "era": "krakoa-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SOLO",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2023"
+  },
+  {
+   "id": "avengers-annual-krakoa-era",
+   "name": "Avengers Annual",
+   "era": "krakoa-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2023"
+  },
+  {
+   "id": "enter-the-phoenix",
+   "name": "Enter the Phoenix",
+   "era": "krakoa-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2021"
+  },
+  {
+   "id": "betsy-braddock-captain-britain",
+   "name": "Betsy Braddock: Captain Britain",
+   "era": "krakoa-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SOLO",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2023"
+  },
+  {
+   "id": "bishop-war-college",
+   "name": "Bishop: War College",
+   "era": "krakoa-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SOLO",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2023"
+  },
+  {
+   "id": "sleight-of-hand",
+   "name": "Sleight of Hand",
+   "era": "krakoa-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2020",
+   "blurb": "Black Cat's crew recovers Wolverine's belongings, and he thanks Felicia with the very picture she meant to steal from him."
+  },
+  {
+   "id": "wakanda-unbound",
+   "name": "Wakanda Unbound",
+   "era": "krakoa-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2021"
+  },
+  {
+   "id": "cable-reloaded",
+   "name": "Cable: Reloaded",
+   "era": "krakoa-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SOLO",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2021",
+   "blurb": "Briefed by S.W.O.R.D.'s Commander Brand on Dormammu's attack, the returned, older Cable leaps from Graymalkin II down to Breakworld."
+  },
+  {
+   "id": "captain-america-unforgiven",
+   "name": "Captain America: Unforgiven",
+   "era": "krakoa-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2023"
+  },
+  {
+   "id": "champions-outlawed",
+   "name": "Champions: Outlawed",
+   "era": "krakoa-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2021",
+   "blurb": "Cyclops, Dust and Pixie save the Champions from C.R.A.D.L.E. by putting them under Krakoa's protection, then tell them Viv is alive."
+  },
+  {
+   "id": "children-of-the-atom-krakoa-era",
+   "name": "Children of the Atom",
+   "era": "krakoa-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SPIN-OFF",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2021",
+   "blurb": "After turning down the X-Men's invitation, a group of teen heroes suit up and try Krakoa's portal, and can't get through."
+  },
+  {
+   "id": "daredevil-black-armor",
+   "name": "Daredevil: Black Armor",
+   "era": "krakoa-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2024"
+  },
+  {
+   "id": "welcome-back-logan-krakoa-era",
+   "name": "Welcome Back, Logan",
+   "era": "krakoa-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SOLO",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2019"
+  },
+  {
+   "id": "deadpool-annual",
+   "name": "Deadpool Annual",
+   "era": "krakoa-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SOLO",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2019"
+  },
+  {
+   "id": "deadpool-nerdy-30",
+   "name": "Deadpool Nerdy 30",
+   "era": "krakoa-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SOLO",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2021",
+   "blurb": "A race of Deadpools tries to reach the Ovumatrix: the story of Wade Wilson's conception."
+  },
+  {
+   "id": "deadpool-role-plays-the-marvel-universe",
+   "name": "Deadpool Role-Plays the Marvel Universe",
+   "era": "krakoa-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SOLO",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2024"
+  },
+  {
+   "id": "deadpool-by-kelly-thompson",
+   "name": "Deadpool by Kelly Thompson",
+   "era": "krakoa-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SOLO",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2020",
+   "blurb": "Woken from a prophecy monster's nightmare of being eaten by a dragon, Deadpool asks Elsa Bloodstone whether her infection is getting worse."
+  },
+  {
+   "id": "deadpool-vs-wolverine-slash-em-up-infinity-comic",
+   "name": "Deadpool vs. Wolverine: Slash 'em Up! Infinity Comic",
+   "era": "krakoa-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "MINI",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2024"
+  },
+  {
+   "id": "deadpool-bad-blood-krakoa-era",
+   "name": "Deadpool: Bad Blood",
+   "era": "krakoa-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SOLO",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2022"
+  },
+  {
+   "id": "deadpool-badder-blood",
+   "name": "Deadpool: Badder Blood",
+   "era": "krakoa-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SOLO",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2023"
+  },
+  {
+   "id": "deadpool-black-white-and-blood",
+   "name": "Deadpool: Black, White & Blood",
+   "era": "krakoa-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SOLO",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2021"
+  },
+  {
+   "id": "deadpool-invisible-touch-infinity-comic",
+   "name": "Deadpool: Invisible Touch Infinity Comic",
+   "era": "krakoa-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SOLO",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2021",
+   "blurb": "A flash drive holding every patent of Tony Stark and Reed Richards goes up for sale through an underworld broker, the Go-Betweener."
+  },
+  {
+   "id": "deadpool-seven-slaughters",
+   "name": "Deadpool: Seven Slaughters",
+   "era": "krakoa-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SOLO",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2024"
+  },
+  {
+   "id": "deadpool-the-end",
+   "name": "Deadpool: The End",
+   "era": "krakoa-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SOLO",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2020"
+  },
+  {
+   "id": "deadpool-time-quake",
+   "name": "Deadpool: Time Quake",
+   "era": "krakoa-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SOLO",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2022"
+  },
+  {
+   "id": "death-of-doctor-strange",
+   "name": "Death of Doctor Strange",
+   "era": "krakoa-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2021"
+  },
+  {
+   "id": "death-of-doctor-strange-x-men-black-knight",
+   "name": "Death of Doctor Strange: X-Men/Black Knight",
+   "era": "krakoa-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2022"
+  },
+  {
+   "id": "devils-reign-x-men",
+   "name": "Devil's Reign: X-Men",
+   "era": "krakoa-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2022"
+  },
+  {
+   "id": "dogpool-infinity-comic",
+   "name": "Dogpool Infinity Comic",
+   "era": "krakoa-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SOLO",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2024"
+  },
+  {
+   "id": "empyre-x-men",
+   "name": "Empyre: X-Men",
+   "era": "krakoa-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2020"
+  },
+  {
+   "id": "fallen-angels-krakoa-era",
+   "name": "Fallen Angels",
+   "era": "krakoa-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SPIN-OFF",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2020",
+   "blurb": "Long ago a hooded mentor taught Kwannon to find balance through violence; in the present, a girl boards a subway train with tech of her own."
+  },
+  {
+   "id": "fantastic-four-empyre",
+   "name": "Fantastic Four: Empyre",
+   "era": "krakoa-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2020"
+  },
+  {
+   "id": "campfire-song-krakoa-era",
+   "name": "Campfire Song",
+   "era": "krakoa-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2019"
+  },
+  {
+   "id": "free-comic-book-day-2020-x-men-dark-ages",
+   "name": "Free Comic Book Day 2020 (X-Men/Dark Ages)",
+   "era": "krakoa-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "MINI",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2020"
+  },
+  {
+   "id": "free-comic-book-day-2021-spider-man-venom",
+   "name": "Free Comic Book Day 2021: Spider-Man/Venom",
+   "era": "krakoa-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2021"
+  },
+  {
+   "id": "free-comic-book-day-2023-spider-man-venom",
+   "name": "Free Comic Book Day 2023: Spider-Man/Venom",
+   "era": "krakoa-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2023"
+  },
+  {
+   "id": "free-comic-book-day-2024-blood-hunt-x-men",
+   "name": "Free Comic Book Day 2024: Blood Hunt/X-Men",
+   "era": "krakoa-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "MINI",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2024",
+   "blurb": "As Mister Fantastic finds dimensional breaches opening everywhere, Dracula warns that the world is ending, but can still be saved."
+  },
+  {
+   "id": "gambit-thick-as-thieves",
+   "name": "Gambit: Thick as Thieves",
+   "era": "krakoa-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SOLO",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2022"
+  },
+  {
+   "id": "ghost-rider-shadow-country",
+   "name": "Ghost Rider: Shadow Country",
+   "era": "krakoa-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2022"
+  },
+  {
+   "id": "ghost-rider-wolverine-weapons-of-vengeance-alpha",
+   "name": "Ghost Rider/Wolverine: Weapons of Vengeance Alpha",
+   "era": "krakoa-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2023"
+  },
+  {
+   "id": "ghost-rider-wolverine-weapons-of-vengeance-omega",
+   "name": "Ghost Rider/Wolverine: Weapons of Vengeance Omega",
+   "era": "krakoa-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2023"
+  },
+  {
+   "id": "giant-size-x-men-krakoa-era",
+   "name": "Giant-Size X-Men",
+   "era": "krakoa-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "MINI",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2024"
+  },
+  {
+   "id": "giant-size-x-men-tribute-to-wein-and-cockrum",
+   "name": "Giant-Size X-Men: Tribute to Wein & Cockrum",
+   "era": "krakoa-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "MINI",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2020",
+   "blurb": "In Winzeldorf, Germany, Professor X stops a mob hunting Kurt Wagner and offers him a haven at his school."
+  },
+  {
+   "id": "heroes-at-home",
+   "name": "Heroes at Home",
+   "era": "krakoa-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2021"
+  },
+  {
+   "id": "hulk-grand-design-madness",
+   "name": "Hulk: Grand Design - Madness",
+   "era": "krakoa-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2022"
+  },
+  {
+   "id": "hulk-grand-design-monster",
+   "name": "Hulk: Grand Design - Monster",
+   "era": "krakoa-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2022"
+  },
+  {
+   "id": "incoming",
+   "name": "Incoming",
+   "era": "krakoa-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2020",
+   "blurb": "The Masked Raider stands over a man strangled to death and wonders which of Earth's factions, Orchis among them, could be behind it."
+  },
+  {
+   "id": "invincible-iron-man-by-gerry-duggan-demon-in-the-armor",
+   "name": "Invincible Iron Man by Gerry Duggan: Demon in the Armor",
+   "era": "krakoa-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2023",
+   "blurb": "Writing his autobiography, Tony Stark remembers a chapter from the days of his Model 7 armor."
+  },
+  {
+   "id": "iron-man-annual-krakoa-era",
+   "name": "Iron Man Annual",
+   "era": "krakoa-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2023"
+  },
+  {
+   "id": "juggernaut-no-stopping-now",
+   "name": "Juggernaut: No Stopping Now",
+   "era": "krakoa-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SOLO",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2020"
+  },
+  {
+   "id": "kang-the-conqueror",
+   "name": "Kang the Conqueror",
+   "era": "krakoa-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2021"
+  },
+  {
+   "id": "king-in-black",
+   "name": "King in Black",
+   "era": "krakoa-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2021",
+   "blurb": "Stripped of his symbiote, Eddie Brock is near death; the Human Torch holds off Knull's heroes while Spider-Man carries him to 4 Yancy Street."
+  },
+  {
+   "id": "king-in-black-marauders",
+   "name": "King in Black: Marauders",
+   "era": "krakoa-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2021"
+  },
+  {
+   "id": "king-in-black-return-of-the-valkyries",
+   "name": "King in Black: Return of the Valkyries",
+   "era": "krakoa-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2021",
+   "blurb": "In the Realm Between, the Sentry's ghost fights the Headless Celestial's pull, while on Earth a cantankerous dragon teaches Hildegarde humility."
+  },
+  {
+   "id": "life-of-wolverine-infinity-comic",
+   "name": "Life of Wolverine Infinity Comic",
+   "era": "krakoa-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SOLO",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2022"
+  },
+  {
+   "id": "magneto-magneto-was-right",
+   "name": "Magneto: Magneto Was Right",
+   "era": "krakoa-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SOLO",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2023"
+  },
+  {
+   "id": "major-x-krakoa-era",
+   "name": "Major X",
+   "era": "krakoa-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SOLO",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2019"
+  },
+  {
+   "id": "vigil-krakoa-era",
+   "name": "Vigil",
+   "era": "krakoa-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2019"
+  },
+  {
+   "id": "marvels-voices-infinity-comic-1-4",
+   "name": "Marvel's Voices Infinity Comic #1–4",
+   "era": "krakoa-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2022"
+  },
+  {
+   "id": "young-avengers-paradox-lost",
+   "name": "Young Avengers: Paradox Lost",
+   "era": "krakoa-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2022",
+   "blurb": "Losing to Kristoff Vernard in Chronopolis, Iron Lad steals a shard of the M'Kraan Crystal and sends it to the Young Avengers."
+  },
+  {
+   "id": "marvels-voices-infinity-comic-13",
+   "name": "Marvel's Voices Infinity Comic #13",
+   "era": "krakoa-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2022"
+  },
+  {
+   "id": "family-snikt",
+   "name": "Family Snikt",
+   "era": "krakoa-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2022"
+  },
+  {
+   "id": "marvels-voices-infinity-comic-39",
+   "name": "Marvel's Voices Infinity Comic #39",
+   "era": "krakoa-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2023"
+  },
+  {
+   "id": "marvels-voices-infinity-comic-44-46",
+   "name": "Marvel's Voices Infinity Comic #44–46",
+   "era": "krakoa-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2023"
+  },
+  {
+   "id": "marvels-voices-infinity-comic-49-50",
+   "name": "Marvel's Voices Infinity Comic #49–50",
+   "era": "krakoa-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2023"
+  },
+  {
+   "id": "marvels-voices-infinity-comic-57",
+   "name": "Marvel's Voices Infinity Comic #57",
+   "era": "krakoa-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2023"
+  },
+  {
+   "id": "marvels-voices-infinity-comic-88-89",
+   "name": "Marvel's Voices Infinity Comic #88–89",
+   "era": "krakoa-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2024"
+  },
+  {
+   "id": "marvels-voices-infinity-comic-92-94",
+   "name": "Marvel's Voices Infinity Comic #92–94",
+   "era": "krakoa-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2024"
+  },
+  {
+   "id": "unlike-any-other",
+   "name": "Unlike Any Other",
+   "era": "krakoa-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2024",
+   "blurb": "Falling from the sky after saving a woman from a Hydra attack, Escapade finds herself at dinner with Emma Frost, inside Emma's illusion."
+  },
+  {
+   "id": "marvels-voices-legacy",
+   "name": "Marvel's Voices: Legacy",
+   "era": "krakoa-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2020"
+  },
+  {
+   "id": "marvels-voices-community",
+   "name": "Marvel's Voices: Community",
+   "era": "krakoa-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2022"
+  },
+  {
+   "id": "marvels-voices-heritage",
+   "name": "Marvel's Voices: Heritage",
+   "era": "krakoa-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2022"
+  },
+  {
+   "id": "marvels-voices-identity",
+   "name": "Marvel's Voices: Identity",
+   "era": "krakoa-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2021"
+  },
+  {
+   "id": "marvels-voices-indigenous-voices",
+   "name": "Marvel's Voices: Indigenous Voices",
+   "era": "krakoa-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2021"
+  },
+  {
+   "id": "marvels-voices-pride",
+   "name": "Marvel's Voices: Pride",
+   "era": "krakoa-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2021"
+  },
+  {
+   "id": "marvels-voices-wakanda-forever",
+   "name": "Marvel's Voices: Wakanda Forever",
+   "era": "krakoa-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2023"
+  },
+  {
+   "id": "marvels-voices-x-men",
+   "name": "Marvel's Voices: X-Men",
+   "era": "krakoa-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "MINI",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2023"
+  },
+  {
+   "id": "midnight-suns",
+   "name": "Midnight Suns",
+   "era": "krakoa-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2022"
+  },
+  {
+   "id": "mighty-marvel-holiday-special-happy-holidays-mr-howlett-infinity-comic",
+   "name": "Mighty Marvel Holiday Special - Happy Holidays, Mr. Howlett Infinity Comic",
+   "era": "krakoa-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SOLO",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2021"
+  },
+  {
+   "id": "mighty-marvel-holiday-special-icemans-new-years-resolutions-infinity-comic",
+   "name": "Mighty Marvel Holiday Special: Iceman's New Year's Resolutions Infinity Comic",
+   "era": "krakoa-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SOLO",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2021"
+  },
+  {
+   "id": "ms-marvel-and-wolverine",
+   "name": "Ms. Marvel & Wolverine",
+   "era": "krakoa-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "MINI",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2022"
+  },
+  {
+   "id": "murderworld-wolverine",
+   "name": "Murderworld: Wolverine",
+   "era": "krakoa-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SOLO",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2023"
+  },
+  {
+   "id": "new-mutants-lethal-legion",
+   "name": "New Mutants Lethal Legion",
+   "era": "krakoa-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SPIN-OFF",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2023"
+  },
+  {
+   "id": "new-mutants-war-children",
+   "name": "New Mutants: War Children",
+   "era": "krakoa-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SPIN-OFF",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2019"
+  },
+  {
+   "id": "original-x-men",
+   "name": "Original X-Men",
+   "era": "krakoa-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "MINI",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2024"
+  },
+  {
+   "id": "phoenix-song-echo",
+   "name": "Phoenix Song: Echo",
+   "era": "krakoa-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SOLO",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2021"
+  },
+  {
+   "id": "the-king-of-killers",
+   "name": "The King of Killers",
+   "era": "krakoa-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2023"
+  },
+  {
+   "id": "rogue-and-gambit-power-play",
+   "name": "Rogue & Gambit: Power Play",
+   "era": "krakoa-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "MINI",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2023"
+  },
+  {
+   "id": "ruins-of-ravencroft",
+   "name": "Ruins of Ravencroft",
+   "era": "krakoa-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SOLO",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2020",
+   "blurb": "Under the Ravencroft Institute, Mister Fantastic, Wilson Fisk and Misty Knight find a lab of dissected specimens and a photograph of Nathaniel Essex."
+  },
+  {
+   "id": "come-away-with-me",
+   "name": "Come Away With Me",
+   "era": "krakoa-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2021"
+  },
+  {
+   "id": "savage-avengers-0",
+   "name": "Savage Avengers #0",
+   "era": "krakoa-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2020"
+  },
+  {
+   "id": "savage-avengers-enter-the-dragon",
+   "name": "Savage Avengers: Enter the Dragon",
+   "era": "krakoa-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2020"
+  },
+  {
+   "id": "black-skies",
+   "name": "Black Skies",
+   "era": "krakoa-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2021",
+   "blurb": "As Knull's symbiotes freeze the city, guards drag Conan into Ryker's, charged with assaulting a police dog."
+  },
+  {
+   "id": "savage-avengers-king-in-black",
+   "name": "Savage Avengers: King in Black",
+   "era": "krakoa-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2021"
+  },
+  {
+   "id": "savage-avengers-the-defilement-of-all-things-by-the-cannibal-sorcerer-kulan-gath",
+   "name": "Savage Avengers: The Defilement Of All Things By The Cannibal-Sorcerer Kulan Gath",
+   "era": "krakoa-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2022"
+  },
+  {
+   "id": "scarlet-witch-and-quicksilver",
+   "name": "Scarlet Witch & Quicksilver",
+   "era": "krakoa-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2024",
+   "blurb": "Above Lotkill, New York, the Scarlet Witch unmakes a falling dimensional station while Quicksilver saves its crew."
+  },
+  {
+   "id": "scarlet-witch-annual",
+   "name": "Scarlet Witch Annual",
+   "era": "krakoa-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2023"
+  },
+  {
+   "id": "scarlet-witch-by-steve-orlando-the-last-door",
+   "name": "Scarlet Witch by Steve Orlando: The Last Door",
+   "era": "krakoa-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2023",
+   "blurb": "Wanda Maximoff makes a new home in Lotkill, New York, then saves a cruise ship from Doctor Hydro and his giant beast."
+  },
+  {
+   "id": "scarlet-witch-by-steve-orlando-magnum-opus",
+   "name": "Scarlet Witch by Steve Orlando: Magnum Opus",
+   "era": "krakoa-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2023"
+  },
+  {
+   "id": "secret-x-men",
+   "name": "Secret X-Men",
+   "era": "krakoa-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "MINI",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2022"
+  },
+  {
+   "id": "spider-bot-infinity-comic",
+   "name": "Spider-Bot Infinity Comic",
+   "era": "krakoa-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2022"
+  },
+  {
+   "id": "spider-man-2099-exodus",
+   "name": "Spider-Man 2099: Exodus",
+   "era": "krakoa-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2022"
+  },
+  {
+   "id": "spider-man-annual",
+   "name": "Spider-Man Annual",
+   "era": "krakoa-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2023"
+  },
+  {
+   "id": "blowback",
+   "name": "Blowback",
+   "era": "krakoa-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SOLO",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2023"
+  },
+  {
+   "id": "thanos-2",
+   "name": "Thanos #2",
+   "era": "krakoa-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2024"
+  },
+  {
+   "id": "thanos-4",
+   "name": "Thanos #4",
+   "era": "krakoa-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2024"
+  },
+  {
+   "id": "ultimate-invasion",
+   "name": "Ultimate Invasion",
+   "era": "krakoa-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2023",
+   "blurb": "Mercenaries free the Maker, Reed Richards of Earth-1610, from Damage Control's prison, as he planned."
+  },
+  {
+   "id": "venom-annual",
+   "name": "Venom Annual",
+   "era": "krakoa-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2023"
+  },
+  {
+   "id": "venom-by-donny-cates-king-in-black",
+   "name": "Venom by Donny Cates: King in Black",
+   "era": "krakoa-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2021",
+   "blurb": "Spider-Man tells Dylan Brock that people like them can fight back against the world's cruelty."
+  },
+  {
+   "id": "weapon-x-men",
+   "name": "Weapon X-Men",
+   "era": "krakoa-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SPIN-OFF",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2024"
+  },
+  {
+   "id": "wolverine-annual-krakoa-era",
+   "name": "Wolverine Annual",
+   "era": "krakoa-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SOLO",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2019",
+   "blurb": "Logan breaks off a fight with the Tinkerer to visit Celia Stroud, the woman he loved in 1938 Hollywood, whom Morgan le Fay once used to get at him."
+  },
+  {
+   "id": "wolverine-black-white-and-blood",
+   "name": "Wolverine: Black, White & Blood",
+   "era": "krakoa-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SOLO",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2021"
+  },
+  {
+   "id": "wolverine-journey-of-time",
+   "name": "Wolverine: Journey of Time",
+   "era": "krakoa-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SOLO",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2022"
+  },
+  {
+   "id": "wolverine-madripoor-knights",
+   "name": "Wolverine: Madripoor Knights",
+   "era": "krakoa-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SOLO",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2024"
+  },
+  {
+   "id": "wolverine-patch",
+   "name": "Wolverine: Patch",
+   "era": "krakoa-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SOLO",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2022"
+  },
+  {
+   "id": "women-of-marvel",
+   "name": "Women of Marvel",
+   "era": "krakoa-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2021"
+  },
+  {
+   "id": "x-23-deadly-regenesis",
+   "name": "X-23: Deadly Regenesis",
+   "era": "krakoa-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SOLO",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2023"
+  },
+  {
+   "id": "x-cellent",
+   "name": "X-Cellent",
+   "era": "krakoa-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SPIN-OFF",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2022"
+  },
+  {
+   "id": "x-corp-1",
+   "name": "X-Corp #1",
+   "era": "krakoa-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SPIN-OFF",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2021"
+  },
+  {
+   "id": "x-corp-3-5",
+   "name": "X-Corp #3–5",
+   "era": "krakoa-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SPIN-OFF",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2021"
+  },
+  {
+   "id": "x-force-annual",
+   "name": "X-Force Annual",
+   "era": "krakoa-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SPIN-OFF",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2022"
+  },
+  {
+   "id": "x-force-killshot-anniversary-special",
+   "name": "X-Force: Killshot Anniversary Special",
+   "era": "krakoa-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SPIN-OFF",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2022"
+  },
+  {
+   "id": "x-men-annual",
+   "name": "X-Men Annual",
+   "era": "krakoa-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "MAIN",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2023"
+  },
+  {
+   "id": "x-men-blue-origins",
+   "name": "X-Men Blue: Origins",
+   "era": "krakoa-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "MINI",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2024"
+  },
+  {
+   "id": "the-burning-blood",
+   "name": "The Burning Blood",
+   "era": "krakoa-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SPIN-OFF",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2021"
+  },
+  {
+   "id": "x-men-legends-3-12",
+   "name": "X-Men Legends #3–12",
+   "era": "krakoa-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SPIN-OFF",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2021",
+   "blurb": "Logan, once known as Patch, and Yukio trace children the Hand has kidnapped to an aquarium, before they are trafficked away."
+  },
+  {
+   "id": "x-men-legends",
+   "name": "X-Men Legends",
+   "era": "krakoa-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SPIN-OFF",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2022"
+  },
+  {
+   "id": "x-men-unlimited-infinity-comic-1-4",
+   "name": "X-Men Unlimited Infinity Comic #1–4",
+   "era": "krakoa-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SPIN-OFF",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2021"
+  },
+  {
+   "id": "x-men-green",
+   "name": "X-Men: Green",
+   "era": "krakoa-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SPIN-OFF",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2021",
+   "blurb": "Nature Girl, Curse and Sauron carry on their war on the human world, now in the X-Men's name."
+  },
+  {
+   "id": "paradise-lost",
+   "name": "Paradise Lost",
+   "era": "krakoa-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SPIN-OFF",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2021"
+  },
+  {
+   "id": "downtime",
+   "name": "Downtime",
+   "era": "krakoa-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SPIN-OFF",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2022"
+  },
+  {
+   "id": "longitude",
+   "name": "Longitude",
+   "era": "krakoa-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SPIN-OFF",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2022"
+  },
+  {
+   "id": "x-men-unlimited-infinity-comic-26",
+   "name": "X-Men Unlimited Infinity Comic #26",
+   "era": "krakoa-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SPIN-OFF",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2022"
+  },
+  {
+   "id": "x-men-unlimited-infinity-comic-28",
+   "name": "X-Men Unlimited Infinity Comic #28",
+   "era": "krakoa-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SPIN-OFF",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2022"
+  },
+  {
+   "id": "eany-come-home",
+   "name": "Eany Come Home",
+   "era": "krakoa-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SPIN-OFF",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2022"
+  },
+  {
+   "id": "x-men-unlimited-infinity-comic-41",
+   "name": "X-Men Unlimited Infinity Comic #41",
+   "era": "krakoa-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SPIN-OFF",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2022"
+  },
+  {
+   "id": "cypher-in-the-cryptolect",
+   "name": "Cypher in The Cryptolect",
+   "era": "krakoa-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SPIN-OFF",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2022"
+  },
+  {
+   "id": "secret-x-men-2022",
+   "name": "Secret X-Men 2022",
+   "era": "krakoa-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SPIN-OFF",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2022"
+  },
+  {
+   "id": "x-men-unlimited-infinity-comic-56-59",
+   "name": "X-Men Unlimited Infinity Comic #56–59",
+   "era": "krakoa-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SPIN-OFF",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2022"
+  },
+  {
+   "id": "in-the-dark",
+   "name": "In The Dark",
+   "era": "krakoa-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SPIN-OFF",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2022"
+  },
+  {
+   "id": "a-world-without-x",
+   "name": "A World Without X",
+   "era": "krakoa-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SPIN-OFF",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2022"
+  },
+  {
+   "id": "x-men-unlimited-infinity-comic-74",
+   "name": "X-Men Unlimited Infinity Comic #74",
+   "era": "krakoa-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SPIN-OFF",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2023"
+  },
+  {
+   "id": "unbreakable",
+   "name": "Unbreakable",
+   "era": "krakoa-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SPIN-OFF",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2023"
+  },
+  {
+   "id": "unofficial-x-men",
+   "name": "Unofficial X-Men",
+   "era": "krakoa-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SPIN-OFF",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2023"
+  },
+  {
+   "id": "madrox-family-and-fantastic-four-team-up",
+   "name": "Madrox Family & Fantastic Four Team-Up",
+   "era": "krakoa-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SPIN-OFF",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2023"
+  },
+  {
+   "id": "control-arc",
+   "name": "Control (Arc)",
+   "era": "krakoa-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SPIN-OFF",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2023"
+  },
+  {
+   "id": "x-men-unlimited-infinity-comic-100-105",
+   "name": "X-Men Unlimited Infinity Comic #100–105",
+   "era": "krakoa-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SPIN-OFF",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2023"
+  },
+  {
+   "id": "redroot-saga",
+   "name": "Redroot Saga",
+   "era": "krakoa-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SPIN-OFF",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2023"
+  },
+  {
+   "id": "x-men-unlimited-infinity-comic-112-117",
+   "name": "X-Men Unlimited Infinity Comic #112–117",
+   "era": "krakoa-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SPIN-OFF",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2023"
+  },
+  {
+   "id": "red-winter-sun",
+   "name": "Red Winter Sun",
+   "era": "krakoa-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SPIN-OFF",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2023"
+  },
+  {
+   "id": "external-threat",
+   "name": "External Threat",
+   "era": "krakoa-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SPIN-OFF",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2024",
+   "blurb": "Mirage leads a mutant strike team against the Externals' base, where Selene won't give up her means to ascension."
+  },
+  {
+   "id": "x-men-and-moon-girl",
+   "name": "X-Men and Moon Girl",
+   "era": "krakoa-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "MINI",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2022"
+  },
+  {
+   "id": "x-men-fantastic-four-krakoa-era",
+   "name": "X-Men/Fantastic Four",
+   "era": "krakoa-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "MINI",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2020",
+   "blurb": "Professor X and Magneto send Kate Pryde to bring Franklin Richards, whose powers seem to be fading, to Krakoa."
+  },
+  {
+   "id": "x-men-before-the-fall-heralds-of-apocalypse",
+   "name": "X-Men: Before The Fall - Heralds of Apocalypse",
+   "era": "krakoa-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "MINI",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2023"
+  },
+  {
+   "id": "x-men-before-the-fall-mutants-first-strike",
+   "name": "X-Men: Before The Fall - Mutants' First Strike",
+   "era": "krakoa-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "MINI",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2023"
+  },
+  {
+   "id": "x-men-before-the-fall-sinister-four",
+   "name": "X-Men: Before The Fall - Sinister Four",
+   "era": "krakoa-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "MINI",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2023"
+  },
+  {
+   "id": "x-men-before-the-fall-sons-of-x",
+   "name": "X-Men: Before The Fall - Sons of X",
+   "era": "krakoa-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "MINI",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2023"
+  },
+  {
+   "id": "x-men-curse-of-the-man-thing",
+   "name": "X-Men: Curse of the Man-Thing",
+   "era": "krakoa-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2021",
+   "blurb": "Harriet Harrower, blocked from following her great-aunt through the Nexus of All Realities, swears to spread her war on humanity across the Multiverse."
+  },
+  {
+   "id": "eversong",
+   "name": "Eversong",
+   "era": "krakoa-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SPIN-OFF",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2024"
+  },
+  {
+   "id": "x-men-from-the-ashes-infinity-comic-4-8",
+   "name": "X-Men: From the Ashes Infinity Comic #4–8",
+   "era": "krakoa-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SPIN-OFF",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2024",
+   "blurb": "Sally Floyd looks into Charles Xavier's past, and Warren Worthington points her to Arthurian legend."
+  },
+  {
+   "id": "x-men-god-loves-man-kills-extended-cut",
+   "name": "X-Men: God Loves, Man Kills Extended Cut",
+   "era": "krakoa-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "MINI",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2020",
+   "blurb": "In southwest Texas, Kitty Pryde introduces herself and her dragon to a young woman who has heard she's a terrorist, and asks her to hear her out."
+  },
+  {
+   "id": "x-men-hellfire-gala-last-rites-infinity-comic",
+   "name": "X-Men: Hellfire Gala Last Rites Infinity Comic",
+   "era": "krakoa-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2023"
+  },
+  {
+   "id": "x-men-marvels-snapshots",
+   "name": "X-Men: Marvels Snapshots",
+   "era": "krakoa-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "MINI",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2020"
+  },
+  {
+   "id": "x-men-the-wedding-special-krakoa-era",
+   "name": "X-Men: The Wedding Special",
+   "era": "krakoa-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "MINI",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2024"
+  },
+  {
+   "id": "x-men-unforgiven",
+   "name": "X-Men: Unforgiven",
+   "era": "krakoa-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2023"
+  },
+  {
+   "id": "x-terminators",
+   "name": "X-Terminators",
+   "era": "krakoa-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SPIN-OFF",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2022"
+  },
+  {
+   "id": "x-treme-x-men-krakoa-era",
+   "name": "X-Treme X-Men",
+   "era": "krakoa-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SPIN-OFF",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2023"
+  },
+  {
    "id": "secret-wars-1984-tie-ins",
    "name": "Secret Wars (1984): the tie-ins",
    "era": "claremont-era",
@@ -20685,7 +22796,8 @@
   }
  ],
  "retiredIds": [
-  "marvel-now-point-one-2012-1"
+  "marvel-now-point-one-2012-1",
+  "giant-size-astonishing-x-men-2008-2"
  ],
  "legend": [
   {

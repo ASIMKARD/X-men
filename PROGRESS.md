@@ -34,7 +34,32 @@ approved plan and John's answers are Research-Repo `sessions/2026-12-16-x-men-1/
     take a letter after the year) and #37 (the event masters after stage 8) on 29 Dec. T-X14's five files and every
     event file equal this repo's `main` byte for byte (checked 29 Dec).
 
-## Where it stands (29 Dec, 10:51 UTC): stage 9 live as v9; stage 10, the Krakoa era, begins
+## Where it stands (29 Dec): stage 10, the Krakoa era, built as v10 with John's issue audit; every gate passed
+
+**Stage 10 adds the Krakoa era** (cover months October 2019 to July 2024), worked through on defaults and asked together
+at the end (John, 20 Dec). The research, scripts and reports are Research-Repo `sessions/2026-12-16-x-men-1` ("Stage 10").
+- **The build** (`ce1741074b3e`, v10): 8,978 rows (8,876 checkable), 12 eras, 47 events, 2,034 creators.
+  - 500 rows added: the plan's 456 (most of the era was live already: these are the X-line's minis, one-shots and
+    digital books, X-Men Unlimited Infinity Comic's 142 among them), 43 by Repeated events rule 3 (30 of them Marvel's
+    Voices Infinity Comic issues), and X-Corp #3, an event chapter that joins its run (S4-D7).
+  - 398 rows already here change by `seq` alone. No live id is lost but the one retired below, and no live title changes.
+  - Two lone one-shots of 2022 take T-X14's letter: Marvel's Voices: Community (2022A) and (2022B). Wolverine Annual
+    (2019) #1 and X-Men Annual (2023) #1 take their own volumes' titles.
+- **The order rule:** four orders move, all in Sins of Sinister, each a cited place (4 sources agree, none disagrees):
+  Storm and the Brotherhood of Mutants #1 and Nightcrawlers #1 before Immoral X-Men #1; Immoral X-Men #3 before both #3s.
+- **John's issue audit (29 Dec):**
+  - Giant-Size Astonishing X-Men #2 is a reprint of #1 (Marvel Database lists only `ReprintOf1`; GCD holds #1 alone).
+    Its row is removed, and `giant-size-astonishing-x-men-2008-2` is in `retiredIds`.
+  - The other 30 single-source issues cite their second sources in `date.source`: 27 match, and 3 confirm only the year
+    or a range (Gambit: The Hunt for the Tomorrow Stone, Wolverine #½, X-Men '96). No date changes.
+- **Event files:** Sins of Sinister, Secret Wars (Armor Wars #½'s second source), and four by `seq`; master copy template
+  PR #39 (S4-D15).
+- **Gates** on `ce1741074b3e`: `--check` fresh; harness 2223, 0 failed; the verify gate passes (26 warnings); the upgrade
+  proof from v1 in Chromium, 53 checks, 0 failed; the layout suite (on a copy of this tree), 753 assertions, 0 failed, in 51 minutes.
+- **Questions for John** (Research-Repo `stage10-questions.md`): S10-D1 X-Men Legends SPIN-OFF; S10-D2 X-Men Unlimited
+  Infinity Comic #109 dated by its release month.
+
+## Stage 9 live as v9 (29 Dec, 10:51 UTC)
 
 **Stage 9 is merged and live as v9.** John merged X-Men PR #8 (https://github.com/ASIMKARD/X-men/pull/8) at 10:49 UTC on
 29 Dec, as `d174d16`, and template PR #38 (the stage 9 event masters, `d9e03f6`).
