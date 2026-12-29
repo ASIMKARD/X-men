@@ -42046,6 +42046,318 @@
     ]
    },
    "seq": 600
+  },
+  {
+   "issueId": "x-men-legends-2021-1",
+   "series": "X-Men Legends",
+   "vol": "2021",
+   "num": "1",
+   "title": "X-Men Legends (2021) #1",
+   "era": "the-90s",
+   "arc": "the-burning-blood",
+   "date": {
+    "cover": "2021-04",
+    "onsale": "2021-02-17",
+    "source": "Marvel Database, \"X-Men Legends Vol 1 1\" (rev 11369654, fetched 2026-12-29): cover April 2021; Marvel Database, \"X-Men Legends Vol 1 1\" (rev 11369654, fetched 2026-12-29): release date February 17, 2021; Grand Comics Database, \"X-Men Legends (2021 series) #1\" (https://www.comics.org/issue/2202300/, fetched 2026-12-29): on sale 2021-02-17; on sale 2021-02-17: both sources agree"
+   },
+   "credits": {
+    "writers": [
+     "Fabian Nicieza"
+    ],
+    "artists": [
+     "Brett Booth"
+    ]
+   },
+   "place": {
+    "after": "x-men-1991-39",
+    "source": "John, 29 Dec (his 18 Dec rule: \"Story order should always put them at story time and publication order to put them at cover time or publication time\"); Marvel Database, \"X-Men Legends Vol 1 1\" (rev 11369654, fetched 2026-12-29): Continuity Notes, \"This issue and #2 follow X-Men Vol 2 39\"; Comic Book Reading Orders, Age of Apocalypse reading order (https://comicbookreadingorders.com/marvel/events/age-of-apocalypse-reading-order/, fetched 2026-12-18), reads X-Men Legends #1-2 right after X-Men Vol. 2 #39"
+   },
+   "flags": [
+    "FB",
+    "ANTHOLOGY"
+   ],
+   "seq": 100
+  },
+  {
+   "issueId": "x-men-legends-2021-2",
+   "series": "X-Men Legends",
+   "vol": "2021",
+   "num": "2",
+   "title": "X-Men Legends (2021) #2",
+   "era": "the-90s",
+   "arc": "the-burning-blood",
+   "date": {
+    "cover": "2021-05",
+    "onsale": "2021-03-31",
+    "source": "Marvel Database, \"X-Men Legends Vol 1 2\" (rev 11375026, fetched 2026-12-29): cover May 2021; Marvel Database, \"X-Men Legends Vol 1 2\" (rev 11375026, fetched 2026-12-29): release date March 31, 2021; Grand Comics Database, \"X-Men Legends (2021 series) #2\" (https://www.comics.org/issue/2214242/, fetched 2026-12-29): on sale 2021-03-31; on sale 2021-03-31: both sources agree"
+   },
+   "credits": {
+    "writers": [
+     "Fabian Nicieza"
+    ],
+    "artists": [
+     "Brett Booth"
+    ]
+   },
+   "place": {
+    "after": "x-men-legends-2021-1",
+    "source": "John, 29 Dec (his 18 Dec rule: \"Story order should always put them at story time and publication order to put them at cover time or publication time\"); the same story as X-Men Legends # 1, which it follows"
+   },
+   "flags": [
+    "FB",
+    "ANTHOLOGY"
+   ],
+   "seq": 100
+  },
+  {
+   "issueId": "x-men-legends-2021-5",
+   "series": "X-Men Legends",
+   "vol": "2021",
+   "num": "5",
+   "title": "X-Men Legends (2021) #5",
+   "era": "the-90s",
+   "arc": "x-men-legends-5-6",
+   "date": {
+    "cover": "2021-09",
+    "onsale": "2021-07-21",
+    "source": "Marvel Database, \"X-Men Legends Vol 1 5\" (rev 11338260, fetched 2026-12-29): cover September 2021; Marvel Database, \"X-Men Legends Vol 1 5\" (rev 11338260, fetched 2026-12-29): release date July 21, 2021; Grand Comics Database, \"X-Men Legends (2021 series) #5\" (https://www.comics.org/issue/2246703/, fetched 2026-12-29): on sale 2021-07-21; on sale 2021-07-21: both sources agree"
+   },
+   "credits": {
+    "writers": [
+     "Peter David"
+    ],
+    "artists": [
+     "Todd Nauck"
+    ]
+   },
+   "place": {
+    "after": "x-factor-1986-75",
+    "source": "John, 29 Dec (his 18 Dec rule: \"Story order should always put them at story time and publication order to put them at cover time or publication time\"); Marvel Database, \"X-Men Legends Vol 1 5\" (rev 11338260, fetched 2026-12-29): \"This story is stated to take place between X-Factor Vol 1 75 and X-Factor Vol 1 76\""
+   },
+   "flags": [
+    "FB",
+    "ANTHOLOGY"
+   ],
+   "seq": 100
+  },
+  {
+   "issueId": "x-men-legends-2021-6",
+   "series": "X-Men Legends",
+   "vol": "2021",
+   "num": "6",
+   "title": "X-Men Legends (2021) #6",
+   "era": "the-90s",
+   "arc": "x-men-legends-5-6",
+   "date": {
+    "cover": "2021-10",
+    "onsale": "2021-08-11",
+    "source": "Marvel Database, \"X-Men Legends Vol 1 6\" (rev 11338261, fetched 2026-12-29): cover October 2021; Marvel Database, \"X-Men Legends Vol 1 6\" (rev 11338261, fetched 2026-12-29): release date August 11, 2021; Grand Comics Database, \"X-Men Legends (2021 series) #6\" (https://www.comics.org/issue/2254611/, fetched 2026-12-29): on sale 2021-08-11; on sale 2021-08-11: both sources agree"
+   },
+   "credits": {
+    "writers": [
+     "Peter David"
+    ],
+    "artists": [
+     "Todd Nauck"
+    ]
+   },
+   "place": {
+    "after": "x-men-legends-2021-5",
+    "source": "John, 29 Dec (his 18 Dec rule: \"Story order should always put them at story time and publication order to put them at cover time or publication time\"); the same story as X-Men Legends # 5, which it follows"
+   },
+   "flags": [
+    "FB",
+    "ANTHOLOGY"
+   ],
+   "seq": 100
+  },
+  {
+   "issueId": "x-men-legends-2021-7",
+   "series": "X-Men Legends",
+   "vol": "2021",
+   "num": "7",
+   "title": "X-Men Legends (2021) #7",
+   "era": "the-90s",
+   "arc": "x-men-legends-7-9",
+   "date": {
+    "cover": "2021-11",
+    "onsale": "2021-09-22",
+    "source": "Marvel Database, \"X-Men Legends Vol 1 7\" (rev 11338262, fetched 2026-12-29): cover November 2021; Marvel Database, \"X-Men Legends Vol 1 7\" (rev 11338262, fetched 2026-12-29): release date September 22, 2021; Grand Comics Database, \"X-Men Legends (2021 series) #7\" (https://www.comics.org/issue/2264224/, fetched 2026-12-29): on sale 2021-09-22; on sale 2021-09-22: both sources agree"
+   },
+   "credits": {
+    "writers": [
+     "Larry Hama"
+    ],
+    "artists": [
+     "Billy Tan"
+    ]
+   },
+   "place": {
+    "before": "wolverine-1988-69",
+    "source": "John, 29 Dec (his 18 Dec rule: \"Story order should always put them at story time and publication order to put them at cover time or publication time\"); Marvel Database, \"X-Men Legends Vol 1 9\" (rev 11338264, fetched 2026-12-29): \"This story takes place before Wolverine Vol 2 69\" (#7-9 are one Larry Hama story, its solicits)"
+   },
+   "flags": [
+    "FB",
+    "ANTHOLOGY"
+   ],
+   "seq": 100
+  },
+  {
+   "issueId": "x-men-legends-2021-8",
+   "series": "X-Men Legends",
+   "vol": "2021",
+   "num": "8",
+   "title": "X-Men Legends (2021) #8",
+   "era": "the-90s",
+   "arc": "x-men-legends-7-9",
+   "date": {
+    "cover": "2022-01",
+    "onsale": "2021-11-03",
+    "source": "Marvel Database, \"X-Men Legends Vol 1 8\" (rev 11338263, fetched 2026-12-29): cover January 2022; Marvel Database, \"X-Men Legends Vol 1 8\" (rev 11338263, fetched 2026-12-29): release date November 3, 2021; Grand Comics Database, \"X-Men Legends (2021 series) #8\" (https://www.comics.org/issue/2272460/, fetched 2026-12-29): on sale 2021-11-03; on sale 2021-11-03: both sources agree"
+   },
+   "credits": {
+    "writers": [
+     "Larry Hama"
+    ],
+    "artists": [
+     "Billy Tan"
+    ]
+   },
+   "place": {
+    "after": "x-men-legends-2021-7",
+    "source": "John, 29 Dec (his 18 Dec rule: \"Story order should always put them at story time and publication order to put them at cover time or publication time\"); the same story as X-Men Legends # 7, which it follows"
+   },
+   "flags": [
+    "FB",
+    "ANTHOLOGY"
+   ],
+   "seq": 100
+  },
+  {
+   "issueId": "x-men-legends-2021-9",
+   "series": "X-Men Legends",
+   "vol": "2021",
+   "num": "9",
+   "title": "X-Men Legends (2021) #9",
+   "era": "the-90s",
+   "arc": "x-men-legends-7-9",
+   "date": {
+    "cover": "2022-02",
+    "onsale": "2021-12-08",
+    "source": "Marvel Database, \"X-Men Legends Vol 1 9\" (rev 11338264, fetched 2026-12-29): cover February 2022; Marvel Database, \"X-Men Legends Vol 1 9\" (rev 11338264, fetched 2026-12-29): release date December 8, 2021; Grand Comics Database, \"X-Men Legends (2021 series) #9\" (https://www.comics.org/issue/2285273/, fetched 2026-12-29): on sale 2021-12-08; on sale 2021-12-08: both sources agree"
+   },
+   "credits": {
+    "writers": [
+     "Larry Hama"
+    ],
+    "artists": [
+     "Billy Tan"
+    ]
+   },
+   "place": {
+    "after": "x-men-legends-2021-8",
+    "source": "John, 29 Dec (his 18 Dec rule: \"Story order should always put them at story time and publication order to put them at cover time or publication time\"); the same story as X-Men Legends # 8, which it follows"
+   },
+   "flags": [
+    "FB",
+    "ANTHOLOGY"
+   ],
+   "seq": 100
+  },
+  {
+   "issueId": "x-men-legends-2021-10",
+   "series": "X-Men Legends",
+   "vol": "2021",
+   "num": "10",
+   "title": "X-Men Legends (2021) #10",
+   "era": "the-90s",
+   "arc": "x-men-legends-10",
+   "date": {
+    "cover": "2022-03",
+    "onsale": "2022-01-12",
+    "source": "Marvel Database, \"X-Men Legends Vol 1 10\" (rev 11338254, fetched 2026-12-29): cover March 2022; Marvel Database, \"X-Men Legends Vol 1 10\" (rev 11338254, fetched 2026-12-29): release date January 12, 2022; Grand Comics Database, \"X-Men Legends (2021 series) #10\" (https://www.comics.org/issue/2305481/, fetched 2026-12-29): on sale 2022-01-12; on sale 2022-01-12: both sources agree"
+   },
+   "credits": {
+    "writers": [
+     "Fabian Nicieza"
+    ],
+    "artists": [
+     "Dan Jurgens"
+    ]
+   },
+   "place": {
+    "after": "x-men-1991-34",
+    "source": "John, 29 Dec (his 18 Dec rule: \"Story order should always put them at story time and publication order to put them at cover time or publication time\"); Marvel Database, \"X-Men Legends Vol 1 10\" (rev 11338254, fetched 2026-12-29): \"This story takes place during the events of X-Men Vol 2 34\"; set during it, it reads right after it (default S10-D3)"
+   },
+   "flags": [
+    "FB",
+    "ANTHOLOGY"
+   ],
+   "seq": 100
+  },
+  {
+   "issueId": "x-men-legends-2022-5",
+   "series": "X-Men Legends",
+   "vol": "2022",
+   "num": "5",
+   "title": "X-Men Legends (2022) #5",
+   "era": "the-90s",
+   "arc": "x-men-legends-2022-5-6",
+   "date": {
+    "cover": "2023-03",
+    "onsale": "2023-01-04",
+    "source": "Marvel Database, \"X-Men Legends Vol 2 5\" (rev 11338269, fetched 2026-12-29): cover March 2023; Marvel Database, \"X-Men Legends Vol 2 5\" (rev 11338269, fetched 2026-12-29): release date January 4, 2023; Grand Comics Database, \"X-Men Legends (2022 series) #5\" (https://www.comics.org/issue/2488257/, fetched 2026-12-29): on sale 2023-01-04; on sale 2023-01-04: both sources agree"
+   },
+   "credits": {
+    "writers": [
+     "Whilce Portacio",
+     "Brian Haberlin"
+    ],
+    "artists": [
+     "Whilce Portacio"
+    ]
+   },
+   "place": {
+    "before": "uncanny-x-men-1981-282",
+    "source": "John, 29 Dec (his 18 Dec rule: \"Story order should always put them at story time and publication order to put them at cover time or publication time\"); Marvel Database, \"X-Men Legends Vol 2 5\" (rev 11338269, fetched 2026-12-29): Notes, \"Bishop's story occurs before Uncanny X-Men Vol 1 282\""
+   },
+   "flags": [
+    "FB",
+    "ANTHOLOGY"
+   ],
+   "seq": 100
+  },
+  {
+   "issueId": "x-men-legends-2022-6",
+   "series": "X-Men Legends",
+   "vol": "2022",
+   "num": "6",
+   "title": "X-Men Legends (2022) #6",
+   "era": "the-90s",
+   "arc": "x-men-legends-2022-5-6",
+   "date": {
+    "cover": "2023-04",
+    "onsale": "2023-02-08",
+    "source": "Marvel Database, \"X-Men Legends Vol 2 6\" (rev 11338270, fetched 2026-12-29): cover April 2023; Marvel Database, \"X-Men Legends Vol 2 6\" (rev 11338270, fetched 2026-12-29): release date February 8, 2023; Grand Comics Database, \"X-Men Legends (2022 series) #6\" (https://www.comics.org/issue/2494225/, fetched 2026-12-29): on sale 2023-02-08; on sale 2023-02-08: both sources agree"
+   },
+   "credits": {
+    "writers": [
+     "Whilce Portacio",
+     "Brian Haberlin"
+    ],
+    "artists": [
+     "Whilce Portacio"
+    ]
+   },
+   "place": {
+    "after": "x-men-legends-2022-5",
+    "source": "John, 29 Dec (his 18 Dec rule: \"Story order should always put them at story time and publication order to put them at cover time or publication time\"); the same story as X-Men Legends (2022) # 5, which it follows"
+   },
+   "flags": [
+    "FB",
+    "ANTHOLOGY"
+   ],
+   "seq": 100
   }
  ]
 }

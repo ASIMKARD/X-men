@@ -166,7 +166,6 @@
   "Pacella",
   "Pedi",
   "Poobs",
-  "Rahzzah",
   "Taboo",
   "Udon",
   "X"
@@ -20688,7 +20687,7 @@
   {
    "id": "gambit-thick-as-thieves",
    "name": "Gambit: Thick as Thieves",
-   "era": "krakoa-era",
+   "era": "claremont-era",
    "strands": [
     "X-Men"
    ],
@@ -20744,19 +20743,6 @@
    "mo": "O",
    "tier": "Everything",
    "year": "2024"
-  },
-  {
-   "id": "giant-size-x-men-tribute-to-wein-and-cockrum",
-   "name": "Giant-Size X-Men: Tribute to Wein & Cockrum",
-   "era": "krakoa-era",
-   "strands": [
-    "X-Men"
-   ],
-   "type": "MINI",
-   "mo": "O",
-   "tier": "Everything",
-   "year": "2020",
-   "blurb": "In Winzeldorf, Germany, Professor X stops a mob hunting Kurt Wagner and offers him a haven at his school."
   },
   {
    "id": "heroes-at-home",
@@ -21614,7 +21600,7 @@
   {
    "id": "wolverine-madripoor-knights",
    "name": "Wolverine: Madripoor Knights",
-   "era": "krakoa-era",
+   "era": "claremont-era",
    "strands": [
     "X-Men"
    ],
@@ -21626,7 +21612,7 @@
   {
    "id": "wolverine-patch",
    "name": "Wolverine: Patch",
-   "era": "krakoa-era",
+   "era": "claremont-era",
    "strands": [
     "X-Men"
    ],
@@ -21650,7 +21636,7 @@
   {
    "id": "x-23-deadly-regenesis",
    "name": "X-23: Deadly Regenesis",
-   "era": "krakoa-era",
+   "era": "utopia-era",
    "strands": [
     "X-Men"
    ],
@@ -21746,7 +21732,7 @@
   {
    "id": "the-burning-blood",
    "name": "The Burning Blood",
-   "era": "krakoa-era",
+   "era": "the-90s",
    "strands": [
     "X-Men"
    ],
@@ -21756,9 +21742,33 @@
    "year": "2021"
   },
   {
-   "id": "x-men-legends-3-12",
-   "name": "X-Men Legends #3–12",
-   "era": "krakoa-era",
+   "id": "x-men-legends-3-4",
+   "name": "X-Men Legends #3–4",
+   "era": "claremont-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SPIN-OFF",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2021"
+  },
+  {
+   "id": "x-men-legends-5-6",
+   "name": "X-Men Legends #5–6",
+   "era": "the-90s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SPIN-OFF",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2021"
+  },
+  {
+   "id": "x-men-legends-7-9",
+   "name": "X-Men Legends #7–9",
+   "era": "the-90s",
    "strands": [
     "X-Men"
    ],
@@ -21769,9 +21779,9 @@
    "blurb": "Logan, once known as Patch, and Yukio trace children the Hand has kidnapped to an aquarium, before they are trafficked away."
   },
   {
-   "id": "x-men-legends",
-   "name": "X-Men Legends",
-   "era": "krakoa-era",
+   "id": "x-men-legends-10",
+   "name": "X-Men Legends #10",
+   "era": "the-90s",
    "strands": [
     "X-Men"
    ],
@@ -21779,6 +21789,66 @@
    "mo": "O",
    "tier": "Everything",
    "year": "2022"
+  },
+  {
+   "id": "x-men-legends-11",
+   "name": "X-Men Legends #11",
+   "era": "claremont-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SPIN-OFF",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2022"
+  },
+  {
+   "id": "x-men-legends-12",
+   "name": "X-Men Legends #12",
+   "era": "claremont-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SPIN-OFF",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2022"
+  },
+  {
+   "id": "x-men-legends-2022-1-2",
+   "name": "X-Men Legends (2022) #1–2",
+   "era": "foundations",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SPIN-OFF",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2022"
+  },
+  {
+   "id": "x-men-legends-2022-3-4",
+   "name": "X-Men Legends (2022) #3–4",
+   "era": "claremont-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SPIN-OFF",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2022"
+  },
+  {
+   "id": "x-men-legends-2022-5-6",
+   "name": "X-Men Legends (2022) #5–6",
+   "era": "the-90s",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SPIN-OFF",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2023"
   },
   {
    "id": "x-men-unlimited-infinity-comic-1-4",
@@ -22209,7 +22279,7 @@
   {
    "id": "x-men-marvels-snapshots",
    "name": "X-Men: Marvels Snapshots",
-   "era": "krakoa-era",
+   "era": "foundations",
    "strands": [
     "X-Men"
    ],

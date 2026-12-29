@@ -30186,6 +30186,156 @@
     ]
    },
    "seq": 2100
+  },
+  {
+   "issueId": "x-23-deadly-regenesis-2023-1",
+   "series": "X-23: Deadly Regenesis",
+   "vol": "2023",
+   "num": "1",
+   "title": "X-23: Deadly Regenesis #1",
+   "era": "utopia-era",
+   "arc": "x-23-deadly-regenesis",
+   "date": {
+    "cover": "2023-05",
+    "onsale": "2023-03-08",
+    "source": "Marvel Database, \"X-23: Deadly Regenesis Vol 1 1\" (rev 11337327, fetched 2026-12-29): cover May 2023; Marvel Database, \"X-23: Deadly Regenesis Vol 1 1\" (rev 11337327, fetched 2026-12-29): release date March 8, 2023; Grand Comics Database, \"X-23: Deadly Regenesis (2023 series) #1\" (https://www.comics.org/issue/2509882/, fetched 2026-12-29): on sale 2023-03-08; on sale 2023-03-08: both sources agree"
+   },
+   "credits": {
+    "writers": [
+     "Erica Schultz"
+    ],
+    "artists": [
+     "Edgar Salazar"
+    ]
+   },
+   "place": {
+    "before": "x-23-2010-4",
+    "source": "John, 29 Dec (his 18 Dec rule: \"Story order should always put them at story time and publication order to put them at cover time or publication time\"); Marvel Database, \"X-23: Deadly Regenesis Vol 1 1\" (rev 11337327, fetched 2026-12-29): \"This story takes place prior to X-23 Vol 3 4\"; its solicit, \"set during X-23's days as a member of X-MEN and X-FORCE\""
+   },
+   "flags": [
+    "FB"
+   ],
+   "seq": 100
+  },
+  {
+   "issueId": "x-23-deadly-regenesis-2023-2",
+   "series": "X-23: Deadly Regenesis",
+   "vol": "2023",
+   "num": "2",
+   "title": "X-23: Deadly Regenesis #2",
+   "era": "utopia-era",
+   "arc": "x-23-deadly-regenesis",
+   "date": {
+    "cover": "2023-06",
+    "onsale": "2023-04-12",
+    "source": "Marvel Database, \"X-23: Deadly Regenesis Vol 1 2\" (rev 11337328, fetched 2026-12-29): cover June 2023; Marvel Database, \"X-23: Deadly Regenesis Vol 1 2\" (rev 11337328, fetched 2026-12-29): release date April 12, 2023; Grand Comics Database, \"X-23: Deadly Regenesis (2023 series) #2\" (https://www.comics.org/issue/2520156/, fetched 2026-12-29): on sale 2023-04-12; on sale 2023-04-12: both sources agree"
+   },
+   "credits": {
+    "writers": [
+     "Erica Schultz"
+    ],
+    "artists": [
+     "Edgar Salazar"
+    ]
+   },
+   "place": {
+    "after": "x-23-deadly-regenesis-2023-1",
+    "source": "John, 29 Dec (his 18 Dec rule: \"Story order should always put them at story time and publication order to put them at cover time or publication time\"); the same story as X-23: Deadly Regenesis # 1, which it follows"
+   },
+   "flags": [
+    "FB"
+   ],
+   "seq": 100
+  },
+  {
+   "issueId": "x-23-deadly-regenesis-2023-3",
+   "series": "X-23: Deadly Regenesis",
+   "vol": "2023",
+   "num": "3",
+   "title": "X-23: Deadly Regenesis #3",
+   "era": "utopia-era",
+   "arc": "x-23-deadly-regenesis",
+   "date": {
+    "cover": "2023-07",
+    "onsale": "2023-05-31",
+    "source": "Marvel Database, \"X-23: Deadly Regenesis Vol 1 3\" (rev 11337329, fetched 2026-12-29): cover July 2023; Marvel Database, \"X-23: Deadly Regenesis Vol 1 3\" (rev 11337329, fetched 2026-12-29): release date May 31, 2023; Grand Comics Database, \"X-23: Deadly Regenesis (2023 series) #3\" (https://www.comics.org/issue/2538922/, fetched 2026-12-29): on sale 2023-05-31; on sale 2023-05-31: both sources agree"
+   },
+   "credits": {
+    "writers": [
+     "Erica Schultz"
+    ],
+    "artists": [
+     "Edgar Salazar"
+    ]
+   },
+   "place": {
+    "after": "x-23-deadly-regenesis-2023-2",
+    "source": "John, 29 Dec (his 18 Dec rule: \"Story order should always put them at story time and publication order to put them at cover time or publication time\"); the same story as X-23: Deadly Regenesis # 2, which it follows"
+   },
+   "flags": [
+    "FB"
+   ],
+   "seq": 100
+  },
+  {
+   "issueId": "x-23-deadly-regenesis-2023-4",
+   "series": "X-23: Deadly Regenesis",
+   "vol": "2023",
+   "num": "4",
+   "title": "X-23: Deadly Regenesis #4",
+   "era": "utopia-era",
+   "arc": "x-23-deadly-regenesis",
+   "date": {
+    "cover": "2023-08",
+    "onsale": "2023-06-14",
+    "source": "Marvel Database, \"X-23: Deadly Regenesis Vol 1 4\" (rev 11337330, fetched 2026-12-29): cover August 2023; Marvel Database, \"X-23: Deadly Regenesis Vol 1 4\" (rev 11337330, fetched 2026-12-29): release date June 14, 2023; Grand Comics Database, \"X-23: Deadly Regenesis (2023 series) #4\" (https://www.comics.org/issue/2546689/, fetched 2026-12-29): on sale 2023-06-14; on sale 2023-06-14: both sources agree"
+   },
+   "credits": {
+    "writers": [
+     "Erica Schultz"
+    ],
+    "artists": [
+     "Edgar Salazar"
+    ]
+   },
+   "place": {
+    "after": "x-23-deadly-regenesis-2023-3",
+    "source": "John, 29 Dec (his 18 Dec rule: \"Story order should always put them at story time and publication order to put them at cover time or publication time\"); the same story as X-23: Deadly Regenesis # 3, which it follows"
+   },
+   "flags": [
+    "FB"
+   ],
+   "seq": 100
+  },
+  {
+   "issueId": "x-23-deadly-regenesis-2023-5",
+   "series": "X-23: Deadly Regenesis",
+   "vol": "2023",
+   "num": "5",
+   "title": "X-23: Deadly Regenesis #5",
+   "era": "utopia-era",
+   "arc": "x-23-deadly-regenesis",
+   "date": {
+    "cover": "2023-09",
+    "onsale": "2023-07-05",
+    "source": "Marvel Database, \"X-23: Deadly Regenesis Vol 1 5\" (rev 11337331, fetched 2026-12-29): cover September 2023; Marvel Database, \"X-23: Deadly Regenesis Vol 1 5\" (rev 11337331, fetched 2026-12-29): release date July 5, 2023; Grand Comics Database, \"X-23: Deadly Regenesis (2023 series) #5\" (https://www.comics.org/issue/2554123/, fetched 2026-12-29): on sale 2023-07-05; on sale 2023-07-05: both sources agree"
+   },
+   "credits": {
+    "writers": [
+     "Erica Schultz"
+    ],
+    "artists": [
+     "Edgar Salazar"
+    ]
+   },
+   "place": {
+    "after": "x-23-deadly-regenesis-2023-4",
+    "source": "John, 29 Dec (his 18 Dec rule: \"Story order should always put them at story time and publication order to put them at cover time or publication time\"); the same story as X-23: Deadly Regenesis # 4, which it follows"
+   },
+   "flags": [
+    "FB"
+   ],
+   "seq": 100
   }
  ]
 }
