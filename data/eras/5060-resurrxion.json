@@ -27,7 +27,7 @@
     "key": "RSX||All-New Wolverine #18",
     "arc": "RSX||All-New Wolverine"
    },
-   "seq": 300
+   "seq": 1100
   },
   {
    "issueId": "uncanny-x-men-2016-19",
@@ -57,7 +57,7 @@
     "key": "RSX||Uncanny X-Men (2016) #19",
     "arc": "RSX||Uncanny v4"
    },
-   "seq": 400
+   "seq": 1200
   },
   {
    "issueId": "extraordinary-x-men-2016-20",
@@ -84,7 +84,7 @@
     "key": "RSX||Extraordinary X-Men #20",
     "arc": "RSX||Extraordinary X-Men"
    },
-   "seq": 500
+   "seq": 1300
   },
   {
    "issueId": "deadpool-2016-21",
@@ -113,7 +113,7 @@
     "key": "RSX||Deadpool (2015) #21",
     "arc": "RSX||Deadpool (2015): World's Greatest"
    },
-   "seq": 700
+   "seq": 1500
   },
   {
    "issueId": "deadpool-2016-22",
@@ -140,7 +140,7 @@
     "key": "RSX||Deadpool (2015) #22",
     "arc": "RSX||Deadpool (2015): World's Greatest"
    },
-   "seq": 700
+   "seq": 1500
   },
   {
    "issueId": "cable-2017-1",
@@ -223,7 +223,7 @@
     "key": "RSX||Deadpool (2015) #23",
     "arc": "RSX||Deadpool (2015): World's Greatest"
    },
-   "seq": 500
+   "seq": 1100
   },
   {
    "issueId": "deadpool-2016-24",
@@ -250,7 +250,7 @@
     "key": "RSX||Deadpool (2015) #24",
     "arc": "RSX||Deadpool (2015): World's Greatest"
    },
-   "seq": 600
+   "seq": 1500
   },
   {
    "issueId": "deadpool-2016-25",
@@ -277,7 +277,7 @@
     "key": "RSX||Deadpool (2015) #25",
     "arc": "RSX||Deadpool (2015): World's Greatest"
    },
-   "seq": 700
+   "seq": 1600
   },
   {
    "issueId": "x-men-blue-2017-1",
@@ -480,7 +480,7 @@
     "key": "RSX||Deadpool (2015) #26",
     "arc": "RSX||Deadpool (2015): World's Greatest"
    },
-   "seq": 600
+   "seq": 1500
   },
   {
    "issueId": "deadpool-2016-27",
@@ -508,7 +508,7 @@
     "key": "RSX||Deadpool (2015) #27",
     "arc": "RSX||Deadpool (2015): World's Greatest"
    },
-   "seq": 700
+   "seq": 1600
   },
   {
    "issueId": "deadpool-2016-28",
@@ -535,7 +535,7 @@
     "key": "RSX||Deadpool (2015) #28",
     "arc": "RSX||Deadpool (2015): World's Greatest"
    },
-   "seq": 200
+   "seq": 1000
   },
   {
    "issueId": "generation-x-2017-1",

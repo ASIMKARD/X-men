@@ -16792,6 +16792,2069 @@
    "blurb": "Rockslide nearly beats Donald Pierce to death until Wolverine stops him, and after Dust's death the team wants to disband."
   },
   {
+   "id": "a-x-equals-awesome",
+   "name": "A + X: Equals Awesome",
+   "era": "bendis-to-ivx",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "MINI",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2012",
+   "blurb": "March 1943: Captain America and Bucky are sent on a covert mission to a huge Nazi excavation near Lyon."
+  },
+  {
+   "id": "a-x-equals-amazing",
+   "name": "A + X: Equals Amazing",
+   "era": "bendis-to-ivx",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "MINI",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2013"
+  },
+  {
+   "id": "a-x-equals-outstanding",
+   "name": "A + X: Equals Outstanding",
+   "era": "bendis-to-ivx",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "MINI",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2013",
+   "blurb": "The Superior Spider-Man and Magneto try to free a young mutant kidnapped by A.I.M."
+  },
+  {
+   "id": "axis-revolutions",
+   "name": "AXIS: Revolutions",
+   "era": "bendis-to-ivx",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2014"
+  },
+  {
+   "id": "age-of-apocalypse-weapon-omega-bendis-to-ivx",
+   "name": "Age of Apocalypse: Weapon Omega",
+   "era": "bendis-to-ivx",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2012",
+   "blurb": "Doctor Doom meets Prophet and tells him he knows of the resistance's work, while questioning what it is for."
+  },
+  {
+   "id": "x-men-age-of-apocalypse-termination",
+   "name": "X-Men: Age of Apocalypse: Termination",
+   "era": "bendis-to-ivx",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2013"
+  },
+  {
+   "id": "all-new-doop",
+   "name": "All-New Doop",
+   "era": "bendis-to-ivx",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SOLO",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2014",
+   "blurb": "Kitty Pryde's time-displaced X-Men and Scott's Uncanny X-Men fight a group of Sentinels."
+  },
+  {
+   "id": "all-new-wolverine-annual",
+   "name": "All-New Wolverine Annual",
+   "era": "bendis-to-ivx",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SOLO",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2016"
+  },
+  {
+   "id": "all-new-x-factor-not-brand-x",
+   "name": "All-New X-Factor: Not Brand X",
+   "era": "bendis-to-ivx",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SPIN-OFF",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2014",
+   "blurb": "Wolverine stops Gambit stealing a statue, and that night Polaris finds Remy in a bar."
+  },
+  {
+   "id": "all-new-x-factor-change-of-decay",
+   "name": "All-New X-Factor: Change of Decay",
+   "era": "bendis-to-ivx",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SPIN-OFF",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2014"
+  },
+  {
+   "id": "all-new-x-factor-axis",
+   "name": "All-New X-Factor: AXIS",
+   "era": "bendis-to-ivx",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SPIN-OFF",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2014"
+  },
+  {
+   "id": "all-new-x-men-annual",
+   "name": "All-New X-Men Annual",
+   "era": "bendis-to-ivx",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "MAIN",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2017"
+  },
+  {
+   "id": "the-arms-of-the-octopus",
+   "name": "The Arms of the Octopus",
+   "era": "bendis-to-ivx",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "MAIN",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2013"
+  },
+  {
+   "id": "all-new-x-men-all-different",
+   "name": "All-New X-Men: All-Different",
+   "era": "bendis-to-ivx",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "MAIN",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2014",
+   "blurb": "The time-displaced original X-Men and Kitty Pryde arrive at Cyclops's new school for mutants."
+  },
+  {
+   "id": "all-new-x-men-one-down",
+   "name": "All-New X-Men: One Down",
+   "era": "bendis-to-ivx",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "MAIN",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2014",
+   "blurb": "Late at night at the Jean Grey School, Uatu confronts a sleepless Hank McCoy about his experiments."
+  },
+  {
+   "id": "all-new-x-men-the-ultimate-adventure",
+   "name": "All-New X-Men: The Ultimate Adventure",
+   "era": "bendis-to-ivx",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "MAIN",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2014",
+   "blurb": "On Earth-1610, a portal to another universe collapses as Amadeus Cho and Tony Stark try to hold it open."
+  },
+  {
+   "id": "all-new-x-men-the-utopians",
+   "name": "All-New X-Men: The Utopians",
+   "era": "bendis-to-ivx",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "MAIN",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2015",
+   "blurb": "Scavengers in the ruins of Utopia are attacked by mutants, as the young X-Men are glad to be back on Earth."
+  },
+  {
+   "id": "all-new-x-men-inevitable-ghosts-of-cyclops",
+   "name": "All-New X-Men: Inevitable: Ghosts Of Cyclops",
+   "era": "bendis-to-ivx",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "MAIN",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2016",
+   "blurb": "In Tokyo, Angel throws Wolverine through a window to stop a heist."
+  },
+  {
+   "id": "all-new-x-men-1-mu",
+   "name": "All-New X-Men #1.MU",
+   "era": "bendis-to-ivx",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "MAIN",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2017"
+  },
+  {
+   "id": "all-new-x-men-inevitable-apocalypse-wars",
+   "name": "All-New X-Men: Inevitable: Apocalypse Wars",
+   "era": "bendis-to-ivx",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "MAIN",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2016"
+  },
+  {
+   "id": "all-new-x-men-inevitable-hell-hath-so-much-fury",
+   "name": "All-New X-Men: Inevitable: Hell Hath So Much Fury",
+   "era": "bendis-to-ivx",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "MAIN",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2016"
+  },
+  {
+   "id": "all-new-x-men-inevitable-ivx",
+   "name": "All-New X-Men: Inevitable: IvX",
+   "era": "bendis-to-ivx",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "MAIN",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2017"
+  },
+  {
+   "id": "all-new-all-different-avengers-family-business",
+   "name": "All-New, All-Different Avengers: Family Business",
+   "era": "bendis-to-ivx",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2016",
+   "blurb": "In the S.H.I.E.L.D. town of Pleasant Hill, the trapped Avengers are kept asleep by an unseen presence."
+  },
+  {
+   "id": "amazing-x-men-world-war-wendigo",
+   "name": "Amazing X-Men: World War Wendigo",
+   "era": "bendis-to-ivx",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SPIN-OFF",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2014"
+  },
+  {
+   "id": "world-war-wendigo",
+   "name": "World War Wendigo",
+   "era": "bendis-to-ivx",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SPIN-OFF",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2014",
+   "blurb": "In an Ontario meat plant, an argument ends in a killing, and the killer hides the body in the grinder."
+  },
+  {
+   "id": "amazing-x-men-once-and-future-juggernaut",
+   "name": "Amazing X-Men: Once and Future Juggernaut",
+   "era": "bendis-to-ivx",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SPIN-OFF",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2015"
+  },
+  {
+   "id": "once-and-future-juggernaut",
+   "name": "Once and Future Juggernaut",
+   "era": "bendis-to-ivx",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SPIN-OFF",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2015"
+  },
+  {
+   "id": "astonishing-x-men-annual",
+   "name": "Astonishing X-Men Annual",
+   "era": "bendis-to-ivx",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "MAIN",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2013",
+   "blurb": "On their honeymoon in Paris, Northstar and Kyle Jinadu find the X-Men waiting in their hotel room."
+  },
+  {
+   "id": "astonishing-x-men-weaponized-bendis-to-ivx",
+   "name": "Astonishing X-Men: Weaponized",
+   "era": "bendis-to-ivx",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "MAIN",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2012",
+   "blurb": "With Iceman seemingly killed by Northstar, the powerless X-Men are at Susan Hatchi's mercy."
+  },
+  {
+   "id": "astonishing-x-men-unmasked",
+   "name": "Astonishing X-Men: Unmasked",
+   "era": "bendis-to-ivx",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "MAIN",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2013",
+   "blurb": "Warbird watches her fellow X-Men in their private lives around New York."
+  },
+  {
+   "id": "avengers-and-x-men-axis",
+   "name": "Avengers & X-Men: AXIS",
+   "era": "bendis-to-ivx",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2014",
+   "blurb": "The Red Onslaught spreads hate across the world while the Avengers hunt for the source."
+  },
+  {
+   "id": "avengers-academy-final-exams",
+   "name": "Avengers Academy: Final Exams",
+   "era": "bendis-to-ivx",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2012",
+   "blurb": "The Jean Grey School's students come to California for a football game against Avengers Academy."
+  },
+  {
+   "id": "avengers-arena-kill-or-die",
+   "name": "Avengers Arena: Kill or Die",
+   "era": "bendis-to-ivx",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2013",
+   "blurb": "Twenty-nine days into Murder World, Hazmat runs through the jungle in a damaged suit."
+  },
+  {
+   "id": "game-on",
+   "name": "Game On",
+   "era": "bendis-to-ivx",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2013",
+   "blurb": "Juston Seyfert survives the cyborg's attack but is paralyzed below the waist."
+  },
+  {
+   "id": "avengers-arena-boss-level",
+   "name": "Avengers Arena: Boss Level",
+   "era": "bendis-to-ivx",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2013",
+   "blurb": "Molly Hayes alone notices that Nico and Chase are missing, and turns to Hank Pym."
+  },
+  {
+   "id": "boss-level",
+   "name": "Boss Level",
+   "era": "bendis-to-ivx",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2013",
+   "blurb": "The teens left in Murder World look for each other, and Cullen Bloodstone attacks Anachronism."
+  },
+  {
+   "id": "avengers-standoff-assault-on-pleasant-hill-omega",
+   "name": "Avengers Standoff: Assault On Pleasant Hill Omega",
+   "era": "bendis-to-ivx",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2016"
+  },
+  {
+   "id": "going-native",
+   "name": "Going Native",
+   "era": "bendis-to-ivx",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2014"
+  },
+  {
+   "id": "end-times",
+   "name": "End Times",
+   "era": "bendis-to-ivx",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2012",
+   "blurb": "Quake arrives at Avengers Tower asking where Captain America has gone."
+  },
+  {
+   "id": "avengers-time-runs-out-vol-2",
+   "name": "Avengers: Time Runs Out Vol. 2",
+   "era": "bendis-to-ivx",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2015",
+   "blurb": "In the Illuminati's safehouse in Cadiz, Reed Richards reflects on Valeria's note: \"You can't win.\""
+  },
+  {
+   "id": "avengers-time-runs-out-vol-3",
+   "name": "Avengers: Time Runs Out Vol. 3",
+   "era": "bendis-to-ivx",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2015",
+   "blurb": "Years ago, King T'Chaka gave his son a blade fit for a king. Today, in Cadiz, the Illuminati are found."
+  },
+  {
+   "id": "avengers-time-runs-out-vol-4",
+   "name": "Avengers: Time Runs Out Vol. 4",
+   "era": "bendis-to-ivx",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2015",
+   "blurb": "Two weeks ago in the Wakanda Necropolis, the Illuminati debate what to do with the caged Tony Stark."
+  },
+  {
+   "id": "all-new-all-different-avengers-the-magnificent-seven",
+   "name": "All-New, All-Different Avengers: The Magnificent Seven",
+   "era": "bendis-to-ivx",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2015"
+  },
+  {
+   "id": "kang-war",
+   "name": "Kang War",
+   "era": "bendis-to-ivx",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2017"
+  },
+  {
+   "id": "avengers-world-a-i-m-pire",
+   "name": "Avengers World: A.I.M.pire",
+   "era": "bendis-to-ivx",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2014"
+  },
+  {
+   "id": "avengers-world-next-world",
+   "name": "Avengers World: Next World",
+   "era": "bendis-to-ivx",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2014"
+  },
+  {
+   "id": "avengers-endless-wartime",
+   "name": "Avengers: Endless Wartime",
+   "era": "bendis-to-ivx",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2013"
+  },
+  {
+   "id": "avengers-rage-of-ultron",
+   "name": "Avengers: Rage of Ultron",
+   "era": "bendis-to-ivx",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2015",
+   "blurb": "Ultron's own view of humanity: illogical, worshipping imaginary gods, forever killing one another."
+  },
+  {
+   "id": "avenging-spider-man-13",
+   "name": "Avenging Spider-Man #13",
+   "era": "bendis-to-ivx",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2012",
+   "blurb": "Spider-Man wakes on a prison floor, and Deadpool tells him he was hypnotized into breaking Hypno-Hustler out."
+  },
+  {
+   "id": "avenging-spider-man-16",
+   "name": "Avenging Spider-Man #16",
+   "era": "bendis-to-ivx",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2013",
+   "blurb": "A giant spider rampages across New York, and Spider-Man sees the irony."
+  },
+  {
+   "id": "cable-and-x-force",
+   "name": "Cable and X-Force",
+   "era": "bendis-to-ivx",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SPIN-OFF",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2013",
+   "blurb": "Cable, Domino, Doctor Nemesis and Colossus stand among dead bodies in a ruined factory when the Avengers arrive."
+  },
+  {
+   "id": "captain-marvel",
+   "name": "Captain Marvel",
+   "era": "bendis-to-ivx",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2013"
+  },
+  {
+   "id": "civil-war-ii-choosing-sides",
+   "name": "Civil War II: Choosing Sides",
+   "era": "bendis-to-ivx",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2016",
+   "blurb": "At James Rhodes's funeral in Philadelphia, America Chavez meets Kate Bishop."
+  },
+  {
+   "id": "civil-war-ii-x-men",
+   "name": "Civil War II: X-Men",
+   "era": "bendis-to-ivx",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2016"
+  },
+  {
+   "id": "cyclops-starstruck",
+   "name": "Cyclops: Starstruck",
+   "era": "bendis-to-ivx",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SOLO",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2014"
+  },
+  {
+   "id": "cyclops-a-pirates-life-for-me",
+   "name": "Cyclops: A Pirate's Life For Me",
+   "era": "bendis-to-ivx",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SOLO",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2014"
+  },
+  {
+   "id": "deadpool-and-cable-split-second-infinite-comic",
+   "name": "Deadpool & Cable: Split Second Infinite Comic",
+   "era": "bendis-to-ivx",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "MINI",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2015"
+  },
+  {
+   "id": "deadpool-and-the-mercs-for-money",
+   "name": "Deadpool & the Mercs for Money",
+   "era": "bendis-to-ivx",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SPIN-OFF",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2016",
+   "blurb": "Deadpool and the Mercs for Money go into the Vietnamese jungle after Radioactive Man."
+  },
+  {
+   "id": "deadpool-bi-annual",
+   "name": "Deadpool Bi-Annual",
+   "era": "bendis-to-ivx",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SOLO",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2014"
+  },
+  {
+   "id": "deadpool-the-duck",
+   "name": "Deadpool the Duck",
+   "era": "bendis-to-ivx",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "MINI",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2017"
+  },
+  {
+   "id": "deadpool-v-gambit-the-v-is-for-vs",
+   "name": "Deadpool v Gambit: The \"V\" is for \"Vs.\"",
+   "era": "bendis-to-ivx",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "MINI",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2016"
+  },
+  {
+   "id": "deadpool-vs-carnage",
+   "name": "Deadpool vs. Carnage",
+   "era": "bendis-to-ivx",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "MINI",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2014",
+   "blurb": "In a Kansas diner, a state trooper reads of Carnage's escape and says the police should just shoot Cletus Kasady."
+  },
+  {
+   "id": "deadpool-vs-thanos",
+   "name": "Deadpool vs. Thanos",
+   "era": "bendis-to-ivx",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "MINI",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2015",
+   "blurb": "Thanos beats Deadpool while Death watches, and vows to take back the immortality he gave him."
+  },
+  {
+   "id": "deadpool-last-days-of-magic",
+   "name": "Deadpool: Last Days of Magic",
+   "era": "bendis-to-ivx",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SOLO",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2016",
+   "blurb": "At lunch with his girlfriend's parents, Deadpool's necromancer friend Michael Hawthorne is about to share a secret."
+  },
+  {
+   "id": "deadpool-the-gauntlet-infinite-comic",
+   "name": "Deadpool: The Gauntlet Infinite Comic",
+   "era": "bendis-to-ivx",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SOLO",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2014"
+  },
+  {
+   "id": "deadpool-too-soon-infinite-comic",
+   "name": "Deadpool: Too Soon? Infinite Comic",
+   "era": "bendis-to-ivx",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SOLO",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2016"
+  },
+  {
+   "id": "death-of-wolverine-deadpool-and-captain-america",
+   "name": "Death of Wolverine: Deadpool & Captain America",
+   "era": "bendis-to-ivx",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "MINI",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2014"
+  },
+  {
+   "id": "death-of-wolverine-life-after-logan",
+   "name": "Death of Wolverine: Life After Logan",
+   "era": "bendis-to-ivx",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "MINI",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2015"
+  },
+  {
+   "id": "death-of-wolverine-the-logan-legacy",
+   "name": "Death of Wolverine: The Logan Legacy",
+   "era": "bendis-to-ivx",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "MINI",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2014"
+  },
+  {
+   "id": "death-of-wolverine-the-weapon-x-program",
+   "name": "Death of Wolverine: The Weapon X Program",
+   "era": "bendis-to-ivx",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "MINI",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2015"
+  },
+  {
+   "id": "extraordinary-x-men-annual",
+   "name": "Extraordinary X-Men Annual",
+   "era": "bendis-to-ivx",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "MAIN",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2016"
+  },
+  {
+   "id": "fearless-defenders-doom-maidens",
+   "name": "Fearless Defenders: Doom Maidens",
+   "era": "bendis-to-ivx",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2013",
+   "blurb": "Valkyrie, now the Maiden of Rage, recalls the horrors that made her and the first shieldmaidens the Doommaidens."
+  },
+  {
+   "id": "first-x-men-bendis-to-ivx",
+   "name": "First X-Men",
+   "era": "bendis-to-ivx",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "MINI",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2012",
+   "blurb": "At the Manhattan docks, Logan's team tries to recruit an unstable, amnesiac drifter of immense strength."
+  },
+  {
+   "id": "free-comic-book-day-2013-infinity",
+   "name": "Free Comic Book Day 2013 (Infinity)",
+   "era": "bendis-to-ivx",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2013",
+   "blurb": "Corvus Glaive of the Black Order sends an Outrider on its last mission."
+  },
+  {
+   "id": "free-comic-book-day-2016-civil-war-ii",
+   "name": "Free Comic Book Day 2016 (Civil War II)",
+   "era": "bendis-to-ivx",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2016"
+  },
+  {
+   "id": "gambit-once-a-thief-bendis-to-ivx",
+   "name": "Gambit: Once a Thief",
+   "era": "bendis-to-ivx",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SOLO",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2012",
+   "blurb": "Two parasites, one of them once in Remy LeBeau's chest, interlock and open a portal to another dimension."
+  },
+  {
+   "id": "gambit-tombstone-blues",
+   "name": "Gambit: Tombstone Blues",
+   "era": "bendis-to-ivx",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SOLO",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2013",
+   "blurb": "Gambit puts on his classic costume and goes into the Club With No Name to find Joelle."
+  },
+  {
+   "id": "gambit-king-of-thieves",
+   "name": "Gambit: King of Thieves",
+   "era": "bendis-to-ivx",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SOLO",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2013"
+  },
+  {
+   "id": "guardians-team-up-3",
+   "name": "Guardians Team-Up #3",
+   "era": "bendis-to-ivx",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2015"
+  },
+  {
+   "id": "guardians-team-up-6",
+   "name": "Guardians Team-Up #6",
+   "era": "bendis-to-ivx",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2015"
+  },
+  {
+   "id": "guardians-team-up-10",
+   "name": "Guardians Team-Up #10",
+   "era": "bendis-to-ivx",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2015"
+  },
+  {
+   "id": "millennium",
+   "name": "Millennium",
+   "era": "bendis-to-ivx",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2016"
+  },
+  {
+   "id": "guardians-of-the-galaxy-and-x-men-black-vortex-alpha",
+   "name": "Guardians of the Galaxy & X-Men: Black Vortex Alpha",
+   "era": "bendis-to-ivx",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2015",
+   "blurb": "Twelve billion years ago, the Viscardi's ninth rocket explodes beside the Celestial they call Godhead."
+  },
+  {
+   "id": "guardians-of-the-galaxy-and-x-men-black-vortex-omega",
+   "name": "Guardians of the Galaxy & X-Men: Black Vortex Omega",
+   "era": "bendis-to-ivx",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2015"
+  },
+  {
+   "id": "guardians-of-the-galaxy-21",
+   "name": "Guardians of the Galaxy #21",
+   "era": "bendis-to-ivx",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2015",
+   "blurb": "In an alien bar, a Spartoi politician vows to destroy Earth, and a drunk Kree boasts of hating humans."
+  },
+  {
+   "id": "guardians-of-the-galaxy-and-x-men-the-black-vortex",
+   "name": "Guardians of the Galaxy & X-Men: The Black Vortex",
+   "era": "bendis-to-ivx",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2015",
+   "blurb": "Changed by the Black Vortex, Gamora easily beats the Slaughter Lords, and Storm orders the X-Men out."
+  },
+  {
+   "id": "guardians-of-the-galaxy-26-27",
+   "name": "Guardians of the Galaxy #26–27",
+   "era": "bendis-to-ivx",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2015"
+  },
+  {
+   "id": "guardians-of-the-galaxy-1-6",
+   "name": "Guardians of the Galaxy #1–6",
+   "era": "bendis-to-ivx",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2015",
+   "blurb": "Star-Lord, who gave up the throne of Spartax, hides from the Badoon with his fiancée Kitty Pryde."
+  },
+  {
+   "id": "guardians-of-the-galaxy-8",
+   "name": "Guardians of the Galaxy #8",
+   "era": "bendis-to-ivx",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2016"
+  },
+  {
+   "id": "guardians-of-the-galaxy-10-13",
+   "name": "Guardians of the Galaxy #10–13",
+   "era": "bendis-to-ivx",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2016"
+  },
+  {
+   "id": "gwenpool-special",
+   "name": "Gwenpool Special",
+   "era": "bendis-to-ivx",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2016"
+  },
+  {
+   "id": "hawkeye-vs-deadpool",
+   "name": "Hawkeye vs. Deadpool",
+   "era": "bendis-to-ivx",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "MINI",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2014"
+  },
+  {
+   "id": "humanity-bomb",
+   "name": "Humanity Bomb",
+   "era": "bendis-to-ivx",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2014",
+   "blurb": "Iron Man and Giant-Man use Bruce Banner's lab to try to contain the Terrigen Mists."
+  },
+  {
+   "id": "infinity-companion",
+   "name": "Infinity Companion",
+   "era": "bendis-to-ivx",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2013",
+   "blurb": "The Illuminati and Black Swan work to make a planet fit for life."
+  },
+  {
+   "id": "infinity",
+   "name": "Infinity",
+   "era": "bendis-to-ivx",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2013",
+   "blurb": "With most alien empires surrendering to the Builders, Captain America leads a counterattack."
+  },
+  {
+   "id": "legendary-star-lord-face-it-i-rule",
+   "name": "Legendary Star-Lord: Face It, I Rule",
+   "era": "bendis-to-ivx",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2014",
+   "blurb": "Star-Lord tries to steal the Mandalay Gem from an orphanage, until the Badoon arrive."
+  },
+  {
+   "id": "legendary-star-lord-rise-of-the-black-vortex",
+   "name": "Legendary Star-Lord: Rise of the Black Vortex",
+   "era": "bendis-to-ivx",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2015"
+  },
+  {
+   "id": "loki-agent-of-asgard-the-complete-collection",
+   "name": "Loki: Agent of Asgard - The Complete Collection",
+   "era": "bendis-to-ivx",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2015"
+  },
+  {
+   "id": "longshot-saves-the-marvel-universe",
+   "name": "Longshot Saves the Marvel Universe",
+   "era": "bendis-to-ivx",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SOLO",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2014"
+  },
+  {
+   "id": "marvel-knights-x-men",
+   "name": "Marvel Knights: X-Men",
+   "era": "bendis-to-ivx",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "MINI",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2014"
+  },
+  {
+   "id": "monsters-unleashed",
+   "name": "Monsters Unleashed",
+   "era": "bendis-to-ivx",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2017",
+   "blurb": "A huge many-eyed leviathan crashes into the middle of Boston."
+  },
+  {
+   "id": "new-mutants-fight-the-future",
+   "name": "New Mutants: Fight the Future",
+   "era": "bendis-to-ivx",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SPIN-OFF",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2012",
+   "blurb": "The New Mutants throw a party at their San Francisco home, while Doug Ramsey struggles with memories of the future."
+  },
+  {
+   "id": "nightcrawler-bendis-to-ivx",
+   "name": "Nightcrawler",
+   "era": "bendis-to-ivx",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SOLO",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2014"
+  },
+  {
+   "id": "wolverine-origin-ii",
+   "name": "Wolverine: Origin II",
+   "era": "bendis-to-ivx",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SOLO",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2014",
+   "blurb": "1907: as the age of the great empires of steam ticks toward war, Logan's story continues."
+  },
+  {
+   "id": "original-sin",
+   "name": "Original Sin",
+   "era": "bendis-to-ivx",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2014",
+   "blurb": "On the Moon, Uatu meets his soon-to-be killer and tells it, \"I see you.\""
+  },
+  {
+   "id": "punisher-black-and-white",
+   "name": "Punisher: Black and White",
+   "era": "bendis-to-ivx",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2014",
+   "blurb": "Domino kicks the Punisher down just as he has Electro at rifle point, and escapes with the villain."
+  },
+  {
+   "id": "the-man-within",
+   "name": "The Man Within",
+   "era": "bendis-to-ivx",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2014",
+   "blurb": "In Bruce Banner's Nevada lab, the X-Men's attempt to cure him sends his gamma energy into Marvel Girl."
+  },
+  {
+   "id": "savage",
+   "name": "Savage",
+   "era": "bendis-to-ivx",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SOLO",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2013",
+   "blurb": "A S.H.I.E.L.D. geological vessel carrying Shanna the She-Devil crashes."
+  },
+  {
+   "id": "savage-wolverine-hands-on-a-dead-body",
+   "name": "Savage Wolverine: Hands on a Dead Body",
+   "era": "bendis-to-ivx",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SOLO",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2013"
+  },
+  {
+   "id": "come-conquer-the-beasts",
+   "name": "Come Conquer the Beasts",
+   "era": "bendis-to-ivx",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SOLO",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2014"
+  },
+  {
+   "id": "wrath",
+   "name": "Wrath",
+   "era": "bendis-to-ivx",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SOLO",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2014",
+   "blurb": "Minnesota, 1933: Logan runs liquor, just escaping a squad of Canadian Mounties."
+  },
+  {
+   "id": "savage-wolverine-the-best-there-is",
+   "name": "Savage Wolverine: The Best There Is",
+   "era": "bendis-to-ivx",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SOLO",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2014",
+   "blurb": "Southwest USA, 1963: riding through on his motorcycle, Logan throws himself into a protest over immigrant workers."
+  },
+  {
+   "id": "the-great-war",
+   "name": "The Great War",
+   "era": "bendis-to-ivx",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SOLO",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2014",
+   "blurb": "Northern France, October 1918: Logan fights in an Allied squad that openly uses his claws and healing."
+  },
+  {
+   "id": "scarlet-witch-witches-road",
+   "name": "Scarlet Witch: Witches Road",
+   "era": "bendis-to-ivx",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2016",
+   "blurb": "After dreaming of Quicksilver, Captain America and Hawkeye, Wanda links a bistro murder to mysterious cat deaths."
+  },
+  {
+   "id": "scarlet-witch-world-of-witchcraft",
+   "name": "Scarlet Witch: World of Witchcraft",
+   "era": "bendis-to-ivx",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2016",
+   "blurb": "In Paris, Wanda finds Le Peregrine grieving his wife Adele."
+  },
+  {
+   "id": "scarlet-witch-final-hex",
+   "name": "Scarlet Witch: Final Hex",
+   "era": "bendis-to-ivx",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2016",
+   "blurb": "In Novi Pazar, Serbia, Wanda asks a priest about her people and learns what he once told the High Evolutionary."
+  },
+  {
+   "id": "secret-avengers",
+   "name": "Secret Avengers",
+   "era": "bendis-to-ivx",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2015"
+  },
+  {
+   "id": "spider-man-and-the-x-men",
+   "name": "Spider-Man and the X-Men",
+   "era": "bendis-to-ivx",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "MINI",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2015",
+   "blurb": "After beating Unus the Untouchable, Spider-Man joins the Jean Grey School as a guest professor."
+  },
+  {
+   "id": "isnt-it-bromantic",
+   "name": "Isn't It Bromantic?",
+   "era": "bendis-to-ivx",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "MINI",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2016",
+   "blurb": "Spider-Man and Deadpool hang upside down, tied together in Spider-Man's webbing."
+  },
+  {
+   "id": "spider-man-deadpool-side-pieces",
+   "name": "Spider-Man/Deadpool: Side Pieces",
+   "era": "bendis-to-ivx",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "MINI",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2016"
+  },
+  {
+   "id": "itsy-bitsy",
+   "name": "Itsy Bitsy",
+   "era": "bendis-to-ivx",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "MINI",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2016"
+  },
+  {
+   "id": "spider-man-deadpool-15",
+   "name": "Spider-Man/Deadpool #15",
+   "era": "bendis-to-ivx",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "MINI",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2017"
+  },
+  {
+   "id": "legendary-star-lord-out-of-orbit",
+   "name": "Legendary Star-Lord: Out of Orbit",
+   "era": "bendis-to-ivx",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2016"
+  },
+  {
+   "id": "storm-make-it-rain",
+   "name": "Storm: Make It Rain",
+   "era": "bendis-to-ivx",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SOLO",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2014"
+  },
+  {
+   "id": "storm-bring-the-thunder",
+   "name": "Storm: Bring the Thunder",
+   "era": "bendis-to-ivx",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SOLO",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2015"
+  },
+  {
+   "id": "totally-awesome-hulk-civil-war-ii",
+   "name": "Totally Awesome Hulk: Civil War II",
+   "era": "bendis-to-ivx",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2016"
+  },
+  {
+   "id": "u-s-avengers-american-intelligence-mechanics",
+   "name": "U.S.Avengers: American Intelligence Mechanics",
+   "era": "bendis-to-ivx",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2017"
+  },
+  {
+   "id": "uncanny-avengers-annual",
+   "name": "Uncanny Avengers Annual",
+   "era": "bendis-to-ivx",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2014",
+   "blurb": "On Mojoworld, Mojo pitches his executives the \"Avengers of the Supernatural\"."
+  },
+  {
+   "id": "uncanny-avengers-1-8",
+   "name": "Uncanny Avengers #1–8",
+   "era": "bendis-to-ivx",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2012",
+   "blurb": "A man with the Phoenix in his eyes has his brain cut open and part of it replaced by a machine."
+  },
+  {
+   "id": "uncanny-avengers-8au-17",
+   "name": "Uncanny Avengers #8AU–17",
+   "era": "bendis-to-ivx",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2013",
+   "blurb": "Kang brings the young Apocalypse Twins from the camps to his palace in 4145 AD."
+  },
+  {
+   "id": "avenge-the-earth",
+   "name": "Avenge the Earth",
+   "era": "bendis-to-ivx",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2014",
+   "blurb": "Uriel assembles the X-Council and feeds it her lie that Thor destroyed Earth."
+  },
+  {
+   "id": "uncanny-avengers-23-25",
+   "name": "Uncanny Avengers #23–25",
+   "era": "bendis-to-ivx",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2014",
+   "blurb": "Months after beating Kang and the Chronos Corps, the Unity Squad has been inactive while its members recover."
+  },
+  {
+   "id": "uncanny-avengers-bendis-to-ivx",
+   "name": "Uncanny Avengers",
+   "era": "bendis-to-ivx",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2015"
+  },
+  {
+   "id": "uncanny-x-force-bendis-to-ivx",
+   "name": "Uncanny X-Force",
+   "era": "bendis-to-ivx",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SPIN-OFF",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2013",
+   "blurb": "Six months on, Psylocke returns to the Jean Grey School and tells Storm about X-Force."
+  },
+  {
+   "id": "uncanny-x-men-annual-bendis-to-ivx",
+   "name": "Uncanny X-Men Annual",
+   "era": "bendis-to-ivx",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "MAIN",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2017"
+  },
+  {
+   "id": "uncanny-x-men-special",
+   "name": "Uncanny X-Men Special",
+   "era": "bendis-to-ivx",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "MAIN",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2014"
+  },
+  {
+   "id": "uncanny-x-men-the-good-the-bad-the-inhuman",
+   "name": "Uncanny X-Men: The Good, The Bad, The Inhuman",
+   "era": "bendis-to-ivx",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "MAIN",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2014"
+  },
+  {
+   "id": "uncanny-x-men-vs-s-h-i-e-l-d",
+   "name": "Uncanny X-Men: Vs. S.H.I.E.L.D.",
+   "era": "bendis-to-ivx",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "MAIN",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2014"
+  },
+  {
+   "id": "uncanny-x-men-the-omega-mutant",
+   "name": "Uncanny X-Men: The Omega Mutant",
+   "era": "bendis-to-ivx",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "MAIN",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2014"
+  },
+  {
+   "id": "uncanny-x-men-storyville",
+   "name": "Uncanny X-Men: Storyville",
+   "era": "bendis-to-ivx",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "MAIN",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2015"
+  },
+  {
+   "id": "vision-little-better-than-a-beast",
+   "name": "Vision: Little Better Than a Beast",
+   "era": "bendis-to-ivx",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2016",
+   "blurb": "Vision has broken through the shield, and Virginia tells Viv he means to kill their Uncle Victor."
+  },
+  {
+   "id": "wolverine-and-the-x-men-bendis-to-ivx-2",
+   "name": "Wolverine & the X-Men",
+   "era": "bendis-to-ivx",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SPIN-OFF",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2013",
+   "blurb": "After stealing Nick Fury's flying car, Logan and Sue Storm plan to confront Hank Pym about Ultron."
+  },
+  {
+   "id": "tomorrow-never-learns",
+   "name": "Tomorrow Never Learns",
+   "era": "bendis-to-ivx",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SPIN-OFF",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2014"
+  },
+  {
+   "id": "no-future-bendis-to-ivx",
+   "name": "No Future?",
+   "era": "bendis-to-ivx",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SPIN-OFF",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2014",
+   "blurb": "Storm and Wolverine finally go on a proper date, a week in The World that ends in capture."
+  },
+  {
+   "id": "wolverine-and-the-x-men-death-of-wolverine",
+   "name": "Wolverine & the X-Men: Death of Wolverine",
+   "era": "bendis-to-ivx",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SPIN-OFF",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2014"
+  },
+  {
+   "id": "wolverine-custom-fox-infinite-comic",
+   "name": "Wolverine: Custom Fox Infinite Comic",
+   "era": "bendis-to-ivx",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SOLO",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2013"
+  },
+  {
+   "id": "wolverine-in-the-flesh",
+   "name": "Wolverine: In the Flesh",
+   "era": "bendis-to-ivx",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SOLO",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2013"
+  },
+  {
+   "id": "wolverine-japans-most-wanted-infinite-comic",
+   "name": "Wolverine: Japan's Most Wanted: Infinite Comic",
+   "era": "bendis-to-ivx",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SOLO",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2013"
+  },
+  {
+   "id": "wolverines",
+   "name": "Wolverines",
+   "era": "bendis-to-ivx",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SPIN-OFF",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2015",
+   "blurb": "Shogun, Neuro, Endo, Skel and Junk set out to find Wolverine's Adamantium-coated body."
+  },
+  {
+   "id": "breaking-points-bendis-to-ivx",
+   "name": "Breaking Points",
+   "era": "bendis-to-ivx",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SPIN-OFF",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2012",
+   "blurb": "With Banshee turned into the Morrigan and X-Factor coming apart, tensions boil over at headquarters."
+  },
+  {
+   "id": "x-factor-246-249",
+   "name": "X-Factor #246–249",
+   "era": "bendis-to-ivx",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SPIN-OFF",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2013",
+   "blurb": "Pip the Troll has become X-Factor's unlikely, indispensable member, despite the others' distrust."
+  },
+  {
+   "id": "hell-on-earth-war",
+   "name": "Hell on Earth War",
+   "era": "bendis-to-ivx",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SPIN-OFF",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2013",
+   "blurb": "X-Factor fights an army of demon Madroxes, while Monet and Guido fight underground."
+  },
+  {
+   "id": "x-factor-257-262",
+   "name": "X-Factor #257–262",
+   "era": "bendis-to-ivx",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SPIN-OFF",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2013",
+   "blurb": "Scattered through time, Rictor lands in the Mojoverse as a gladiator and faces Shatterstar."
+  },
+  {
+   "id": "x-force",
+   "name": "X-Force",
+   "era": "bendis-to-ivx",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SPIN-OFF",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2014",
+   "blurb": "Cable, Psylocke, Fantomex and Marrow: what drove each of them to join the deadliest X-Force yet?"
+  },
+  {
+   "id": "x-men-prime",
+   "name": "X-Men Prime",
+   "era": "bendis-to-ivx",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "MINI",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2017"
+  },
+  {
+   "id": "human-being-bendis-to-ivx",
+   "name": "Human Being",
+   "era": "bendis-to-ivx",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "MAIN",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2012",
+   "blurb": "Military jets try to stop Gabriel Shepherd as he streaks through restricted airspace."
+  },
+  {
+   "id": "the-boneyard",
+   "name": "The Boneyard",
+   "era": "bendis-to-ivx",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "MAIN",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2013",
+   "blurb": "In New York, Daredevil chases a thief who escaped custody in a pair of Vulture-like wings."
+  },
+  {
+   "id": "tin-man",
+   "name": "Tin Man",
+   "era": "bendis-to-ivx",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "MAIN",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2013"
+  },
+  {
+   "id": "x-men-gold-bendis-to-ivx",
+   "name": "X-Men: Gold",
+   "era": "bendis-to-ivx",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "MINI",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2014",
+   "blurb": "The team fights a new kind of Sentinel, just after Rogue has joined."
+  },
+  {
+   "id": "x-men-legacy",
+   "name": "X-Men: Legacy",
+   "era": "bendis-to-ivx",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SPIN-OFF",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2012",
+   "blurb": "A prison riot of super-powered inmates calls for help, and Rogue finds the X-Men unavailable."
+  },
+  {
+   "id": "x-men-no-more-humans",
+   "name": "X-Men: No More Humans",
+   "era": "bendis-to-ivx",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "MINI",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2014"
+  },
+  {
+   "id": "x-men-x-termination",
+   "name": "X-Men: X-Termination",
+   "era": "bendis-to-ivx",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2013"
+  },
+  {
+   "id": "x-treme-x-men-xavier-must-die-bendis-to-ivx",
+   "name": "X-Treme X-Men: Xavier Must Die",
+   "era": "bendis-to-ivx",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SPIN-OFF",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2012",
+   "blurb": "Dazzler, Kurt Waggoner and a disembodied Charles Xavier watch the farmhouse where young James Howlett lives."
+  },
+  {
+   "id": "x-treme-x-men-you-cant-go-home-again",
+   "name": "X-Treme X-Men: You Can't Go Home Again",
+   "era": "bendis-to-ivx",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SPIN-OFF",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2013",
+   "blurb": "Kurt Waggoner recalls his California, where humans and mutants lived in peace until the robots rose."
+  },
+  {
+   "id": "x-treme-x-men-12-13",
+   "name": "X-Treme X-Men #12–13",
+   "era": "bendis-to-ivx",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SPIN-OFF",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2013"
+  },
+  {
    "id": "secret-wars-1984-tie-ins",
    "name": "Secret Wars (1984): the tie-ins",
    "era": "claremont-era",

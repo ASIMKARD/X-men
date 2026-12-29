@@ -30,7 +30,52 @@ approved plan and John's answers are Research-Repo `sessions/2026-12-16-x-men-1/
   - **`8009795`, `6bfa553`:** John merged template PRs #33 (the event masters after stage 5) and #34 (after stage 6) at
     01:28 UTC on 28 Dec. Template `main`'s 57 event files equal this repo's `main` byte for byte (checked 28 Dec).
 
-## Where it stands (28 Dec): stage 7, the Utopia era, built as v7 with John's answers; every gate passed; waiting for John
+## Where it stands (29 Dec): stage 8, Bendis to IVX, built as v8; John's answers in; CI green; waiting for his merges
+
+**Stage 8 adds Bendis to IVX** (cover months December 2012 to May 2017), worked through on defaults and asked together
+at the end (John, 20 Dec). The research, scripts and reports are Research-Repo `sessions/2026-12-16-x-men-1` ("Stage 8").
+- **John's three points (28 Dec):** (1) Manny Galán on every row (Marvel Database's "Galàn" is a typo), built in;
+  (2) and (3), the House of M and Necrosha pairs by the corrected order rule, answered in Research-Repo
+  `order-pairs-28dec.md` (neither reaches 4 sources with none against, so X-Men's order stays).
+- **The build** (`acf2ee7af5f9`, v8): 8,192 rows (8,090 checkable), 12 eras, 47 events, 1,822 creators.
+  - 661 rows added (503 Essential, 158 Complete only), 165 arcs: the plan's 648, 9 by Repeated events rule 3 (Age of
+    Apocalypse (2012) #8-14, FCBD 2013 (Infinity), FCBD 2016 (Civil War II)), 4 event chapters joining a run (S4-D7).
+  - 299 rows already here changed: 294 by `seq` alone and 5 by Manny Galán. No row removed; no live id, title or date
+    changes.
+  - GCD's on-sale dates for every row GCD holds (8,004 of 8,107 with a GCD issue); 5 Infinite Comics keep Marvel
+    Database's dates. 83 new arcs have a blurb.
+- **T-X14 (template PR ASIMKARD/Pull-List-template#36, for John's OK; default S8-D4):** Uncanny Avengers Vol 2 and
+  Vol 3 both start in 2015, and Deadpool & the Mercs for Money Vol 1 and Vol 2 in 2016, so each pair's #1 would share
+  an `issueId`. Each takes a letter after the year (`uncanny-avengers-2015a-1`, "Uncanny Avengers (2015A) #1").
+  `tools/build.py`, `schema/dataset.schema.json`, `schema/event.schema.json`, `test/suites/10-schema.test.js` and
+  `test/suites/30-identity.test.js` are copied here byte for byte from its branch (`192d901`); `CLAUDE.md` states it.
+  Mercs for Money (2016) #7-8, live as event chapters, keep their ids as the rows' `id`.
+- **Event files:** Inhumans vs. X-Men, Secret Wars (2015) and Avengers vs. X-Men change. Their master copy is template
+  PR #37, on top of #36 (S4-D15).
+- **The order rule** in the era's 4 events: 251 orders 4+ sources agree on, all X-Men's already.
+- **Gates** on `acf2ee7af5f9`: `--check` fresh; harness 2223 (2218 + T-X14's 5), 0 failed; the verify gate passes (26
+  warnings); the upgrade proof from v1 in Chromium, 53 checks, 0 failed; the layout suite (on a copy of this tree), 753 assertions, 0 failed, in 44 minutes.
+- **CI on `72abca6`:** both runs passed, harness 2223 and layout 753, 0 failed each, in 69 and 61 minutes (Research-Repo
+  `proofs/ci-time-stage8.json`). Template #36 and #37 passed twice each.
+- **John's answers (29 Dec)** (Research-Repo `stage8-questions.md`): S8-D1 "MINI, a pairing (Recommended)", S8-D2 "MINI
+  (Recommended)", S8-D3 "MINI (Recommended)", S8-D4 "T-X14, a letter (Recommended)". Every default kept, so nothing is
+  rebuilt. Merge order: template #36 (T-X14), then template #37 and this repo's PR #7.
+
+## Stage 7 live as v7 (28 Dec, 14:54 UTC)
+
+**Stage 7 is merged and live as v7.** John merged X-Men PR #6 (https://github.com/ASIMKARD/X-men/pull/6) at 14:49 UTC on
+28 Dec, as `2f632ec`, and template PR #35 as `9abb6dd`.
+- The merge's tree is exactly that of `dd7020b`, the commit every gate and CI ran on (CI passed twice: harness 2218 and
+  layout 753, 0 failed, 41 and 68 minutes).
+- `version-tag.yml` tagged it `v7` (build `a6ef0f97fd12`). `v1` stays at `663fe46`, John's rollback.
+- Every live file, by hash (Research-Repo `proofs/live-v7.json`): all 312 files GitHub Pages serves match their blob's
+  SHA-256; the two not served are the workflow files.
+- In Chromium the live page opens as v7, build `a6ef0f97fd12`; its worker controls the page, its only cache is
+  `x-men-a6ef0f97fd12`, and no script error is logged (`proofs/live-v7-page.json`).
+- Template `main`'s event files equal this repo's `main` byte for byte.
+- The branch `claude/x-men-code-1` restarted from `main` `2f632ec` for stage 8.
+
+## Stage 7 (28 Dec): the Utopia era, built as v7 with John's answers; merged as v7
 
 **Stage 7 adds the Utopia era** (cover months April 2008 to November 2012), worked through on defaults and asked
 together at the end (John, 20 Dec). The research, scripts and reports are Research-Repo `sessions/2026-12-16-x-men-1`
