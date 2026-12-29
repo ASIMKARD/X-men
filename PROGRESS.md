@@ -34,7 +34,26 @@ approved plan and John's answers are Research-Repo `sessions/2026-12-16-x-men-1/
     take a letter after the year) and #37 (the event masters after stage 8) on 29 Dec. T-X14's five files and every
     event file equal this repo's `main` byte for byte (checked 29 Dec).
 
-## Where it stands (29 Dec, 03:33 UTC): stage 8 live as v8; stage 9, ResurrXion, begins
+## Where it stands (29 Dec): stage 9, ResurrXion, built as v9; every gate passed; waiting for John
+
+**Stage 9 adds ResurrXion** (cover months June 2017 to September 2019), worked through on defaults and asked together at
+the end (John, 20 Dec). The research, scripts and reports are Research-Repo `sessions/2026-12-16-x-men-1` ("Stage 9").
+- **The build** (`6fbe886b8f6a`, v9): 8,480 rows (8,378 checkable), 12 eras, 47 events, 1,867 creators.
+  - 288 rows added: 287 in ResurrXion (the plan's 288, less the canceled Dazzler #43 and Secrets of Uncanny X-Men, a
+    preview with no story (default S9-D1), plus FCBD 2018 (Avengers/Captain America) by Repeated events rule 3), and
+    The Wedding Album (1994) in the 90s: rule 3, missed in stage 5.
+  - 238 rows already here change by `seq` alone. Monsters Unleashed Vol 2's three live rows take T-X14's letter
+    ("(2017A)", `monsters-unleashed-2017a-*`) beside Vol 3's (2017B), and keep their old ids as their progress key. No
+    row removed; no live id lost.
+  - X-Force Vol 5 reads "X-Force (2018)" by its first issue's sale date (default S9-D2), beside X-Force (2019).
+- **Event files:** A.X.E.: Judgment Day and Age of Apocalypse (`seq` only); master copy template PR #38 (S4-D15).
+- **The order rule:** Age of X-Man, 1 agreed order, X-Men's already.
+- **Gates** on `6fbe886b8f6a`: `--check` fresh; harness 2223, 0 failed; the verify gate passes (26 warnings); the upgrade
+  proof from v1 in Chromium, 53 checks, 0 failed; the layout suite (on a copy of this tree), 753 assertions, 0 failed, in 44 minutes.
+- **Questions for John** (Research-Repo `stage9-questions.md`): S9-D1 the preview stays out; S9-D2 X-Force Vol 5 is
+  X-Force (2018).
+
+## Stage 8 live as v8 (29 Dec, 03:33 UTC)
 
 **Stage 8 is merged and live as v8.** John merged X-Men PR #7 (https://github.com/ASIMKARD/X-men/pull/7) at 03:21 UTC on
 29 Dec, as `33d0e09`, and template PRs #36 (T-X14, `30c31e4`) and #37 (the stage 8 event masters, `fda0cd4`).

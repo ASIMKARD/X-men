@@ -23260,29 +23260,6 @@
    "seq": 1100
   },
   {
-   "issueId": "new-mutants-2009-23",
-   "series": "New Mutants",
-   "vol": "2009",
-   "num": "23",
-   "title": "New Mutants (2009) #23",
-   "era": "utopia-era",
-   "arc": "new-mutants-22-24",
-   "date": {
-    "cover": "2011-05",
-    "onsale": "2011-03-23",
-    "source": "Marvel Database, \"New Mutants Vol 3 23\" (rev 11324086, fetched 2026-12-28): cover May 2011; Marvel Database, \"New Mutants Vol 3 23\" (rev 11324086, fetched 2026-12-28): release date March 23, 2011; Grand Comics Database, \"New Mutants (2009 series) #23\" (https://www.comics.org/issue/814936/, fetched 2026-12-28): on sale 2011-03-23; on sale 2011-03-23: both sources agree"
-   },
-   "credits": {
-    "writers": [
-     "Mike Carey"
-    ],
-    "artists": [
-     "Steve Kurth"
-    ]
-   },
-   "seq": 2100
-  },
-  {
    "issueId": "uncanny-x-men-2012-16",
    "series": "Uncanny X-Men",
    "vol": "2012",
@@ -23308,6 +23285,29 @@
     "arc": "UTO||Uncanny v2: Gillen"
    },
    "seq": 1000
+  },
+  {
+   "issueId": "new-mutants-2009-23",
+   "series": "New Mutants",
+   "vol": "2009",
+   "num": "23",
+   "title": "New Mutants (2009) #23",
+   "era": "utopia-era",
+   "arc": "new-mutants-22-24",
+   "date": {
+    "cover": "2011-05",
+    "onsale": "2011-03-23",
+    "source": "Marvel Database, \"New Mutants Vol 3 23\" (rev 11324086, fetched 2026-12-28): cover May 2011; Marvel Database, \"New Mutants Vol 3 23\" (rev 11324086, fetched 2026-12-28): release date March 23, 2011; Grand Comics Database, \"New Mutants (2009 series) #23\" (https://www.comics.org/issue/814936/, fetched 2026-12-28): on sale 2011-03-23; on sale 2011-03-23: both sources agree"
+   },
+   "credits": {
+    "writers": [
+     "Mike Carey"
+    ],
+    "artists": [
+     "Steve Kurth"
+    ]
+   },
+   "seq": 2100
   },
   {
    "issueId": "onslaught-unleashed-2011-2",
@@ -25867,30 +25867,6 @@
    "seq": 500
   },
   {
-   "issueId": "x-men-giant-size-2011-1",
-   "series": "X-Men Giant-Size",
-   "vol": "2011",
-   "num": "1",
-   "title": "X-Men: Giant-Size #1",
-   "era": "utopia-era",
-   "arc": "first-to-last",
-   "date": {
-    "cover": "2011-07",
-    "onsale": "2011-05-18",
-    "source": "Marvel Database, \"X-Men: Giant-Size Vol 1 1\" (rev 11339174, fetched 2026-12-28): cover July 2011; Marvel Database, \"X-Men: Giant-Size Vol 1 1\" (rev 11339174, fetched 2026-12-28): release date May 18, 2011; Grand Comics Database, \"X-Men Giant-Size (2011 series) #1\" (https://www.comics.org/issue/835013/, fetched 2026-12-28): on sale 2011-05-18; on sale 2011-05-18: both sources agree"
-   },
-   "credits": {
-    "writers": [
-     "Christopher Yost"
-    ],
-    "artists": [
-     "Paco Medina",
-     "Dalibor Talajic"
-    ]
-   },
-   "seq": 1800
-  },
-  {
    "issueId": "new-avengers-2010-21",
    "series": "New Avengers",
    "vol": "2010",
@@ -25915,6 +25891,30 @@
     "source": "John, 21 Dec: every issue from another hero's book added as an extra is Complete only (T-X9); Form 3 Q5: Wolverine's Avengers years (New Avengers, 2005-13)"
    },
    "seq": 1400
+  },
+  {
+   "issueId": "x-men-giant-size-2011-1",
+   "series": "X-Men Giant-Size",
+   "vol": "2011",
+   "num": "1",
+   "title": "X-Men: Giant-Size #1",
+   "era": "utopia-era",
+   "arc": "first-to-last",
+   "date": {
+    "cover": "2011-07",
+    "onsale": "2011-05-18",
+    "source": "Marvel Database, \"X-Men: Giant-Size Vol 1 1\" (rev 11339174, fetched 2026-12-28): cover July 2011; Marvel Database, \"X-Men: Giant-Size Vol 1 1\" (rev 11339174, fetched 2026-12-28): release date May 18, 2011; Grand Comics Database, \"X-Men Giant-Size (2011 series) #1\" (https://www.comics.org/issue/835013/, fetched 2026-12-28): on sale 2011-05-18; on sale 2011-05-18: both sources agree"
+   },
+   "credits": {
+    "writers": [
+     "Christopher Yost"
+    ],
+    "artists": [
+     "Paco Medina",
+     "Dalibor Talajic"
+    ]
+   },
+   "seq": 1800
   },
   {
    "issueId": "new-mutants-2009-35",
@@ -25990,29 +25990,6 @@
    "seq": 2400
   },
   {
-   "issueId": "x-23-2010-12",
-   "series": "X-23",
-   "vol": "2010",
-   "num": "12",
-   "title": "X-23 (2010) #12",
-   "era": "utopia-era",
-   "arc": "touching-darkness",
-   "date": {
-    "cover": "2011-09",
-    "onsale": "2011-07-06",
-    "source": "Marvel Database, \"X-23 Vol 3 12\" (rev 11337296, fetched 2026-12-28): cover September 2011; Marvel Database, \"X-23 Vol 3 12\" (rev 11337296, fetched 2026-12-28): release date July 6, 2011; Grand Comics Database, \"X-23 (2010 series) #12\" (https://www.comics.org/issue/853045/, fetched 2026-12-28): on sale 2011-07-06; on sale 2011-07-06: both sources agree"
-   },
-   "credits": {
-    "writers": [
-     "Marjorie Liu"
-    ],
-    "artists": [
-     "Sana Takeda"
-    ]
-   },
-   "seq": 500
-  },
-  {
    "issueId": "magneto-not-a-hero-2012-4",
    "series": "Magneto: Not a Hero",
    "vol": "2012",
@@ -26034,6 +26011,29 @@
     ]
    },
    "seq": 2000
+  },
+  {
+   "issueId": "x-23-2010-12",
+   "series": "X-23",
+   "vol": "2010",
+   "num": "12",
+   "title": "X-23 (2010) #12",
+   "era": "utopia-era",
+   "arc": "touching-darkness",
+   "date": {
+    "cover": "2011-09",
+    "onsale": "2011-07-06",
+    "source": "Marvel Database, \"X-23 Vol 3 12\" (rev 11337296, fetched 2026-12-28): cover September 2011; Marvel Database, \"X-23 Vol 3 12\" (rev 11337296, fetched 2026-12-28): release date July 6, 2011; Grand Comics Database, \"X-23 (2010 series) #12\" (https://www.comics.org/issue/853045/, fetched 2026-12-28): on sale 2011-07-06; on sale 2011-07-06: both sources agree"
+   },
+   "credits": {
+    "writers": [
+     "Marjorie Liu"
+    ],
+    "artists": [
+     "Sana Takeda"
+    ]
+   },
+   "seq": 500
   },
   {
    "issueId": "x-factor-2006-221",
@@ -26130,29 +26130,6 @@
    "seq": 1900
   },
   {
-   "issueId": "uncanny-x-men-1981-543",
-   "series": "Uncanny X-Men",
-   "vol": "1981",
-   "num": "543",
-   "title": "Uncanny X-Men #543",
-   "era": "utopia-era",
-   "arc": "fear-itself-uncanny-x-men",
-   "date": {
-    "cover": "2011-11",
-    "onsale": "2011-09-21",
-    "source": "Marvel Database, \"Uncanny X-Men Vol 1 543\" (rev 11334584, fetched 2026-12-28): cover November 2011; Marvel Database, \"Uncanny X-Men Vol 1 543\" (rev 11334584, fetched 2026-12-28): release date September 21, 2011; Grand Comics Database, \"The Uncanny X-Men (1981 series) #543\" (https://www.comics.org/issue/878140/, fetched 2026-12-28): on sale 2011-09-21; on sale 2011-09-21: both sources agree"
-   },
-   "credits": {
-    "writers": [
-     "Kieron Gillen"
-    ],
-    "artists": [
-     "Greg Land"
-    ]
-   },
-   "seq": 2000
-  },
-  {
    "issueId": "new-avengers-2010-22",
    "series": "New Avengers",
    "vol": "2010",
@@ -26177,6 +26154,29 @@
     "source": "John, 21 Dec: every issue from another hero's book added as an extra is Complete only (T-X9); Form 3 Q5: Wolverine's Avengers years (New Avengers, 2005-13)"
    },
    "seq": 2500
+  },
+  {
+   "issueId": "uncanny-x-men-1981-543",
+   "series": "Uncanny X-Men",
+   "vol": "1981",
+   "num": "543",
+   "title": "Uncanny X-Men #543",
+   "era": "utopia-era",
+   "arc": "fear-itself-uncanny-x-men",
+   "date": {
+    "cover": "2011-11",
+    "onsale": "2011-09-21",
+    "source": "Marvel Database, \"Uncanny X-Men Vol 1 543\" (rev 11334584, fetched 2026-12-28): cover November 2011; Marvel Database, \"Uncanny X-Men Vol 1 543\" (rev 11334584, fetched 2026-12-28): release date September 21, 2011; Grand Comics Database, \"The Uncanny X-Men (1981 series) #543\" (https://www.comics.org/issue/878140/, fetched 2026-12-28): on sale 2011-09-21; on sale 2011-09-21: both sources agree"
+   },
+   "credits": {
+    "writers": [
+     "Kieron Gillen"
+    ],
+    "artists": [
+     "Greg Land"
+    ]
+   },
+   "seq": 2000
   },
   {
    "issueId": "wolverine-and-black-cat-claws-2-2011-2",
@@ -26273,30 +26273,6 @@
    "seq": 1700
   },
   {
-   "issueId": "new-mutants-2009-37",
-   "series": "New Mutants",
-   "vol": "2009",
-   "num": "37",
-   "title": "New Mutants (2009) #37",
-   "era": "utopia-era",
-   "arc": "new-mutants-a-date-with-the-devil",
-   "date": {
-    "cover": "2012-04",
-    "onsale": "2012-02-08",
-    "source": "Marvel Database, \"New Mutants Vol 3 37\" (rev 11324101, fetched 2026-12-28): cover April 2012; Marvel Database, \"New Mutants Vol 3 37\" (rev 11324101, fetched 2026-12-28): release date February 8, 2012; Grand Comics Database, \"New Mutants (2009 series) #37\" (https://www.comics.org/issue/916777/, fetched 2026-12-28): on sale 2012-02-08; on sale 2012-02-08: both sources agree"
-   },
-   "credits": {
-    "writers": [
-     "Dan Abnett",
-     "Andy Lanning"
-    ],
-    "artists": [
-     "David López"
-    ]
-   },
-   "seq": 900
-  },
-  {
    "issueId": "avengers-vs-x-men-2012-10",
    "series": "Avengers vs. X-Men",
    "vol": "2012",
@@ -26322,6 +26298,30 @@
     "arc": "UTO||Avengers vs X-Men"
    },
    "seq": 1100
+  },
+  {
+   "issueId": "new-mutants-2009-37",
+   "series": "New Mutants",
+   "vol": "2009",
+   "num": "37",
+   "title": "New Mutants (2009) #37",
+   "era": "utopia-era",
+   "arc": "new-mutants-a-date-with-the-devil",
+   "date": {
+    "cover": "2012-04",
+    "onsale": "2012-02-08",
+    "source": "Marvel Database, \"New Mutants Vol 3 37\" (rev 11324101, fetched 2026-12-28): cover April 2012; Marvel Database, \"New Mutants Vol 3 37\" (rev 11324101, fetched 2026-12-28): release date February 8, 2012; Grand Comics Database, \"New Mutants (2009 series) #37\" (https://www.comics.org/issue/916777/, fetched 2026-12-28): on sale 2012-02-08; on sale 2012-02-08: both sources agree"
+   },
+   "credits": {
+    "writers": [
+     "Dan Abnett",
+     "Andy Lanning"
+    ],
+    "artists": [
+     "David López"
+    ]
+   },
+   "seq": 900
   },
   {
    "issueId": "uncanny-x-men-1981-544",

@@ -10519,7 +10519,7 @@
    "complete": {
     "source": "John, 21 Dec: every issue from another hero's book added as an extra is Complete only (T-X9); Form 3 Q4: Every other first appearance the research finds"
    },
-   "seq": 1300
+   "seq": 1400
   },
   {
    "issueId": "marvel-swimsuit-special-1992-3",
@@ -10587,7 +10587,7 @@
    "complete": {
     "source": "John, 21 Dec: every issue from another hero's book added as an extra is Complete only (default S5-D2: a tagged Marvel-wide special is such a book) (T-X9); John, 26 Dec (Repeated events, rule 3): a tagged book X-Men lacks, with an X-Men member in a new story (repeated-events.json): Swimsuit Specials"
    },
-   "seq": 1200
+   "seq": 1300
   },
   {
    "issueId": "new-warriors-1990-43",
@@ -10662,7 +10662,7 @@
    "complete": {
     "source": "John, 21 Dec: every issue from another hero's book added as an extra is Complete only (T-X9); Form 4 Q3: Major guest stories (not cameos) for each of your 31 characters, as the research finds them"
    },
-   "seq": 1400
+   "seq": 1500
   },
   {
    "issueId": "x-force-1991-30",
@@ -10710,7 +10710,33 @@
    "complete": {
     "source": "John, 21 Dec: every issue from another hero's book added as an extra is Complete only (T-X9); Form 4 Q3: Major guest stories (not cameos) for each of your 31 characters, as the research finds them"
    },
-   "seq": 1500
+   "seq": 1600
+  },
+  {
+   "issueId": "x-men-the-wedding-album-1994-1",
+   "series": "X-Men: The Wedding Album",
+   "vol": "1994",
+   "num": "1",
+   "title": "X-Men: The Wedding Album #1",
+   "era": "the-90s",
+   "arc": "x-men-the-wedding-album",
+   "date": {
+    "cover": "1994-01",
+    "onsale": "1994-01-25",
+    "source": "Marvel Database, \"X-Men: The Wedding Album Vol 1 1\" (rev 11339500, fetched 2026-12-29): cover January 1994; Marvel Database, \"X-Men: The Wedding Album Vol 1 1\" (rev 11339500, fetched 2026-12-29): release date January 25, 1994; on sale 1994-01-25: one source (Marvel Database)"
+   },
+   "credits": {
+    "writers": [
+     "Scott Lobdell"
+    ],
+    "artists": [
+     "Ian Churchill"
+    ]
+   },
+   "complete": {
+    "source": "John, 21 Dec: every issue from another hero's book added as an extra is Complete only (default S5-D2: a tagged Marvel-wide special is such a book) (T-X9); John, 26 Dec (Repeated events, rule 3): a tagged book X-Men lacks, with an X-Men member in a new story (repeated-events.json): Weddings"
+   },
+   "seq": 1200
   },
   {
    "issueId": "wolverine-the-nuke-hunters-1994-4",
@@ -10732,7 +10758,7 @@
      "Dan Day"
     ]
    },
-   "seq": 1600
+   "seq": 1700
   },
   {
    "issueId": "cable-1993-8",
