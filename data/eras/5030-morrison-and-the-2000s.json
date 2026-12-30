@@ -793,7 +793,7 @@
    "date": {
     "cover": "2001-10",
     "onsale": "2001-08-29",
-    "source": "Marvel Database, \"Cable Vol 1 96\" (rev 11308130, fetched 2026-12-16): cover October 2001; Marvel Database, \"Cable Vol 1 96\" (rev 11308130, fetched 2026-12-16): release date September 6, 2001; Grand Comics Database, \"Cable (1993 series) #96\" (https://www.comics.org/issue/84711/, fetched 2026-12-16): on sale 2001-08-29; on sale 2001-08-29: the sources disagree; a tie goes to GCD"
+    "source": "Marvel Database, \"Cable Vol 1 96\" (rev 11308130, fetched 2026-12-16): cover October 2001; Marvel Database, \"Cable Vol 1 96\" (rev 11308130, fetched 2026-12-16): release date September 6, 2001; Grand Comics Database, \"Cable (1993 series) #96\" (https://www.comics.org/issue/84711/, fetched 2026-12-16): on sale 2001-08-29; on sale 2001-08-29: the sources disagree; both fall 0-4 months before the cover month, and Marvel.com, the check John named, refuses this session's requests (403), so GCD's, as before (default S11-D1)"
    },
    "credits": {
     "writers": [
@@ -1497,7 +1497,7 @@
     "key": "MOR||Uncanny X-Men #402",
     "arc": "MOR||Uncanny: Casey and Austen years"
    },
-   "seq": 800
+   "seq": 700
   },
   {
    "issueId": "x-treme-x-men-2001-annual-2001",
@@ -1510,7 +1510,7 @@
    "date": {
     "cover": "2002-02",
     "onsale": "2002-01-07",
-    "source": "Marvel Database, \"X-Treme X-Men Annual Vol 1 2001\" (rev 11339582, fetched 2026-12-16): cover February 2002; Marvel Database, \"X-Treme X-Men Annual Vol 1 2001\" (rev 11339582, fetched 2026-12-16): release date December 28, 2001; Grand Comics Database, \"X-Treme X-Men 2001 (2001 series) #[nn]\" (https://www.comics.org/issue/275495/, fetched 2026-12-17): on sale 2002-01-07; on sale 2002-01-07: the sources disagree; a tie goes to GCD"
+    "source": "Marvel Database, \"X-Treme X-Men Annual Vol 1 2001\" (rev 11339582, fetched 2026-12-16): cover February 2002; Marvel Database, \"X-Treme X-Men Annual Vol 1 2001\" (rev 11339582, fetched 2026-12-16): release date December 28, 2001; Grand Comics Database, \"X-Treme X-Men 2001 (2001 series) #[nn]\" (https://www.comics.org/issue/275495/, fetched 2026-12-17): on sale 2002-01-07; on sale 2002-01-07: the sources disagree; both fall 0-4 months before the cover month, and Marvel.com, the check John named, refuses this session's requests (403), so GCD's, as before (default S11-D1)"
    },
    "credits": {
     "writers": [
@@ -1551,7 +1551,7 @@
     "key": "MOR||X-Treme X-Men #9",
     "arc": "MOR||X-Treme X-Men"
    },
-   "seq": 500
+   "seq": 400
   },
   {
    "issueId": "deadpool-1997-61",
@@ -1722,7 +1722,7 @@
     "key": "MOR||Uncanny X-Men #403",
     "arc": "MOR||Uncanny: Casey and Austen years"
    },
-   "seq": 600
+   "seq": 500
   },
   {
    "issueId": "uncanny-x-men-1981-404",
@@ -1752,7 +1752,7 @@
     "key": "MOR||Uncanny X-Men #404",
     "arc": "MOR||Uncanny: Casey and Austen years"
    },
-   "seq": 200
+   "seq": 300
   },
   {
    "issueId": "x-treme-x-men-2001-10",
@@ -1779,7 +1779,7 @@
     "key": "MOR||X-Treme X-Men #10",
     "arc": "MOR||X-Treme X-Men"
    },
-   "seq": 300
+   "seq": 200
   },
   {
    "issueId": "deadpool-1997-62",
@@ -1806,7 +1806,7 @@
     "key": "MOR||Deadpool #62",
     "arc": "MOR||Deadpool: Gischler and beyond"
    },
-   "seq": 600
+   "seq": 500
   },
   {
    "issueId": "cable-1993-100",
@@ -1863,7 +1863,7 @@
     "key": "MOR||New X-Men (2001) #122",
     "arc": "MOR||Germ-Free Generation and Imperiaux"
    },
-   "seq": 1000
+   "seq": 900
   },
   {
    "issueId": "x-force-1991-123",
@@ -2053,7 +2053,7 @@
     "key": "MOR||X-Treme X-Men #11",
     "arc": "MOR||X-Treme X-Men"
    },
-   "seq": 400
+   "seq": 500
   },
   {
    "issueId": "deadpool-1997-63",
@@ -2080,7 +2080,7 @@
     "key": "MOR||Deadpool #63",
     "arc": "MOR||Deadpool: Gischler and beyond"
    },
-   "seq": 700
+   "seq": 600
   },
   {
    "issueId": "cable-1993-101",
@@ -2110,7 +2110,7 @@
     "key": "MOR||Cable #101",
     "arc": "MOR||Cable: Soldier X lead-in"
    },
-   "seq": 400
+   "seq": 300
   },
   {
    "issueId": "new-x-men-2001-123",
@@ -2138,7 +2138,7 @@
     "key": "MOR||New X-Men (2001) #123",
     "arc": "MOR||Germ-Free Generation and Imperiaux"
    },
-   "seq": 800
+   "seq": 700
   },
   {
    "issueId": "x-force-1991-124",
@@ -2165,7 +2165,7 @@
     "key": "MOR||X-Force #124",
     "arc": "MOR||X-Force becomes X-Statix"
    },
-   "seq": 900
+   "seq": 800
   },
   {
    "issueId": "wolverine-1988-166",
@@ -2322,7 +2322,7 @@
     "key": "MOR||Uncanny X-Men #406",
     "arc": "MOR||Uncanny: Casey and Austen years"
    },
-   "seq": 200
+   "seq": 300
   },
   {
    "issueId": "x-treme-x-men-2001-12",
@@ -2376,7 +2376,7 @@
     "key": "MOR||X-Treme X-Men #13",
     "arc": "MOR||X-Treme X-Men"
    },
-   "seq": 300
+   "seq": 400
   },
   {
    "issueId": "deadpool-1997-64",
@@ -2403,7 +2403,7 @@
     "key": "MOR||Deadpool #64",
     "arc": "MOR||Deadpool: Gischler and beyond"
    },
-   "seq": 500
+   "seq": 600
   },
   {
    "issueId": "cable-1993-102",
@@ -2433,7 +2433,7 @@
     "key": "MOR||Cable #102",
     "arc": "MOR||Cable: Soldier X lead-in"
    },
-   "seq": 400
+   "seq": 300
   },
   {
    "issueId": "new-x-men-2001-124",
@@ -2460,7 +2460,7 @@
     "key": "MOR||New X-Men (2001) #124",
     "arc": "MOR||Germ-Free Generation and Imperiaux"
    },
-   "seq": 700
+   "seq": 800
   },
   {
    "issueId": "new-x-men-2001-125",
@@ -2514,7 +2514,7 @@
     "key": "MOR||X-Force #125",
     "arc": "MOR||X-Force becomes X-Statix"
    },
-   "seq": 1100
+   "seq": 1000
   },
   {
    "issueId": "wolverine-1988-167",
@@ -2527,7 +2527,7 @@
    "date": {
     "cover": "2001-10",
     "onsale": "2001-09-05",
-    "source": "Marvel Database, \"Wolverine Vol 2 167\" (rev 11336542, fetched 2026-12-16): cover October 2001; Marvel Database, \"Wolverine Vol 2 167\" (rev 11336542, fetched 2026-12-16): release date September 6, 2001; Grand Comics Database, \"Wolverine (1988 series) #167\" (https://www.comics.org/issue/68801/, fetched 2026-12-17): on sale 2001-09-05; on sale 2001-09-05: the sources disagree; a tie goes to GCD"
+    "source": "Marvel Database, \"Wolverine Vol 2 167\" (rev 11336542, fetched 2026-12-16): cover October 2001; Marvel Database, \"Wolverine Vol 2 167\" (rev 11336542, fetched 2026-12-16): release date September 6, 2001; Grand Comics Database, \"Wolverine (1988 series) #167\" (https://www.comics.org/issue/68801/, fetched 2026-12-17): on sale 2001-09-05; on sale 2001-09-05: the sources disagree; both fall 0-4 months before the cover month, and Marvel.com, the check John named, refuses this session's requests (403), so GCD's, as before (default S11-D1)"
    },
    "credits": {
     "writers": [
@@ -2896,7 +2896,7 @@
     "key": "MOR||Deadpool #65",
     "arc": "MOR||Deadpool: Gischler and beyond"
    },
-   "seq": 800
+   "seq": 900
   },
   {
    "issueId": "cable-1993-103",
@@ -2926,7 +2926,7 @@
     "key": "MOR||Cable #103",
     "arc": "MOR||Cable: Soldier X lead-in"
    },
-   "seq": 600
+   "seq": 700
   },
   {
    "issueId": "new-x-men-2001-126",
@@ -2954,7 +2954,7 @@
     "key": "MOR||New X-Men (2001) #126",
     "arc": "MOR||Germ-Free Generation and Imperiaux"
    },
-   "seq": 600
+   "seq": 700
   },
   {
    "issueId": "x-force-1991-126",
@@ -2981,7 +2981,7 @@
     "key": "MOR||X-Force #126",
     "arc": "MOR||X-Force becomes X-Statix"
    },
-   "seq": 1100
+   "seq": 1200
   },
   {
    "issueId": "wolverine-1988-169",
@@ -3123,7 +3123,7 @@
    "date": {
     "cover": "2002-01",
     "onsale": "2001-11-07",
-    "source": "Marvel Database, \"Iceman Vol 2 2\" (rev 11316937, fetched 2026-12-27): cover January 2002; Marvel Database, \"Iceman Vol 2 2\" (rev 11316937, fetched 2026-12-27): release date November 28, 2001; Grand Comics Database, \"Iceman (2001 series) #2\" (https://www.comics.org/issue/97533/, fetched 2026-12-27): on sale 2001-11-07; on sale 2001-11-07: the sources disagree; a tie goes to GCD"
+    "source": "Marvel Database, \"Iceman Vol 2 2\" (rev 11316937, fetched 2026-12-27): cover January 2002; Marvel Database, \"Iceman Vol 2 2\" (rev 11316937, fetched 2026-12-27): release date November 28, 2001; Grand Comics Database, \"Iceman (2001 series) #2\" (https://www.comics.org/issue/97533/, fetched 2026-12-27): on sale 2001-11-07; on sale 2001-11-07: the sources disagree; both fall 0-4 months before the cover month, and Marvel.com, the check John named, refuses this session's requests (403), so GCD's, as before (default S11-D1)"
    },
    "credits": {
     "writers": [
@@ -3271,7 +3271,7 @@
    "date": {
     "cover": "2002-02",
     "onsale": "2001-12-05",
-    "source": "Marvel Database, \"Iceman Vol 2 3\" (rev 11316938, fetched 2026-12-27): cover February 2002; Marvel Database, \"Iceman Vol 2 3\" (rev 11316938, fetched 2026-12-27): release date January 2, 2002; Grand Comics Database, \"Iceman (2001 series) #3\" (https://www.comics.org/issue/97534/, fetched 2026-12-27): on sale 2001-12-05; on sale 2001-12-05: the sources disagree; a tie goes to GCD"
+    "source": "Marvel Database, \"Iceman Vol 2 3\" (rev 11316938, fetched 2026-12-27): cover February 2002; Marvel Database, \"Iceman Vol 2 3\" (rev 11316938, fetched 2026-12-27): release date January 2, 2002; Grand Comics Database, \"Iceman (2001 series) #3\" (https://www.comics.org/issue/97534/, fetched 2026-12-27): on sale 2001-12-05; on sale 2001-12-05: the sources disagree; both fall 0-4 months before the cover month, and Marvel.com, the check John named, refuses this session's requests (403), so GCD's, as before (default S11-D1)"
    },
    "credits": {
     "writers": [
@@ -3538,7 +3538,7 @@
    "date": {
     "cover": "2002-02",
     "onsale": "2002-01-04",
-    "source": "Marvel Database, \"Captain America Vol 3 50\" (rev 11308836, fetched 2026-12-27): cover February 2002; Marvel Database, \"Captain America Vol 3 50\" (rev 11308836, fetched 2026-12-27): release date December 19, 2001; Grand Comics Database, \"Captain America (1998 series) #50 (518 [517])\" (https://www.comics.org/issue/85310/, fetched 2026-12-27): on sale 2002-01-04; on sale 2002-01-04: the sources disagree; a tie goes to GCD"
+    "source": "Marvel Database, \"Captain America Vol 3 50\" (rev 11308836, fetched 2026-12-27): cover February 2002; Marvel Database, \"Captain America Vol 3 50\" (rev 11308836, fetched 2026-12-27): release date December 19, 2001; Grand Comics Database, \"Captain America (1998 series) #50 (518 [517])\" (https://www.comics.org/issue/85310/, fetched 2026-12-27): on sale 2002-01-04; on sale 2002-01-04: the sources disagree; both fall 0-4 months before the cover month, and Marvel.com, the check John named, refuses this session's requests (403), so GCD's, as before (default S11-D1)"
    },
    "credits": {
     "writers": [
@@ -3624,7 +3624,7 @@
    "date": {
     "cover": "2002-03",
     "onsale": "2002-01-02",
-    "source": "Marvel Database, \"Iceman Vol 2 4\" (rev 11316939, fetched 2026-12-27): cover March 2002; Marvel Database, \"Iceman Vol 2 4\" (rev 11316939, fetched 2026-12-27): release date February 13, 2002; Grand Comics Database, \"Iceman (2001 series) #4\" (https://www.comics.org/issue/97535/, fetched 2026-12-27): on sale 2002-01-02; on sale 2002-01-02: the sources disagree; a tie goes to GCD"
+    "source": "Marvel Database, \"Iceman Vol 2 4\" (rev 11316939, fetched 2026-12-27): cover March 2002; Marvel Database, \"Iceman Vol 2 4\" (rev 11316939, fetched 2026-12-27): release date February 13, 2002; Grand Comics Database, \"Iceman (2001 series) #4\" (https://www.comics.org/issue/97535/, fetched 2026-12-27): on sale 2002-01-02; on sale 2002-01-02: the sources disagree; both fall 0-4 months before the cover month, and Marvel.com, the check John named, refuses this session's requests (403), so GCD's, as before (default S11-D1)"
    },
    "credits": {
     "writers": [
@@ -3635,7 +3635,7 @@
      "Karl Kerschl"
     ]
    },
-   "seq": 300
+   "seq": 200
   },
   {
    "issueId": "nightcrawler-2002-2",
@@ -3658,7 +3658,7 @@
      "Matt Smith"
     ]
    },
-   "seq": 200
+   "seq": 100
   },
   {
    "issueId": "uncanny-x-men-1981-410",
@@ -3799,7 +3799,7 @@
     "key": "MOR||Deadpool #67",
     "arc": "MOR||Deadpool: Gischler and beyond"
    },
-   "seq": 800
+   "seq": 900
   },
   {
    "issueId": "cable-1993-105",
@@ -3831,7 +3831,7 @@
     "key": "MOR||Cable #105",
     "arc": "MOR||Cable: Soldier X lead-in"
    },
-   "seq": 400
+   "seq": 500
   },
   {
    "issueId": "new-x-men-2001-128",
@@ -3889,7 +3889,7 @@
     "key": "MOR||X-Force #128",
     "arc": "MOR||X-Force becomes X-Statix"
    },
-   "seq": 1200
+   "seq": 1300
   },
   {
    "issueId": "wolverine-1988-172",
@@ -3919,7 +3919,7 @@
     "key": "MOR||Wolverine #172",
     "arc": "MOR||Wolverine: Rucka and Way"
    },
-   "seq": 700
+   "seq": 600
   },
   {
    "issueId": "brotherhood-2001-9",
@@ -3942,7 +3942,7 @@
      "Sean Phillips"
     ]
    },
-   "seq": 1200
+   "seq": 1100
   },
   {
    "issueId": "elektra-and-wolverine-the-redeemer-2002-3",
@@ -3965,7 +3965,7 @@
      "Yoshitaka Amano"
     ]
    },
-   "seq": 1100
+   "seq": 1000
   },
   {
    "issueId": "muties-2002-1",
@@ -3988,7 +3988,7 @@
      "Sam Salgood"
     ]
    },
-   "seq": 500
+   "seq": 400
   },
   {
    "issueId": "nightcrawler-2002-3",
@@ -4011,7 +4011,7 @@
      "Matt Smith"
     ]
    },
-   "seq": 200
+   "seq": 100
   },
   {
    "issueId": "weapon-x-2002-half",
@@ -4037,7 +4037,7 @@
    "flags": [
     "SPECIAL_NUMBERING"
    ],
-   "seq": 1300
+   "seq": 1200
   },
   {
    "issueId": "wolverine-1988-173",
@@ -4069,7 +4069,7 @@
     "key": "MOR||Wolverine #173",
     "arc": "MOR||Wolverine: Rucka and Way"
    },
-   "seq": 900
+   "seq": 800
   },
   {
    "issueId": "muties-2002-2",
@@ -4092,7 +4092,7 @@
      "Patrick Spaziante"
     ]
    },
-   "seq": 300
+   "seq": 400
   },
   {
    "issueId": "nightcrawler-2002-4",
@@ -4115,7 +4115,7 @@
      "Matt Smith"
     ]
    },
-   "seq": 100
+   "seq": 200
   },
   {
    "issueId": "wolverine-hulk-2002-1",
@@ -4138,7 +4138,7 @@
      "Sam Kieth"
     ]
    },
-   "seq": 1000
+   "seq": 900
   },
   {
    "issueId": "uncanny-x-men-1981-412",
@@ -4336,7 +4336,7 @@
     "key": "MOR||Wolverine #174",
     "arc": "MOR||Wolverine: Rucka and Way"
    },
-   "seq": 900
+   "seq": 1000
   },
   {
    "issueId": "morlocks-2002-1",
@@ -4382,7 +4382,7 @@
      "Sam Kieth"
     ]
    },
-   "seq": 1000
+   "seq": 1100
   },
   {
    "issueId": "muties-2002-3",
@@ -4709,7 +4709,7 @@
      "Shawn Martinbrough"
     ]
    },
-   "seq": 500
+   "seq": 600
   },
   {
    "issueId": "wolverine-hulk-2002-3",
@@ -4757,7 +4757,7 @@
      "Greg Capullo"
     ]
    },
-   "seq": 700
+   "seq": 800
   },
   {
    "issueId": "x-men-unlimited-1993-35",
@@ -4784,7 +4784,7 @@
      "Kevin Maguire"
     ]
    },
-   "seq": 100
+   "seq": 200
   },
   {
    "issueId": "wolverine-hulk-2002-4",
@@ -4807,7 +4807,7 @@
      "Sam Kieth"
     ]
    },
-   "seq": 900
+   "seq": 1000
   },
   {
    "issueId": "x-factor-2002-2",
@@ -4830,7 +4830,7 @@
      "Arthur Ranson"
     ]
    },
-   "seq": 1000
+   "seq": 1100
   },
   {
    "issueId": "wolverine-1988-176",
@@ -4860,7 +4860,7 @@
     "key": "MOR||Wolverine #176",
     "arc": "MOR||Wolverine: Rucka and Way"
    },
-   "seq": 1300
+   "seq": 1400
   },
   {
    "issueId": "x-men-unlimited-1993-36",
@@ -4873,7 +4873,7 @@
    "date": {
     "cover": "2002-07",
     "onsale": "2002-05-29",
-    "source": "Marvel Database, \"X-Men Unlimited Vol 1 36\" (rev 11338467, fetched 2026-12-27): cover July 2002; Marvel Database, \"X-Men Unlimited Vol 1 36\" (rev 11338467, fetched 2026-12-27): release date May 30, 2002; Grand Comics Database, \"X-Men Unlimited (1993 series) #36\" (https://www.comics.org/issue/116725/, fetched 2026-12-27): on sale 2002-05-29; on sale 2002-05-29: the sources disagree; a tie goes to GCD"
+    "source": "Marvel Database, \"X-Men Unlimited Vol 1 36\" (rev 11338467, fetched 2026-12-27): cover July 2002; Marvel Database, \"X-Men Unlimited Vol 1 36\" (rev 11338467, fetched 2026-12-27): release date May 30, 2002; Grand Comics Database, \"X-Men Unlimited (1993 series) #36\" (https://www.comics.org/issue/116725/, fetched 2026-12-27): on sale 2002-05-29; on sale 2002-05-29: the sources disagree; both fall 0-4 months before the cover month, and Marvel.com, the check John named, refuses this session's requests (403), so GCD's, as before (default S11-D1)"
    },
    "credits": {
     "writers": [
@@ -4889,7 +4889,7 @@
      "Al Rio"
     ]
    },
-   "seq": 1100
+   "seq": 1200
   },
   {
    "issueId": "muties-2002-5",
@@ -5433,7 +5433,7 @@
    "date": {
     "cover": "2002-09",
     "onsale": "2002-07-31",
-    "source": "Marvel Database, \"Agent X Vol 1 1\" (rev 11302790, fetched 2026-12-27): cover September 2002; Marvel Database, \"Agent X Vol 1 1\" (rev 11302790, fetched 2026-12-27): release date August 7, 2002; Grand Comics Database, \"Agent X (2002 series) #1\" (https://www.comics.org/issue/209246/, fetched 2026-12-27): on sale 2002-07-31; on sale 2002-07-31: the sources disagree; a tie goes to GCD"
+    "source": "Marvel Database, \"Agent X Vol 1 1\" (rev 11302790, fetched 2026-12-27): cover September 2002; Marvel Database, \"Agent X Vol 1 1\" (rev 11302790, fetched 2026-12-27): release date August 7, 2002; Grand Comics Database, \"Agent X (2002 series) #1\" (https://www.comics.org/issue/209246/, fetched 2026-12-27): on sale 2002-07-31; on sale 2002-07-31: the sources disagree; both fall 0-4 months before the cover month, and Marvel.com, the check John named, refuses this session's requests (403), so GCD's, as before (default S11-D1)"
    },
    "credits": {
     "writers": [
@@ -7175,7 +7175,7 @@
    "date": {
     "cover": "2003-03",
     "onsale": "2003-01-22",
-    "source": "Marvel Database, \"Agent X Vol 1 7\" (rev 11302803, fetched 2026-12-27): cover March 2003; Marvel Database, \"Agent X Vol 1 7\" (rev 11302803, fetched 2026-12-27): release date January 29, 2003; Grand Comics Database, \"Agent X (2002 series) #7\" (https://www.comics.org/issue/216822/, fetched 2026-12-27): on sale 2003-01-22; on sale 2003-01-22: the sources disagree; a tie goes to GCD"
+    "source": "Marvel Database, \"Agent X Vol 1 7\" (rev 11302803, fetched 2026-12-27): cover March 2003; Marvel Database, \"Agent X Vol 1 7\" (rev 11302803, fetched 2026-12-27): release date January 29, 2003; Grand Comics Database, \"Agent X (2002 series) #7\" (https://www.comics.org/issue/216822/, fetched 2026-12-27): on sale 2003-01-22; on sale 2003-01-22: the sources disagree; both fall 0-4 months before the cover month, and Marvel.com, the check John named, refuses this session's requests (403), so GCD's, as before (default S11-D1)"
    },
    "credits": {
     "writers": [
@@ -8260,7 +8260,7 @@
    "date": {
     "cover": "2003-06",
     "onsale": "2003-04-30",
-    "source": "Marvel Database, \"Mystique Vol 1 1\" (rev 11323517, fetched 2026-12-27): cover June 2003; Marvel Database, \"Mystique Vol 1 1\" (rev 11323517, fetched 2026-12-27): release date April 23, 2003; Grand Comics Database, \"Mystique (2003 series) #1\" (https://www.comics.org/issue/220653/, fetched 2026-12-27): on sale 2003-04-30; on sale 2003-04-30: the sources disagree; a tie goes to GCD"
+    "source": "Marvel Database, \"Mystique Vol 1 1\" (rev 11323517, fetched 2026-12-27): cover June 2003; Marvel Database, \"Mystique Vol 1 1\" (rev 11323517, fetched 2026-12-27): release date April 23, 2003; Grand Comics Database, \"Mystique (2003 series) #1\" (https://www.comics.org/issue/220653/, fetched 2026-12-27): on sale 2003-04-30; on sale 2003-04-30: the sources disagree; both fall 0-4 months before the cover month, and Marvel.com, the check John named, refuses this session's requests (403), so GCD's, as before (default S11-D1)"
    },
    "credits": {
     "writers": [
@@ -8501,7 +8501,7 @@
    "date": {
     "cover": "2003-06",
     "onsale": "2003-05-07",
-    "source": "Marvel Database, \"X-Men Unlimited Vol 1 46\" (rev 11338478, fetched 2026-12-27): cover June 2003; Marvel Database, \"X-Men Unlimited Vol 1 46\" (rev 11338478, fetched 2026-12-27): release date May 14, 2003; Grand Comics Database, \"X-Men Unlimited (1993 series) #46\" (https://www.comics.org/issue/201663/, fetched 2026-12-27): on sale 2003-05-07; on sale 2003-05-07: the sources disagree; a tie goes to GCD"
+    "source": "Marvel Database, \"X-Men Unlimited Vol 1 46\" (rev 11338478, fetched 2026-12-27): cover June 2003; Marvel Database, \"X-Men Unlimited Vol 1 46\" (rev 11338478, fetched 2026-12-27): release date May 14, 2003; Grand Comics Database, \"X-Men Unlimited (1993 series) #46\" (https://www.comics.org/issue/201663/, fetched 2026-12-27): on sale 2003-05-07; on sale 2003-05-07: the sources disagree; both fall 0-4 months before the cover month, and Marvel.com, the check John named, refuses this session's requests (403), so GCD's, as before (default S11-D1)"
    },
    "credits": {
     "writers": [
@@ -8606,7 +8606,7 @@
    "date": {
     "cover": "2003-07",
     "onsale": "2003-05-28",
-    "source": "Marvel Database, \"Agent X Vol 1 11\" (rev 11302792, fetched 2026-12-27): cover July 2003; Marvel Database, \"Agent X Vol 1 11\" (rev 11302792, fetched 2026-12-27): release date June 4, 2003; Grand Comics Database, \"Agent X (2002 series) #11\" (https://www.comics.org/issue/220349/, fetched 2026-12-27): on sale 2003-05-28; on sale 2003-05-28: the sources disagree; a tie goes to GCD"
+    "source": "Marvel Database, \"Agent X Vol 1 11\" (rev 11302792, fetched 2026-12-27): cover July 2003; Marvel Database, \"Agent X Vol 1 11\" (rev 11302792, fetched 2026-12-27): release date June 4, 2003; Grand Comics Database, \"Agent X (2002 series) #11\" (https://www.comics.org/issue/220349/, fetched 2026-12-27): on sale 2003-05-28; on sale 2003-05-28: the sources disagree; both fall 0-4 months before the cover month, and Marvel.com, the check John named, refuses this session's requests (403), so GCD's, as before (default S11-D1)"
    },
    "credits": {
     "writers": [
@@ -8677,7 +8677,7 @@
    "date": {
     "cover": "2003-07",
     "onsale": "2003-05-29",
-    "source": "Marvel Database, \"Mystique Vol 1 2\" (rev 11323528, fetched 2026-12-27): cover July 2003; Marvel Database, \"Mystique Vol 1 2\" (rev 11323528, fetched 2026-12-27): release date May 28, 2003; Grand Comics Database, \"Mystique (2003 series) #2\" (https://www.comics.org/issue/220654/, fetched 2026-12-27): on sale 2003-05-29; on sale 2003-05-29: the sources disagree; a tie goes to GCD"
+    "source": "Marvel Database, \"Mystique Vol 1 2\" (rev 11323528, fetched 2026-12-27): cover July 2003; Marvel Database, \"Mystique Vol 1 2\" (rev 11323528, fetched 2026-12-27): release date May 28, 2003; Grand Comics Database, \"Mystique (2003 series) #2\" (https://www.comics.org/issue/220654/, fetched 2026-12-27): on sale 2003-05-29; on sale 2003-05-29: the sources disagree; both fall 0-4 months before the cover month, and Marvel.com, the check John named, refuses this session's requests (403), so GCD's, as before (default S11-D1)"
    },
    "credits": {
     "writers": [
@@ -9764,7 +9764,7 @@
    "date": {
     "cover": "2003-10",
     "onsale": "2003-08-27",
-    "source": "Marvel Database, \"Wolverine Vol 3 4\" (rev 11336703, fetched 2026-12-16): cover October 2003; Marvel Database, \"Wolverine Vol 3 4\" (rev 11336703, fetched 2026-12-16): release date September 17, 2003; Grand Comics Database, \"Wolverine (2003 series) #4\" (https://www.comics.org/issue/205174/, fetched 2026-12-17): on sale 2003-08-27; on sale 2003-08-27: the sources disagree; a tie goes to GCD"
+    "source": "Marvel Database, \"Wolverine Vol 3 4\" (rev 11336703, fetched 2026-12-16): cover October 2003; Marvel Database, \"Wolverine Vol 3 4\" (rev 11336703, fetched 2026-12-16): release date September 17, 2003; Grand Comics Database, \"Wolverine (2003 series) #4\" (https://www.comics.org/issue/205174/, fetched 2026-12-17): on sale 2003-08-27; on sale 2003-08-27: the sources disagree; both fall 0-4 months before the cover month, and Marvel.com, the check John named, refuses this session's requests (403), so GCD's, as before (default S11-D1)"
    },
    "credits": {
     "writers": [
@@ -10096,7 +10096,7 @@
    "date": {
     "cover": "2003-11",
     "onsale": "2003-09-17",
-    "source": "Marvel Database, \"Wolverine Vol 3 5\" (rev 11336715, fetched 2026-12-16): cover November 2003; Marvel Database, \"Wolverine Vol 3 5\" (rev 11336715, fetched 2026-12-16): release date October 1, 2003; Grand Comics Database, \"Wolverine (2003 series) #5\" (https://www.comics.org/issue/205175/, fetched 2026-12-17): on sale 2003-09-17; on sale 2003-09-17: the sources disagree; a tie goes to GCD"
+    "source": "Marvel Database, \"Wolverine Vol 3 5\" (rev 11336715, fetched 2026-12-16): cover November 2003; Marvel Database, \"Wolverine Vol 3 5\" (rev 11336715, fetched 2026-12-16): release date October 1, 2003; Grand Comics Database, \"Wolverine (2003 series) #5\" (https://www.comics.org/issue/205175/, fetched 2026-12-17): on sale 2003-09-17; on sale 2003-09-17: the sources disagree; both fall 0-4 months before the cover month, and Marvel.com, the check John named, refuses this session's requests (403), so GCD's, as before (default S11-D1)"
    },
    "credits": {
     "writers": [
@@ -12468,7 +12468,7 @@
    "date": {
     "cover": "2004-04",
     "onsale": "2004-04",
-    "source": "Marvel Database, \"Wolverine/Captain America Vol 1 1\" (rev 11336941, fetched 2026-12-27): cover April 2004; Marvel Database, \"Wolverine/Captain America Vol 1 1\" (rev 11336941, fetched 2026-12-27): release date February 4, 2004; Grand Comics Database, \"Wolverine / Captain America (2004 series) #1\" (https://www.comics.org/issue/205196/, fetched 2026-12-27): on sale 2004-04; on sale 2004-04: the sources disagree; a tie goes to GCD"
+    "source": "Marvel Database, \"Wolverine/Captain America Vol 1 1\" (rev 11336941, fetched 2026-12-27): cover April 2004; Marvel Database, \"Wolverine/Captain America Vol 1 1\" (rev 11336941, fetched 2026-12-27): release date February 4, 2004; Grand Comics Database, \"Wolverine / Captain America (2004 series) #1\" (https://www.comics.org/issue/205196/, fetched 2026-12-27): on sale 2004-04; on sale 2004-04: the sources disagree; both fall 0-4 months before the cover month, and Marvel.com, the check John named, refuses this session's requests (403), so GCD's, as before (default S11-D1)"
    },
    "credits": {
     "writers": [
@@ -12492,7 +12492,7 @@
    "date": {
     "cover": "2004-04",
     "onsale": "2004-04",
-    "source": "Marvel Database, \"Wolverine/Captain America Vol 1 2\" (rev 11336942, fetched 2026-12-27): cover April 2004; Marvel Database, \"Wolverine/Captain America Vol 1 2\" (rev 11336942, fetched 2026-12-27): release date February 11, 2004; Grand Comics Database, \"Wolverine / Captain America (2004 series) #2\" (https://www.comics.org/issue/205197/, fetched 2026-12-27): on sale 2004-04; on sale 2004-04: the sources disagree; a tie goes to GCD"
+    "source": "Marvel Database, \"Wolverine/Captain America Vol 1 2\" (rev 11336942, fetched 2026-12-27): cover April 2004; Marvel Database, \"Wolverine/Captain America Vol 1 2\" (rev 11336942, fetched 2026-12-27): release date February 11, 2004; Grand Comics Database, \"Wolverine / Captain America (2004 series) #2\" (https://www.comics.org/issue/205197/, fetched 2026-12-27): on sale 2004-04; on sale 2004-04: the sources disagree; both fall 0-4 months before the cover month, and Marvel.com, the check John named, refuses this session's requests (403), so GCD's, as before (default S11-D1)"
    },
    "credits": {
     "writers": [
@@ -12516,7 +12516,7 @@
    "date": {
     "cover": "2004-04",
     "onsale": "2004-04",
-    "source": "Marvel Database, \"Wolverine/Captain America Vol 1 3\" (rev 11336943, fetched 2026-12-27): cover April 2004; Marvel Database, \"Wolverine/Captain America Vol 1 3\" (rev 11336943, fetched 2026-12-27): release date February 18, 2004; Grand Comics Database, \"Wolverine / Captain America (2004 series) #3\" (https://www.comics.org/issue/205198/, fetched 2026-12-27): on sale 2004-04; on sale 2004-04: the sources disagree; a tie goes to GCD"
+    "source": "Marvel Database, \"Wolverine/Captain America Vol 1 3\" (rev 11336943, fetched 2026-12-27): cover April 2004; Marvel Database, \"Wolverine/Captain America Vol 1 3\" (rev 11336943, fetched 2026-12-27): release date February 18, 2004; Grand Comics Database, \"Wolverine / Captain America (2004 series) #3\" (https://www.comics.org/issue/205198/, fetched 2026-12-27): on sale 2004-04; on sale 2004-04: the sources disagree; both fall 0-4 months before the cover month, and Marvel.com, the check John named, refuses this session's requests (403), so GCD's, as before (default S11-D1)"
    },
    "credits": {
     "writers": [
@@ -12568,7 +12568,7 @@
    "date": {
     "cover": "2004-04",
     "onsale": "2004-04",
-    "source": "Marvel Database, \"Wolverine/Captain America Vol 1 4\" (rev 11336944, fetched 2026-12-27): cover April 2004; Marvel Database, \"Wolverine/Captain America Vol 1 4\" (rev 11336944, fetched 2026-12-27): release date February 25, 2004; Grand Comics Database, \"Wolverine / Captain America (2004 series) #4\" (https://www.comics.org/issue/205199/, fetched 2026-12-27): on sale 2004-04; on sale 2004-04: the sources disagree; a tie goes to GCD"
+    "source": "Marvel Database, \"Wolverine/Captain America Vol 1 4\" (rev 11336944, fetched 2026-12-27): cover April 2004; Marvel Database, \"Wolverine/Captain America Vol 1 4\" (rev 11336944, fetched 2026-12-27): release date February 25, 2004; Grand Comics Database, \"Wolverine / Captain America (2004 series) #4\" (https://www.comics.org/issue/205199/, fetched 2026-12-27): on sale 2004-04; on sale 2004-04: the sources disagree; both fall 0-4 months before the cover month, and Marvel.com, the check John named, refuses this session's requests (403), so GCD's, as before (default S11-D1)"
    },
    "credits": {
     "writers": [
@@ -16316,7 +16316,7 @@
    "date": {
     "cover": "2005-01",
     "onsale": "2004-11-13",
-    "source": "Marvel Database, \"Alpha Flight Vol 3 9\" (rev 11303341, fetched 2026-12-27): cover January 2005; Marvel Database, \"Alpha Flight Vol 3 9\" (rev 11303341, fetched 2026-12-27): release date November 3, 2004; Grand Comics Database, \"Alpha Flight (2004 series) #9\" (https://www.comics.org/issue/263151/, fetched 2026-12-27): on sale 2004-11-13; on sale 2004-11-13: the sources disagree; a tie goes to GCD"
+    "source": "Marvel Database, \"Alpha Flight Vol 3 9\" (rev 11303341, fetched 2026-12-27): cover January 2005; Marvel Database, \"Alpha Flight Vol 3 9\" (rev 11303341, fetched 2026-12-27): release date November 3, 2004; Grand Comics Database, \"Alpha Flight (2004 series) #9\" (https://www.comics.org/issue/263151/, fetched 2026-12-27): on sale 2004-11-13; on sale 2004-11-13: the sources disagree; both fall 0-4 months before the cover month, and Marvel.com, the check John named, refuses this session's requests (403), so GCD's, as before (default S11-D1)"
    },
    "credits": {
     "writers": [
@@ -16816,7 +16816,7 @@
    "date": {
     "cover": "2005-02",
     "onsale": "2004-12-22",
-    "source": "Marvel Database, \"Wolverine Vol 3 23\" (rev 11336681, fetched 2026-12-16): cover February 2005; Marvel Database, \"Wolverine Vol 3 23\" (rev 11336681, fetched 2026-12-16): release date December 15, 2004; Grand Comics Database, \"Wolverine (2003 series) #23\" (https://www.comics.org/issue/214696/, fetched 2026-12-17): on sale 2004-12-22; on sale 2004-12-22: the sources disagree; a tie goes to GCD"
+    "source": "Marvel Database, \"Wolverine Vol 3 23\" (rev 11336681, fetched 2026-12-16): cover February 2005; Marvel Database, \"Wolverine Vol 3 23\" (rev 11336681, fetched 2026-12-16): release date December 15, 2004; Grand Comics Database, \"Wolverine (2003 series) #23\" (https://www.comics.org/issue/214696/, fetched 2026-12-17): on sale 2004-12-22; on sale 2004-12-22: the sources disagree; both fall 0-4 months before the cover month, and Marvel.com, the check John named, refuses this session's requests (403), so GCD's, as before (default S11-D1)"
    },
    "credits": {
     "writers": [
@@ -20454,7 +20454,7 @@
    "date": {
     "cover": "2005-09",
     "onsale": "2005-08-31",
-    "source": "Marvel Database, \"New Avengers Vol 1 9\" (rev 11323730, fetched 2026-12-27): cover September 2005; Marvel Database, \"New Avengers Vol 1 9\" (rev 11323730, fetched 2026-12-27): release date August 24, 2005; Grand Comics Database, \"New Avengers (2005 series) #9\" (https://www.comics.org/issue/248553/, fetched 2026-12-27): on sale 2005-08-31; on sale 2005-08-31: the sources disagree; a tie goes to GCD"
+    "source": "Marvel Database, \"New Avengers Vol 1 9\" (rev 11323730, fetched 2026-12-27): cover September 2005; Marvel Database, \"New Avengers Vol 1 9\" (rev 11323730, fetched 2026-12-27): release date August 24, 2005; Grand Comics Database, \"New Avengers (2005 series) #9\" (https://www.comics.org/issue/248553/, fetched 2026-12-27): on sale 2005-08-31; on sale 2005-08-31: the sources disagree; both fall 0-4 months before the cover month, and Marvel.com, the check John named, refuses this session's requests (403), so GCD's, as before (default S11-D1)"
    },
    "credits": {
     "writers": [
@@ -20891,7 +20891,7 @@
    "date": {
     "cover": "2005-11",
     "onsale": "2005-09-02",
-    "source": "Marvel Database, \"Ororo: Before the Storm Vol 1 4\" (rev 11324965, fetched 2026-12-27): cover November 2005; Marvel Database, \"Ororo: Before the Storm Vol 1 4\" (rev 11324965, fetched 2026-12-27): release date September 8, 2005; Grand Comics Database, \"Ororo: Before the Storm (2005 series) #4\" (https://www.comics.org/issue/288923/, fetched 2026-12-27): on sale 2005-09-02; on sale 2005-09-02: the sources disagree; a tie goes to GCD"
+    "source": "Marvel Database, \"Ororo: Before the Storm Vol 1 4\" (rev 11324965, fetched 2026-12-27): cover November 2005; Marvel Database, \"Ororo: Before the Storm Vol 1 4\" (rev 11324965, fetched 2026-12-27): release date September 8, 2005; Grand Comics Database, \"Ororo: Before the Storm (2005 series) #4\" (https://www.comics.org/issue/288923/, fetched 2026-12-27): on sale 2005-09-02; on sale 2005-09-02: the sources disagree; both fall 0-4 months before the cover month, and Marvel.com, the check John named, refuses this session's requests (403), so GCD's, as before (default S11-D1)"
    },
    "credits": {
     "writers": [
@@ -22274,7 +22274,7 @@
    "date": {
     "cover": "2006-02",
     "onsale": "2005-12-29",
-    "source": "Marvel Database, \"X-Factor Vol 3 2\" (rev 11337527, fetched 2026-12-16): cover February 2006; Marvel Database, \"X-Factor Vol 3 2\" (rev 11337527, fetched 2026-12-16): release date December 28, 2005; Grand Comics Database, \"X-Factor (2006 series) #2\" (https://www.comics.org/issue/272955/, fetched 2026-12-17): on sale 2005-12-29; on sale 2005-12-29: the sources disagree; a tie goes to GCD"
+    "source": "Marvel Database, \"X-Factor Vol 3 2\" (rev 11337527, fetched 2026-12-16): cover February 2006; Marvel Database, \"X-Factor Vol 3 2\" (rev 11337527, fetched 2026-12-16): release date December 28, 2005; Grand Comics Database, \"X-Factor (2006 series) #2\" (https://www.comics.org/issue/272955/, fetched 2026-12-17): on sale 2005-12-29; on sale 2005-12-29: the sources disagree; both fall 0-4 months before the cover month, and Marvel.com, the check John named, refuses this session's requests (403), so GCD's, as before (default S11-D1)"
    },
    "credits": {
     "writers": [
@@ -22547,7 +22547,7 @@
    "date": {
     "cover": "2006-02",
     "onsale": "2005-11-30",
-    "source": "Marvel Database, \"Wolverine Vol 3 37\" (rev 11336699, fetched 2026-12-16): cover February 2006; Marvel Database, \"Wolverine Vol 3 37\" (rev 11336699, fetched 2026-12-16): release date December 28, 2005; Grand Comics Database, \"Wolverine (2003 series) #37\" (https://www.comics.org/issue/264139/, fetched 2026-12-17): on sale 2005-11-30; on sale 2005-11-30: the sources disagree; a tie goes to GCD"
+    "source": "Marvel Database, \"Wolverine Vol 3 37\" (rev 11336699, fetched 2026-12-16): cover February 2006; Marvel Database, \"Wolverine Vol 3 37\" (rev 11336699, fetched 2026-12-16): release date December 28, 2005; Grand Comics Database, \"Wolverine (2003 series) #37\" (https://www.comics.org/issue/264139/, fetched 2026-12-17): on sale 2005-11-30; on sale 2005-11-30: the sources disagree; both fall 0-4 months before the cover month, and Marvel.com, the check John named, refuses this session's requests (403), so GCD's, as before (default S11-D1)"
    },
    "credits": {
     "writers": [
@@ -22779,7 +22779,7 @@
    "date": {
     "cover": "2006-03",
     "onsale": "2005-12-29",
-    "source": "Marvel Database, \"Wolverine Vol 3 38\" (rev 11336701, fetched 2026-12-16): cover March 2006; Marvel Database, \"Wolverine Vol 3 38\" (rev 11336701, fetched 2026-12-16): release date January 25, 2006; Grand Comics Database, \"Wolverine (2003 series) #38\" (https://www.comics.org/issue/272939/, fetched 2026-12-17): on sale 2005-12-29; on sale 2005-12-29: the sources disagree; a tie goes to GCD"
+    "source": "Marvel Database, \"Wolverine Vol 3 38\" (rev 11336701, fetched 2026-12-16): cover March 2006; Marvel Database, \"Wolverine Vol 3 38\" (rev 11336701, fetched 2026-12-16): release date January 25, 2006; Grand Comics Database, \"Wolverine (2003 series) #38\" (https://www.comics.org/issue/272939/, fetched 2026-12-17): on sale 2005-12-29; on sale 2005-12-29: the sources disagree; both fall 0-4 months before the cover month, and Marvel.com, the check John named, refuses this session's requests (403), so GCD's, as before (default S11-D1)"
    },
    "credits": {
     "writers": [
@@ -24049,7 +24049,7 @@
    "date": {
     "cover": "2006-07",
     "onsale": "2006-05-17",
-    "source": "Marvel Database, \"New Avengers Vol 1 19\" (rev 11323676, fetched 2026-12-27): cover July 2006; Marvel Database, \"New Avengers Vol 1 19\" (rev 11323676, fetched 2026-12-27): release date May 24, 2006; Grand Comics Database, \"New Avengers (2005 series) #19\" (https://www.comics.org/issue/289419/, fetched 2026-12-27): on sale 2006-05-17; on sale 2006-05-17: the sources disagree; a tie goes to GCD"
+    "source": "Marvel Database, \"New Avengers Vol 1 19\" (rev 11323676, fetched 2026-12-27): cover July 2006; Marvel Database, \"New Avengers Vol 1 19\" (rev 11323676, fetched 2026-12-27): release date May 24, 2006; Grand Comics Database, \"New Avengers (2005 series) #19\" (https://www.comics.org/issue/289419/, fetched 2026-12-27): on sale 2006-05-17; on sale 2006-05-17: the sources disagree; both fall 0-4 months before the cover month, and Marvel.com, the check John named, refuses this session's requests (403), so GCD's, as before (default S11-D1)"
    },
    "credits": {
     "writers": [
@@ -24583,7 +24583,7 @@
    "date": {
     "cover": "2006-09",
     "onsale": "2006-07-19",
-    "source": "Marvel Database, \"X-Factor Vol 3 9\" (rev 11337630, fetched 2026-12-16): cover September 2006; Marvel Database, \"X-Factor Vol 3 9\" (rev 11337630, fetched 2026-12-16): release date July 26, 2006; Grand Comics Database, \"X-Factor (2006 series) #9\" (https://www.comics.org/issue/290930/, fetched 2026-12-17): on sale 2006-07-19; on sale 2006-07-19: the sources disagree; a tie goes to GCD"
+    "source": "Marvel Database, \"X-Factor Vol 3 9\" (rev 11337630, fetched 2026-12-16): cover September 2006; Marvel Database, \"X-Factor Vol 3 9\" (rev 11337630, fetched 2026-12-16): release date July 26, 2006; Grand Comics Database, \"X-Factor (2006 series) #9\" (https://www.comics.org/issue/290930/, fetched 2026-12-17): on sale 2006-07-19; on sale 2006-07-19: the sources disagree; both fall 0-4 months before the cover month, and Marvel.com, the check John named, refuses this session's requests (403), so GCD's, as before (default S11-D1)"
    },
    "credits": {
     "writers": [
@@ -25175,7 +25175,7 @@
    "date": {
     "cover": "2006-08",
     "onsale": "2006-07-21",
-    "source": "Marvel Database, \"Uncanny X-Men Annual Vol 2 1\" (rev 11334144, fetched 2026-12-16): cover August 2006; Marvel Database, \"Uncanny X-Men Annual Vol 2 1\" (rev 11334144, fetched 2026-12-16): release date June 21, 2006; Grand Comics Database, \"Uncanny X-Men Annual (2006 series) #1\" (https://www.comics.org/issue/299832/, fetched 2026-12-17): on sale 2006-07-21; on sale 2006-07-21: the sources disagree; a tie goes to GCD"
+    "source": "Marvel Database, \"Uncanny X-Men Annual Vol 2 1\" (rev 11334144, fetched 2026-12-16): cover August 2006; Marvel Database, \"Uncanny X-Men Annual Vol 2 1\" (rev 11334144, fetched 2026-12-16): release date June 21, 2006; Grand Comics Database, \"Uncanny X-Men Annual (2006 series) #1\" (https://www.comics.org/issue/299832/, fetched 2026-12-17): on sale 2006-07-21; on sale 2006-07-21: the sources disagree; both fall 0-4 months before the cover month, and Marvel.com, the check John named, refuses this session's requests (403), so GCD's, as before (default S11-D1)"
    },
    "credits": {
     "writers": [
@@ -26738,7 +26738,7 @@
    "date": {
     "cover": "2007-02",
     "onsale": "2006-12-27",
-    "source": "Marvel Database, \"Black Panther Vol 4 23\" (rev 11307540, fetched 2026-12-27): cover February 2007; Marvel Database, \"Black Panther Vol 4 23\" (rev 11307540, fetched 2026-12-27): release date December 28, 2006; Grand Comics Database, \"Black Panther (2005 series) #23\" (https://www.comics.org/issue/329191/, fetched 2026-12-27): on sale 2006-12-27; on sale 2006-12-27: the sources disagree; a tie goes to GCD"
+    "source": "Marvel Database, \"Black Panther Vol 4 23\" (rev 11307540, fetched 2026-12-27): cover February 2007; Marvel Database, \"Black Panther Vol 4 23\" (rev 11307540, fetched 2026-12-27): release date December 28, 2006; Grand Comics Database, \"Black Panther (2005 series) #23\" (https://www.comics.org/issue/329191/, fetched 2026-12-27): on sale 2006-12-27; on sale 2006-12-27: the sources disagree; both fall 0-4 months before the cover month, and Marvel.com, the check John named, refuses this session's requests (403), so GCD's, as before (default S11-D1)"
    },
    "credits": {
     "writers": [
@@ -27769,7 +27769,7 @@
    "date": {
     "cover": "2007-07",
     "onsale": "2007-05-16",
-    "source": "Marvel Database, \"X-Factor Vol 3 19\" (rev 11337526, fetched 2026-12-16): cover July 2007; Marvel Database, \"X-Factor Vol 3 19\" (rev 11337526, fetched 2026-12-16): release date May 18, 2007; Grand Comics Database, \"X-Factor (2006 series) #19\" (https://www.comics.org/issue/346190/, fetched 2026-12-17): on sale 2007-05-16; on sale 2007-05-16: the sources disagree; a tie goes to GCD"
+    "source": "Marvel Database, \"X-Factor Vol 3 19\" (rev 11337526, fetched 2026-12-16): cover July 2007; Marvel Database, \"X-Factor Vol 3 19\" (rev 11337526, fetched 2026-12-16): release date May 18, 2007; Grand Comics Database, \"X-Factor (2006 series) #19\" (https://www.comics.org/issue/346190/, fetched 2026-12-17): on sale 2007-05-16; on sale 2007-05-16: the sources disagree; both fall 0-4 months before the cover month, and Marvel.com, the check John named, refuses this session's requests (403), so GCD's, as before (default S11-D1)"
    },
    "credits": {
     "writers": [
@@ -27851,7 +27851,7 @@
    "date": {
     "cover": "2007-07",
     "onsale": "2007-05-31",
-    "source": "Marvel Database, \"Wolverine Vol 3 54\" (rev 11336721, fetched 2026-12-16): cover July 2007; Marvel Database, \"Wolverine Vol 3 54\" (rev 11336721, fetched 2026-12-16): release date May 30, 2007; Grand Comics Database, \"Wolverine (2003 series) #54\" (https://www.comics.org/issue/359399/, fetched 2026-12-17): on sale 2007-05-31; on sale 2007-05-31: the sources disagree; a tie goes to GCD"
+    "source": "Marvel Database, \"Wolverine Vol 3 54\" (rev 11336721, fetched 2026-12-16): cover July 2007; Marvel Database, \"Wolverine Vol 3 54\" (rev 11336721, fetched 2026-12-16): release date May 30, 2007; Grand Comics Database, \"Wolverine (2003 series) #54\" (https://www.comics.org/issue/359399/, fetched 2026-12-17): on sale 2007-05-31; on sale 2007-05-31: the sources disagree; both fall 0-4 months before the cover month, and Marvel.com, the check John named, refuses this session's requests (403), so GCD's, as before (default S11-D1)"
    },
    "credits": {
     "writers": [
@@ -28971,7 +28971,7 @@
    "date": {
     "cover": "2007-09",
     "onsale": "2007-07-11",
-    "source": "Marvel Database, \"Deadpool/GLI - Summer Fun Spectacular Vol 1 1\" (rev 11311920, fetched 2026-12-27): cover September 2007; Marvel Database, \"Deadpool/GLI - Summer Fun Spectacular Vol 1 1\" (rev 11311920, fetched 2026-12-27): release date July 5, 2007; Grand Comics Database, \"Deadpool / GLI - Summer Fun Spectacular (2007 series) #1\" (https://www.comics.org/issue/364683/, fetched 2026-12-27): on sale 2007-07-11; on sale 2007-07-11: the sources disagree; a tie goes to GCD"
+    "source": "Marvel Database, \"Deadpool/GLI - Summer Fun Spectacular Vol 1 1\" (rev 11311920, fetched 2026-12-27): cover September 2007; Marvel Database, \"Deadpool/GLI - Summer Fun Spectacular Vol 1 1\" (rev 11311920, fetched 2026-12-27): release date July 5, 2007; Grand Comics Database, \"Deadpool / GLI - Summer Fun Spectacular (2007 series) #1\" (https://www.comics.org/issue/364683/, fetched 2026-12-27): on sale 2007-07-11; on sale 2007-07-11: the sources disagree; both fall 0-4 months before the cover month, and Marvel.com, the check John named, refuses this session's requests (403), so GCD's, as before (default S11-D1)"
    },
    "credits": {
     "writers": [
@@ -29545,7 +29545,7 @@
    "date": {
     "cover": "2007-09",
     "onsale": "2007-07-18",
-    "source": "Marvel Database, \"World War Hulk: X-Men Vol 1 2\" (rev 11337261, fetched 2026-12-27): cover September 2007; Marvel Database, \"World War Hulk: X-Men Vol 1 2\" (rev 11337261, fetched 2026-12-27): release date July 25, 2007; Grand Comics Database, \"World War Hulk: X-Men (2007 series) #2\" (https://www.comics.org/issue/362342/, fetched 2026-12-27): on sale 2007-07-18; on sale 2007-07-18: the sources disagree; a tie goes to GCD"
+    "source": "Marvel Database, \"World War Hulk: X-Men Vol 1 2\" (rev 11337261, fetched 2026-12-27): cover September 2007; Marvel Database, \"World War Hulk: X-Men Vol 1 2\" (rev 11337261, fetched 2026-12-27): release date July 25, 2007; Grand Comics Database, \"World War Hulk: X-Men (2007 series) #2\" (https://www.comics.org/issue/362342/, fetched 2026-12-27): on sale 2007-07-18; on sale 2007-07-18: the sources disagree; both fall 0-4 months before the cover month, and Marvel.com, the check John named, refuses this session's requests (403), so GCD's, as before (default S11-D1)"
    },
    "credits": {
     "writers": [
@@ -30351,7 +30351,7 @@
    "date": {
     "cover": "2007-11",
     "onsale": "2007-09-05",
-    "source": "Marvel Database, \"New Excalibur Vol 1 23\" (rev 11323882, fetched 2026-12-27): cover November 2007; Marvel Database, \"New Excalibur Vol 1 23\" (rev 11323882, fetched 2026-12-27): release date September 6, 2007; Grand Comics Database, \"New Excalibur (2006 series) #23\" (https://www.comics.org/issue/371808/, fetched 2026-12-27): on sale 2007-09-05; on sale 2007-09-05: the sources disagree; a tie goes to GCD"
+    "source": "Marvel Database, \"New Excalibur Vol 1 23\" (rev 11323882, fetched 2026-12-27): cover November 2007; Marvel Database, \"New Excalibur Vol 1 23\" (rev 11323882, fetched 2026-12-27): release date September 6, 2007; Grand Comics Database, \"New Excalibur (2006 series) #23\" (https://www.comics.org/issue/371808/, fetched 2026-12-27): on sale 2007-09-05; on sale 2007-09-05: the sources disagree; both fall 0-4 months before the cover month, and Marvel.com, the check John named, refuses this session's requests (403), so GCD's, as before (default S11-D1)"
    },
    "credits": {
     "writers": [
@@ -30526,7 +30526,7 @@
    "date": {
     "cover": "2007-12",
     "onsale": "2007-10-10",
-    "source": "Marvel Database, \"X-Men: Die by the Sword Vol 1 1\" (rev 11339112, fetched 2026-12-27): cover December 2007; Marvel Database, \"X-Men: Die by the Sword Vol 1 1\" (rev 11339112, fetched 2026-12-27): release date October 17, 2007; Grand Comics Database, \"X-Men: Die by the Sword (2007 series) #1\" (https://www.comics.org/issue/385934/, fetched 2026-12-27): on sale 2007-10-10; on sale 2007-10-10: the sources disagree; a tie goes to GCD"
+    "source": "Marvel Database, \"X-Men: Die by the Sword Vol 1 1\" (rev 11339112, fetched 2026-12-27): cover December 2007; Marvel Database, \"X-Men: Die by the Sword Vol 1 1\" (rev 11339112, fetched 2026-12-27): release date October 17, 2007; Grand Comics Database, \"X-Men: Die by the Sword (2007 series) #1\" (https://www.comics.org/issue/385934/, fetched 2026-12-27): on sale 2007-10-10; on sale 2007-10-10: the sources disagree; both fall 0-4 months before the cover month, and Marvel.com, the check John named, refuses this session's requests (403), so GCD's, as before (default S11-D1)"
    },
    "credits": {
     "writers": [
@@ -30862,7 +30862,7 @@
    "date": {
     "cover": "2008-01",
     "onsale": "2007-11-28",
-    "source": "Marvel Database, \"Cable & Deadpool Vol 1 47\" (rev 11308016, fetched 2026-12-16): cover January 2008; Marvel Database, \"Cable & Deadpool Vol 1 47\" (rev 11308016, fetched 2026-12-16): release date November 29, 2007; Grand Comics Database, \"Cable & Deadpool (2006 series) #47\" (https://www.comics.org/issue/393362/, fetched 2026-12-17): on sale 2007-11-28; on sale 2007-11-28: the sources disagree; a tie goes to GCD"
+    "source": "Marvel Database, \"Cable & Deadpool Vol 1 47\" (rev 11308016, fetched 2026-12-16): cover January 2008; Marvel Database, \"Cable & Deadpool Vol 1 47\" (rev 11308016, fetched 2026-12-16): release date November 29, 2007; Grand Comics Database, \"Cable & Deadpool (2006 series) #47\" (https://www.comics.org/issue/393362/, fetched 2026-12-17): on sale 2007-11-28; on sale 2007-11-28: the sources disagree; both fall 0-4 months before the cover month, and Marvel.com, the check John named, refuses this session's requests (403), so GCD's, as before (default S11-D1)"
    },
    "credits": {
     "writers": [
@@ -31282,7 +31282,7 @@
    "date": {
     "cover": "2008-03",
     "onsale": "2008-01-30",
-    "source": "Marvel Database, \"X-Men: Emperor Vulcan Vol 1 5\" (rev 11339125, fetched 2026-12-27): cover March 2008; Marvel Database, \"X-Men: Emperor Vulcan Vol 1 5\" (rev 11339125, fetched 2026-12-27): release date January 31, 2008; Grand Comics Database, \"X-Men: Emperor Vulcan (2007 series) #5\" (https://www.comics.org/issue/374617/, fetched 2026-12-27): on sale 2008-01-30; on sale 2008-01-30: the sources disagree; a tie goes to GCD"
+    "source": "Marvel Database, \"X-Men: Emperor Vulcan Vol 1 5\" (rev 11339125, fetched 2026-12-27): cover March 2008; Marvel Database, \"X-Men: Emperor Vulcan Vol 1 5\" (rev 11339125, fetched 2026-12-27): release date January 31, 2008; Grand Comics Database, \"X-Men: Emperor Vulcan (2007 series) #5\" (https://www.comics.org/issue/374617/, fetched 2026-12-27): on sale 2008-01-30; on sale 2008-01-30: the sources disagree; both fall 0-4 months before the cover month, and Marvel.com, the check John named, refuses this session's requests (403), so GCD's, as before (default S11-D1)"
    },
    "credits": {
     "writers": [

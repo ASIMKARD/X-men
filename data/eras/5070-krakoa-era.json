@@ -784,7 +784,7 @@
    "date": {
     "cover": "2019-10",
     "onsale": "2019-08-19",
-    "source": "Marvel Database, \"Deadpool Annual Vol 4 1\" (rev 11311502, fetched 2026-12-29): cover October 2019; Marvel Database, \"Deadpool Annual Vol 4 1\" (rev 11311502, fetched 2026-12-29): release date August 21, 2019; Grand Comics Database, \"Deadpool Annual (2019 series) #1\" (https://www.comics.org/issue/2011141/, fetched 2026-12-29): on sale 2019-08-19; on sale 2019-08-19: the sources disagree; a tie goes to GCD"
+    "source": "Marvel Database, \"Deadpool Annual Vol 4 1\" (rev 11311502, fetched 2026-12-29): cover October 2019; Marvel Database, \"Deadpool Annual Vol 4 1\" (rev 11311502, fetched 2026-12-29): release date August 21, 2019; Grand Comics Database, \"Deadpool Annual (2019 series) #1\" (https://www.comics.org/issue/2011141/, fetched 2026-12-29): on sale 2019-08-19; on sale 2019-08-19: the sources disagree; both fall 0-4 months before the cover month, and Marvel.com, the check John named, refuses this session's requests (403), so GCD's, as before (default S11-D1)"
    },
    "credits": {
     "writers": [
@@ -1079,8 +1079,8 @@
    "arc": "wolverine-annual-krakoa-era",
    "date": {
     "cover": "2019-11",
-    "onsale": "2020-01-15",
-    "source": "Marvel Database, \"Wolverine Annual Vol 5 1\" (rev 11336438, fetched 2026-12-29): cover November 2019; Marvel Database, \"Wolverine Annual Vol 5 1\" (rev 11336438, fetched 2026-12-29): release date September 25, 2019; Grand Comics Database, \"Wolverine Annual (2019 series) #1\" (https://www.comics.org/issue/2017467/, fetched 2026-12-29): on sale 2020-01-15; on sale 2020-01-15: the sources disagree; a tie goes to GCD"
+    "onsale": "2019-09-25",
+    "source": "Marvel Database, \"Wolverine Annual Vol 5 1\" (rev 11336438, fetched 2026-12-29): cover November 2019; Marvel Database, \"Wolverine Annual Vol 5 1\" (rev 11336438, fetched 2026-12-29): release date September 25, 2019; Grand Comics Database, \"Wolverine Annual (2019 series) #1\" (https://www.comics.org/issue/2017467/, fetched 2026-12-29): on sale 2020-01-15; Marvel.com: \"Published September 25, 2019\" (John, 30 Dec); on sale 2019-09-25: the sources disagree; Marvel Database's date falls 0-4 months before the cover month and the other's doesn't (John, 30 Dec: \"take the one that falls 0-4 months before the cover month\"); Marvel.com agrees"
    },
    "credits": {
     "writers": [
@@ -1739,7 +1739,7 @@
    "date": {
     "cover": "2020-02",
     "onsale": "2019-12-25",
-    "source": "Marvel Database, \"Incoming Vol 1 1\" (rev 11317153, fetched 2026-12-29): cover February 2020; Marvel Database, \"Incoming Vol 1 1\" (rev 11317153, fetched 2026-12-29): release date December 26, 2019; Grand Comics Database, \"Incoming (2020 series) #1\" (https://www.comics.org/issue/2050925/, fetched 2026-12-29): on sale 2019-12-25; on sale 2019-12-25: the sources disagree; a tie goes to GCD"
+    "source": "Marvel Database, \"Incoming Vol 1 1\" (rev 11317153, fetched 2026-12-29): cover February 2020; Marvel Database, \"Incoming Vol 1 1\" (rev 11317153, fetched 2026-12-29): release date December 26, 2019; Grand Comics Database, \"Incoming (2020 series) #1\" (https://www.comics.org/issue/2050925/, fetched 2026-12-29): on sale 2019-12-25; on sale 2019-12-25: the sources disagree; both fall 0-4 months before the cover month, and Marvel.com, the check John named, refuses this session's requests (403), so GCD's, as before (default S11-D1)"
    },
    "credits": {
     "writers": [
@@ -6709,25 +6709,6 @@
    "seq": 1900
   },
   {
-   "issueId": "hellfire-gala-guide-2021-1",
-   "series": "Hellfire Gala Guide",
-   "vol": "2021",
-   "num": "1",
-   "title": "Hellfire Gala Guide (2021) #1",
-   "date": {
-    "cover": "2021-04",
-    "onsale": "2021-04-28",
-    "source": "Marvel Database, \"Hellfire Gala Guide Vol 1 1\" (rev 11316300, fetched 2026-12-18): cover April 2021; Marvel Database, \"Hellfire Gala Guide Vol 1 1\" (rev 11316300, fetched 2026-12-18): release date April 28, 2021; on sale 2021-04-28: one source (Marvel Database)"
-   },
-   "era": "krakoa-era",
-   "arc": "hellfire-gala-2021-tie-ins",
-   "place": {
-    "before": "marauders-2019-21",
-    "source": "John, 26 Dec, S4-D13: \"B, and the 2021 guide the same way: both came out about five weeks before their galas (Marvel Database: 28 Apr 2021 and 8 Jun 2022), and only Marvel Database lists them after.\" Hellfire Gala Guide (2021) #1 on sale 2021-04-28 (Marvel Database, \"Hellfire Gala Guide Vol 1 1\" (rev 11316300, fetched 2026-12-18): release date April 28, 2021); Marauders #21 on sale 2021-06-02 (Marvel Database, \"Marauders Vol 1 21\" (rev 11320241, fetched 2026-12-16): release date June 2, 2021; Grand Comics Database, \"Marauders (2019 series) #21\" (https://www.comics.org/issue/2227493/, fetched 2026-12-16): on sale 2021-06-02). John, 26 Dec (order check, item 7): \"Hellfire Gala: Gala Guide (2022), FCBD 2023 Avengers/X-Men and The Hellfire Murder each read with their own year's gala.\""
-   },
-   "seq": 2000
-  },
-  {
    "issueId": "way-of-x-2021-1",
    "series": "Way of X",
    "vol": "2021",
@@ -6765,8 +6746,8 @@
    "arc": "marvels-voices-legacy",
    "date": {
     "cover": "2021-04",
-    "onsale": "2021-08-11",
-    "source": "Marvel Database, \"Marvel's Voices: Legacy Vol 1 1\" (rev 11322373, fetched 2026-12-29): cover April 2021; Marvel Database, \"Marvel's Voices: Legacy Vol 1 1\" (rev 11322373, fetched 2026-12-29): release date February 24, 2021; Grand Comics Database, \"Marvel's Voices: Legacy (2021 series) #1\" (https://www.comics.org/issue/2200884/, fetched 2026-12-29): on sale 2021-08-11; on sale 2021-08-11: the sources disagree; a tie goes to GCD"
+    "onsale": "2021-02-24",
+    "source": "Marvel Database, \"Marvel's Voices: Legacy Vol 1 1\" (rev 11322373, fetched 2026-12-29): cover April 2021; Marvel Database, \"Marvel's Voices: Legacy Vol 1 1\" (rev 11322373, fetched 2026-12-29): release date February 24, 2021; Grand Comics Database, \"Marvel's Voices: Legacy (2021 series) #1\" (https://www.comics.org/issue/2200884/, fetched 2026-12-29): on sale 2021-08-11; Marvel.com: \"Published February 24, 2021\" (John, 30 Dec); on sale 2021-02-24: the sources disagree; Marvel Database's date falls 0-4 months before the cover month and the other's doesn't (John, 30 Dec: \"take the one that falls 0-4 months before the cover month\"); Marvel.com agrees"
    },
    "credits": {
     "writers": [
@@ -6788,6 +6769,25 @@
    },
    "complete": {
     "source": "John, 21 Dec: every issue from another hero's book added as an extra is Complete only (default S5-D2: a tagged Marvel-wide special is such a book) (T-X9); John, 26 Dec (Repeated events, rule 3): a tagged book X-Men lacks, with an X-Men member in a new story (repeated-events.json): Marvel's Voices"
+   },
+   "seq": 2000
+  },
+  {
+   "issueId": "hellfire-gala-guide-2021-1",
+   "series": "Hellfire Gala Guide",
+   "vol": "2021",
+   "num": "1",
+   "title": "Hellfire Gala Guide (2021) #1",
+   "date": {
+    "cover": "2021-04",
+    "onsale": "2021-04-28",
+    "source": "Marvel Database, \"Hellfire Gala Guide Vol 1 1\" (rev 11316300, fetched 2026-12-18): cover April 2021; Marvel Database, \"Hellfire Gala Guide Vol 1 1\" (rev 11316300, fetched 2026-12-18): release date April 28, 2021; on sale 2021-04-28: one source (Marvel Database)"
+   },
+   "era": "krakoa-era",
+   "arc": "hellfire-gala-2021-tie-ins",
+   "place": {
+    "before": "marauders-2019-21",
+    "source": "John, 26 Dec, S4-D13: \"B, and the 2021 guide the same way: both came out about five weeks before their galas (Marvel Database: 28 Apr 2021 and 8 Jun 2022), and only Marvel Database lists them after.\" Hellfire Gala Guide (2021) #1 on sale 2021-04-28 (Marvel Database, \"Hellfire Gala Guide Vol 1 1\" (rev 11316300, fetched 2026-12-18): release date April 28, 2021); Marauders #21 on sale 2021-06-02 (Marvel Database, \"Marauders Vol 1 21\" (rev 11320241, fetched 2026-12-16): release date June 2, 2021; Grand Comics Database, \"Marauders (2019 series) #21\" (https://www.comics.org/issue/2227493/, fetched 2026-12-16): on sale 2021-06-02). John, 26 Dec (order check, item 7): \"Hellfire Gala: Gala Guide (2022), FCBD 2023 Avengers/X-Men and The Hellfire Murder each read with their own year's gala.\""
    },
    "seq": 2100
   },
@@ -10170,7 +10170,7 @@
    "date": {
     "cover": "2022-01",
     "onsale": "2021-12-01",
-    "source": "Marvel Database, \"X-Men Vol 6 5\" (rev 11338906, fetched 2026-12-16): cover January 2022; Marvel Database, \"X-Men Vol 6 5\" (rev 11338906, fetched 2026-12-16): release date November 24, 2021; Grand Comics Database, \"X-Men (2021 series) #5\" (https://www.comics.org/issue/2278705/, fetched 2026-12-17): on sale 2021-12-01; on sale 2021-12-01: the sources disagree; a tie goes to GCD"
+    "source": "Marvel Database, \"X-Men Vol 6 5\" (rev 11338906, fetched 2026-12-16): cover January 2022; Marvel Database, \"X-Men Vol 6 5\" (rev 11338906, fetched 2026-12-16): release date November 24, 2021; Grand Comics Database, \"X-Men (2021 series) #5\" (https://www.comics.org/issue/2278705/, fetched 2026-12-17): on sale 2021-12-01; on sale 2021-12-01: the sources disagree; both fall 0-4 months before the cover month, and Marvel.com, the check John named, refuses this session's requests (403), so GCD's, as before (default S11-D1)"
    },
    "credits": {
     "writers": [
@@ -10669,7 +10669,7 @@
    "date": {
     "cover": "2022-03",
     "onsale": "2021-12-01",
-    "source": "Marvel Database, \"X-Men Vol 6 6\" (rev 11338907, fetched 2026-12-16): cover March 2022; Marvel Database, \"X-Men Vol 6 6\" (rev 11338907, fetched 2026-12-16): release date January 5, 2022; Grand Comics Database, \"X-Men (2021 series) #6\" (https://www.comics.org/issue/2282326/, fetched 2026-12-17): on sale 2021-12-01; on sale 2021-12-01: the sources disagree; a tie goes to GCD"
+    "source": "Marvel Database, \"X-Men Vol 6 6\" (rev 11338907, fetched 2026-12-16): cover March 2022; Marvel Database, \"X-Men Vol 6 6\" (rev 11338907, fetched 2026-12-16): release date January 5, 2022; Grand Comics Database, \"X-Men (2021 series) #6\" (https://www.comics.org/issue/2282326/, fetched 2026-12-17): on sale 2021-12-01; on sale 2021-12-01: the sources disagree; both fall 0-4 months before the cover month, and Marvel.com, the check John named, refuses this session's requests (403), so GCD's, as before (default S11-D1)"
    },
    "credits": {
     "writers": [
@@ -10830,7 +10830,7 @@
      "Francisco Herrera",
      "Caio Majado",
      "Nico Leon",
-     "Enid Balam",
+     "Enid Balám",
      "Adriana Melo",
      "Vanesa Del Rey",
      "Wilton Santos",
@@ -12979,7 +12979,7 @@
    "date": {
     "cover": "2022-06",
     "onsale": "2022-05-11",
-    "source": "Marvel Database, \"Giant-Size X-Men: Thunderbird Vol 1 1\" (rev 11315785, fetched 2026-12-16): cover June 2022; Marvel Database, \"Giant-Size X-Men: Thunderbird Vol 1 1\" (rev 11315785, fetched 2026-12-16): release date May 4, 2022; Grand Comics Database, \"Giant-Size X-Men: Thunderbird (2022 series) #1\" (https://www.comics.org/issue/2400188/, fetched 2026-12-16): on sale 2022-05-11; on sale 2022-05-11: the sources disagree; a tie goes to GCD"
+    "source": "Marvel Database, \"Giant-Size X-Men: Thunderbird Vol 1 1\" (rev 11315785, fetched 2026-12-16): cover June 2022; Marvel Database, \"Giant-Size X-Men: Thunderbird Vol 1 1\" (rev 11315785, fetched 2026-12-16): release date May 4, 2022; Grand Comics Database, \"Giant-Size X-Men: Thunderbird (2022 series) #1\" (https://www.comics.org/issue/2400188/, fetched 2026-12-16): on sale 2022-05-11; on sale 2022-05-11: the sources disagree; both fall 0-4 months before the cover month, and Marvel.com, the check John named, refuses this session's requests (403), so GCD's, as before (default S11-D1)"
    },
    "credits": {
     "writers": [
@@ -15609,7 +15609,7 @@
    "date": {
     "cover": "2023-01",
     "onsale": "2022-12-21",
-    "source": "Marvel Database, \"Wolverine Vol 7 27\" (rev 11336837, fetched 2026-12-16): cover January 2023; Marvel Database, \"Wolverine Vol 7 27\" (rev 11336837, fetched 2026-12-16): release date November 9, 2022; Grand Comics Database, \"Wolverine (2020 series) #27\" (https://www.comics.org/issue/2448062/, fetched 2026-12-17): on sale 2022-12-21; on sale 2022-12-21: the sources disagree; a tie goes to GCD"
+    "source": "Marvel Database, \"Wolverine Vol 7 27\" (rev 11336837, fetched 2026-12-16): cover January 2023; Marvel Database, \"Wolverine Vol 7 27\" (rev 11336837, fetched 2026-12-16): release date November 9, 2022; Grand Comics Database, \"Wolverine (2020 series) #27\" (https://www.comics.org/issue/2448062/, fetched 2026-12-17): on sale 2022-12-21; on sale 2022-12-21: the sources disagree; both fall 0-4 months before the cover month, and Marvel.com, the check John named, refuses this session's requests (403), so GCD's, as before (default S11-D1)"
    },
    "credits": {
     "writers": [
@@ -18865,7 +18865,7 @@
      "Charlie Jane Anders"
     ],
     "artists": [
-     "Enid Balam"
+     "Enid Balám"
     ]
    },
    "seq": 600
@@ -19617,7 +19617,7 @@
      "Charlie Jane Anders"
     ],
     "artists": [
-     "Enid Balam"
+     "Enid Balám"
     ]
    },
    "seq": 1300
@@ -20201,7 +20201,7 @@
      "Charlie Jane Anders"
     ],
     "artists": [
-     "Enid Balam"
+     "Enid Balám"
     ]
    },
    "seq": 1500
@@ -20763,7 +20763,7 @@
      "Charlie Jane Anders"
     ],
     "artists": [
-     "Enid Balam"
+     "Enid Balám"
     ]
    },
    "seq": 1400
@@ -21235,7 +21235,7 @@
      "Charlie Jane Anders"
     ],
     "artists": [
-     "Enid Balam"
+     "Enid Balám"
     ]
    },
    "seq": 1000
@@ -24826,7 +24826,7 @@
    "date": {
     "cover": "2024-04",
     "onsale": "2024-01-14",
-    "source": "Marvel Database, \"Daredevil: Black Armor Vol 1 4\" (rev 11311002, fetched 2026-12-29): cover April 2024; Marvel Database, \"Daredevil: Black Armor Vol 1 4\" (rev 11311002, fetched 2026-12-29): release date February 14, 2024; Grand Comics Database, \"Daredevil: Black Armor (2024 series) #4\" (https://www.comics.org/issue/2609501/, fetched 2026-12-29): on sale 2024-01-14; on sale 2024-01-14: the sources disagree; a tie goes to GCD"
+    "source": "Marvel Database, \"Daredevil: Black Armor Vol 1 4\" (rev 11311002, fetched 2026-12-29): cover April 2024; Marvel Database, \"Daredevil: Black Armor Vol 1 4\" (rev 11311002, fetched 2026-12-29): release date February 14, 2024; Grand Comics Database, \"Daredevil: Black Armor (2024 series) #4\" (https://www.comics.org/issue/2609501/, fetched 2026-12-29): on sale 2024-01-14; on sale 2024-01-14: the sources disagree; both fall 0-4 months before the cover month, and Marvel.com, the check John named, refuses this session's requests (403), so GCD's, as before (default S11-D1)"
    },
    "credits": {
     "writers": [
@@ -26319,7 +26319,7 @@
     "key": "KRA||X-Men (2021) #35",
     "arc": "KRA||Krakoa finale"
    },
-   "seq": 100
+   "seq": 200
   },
   {
    "issueId": "deadpool-vs-wolverine-slash-em-up-infinity-comic-2024-3",
@@ -26672,7 +26672,7 @@
      "Mackenzie Cadenhead"
     ],
     "artists": [
-     "Enid Balam"
+     "Enid Balám"
     ]
    },
    "seq": 2400

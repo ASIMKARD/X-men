@@ -28,7 +28,7 @@
     "key": "FTA||NYX #1",
     "arc": "FTA||NYX v2"
    },
-   "seq": 400
+   "seq": 1100
   },
   {
    "issueId": "phoenix-2024-1",
@@ -55,7 +55,7 @@
     "key": "FTA||Phoenix #1",
     "arc": "FTA||Phoenix"
    },
-   "seq": 300
+   "seq": 700
   },
   {
    "issueId": "x-force-2024-1",
@@ -85,7 +85,7 @@
     "key": "FTA||X-Force (2024) #1",
     "arc": "FTA||X-Force v7"
    },
-   "seq": 600
+   "seq": 1500
   },
   {
    "issueId": "x-men-2024-1",
@@ -114,7 +114,7 @@
     "key": "FTA||X-Men (2024) #1",
     "arc": "FTA||X-Men v7"
    },
-   "seq": 200
+   "seq": 400
   },
   {
    "issueId": "deadpool-2024-2",
@@ -171,7 +171,7 @@
     "key": "FTA||Wolverine (2024) Annual #1",
     "arc": "FTA||Wolverine v8"
    },
-   "seq": 200
+   "seq": 500
   },
   {
    "issueId": "uncanny-x-men-2024-1",
@@ -200,7 +200,7 @@
     "key": "FTA||Uncanny X-Men (2024) #1",
     "arc": "FTA||Uncanny X-Men v6"
    },
-   "seq": 100
+   "seq": 200
   },
   {
    "issueId": "x-factor-2024-1",
@@ -230,7 +230,7 @@
     "key": "FTA||X-Factor (2024) #1",
     "arc": "FTA||X-Factor v5"
    },
-   "seq": 300
+   "seq": 600
   },
   {
    "issueId": "nyx-2024-2",
@@ -258,7 +258,7 @@
     "key": "FTA||NYX #2",
     "arc": "FTA||NYX v2"
    },
-   "seq": 800
+   "seq": 1300
   },
   {
    "issueId": "phoenix-2024-2",
@@ -285,7 +285,7 @@
     "key": "FTA||Phoenix #2",
     "arc": "FTA||Phoenix"
    },
-   "seq": 600
+   "seq": 1000
   },
   {
    "issueId": "x-force-2024-2",
@@ -315,7 +315,7 @@
     "key": "FTA||X-Force (2024) #2",
     "arc": "FTA||X-Force v7"
    },
-   "seq": 900
+   "seq": 1400
   },
   {
    "issueId": "x-men-2024-2",
@@ -344,7 +344,7 @@
     "key": "FTA||X-Men (2024) #2",
     "arc": "FTA||X-Men v7"
    },
-   "seq": 400
+   "seq": 700
   },
   {
    "issueId": "deadpool-2024-3",
@@ -371,7 +371,7 @@
     "key": "FTA||Deadpool (2024) #3",
     "arc": "FTA||Deadpool (2024): Cody Ziglar"
    },
-   "seq": 200
+   "seq": 400
   },
   {
    "issueId": "x-men-2024-3",
@@ -398,7 +398,7 @@
     "key": "FTA||X-Men (2024) #3",
     "arc": "FTA||X-Men v7"
    },
-   "seq": 1000
+   "seq": 1500
   },
   {
    "issueId": "exceptional-x-men-2024-1",
@@ -426,7 +426,7 @@
     "key": "FTA||Exceptional X-Men #1",
     "arc": "FTA||Exceptional X-Men"
    },
-   "seq": 100
+   "seq": 200
   },
   {
    "issueId": "wolverine-2024-1",
@@ -454,7 +454,7 @@
     "key": "FTA||Wolverine (2024) #1",
     "arc": "FTA||Wolverine v8"
    },
-   "seq": 200
+   "seq": 400
   },
   {
    "issueId": "uncanny-x-men-2024-2",
@@ -481,7 +481,7 @@
     "key": "FTA||Uncanny X-Men (2024) #2",
     "arc": "FTA||Uncanny X-Men v6"
    },
-   "seq": 300
+   "seq": 500
   },
   {
    "issueId": "x-factor-2024-2",
@@ -511,7 +511,7 @@
     "key": "FTA||X-Factor (2024) #2",
     "arc": "FTA||X-Factor v5"
    },
-   "seq": 400
+   "seq": 700
   },
   {
    "issueId": "nyx-2024-3",
@@ -539,7 +539,7 @@
     "key": "FTA||NYX #3",
     "arc": "FTA||NYX v2"
    },
-   "seq": 800
+   "seq": 1200
   },
   {
    "issueId": "phoenix-2024-3",
@@ -566,7 +566,7 @@
     "key": "FTA||Phoenix #3",
     "arc": "FTA||Phoenix"
    },
-   "seq": 900
+   "seq": 1300
   },
   {
    "issueId": "uncanny-x-men-2024-3",
@@ -593,7 +593,7 @@
     "key": "FTA||Uncanny X-Men (2024) #3",
     "arc": "FTA||Uncanny X-Men v6"
    },
-   "seq": 1000
+   "seq": 1400
   },
   {
    "issueId": "x-force-2024-3",
@@ -623,7 +623,7 @@
     "key": "FTA||X-Force (2024) #3",
     "arc": "FTA||X-Force v7"
    },
-   "seq": 1100
+   "seq": 1500
   },
   {
    "issueId": "deadpool-2024-4",
@@ -651,7 +651,7 @@
     "key": "FTA||Deadpool (2024) #4",
     "arc": "FTA||Deadpool (2024): Cody Ziglar"
    },
-   "seq": 100
+   "seq": 200
   },
   {
    "issueId": "x-men-2024-4",
@@ -678,7 +678,7 @@
     "key": "FTA||X-Men (2024) #4",
     "arc": "FTA||X-Men v7"
    },
-   "seq": 500
+   "seq": 800
   },
   {
    "issueId": "dazzler-2024-1",
@@ -708,7 +708,7 @@
     "key": "FTA||From the Ashes minis and solos (bundle) Dazzler + Mystique + Sentinels + Psylocke + Magik + Rogue: Savage Land + Laura Kinney: Wolverine + Hellverine + Cable: Love and Chrome + Weapon X-Men",
     "arc": "FTA||FtA minis and solos"
    },
-   "seq": 600
+   "seq": 900
   },
   {
    "issueId": "dazzler-2024-2",
@@ -738,7 +738,7 @@
     "key": "FTA||From the Ashes minis and solos (bundle) Dazzler + Mystique + Sentinels + Psylocke + Magik + Rogue: Savage Land + Laura Kinney: Wolverine + Hellverine + Cable: Love and Chrome + Weapon X-Men",
     "arc": "FTA||FtA minis and solos"
    },
-   "seq": 1100
+   "seq": 1400
   },
   {
    "issueId": "dazzler-2024-3",
@@ -768,7 +768,7 @@
     "key": "FTA||From the Ashes minis and solos (bundle) Dazzler + Mystique + Sentinels + Psylocke + Magik + Rogue: Savage Land + Laura Kinney: Wolverine + Hellverine + Cable: Love and Chrome + Weapon X-Men",
     "arc": "FTA||FtA minis and solos"
    },
-   "seq": 1300
+   "seq": 1600
   },
   {
    "issueId": "dazzler-2024-4",
@@ -829,7 +829,7 @@
     "key": "FTA||From the Ashes minis and solos (bundle) Dazzler + Mystique + Sentinels + Psylocke + Magik + Rogue: Savage Land + Laura Kinney: Wolverine + Hellverine + Cable: Love and Chrome + Weapon X-Men",
     "arc": "FTA||FtA minis and solos"
    },
-   "seq": 800
+   "seq": 1000
   },
   {
    "issueId": "mystique-2024-2",
@@ -859,7 +859,7 @@
     "key": "FTA||From the Ashes minis and solos (bundle) Dazzler + Mystique + Sentinels + Psylocke + Magik + Rogue: Savage Land + Laura Kinney: Wolverine + Hellverine + Cable: Love and Chrome + Weapon X-Men",
     "arc": "FTA||FtA minis and solos"
    },
-   "seq": 1400
+   "seq": 1700
   },
   {
    "issueId": "mystique-2024-3",
@@ -889,7 +889,7 @@
     "key": "FTA||From the Ashes minis and solos (bundle) Dazzler + Mystique + Sentinels + Psylocke + Magik + Rogue: Savage Land + Laura Kinney: Wolverine + Hellverine + Cable: Love and Chrome + Weapon X-Men",
     "arc": "FTA||FtA minis and solos"
    },
-   "seq": 1500
+   "seq": 1700
   },
   {
    "issueId": "mystique-2024-4",
@@ -949,7 +949,7 @@
     "key": "FTA||From the Ashes minis and solos (bundle) Dazzler + Mystique + Sentinels + Psylocke + Magik + Rogue: Savage Land + Laura Kinney: Wolverine + Hellverine + Cable: Love and Chrome + Weapon X-Men",
     "arc": "FTA||FtA minis and solos"
    },
-   "seq": 900
+   "seq": 1300
   },
   {
    "issueId": "sentinels-2024-1",
@@ -979,7 +979,7 @@
     "key": "FTA||From the Ashes minis and solos (bundle) Dazzler + Mystique + Sentinels + Psylocke + Magik + Rogue: Savage Land + Laura Kinney: Wolverine + Hellverine + Cable: Love and Chrome + Weapon X-Men",
     "arc": "FTA||FtA minis and solos"
    },
-   "seq": 400
+   "seq": 500
   },
   {
    "issueId": "sentinels-2024-2",
@@ -1009,7 +1009,7 @@
     "key": "FTA||From the Ashes minis and solos (bundle) Dazzler + Mystique + Sentinels + Psylocke + Magik + Rogue: Savage Land + Laura Kinney: Wolverine + Hellverine + Cable: Love and Chrome + Weapon X-Men",
     "arc": "FTA||FtA minis and solos"
    },
-   "seq": 800
+   "seq": 1000
   },
   {
    "issueId": "sentinels-2024-3",
@@ -1039,7 +1039,7 @@
     "key": "FTA||From the Ashes minis and solos (bundle) Dazzler + Mystique + Sentinels + Psylocke + Magik + Rogue: Savage Land + Laura Kinney: Wolverine + Hellverine + Cable: Love and Chrome + Weapon X-Men",
     "arc": "FTA||FtA minis and solos"
    },
-   "seq": 1100
+   "seq": 1300
   },
   {
    "issueId": "sentinels-2024-4",
@@ -1099,7 +1099,7 @@
     "key": "FTA||From the Ashes minis and solos (bundle) Dazzler + Mystique + Sentinels + Psylocke + Magik + Rogue: Savage Land + Laura Kinney: Wolverine + Hellverine + Cable: Love and Chrome + Weapon X-Men",
     "arc": "FTA||FtA minis and solos"
    },
-   "seq": 1800
+   "seq": 2300
   },
   {
    "issueId": "psylocke-2024-1",
@@ -1159,7 +1159,7 @@
     "key": "FTA||From the Ashes minis and solos (bundle) Dazzler + Mystique + Sentinels + Psylocke + Magik + Rogue: Savage Land + Laura Kinney: Wolverine + Hellverine + Cable: Love and Chrome + Weapon X-Men",
     "arc": "FTA||FtA minis and solos"
    },
-   "seq": 1200
+   "seq": 1400
   },
   {
    "issueId": "psylocke-2024-3",
@@ -1172,7 +1172,7 @@
    "date": {
     "cover": "2025-03",
     "onsale": "2025-02-05",
-    "source": "Marvel Database, \"Psylocke Vol 2 3\" (rev 11325702, fetched 2026-12-18): cover March 2025; Marvel Database, \"Psylocke Vol 2 3\" (rev 11325702, fetched 2026-12-18): release date January 29, 2025; Grand Comics Database, \"Psylocke (2024 series) #3\" (https://www.comics.org/issue/2706513/, fetched 2026-12-17): on sale 2025-02-05; on sale 2025-02-05: the sources disagree; a tie goes to GCD"
+    "source": "Marvel Database, \"Psylocke Vol 2 3\" (rev 11325702, fetched 2026-12-18): cover March 2025; Marvel Database, \"Psylocke Vol 2 3\" (rev 11325702, fetched 2026-12-18): release date January 29, 2025; Grand Comics Database, \"Psylocke (2024 series) #3\" (https://www.comics.org/issue/2706513/, fetched 2026-12-17): on sale 2025-02-05; on sale 2025-02-05: the sources disagree; both fall 0-4 months before the cover month, and Marvel.com, the check John named, refuses this session's requests (403), so GCD's, as before (default S11-D1)"
    },
    "credits": {
     "writers": [
@@ -1189,7 +1189,7 @@
     "key": "FTA||From the Ashes minis and solos (bundle) Dazzler + Mystique + Sentinels + Psylocke + Magik + Rogue: Savage Land + Laura Kinney: Wolverine + Hellverine + Cable: Love and Chrome + Weapon X-Men",
     "arc": "FTA||FtA minis and solos"
    },
-   "seq": 2000
+   "seq": 2300
   },
   {
    "issueId": "psylocke-2024-4",
@@ -1219,7 +1219,7 @@
     "key": "FTA||From the Ashes minis and solos (bundle) Dazzler + Mystique + Sentinels + Psylocke + Magik + Rogue: Savage Land + Laura Kinney: Wolverine + Hellverine + Cable: Love and Chrome + Weapon X-Men",
     "arc": "FTA||FtA minis and solos"
    },
-   "seq": 300
+   "seq": 500
   },
   {
    "issueId": "psylocke-2024-5",
@@ -1250,7 +1250,7 @@
     "key": "FTA||From the Ashes minis and solos (bundle) Dazzler + Mystique + Sentinels + Psylocke + Magik + Rogue: Savage Land + Laura Kinney: Wolverine + Hellverine + Cable: Love and Chrome + Weapon X-Men",
     "arc": "FTA||FtA minis and solos"
    },
-   "seq": 1100
+   "seq": 1500
   },
   {
    "issueId": "psylocke-2024-6",
@@ -1281,7 +1281,7 @@
     "key": "FTA||From the Ashes minis and solos (bundle) Dazzler + Mystique + Sentinels + Psylocke + Magik + Rogue: Savage Land + Laura Kinney: Wolverine + Hellverine + Cable: Love and Chrome + Weapon X-Men",
     "arc": "FTA||FtA minis and solos"
    },
-   "seq": 100
+   "seq": 200
   },
   {
    "issueId": "psylocke-2024-7",
@@ -1312,7 +1312,7 @@
     "key": "FTA||From the Ashes minis and solos (bundle) Dazzler + Mystique + Sentinels + Psylocke + Magik + Rogue: Savage Land + Laura Kinney: Wolverine + Hellverine + Cable: Love and Chrome + Weapon X-Men",
     "arc": "FTA||FtA minis and solos"
    },
-   "seq": 100
+   "seq": 300
   },
   {
    "issueId": "psylocke-2024-8",
@@ -1342,7 +1342,7 @@
     "key": "FTA||From the Ashes minis and solos (bundle) Dazzler + Mystique + Sentinels + Psylocke + Magik + Rogue: Savage Land + Laura Kinney: Wolverine + Hellverine + Cable: Love and Chrome + Weapon X-Men",
     "arc": "FTA||FtA minis and solos"
    },
-   "seq": 1000
+   "seq": 1200
   },
   {
    "issueId": "psylocke-2024-9",
@@ -1372,7 +1372,7 @@
     "key": "FTA||From the Ashes minis and solos (bundle) Dazzler + Mystique + Sentinels + Psylocke + Magik + Rogue: Savage Land + Laura Kinney: Wolverine + Hellverine + Cable: Love and Chrome + Weapon X-Men",
     "arc": "FTA||FtA minis and solos"
    },
-   "seq": 1100
+   "seq": 1500
   },
   {
    "issueId": "psylocke-2024-10",
@@ -1462,7 +1462,7 @@
     "key": "FTA||From the Ashes minis and solos (bundle) Dazzler + Mystique + Sentinels + Psylocke + Magik + Rogue: Savage Land + Laura Kinney: Wolverine + Hellverine + Cable: Love and Chrome + Weapon X-Men",
     "arc": "FTA||FtA minis and solos"
    },
-   "seq": 400
+   "seq": 600
   },
   {
    "issueId": "magik-2025-3",
@@ -1492,7 +1492,7 @@
     "key": "FTA||From the Ashes minis and solos (bundle) Dazzler + Mystique + Sentinels + Psylocke + Magik + Rogue: Savage Land + Laura Kinney: Wolverine + Hellverine + Cable: Love and Chrome + Weapon X-Men",
     "arc": "FTA||FtA minis and solos"
    },
-   "seq": 1200
+   "seq": 1600
   },
   {
    "issueId": "magik-2025-4",
@@ -1522,7 +1522,7 @@
     "key": "FTA||From the Ashes minis and solos (bundle) Dazzler + Mystique + Sentinels + Psylocke + Magik + Rogue: Savage Land + Laura Kinney: Wolverine + Hellverine + Cable: Love and Chrome + Weapon X-Men",
     "arc": "FTA||FtA minis and solos"
    },
-   "seq": 1300
+   "seq": 1600
   },
   {
    "issueId": "magik-2025-5",
@@ -1552,7 +1552,7 @@
     "key": "FTA||From the Ashes minis and solos (bundle) Dazzler + Mystique + Sentinels + Psylocke + Magik + Rogue: Savage Land + Laura Kinney: Wolverine + Hellverine + Cable: Love and Chrome + Weapon X-Men",
     "arc": "FTA||FtA minis and solos"
    },
-   "seq": 1300
+   "seq": 1600
   },
   {
    "issueId": "magik-2025-6",
@@ -1582,7 +1582,7 @@
     "key": "FTA||From the Ashes minis and solos (bundle) Dazzler + Mystique + Sentinels + Psylocke + Magik + Rogue: Savage Land + Laura Kinney: Wolverine + Hellverine + Cable: Love and Chrome + Weapon X-Men",
     "arc": "FTA||FtA minis and solos"
    },
-   "seq": 500
+   "seq": 700
   },
   {
    "issueId": "magik-2025-7",
@@ -1612,7 +1612,7 @@
     "key": "FTA||From the Ashes minis and solos (bundle) Dazzler + Mystique + Sentinels + Psylocke + Magik + Rogue: Savage Land + Laura Kinney: Wolverine + Hellverine + Cable: Love and Chrome + Weapon X-Men",
     "arc": "FTA||FtA minis and solos"
    },
-   "seq": 400
+   "seq": 700
   },
   {
    "issueId": "magik-2025-8",
@@ -1763,7 +1763,7 @@
     "key": "FTA||From the Ashes minis and solos (bundle) Dazzler + Mystique + Sentinels + Psylocke + Magik + Rogue: Savage Land + Laura Kinney: Wolverine + Hellverine + Cable: Love and Chrome + Weapon X-Men",
     "arc": "FTA||FtA minis and solos"
    },
-   "seq": 1900
+   "seq": 2400
   },
   {
    "issueId": "rogue-the-savage-land-2025-3",
@@ -1793,7 +1793,7 @@
     "key": "FTA||From the Ashes minis and solos (bundle) Dazzler + Mystique + Sentinels + Psylocke + Magik + Rogue: Savage Land + Laura Kinney: Wolverine + Hellverine + Cable: Love and Chrome + Weapon X-Men",
     "arc": "FTA||FtA minis and solos"
    },
-   "seq": 1700
+   "seq": 2200
   },
   {
    "issueId": "rogue-the-savage-land-2025-4",
@@ -1823,7 +1823,7 @@
     "key": "FTA||From the Ashes minis and solos (bundle) Dazzler + Mystique + Sentinels + Psylocke + Magik + Rogue: Savage Land + Laura Kinney: Wolverine + Hellverine + Cable: Love and Chrome + Weapon X-Men",
     "arc": "FTA||FtA minis and solos"
    },
-   "seq": 1700
+   "seq": 2200
   },
   {
    "issueId": "rogue-the-savage-land-2025-5",
@@ -1853,7 +1853,7 @@
     "key": "FTA||From the Ashes minis and solos (bundle) Dazzler + Mystique + Sentinels + Psylocke + Magik + Rogue: Savage Land + Laura Kinney: Wolverine + Hellverine + Cable: Love and Chrome + Weapon X-Men",
     "arc": "FTA||FtA minis and solos"
    },
-   "seq": 1400
+   "seq": 1700
   },
   {
    "issueId": "laura-kinney-wolverine-2025-1",
@@ -1943,7 +1943,7 @@
     "key": "FTA||From the Ashes minis and solos (bundle) Dazzler + Mystique + Sentinels + Psylocke + Magik + Rogue: Savage Land + Laura Kinney: Wolverine + Hellverine + Cable: Love and Chrome + Weapon X-Men",
     "arc": "FTA||FtA minis and solos"
    },
-   "seq": 1000
+   "seq": 1400
   },
   {
    "issueId": "laura-kinney-wolverine-2025-4",
@@ -1973,7 +1973,7 @@
     "key": "FTA||From the Ashes minis and solos (bundle) Dazzler + Mystique + Sentinels + Psylocke + Magik + Rogue: Savage Land + Laura Kinney: Wolverine + Hellverine + Cable: Love and Chrome + Weapon X-Men",
     "arc": "FTA||FtA minis and solos"
    },
-   "seq": 1800
+   "seq": 2300
   },
   {
    "issueId": "laura-kinney-wolverine-2025-5",
@@ -2003,7 +2003,7 @@
     "key": "FTA||From the Ashes minis and solos (bundle) Dazzler + Mystique + Sentinels + Psylocke + Magik + Rogue: Savage Land + Laura Kinney: Wolverine + Hellverine + Cable: Love and Chrome + Weapon X-Men",
     "arc": "FTA||FtA minis and solos"
    },
-   "seq": 500
+   "seq": 800
   },
   {
    "issueId": "laura-kinney-wolverine-2025-6",
@@ -2033,7 +2033,7 @@
     "key": "FTA||From the Ashes minis and solos (bundle) Dazzler + Mystique + Sentinels + Psylocke + Magik + Rogue: Savage Land + Laura Kinney: Wolverine + Hellverine + Cable: Love and Chrome + Weapon X-Men",
     "arc": "FTA||FtA minis and solos"
    },
-   "seq": 200
+   "seq": 400
   },
   {
    "issueId": "laura-kinney-wolverine-2025-7",
@@ -2063,7 +2063,7 @@
     "key": "FTA||From the Ashes minis and solos (bundle) Dazzler + Mystique + Sentinels + Psylocke + Magik + Rogue: Savage Land + Laura Kinney: Wolverine + Hellverine + Cable: Love and Chrome + Weapon X-Men",
     "arc": "FTA||FtA minis and solos"
    },
-   "seq": 100
+   "seq": 300
   },
   {
    "issueId": "laura-kinney-wolverine-2025-8",
@@ -2093,7 +2093,7 @@
     "key": "FTA||From the Ashes minis and solos (bundle) Dazzler + Mystique + Sentinels + Psylocke + Magik + Rogue: Savage Land + Laura Kinney: Wolverine + Hellverine + Cable: Love and Chrome + Weapon X-Men",
     "arc": "FTA||FtA minis and solos"
    },
-   "seq": 500
+   "seq": 800
   },
   {
    "issueId": "laura-kinney-wolverine-2025-9",
@@ -2213,7 +2213,7 @@
     "key": "FTA||From the Ashes minis and solos (bundle) Dazzler + Mystique + Sentinels + Psylocke + Magik + Rogue: Savage Land + Laura Kinney: Wolverine + Hellverine + Cable: Love and Chrome + Weapon X-Men",
     "arc": "FTA||FtA minis and solos"
    },
-   "seq": 400
+   "seq": 1000
   },
   {
    "issueId": "hellverine-2024-3",
@@ -2243,7 +2243,7 @@
     "key": "FTA||From the Ashes minis and solos (bundle) Dazzler + Mystique + Sentinels + Psylocke + Magik + Rogue: Savage Land + Laura Kinney: Wolverine + Hellverine + Cable: Love and Chrome + Weapon X-Men",
     "arc": "FTA||FtA minis and solos"
    },
-   "seq": 700
+   "seq": 1600
   },
   {
    "issueId": "hellverine-2024-4",
@@ -2273,7 +2273,7 @@
     "key": "FTA||From the Ashes minis and solos (bundle) Dazzler + Mystique + Sentinels + Psylocke + Magik + Rogue: Savage Land + Laura Kinney: Wolverine + Hellverine + Cable: Love and Chrome + Weapon X-Men",
     "arc": "FTA||FtA minis and solos"
    },
-   "seq": 500
+   "seq": 800
   },
   {
    "issueId": "hellverine-2025-1",
@@ -2303,7 +2303,7 @@
     "key": "FTA||From the Ashes minis and solos (bundle) Dazzler + Mystique + Sentinels + Psylocke + Magik + Rogue: Savage Land + Laura Kinney: Wolverine + Hellverine + Cable: Love and Chrome + Weapon X-Men",
     "arc": "FTA||FtA minis and solos"
    },
-   "seq": 1300
+   "seq": 1500
   },
   {
    "issueId": "hellverine-2025-2",
@@ -2393,7 +2393,7 @@
     "key": "FTA||From the Ashes minis and solos (bundle) Dazzler + Mystique + Sentinels + Psylocke + Magik + Rogue: Savage Land + Laura Kinney: Wolverine + Hellverine + Cable: Love and Chrome + Weapon X-Men",
     "arc": "FTA||FtA minis and solos"
    },
-   "seq": 600
+   "seq": 700
   },
   {
    "issueId": "hellverine-2025-5",
@@ -2423,7 +2423,7 @@
     "key": "FTA||From the Ashes minis and solos (bundle) Dazzler + Mystique + Sentinels + Psylocke + Magik + Rogue: Savage Land + Laura Kinney: Wolverine + Hellverine + Cable: Love and Chrome + Weapon X-Men",
     "arc": "FTA||FtA minis and solos"
    },
-   "seq": 200
+   "seq": 300
   },
   {
    "issueId": "hellverine-2025-6",
@@ -2453,7 +2453,7 @@
     "key": "FTA||From the Ashes minis and solos (bundle) Dazzler + Mystique + Sentinels + Psylocke + Magik + Rogue: Savage Land + Laura Kinney: Wolverine + Hellverine + Cable: Love and Chrome + Weapon X-Men",
     "arc": "FTA||FtA minis and solos"
    },
-   "seq": 600
+   "seq": 800
   },
   {
    "issueId": "hellverine-2025-7",
@@ -2483,7 +2483,7 @@
     "key": "FTA||From the Ashes minis and solos (bundle) Dazzler + Mystique + Sentinels + Psylocke + Magik + Rogue: Savage Land + Laura Kinney: Wolverine + Hellverine + Cable: Love and Chrome + Weapon X-Men",
     "arc": "FTA||FtA minis and solos"
    },
-   "seq": 200
+   "seq": 400
   },
   {
    "issueId": "hellverine-2025-8",
@@ -2513,7 +2513,7 @@
     "key": "FTA||From the Ashes minis and solos (bundle) Dazzler + Mystique + Sentinels + Psylocke + Magik + Rogue: Savage Land + Laura Kinney: Wolverine + Hellverine + Cable: Love and Chrome + Weapon X-Men",
     "arc": "FTA||FtA minis and solos"
    },
-   "seq": 100
+   "seq": 300
   },
   {
    "issueId": "hellverine-2025-9",
@@ -2633,7 +2633,7 @@
     "key": "FTA||From the Ashes minis and solos (bundle) Dazzler + Mystique + Sentinels + Psylocke + Magik + Rogue: Savage Land + Laura Kinney: Wolverine + Hellverine + Cable: Love and Chrome + Weapon X-Men",
     "arc": "FTA||FtA minis and solos"
    },
-   "seq": 500
+   "seq": 700
   },
   {
    "issueId": "cable-love-and-chrome-2025-3",
@@ -2663,7 +2663,7 @@
     "key": "FTA||From the Ashes minis and solos (bundle) Dazzler + Mystique + Sentinels + Psylocke + Magik + Rogue: Savage Land + Laura Kinney: Wolverine + Hellverine + Cable: Love and Chrome + Weapon X-Men",
     "arc": "FTA||FtA minis and solos"
    },
-   "seq": 1300
+   "seq": 1700
   },
   {
    "issueId": "cable-love-and-chrome-2025-4",
@@ -2693,7 +2693,7 @@
     "key": "FTA||From the Ashes minis and solos (bundle) Dazzler + Mystique + Sentinels + Psylocke + Magik + Rogue: Savage Land + Laura Kinney: Wolverine + Hellverine + Cable: Love and Chrome + Weapon X-Men",
     "arc": "FTA||FtA minis and solos"
    },
-   "seq": 900
+   "seq": 1200
   },
   {
    "issueId": "cable-love-and-chrome-2025-5",
@@ -2723,7 +2723,7 @@
     "key": "FTA||From the Ashes minis and solos (bundle) Dazzler + Mystique + Sentinels + Psylocke + Magik + Rogue: Savage Land + Laura Kinney: Wolverine + Hellverine + Cable: Love and Chrome + Weapon X-Men",
     "arc": "FTA||FtA minis and solos"
    },
-   "seq": 1500
+   "seq": 1800
   },
   {
    "issueId": "weapon-x-men-2025-1",
@@ -2753,7 +2753,7 @@
     "key": "FTA||From the Ashes minis and solos (bundle) Dazzler + Mystique + Sentinels + Psylocke + Magik + Rogue: Savage Land + Laura Kinney: Wolverine + Hellverine + Cable: Love and Chrome + Weapon X-Men",
     "arc": "FTA||FtA minis and solos"
    },
-   "seq": 1100
+   "seq": 1500
   },
   {
    "issueId": "weapon-x-men-2025-2",
@@ -2783,7 +2783,7 @@
     "key": "FTA||From the Ashes minis and solos (bundle) Dazzler + Mystique + Sentinels + Psylocke + Magik + Rogue: Savage Land + Laura Kinney: Wolverine + Hellverine + Cable: Love and Chrome + Weapon X-Men",
     "arc": "FTA||FtA minis and solos"
    },
-   "seq": 1900
+   "seq": 2400
   },
   {
    "issueId": "weapon-x-men-2025-3",
@@ -2813,7 +2813,7 @@
     "key": "FTA||From the Ashes minis and solos (bundle) Dazzler + Mystique + Sentinels + Psylocke + Magik + Rogue: Savage Land + Laura Kinney: Wolverine + Hellverine + Cable: Love and Chrome + Weapon X-Men",
     "arc": "FTA||FtA minis and solos"
    },
-   "seq": 1800
+   "seq": 2300
   },
   {
    "issueId": "weapon-x-men-2025-4",
@@ -2843,7 +2843,7 @@
     "key": "FTA||From the Ashes minis and solos (bundle) Dazzler + Mystique + Sentinels + Psylocke + Magik + Rogue: Savage Land + Laura Kinney: Wolverine + Hellverine + Cable: Love and Chrome + Weapon X-Men",
     "arc": "FTA||FtA minis and solos"
    },
-   "seq": 1100
+   "seq": 1300
   },
   {
    "issueId": "weapon-x-men-2025-5",
@@ -2873,7 +2873,7 @@
     "key": "FTA||From the Ashes minis and solos (bundle) Dazzler + Mystique + Sentinels + Psylocke + Magik + Rogue: Savage Land + Laura Kinney: Wolverine + Hellverine + Cable: Love and Chrome + Weapon X-Men",
     "arc": "FTA||FtA minis and solos"
    },
-   "seq": 1100
+   "seq": 1300
   },
   {
    "issueId": "storm-2024-1",
@@ -2901,7 +2901,7 @@
     "key": "FTA||Storm (2024) #1",
     "arc": "FTA||Storm solo"
    },
-   "seq": 100
+   "seq": 200
   },
   {
    "issueId": "exceptional-x-men-2024-2",
@@ -2928,7 +2928,7 @@
     "key": "FTA||Exceptional X-Men #2",
     "arc": "FTA||Exceptional X-Men"
    },
-   "seq": 500
+   "seq": 600
   },
   {
    "issueId": "wolverine-2024-2",
@@ -2955,7 +2955,7 @@
     "key": "FTA||Wolverine (2024) #2",
     "arc": "FTA||Wolverine v8"
    },
-   "seq": 900
+   "seq": 1100
   },
   {
    "issueId": "x-factor-2024-3",
@@ -2985,7 +2985,7 @@
     "key": "FTA||X-Factor (2024) #3",
     "arc": "FTA||X-Factor v5"
    },
-   "seq": 1200
+   "seq": 1500
   },
   {
    "issueId": "nyx-2024-4",
@@ -3006,14 +3006,14 @@
      "Jackson Lanzing"
     ],
     "artists": [
-     "Enid Balam"
+     "Enid Balám"
     ]
    },
    "legacy": {
     "key": "FTA||NYX #4",
     "arc": "FTA||NYX v2"
    },
-   "seq": 1400
+   "seq": 1800
   },
   {
    "issueId": "phoenix-2024-4",
@@ -3040,7 +3040,7 @@
     "key": "FTA||Phoenix #4",
     "arc": "FTA||Phoenix"
    },
-   "seq": 600
+   "seq": 700
   },
   {
    "issueId": "uncanny-x-men-2024-4",
@@ -3067,7 +3067,7 @@
     "key": "FTA||Uncanny X-Men (2024) #4",
     "arc": "FTA||Uncanny X-Men v6"
    },
-   "seq": 1000
+   "seq": 1200
   },
   {
    "issueId": "x-force-2024-4",
@@ -3097,7 +3097,7 @@
     "key": "FTA||X-Force (2024) #4",
     "arc": "FTA||X-Force v7"
    },
-   "seq": 700
+   "seq": 800
   },
   {
    "issueId": "deadpool-2024-5",
@@ -3124,7 +3124,7 @@
     "key": "FTA||Deadpool (2024) #5",
     "arc": "FTA||Deadpool (2024): Cody Ziglar"
    },
-   "seq": 700
+   "seq": 1100
   },
   {
    "issueId": "uncanny-x-men-2024-5",
@@ -3178,7 +3178,7 @@
     "key": "FTA||X-Men (2024) #5",
     "arc": "FTA||X-Men v7"
    },
-   "seq": 200
+   "seq": 300
   },
   {
    "issueId": "x-men-2024-6",
@@ -3205,7 +3205,7 @@
     "key": "FTA||X-Men (2024) #6",
     "arc": "FTA||X-Men v7"
    },
-   "seq": 1300
+   "seq": 1600
   },
   {
    "issueId": "storm-2024-2",
@@ -3232,7 +3232,7 @@
     "key": "FTA||Storm (2024) #2",
     "arc": "FTA||Storm solo"
    },
-   "seq": 900
+   "seq": 1100
   },
   {
    "issueId": "exceptional-x-men-2024-3",
@@ -3259,7 +3259,7 @@
     "key": "FTA||Exceptional X-Men #3",
     "arc": "FTA||Exceptional X-Men"
    },
-   "seq": 1000
+   "seq": 1200
   },
   {
    "issueId": "wolverine-2024-3",
@@ -3286,7 +3286,7 @@
     "key": "FTA||Wolverine (2024) #3",
     "arc": "FTA||Wolverine v8"
    },
-   "seq": 1100
+   "seq": 1300
   },
   {
    "issueId": "x-factor-2024-4",
@@ -3372,7 +3372,7 @@
     "key": "FTA||Phoenix #5",
     "arc": "FTA||Phoenix"
    },
-   "seq": 1200
+   "seq": 1400
   },
   {
    "issueId": "x-force-2024-5",
@@ -3429,7 +3429,7 @@
     "key": "FTA||Deadpool (2024) #6",
     "arc": "FTA||Deadpool (2024): Cody Ziglar"
    },
-   "seq": 700
+   "seq": 1000
   },
   {
    "issueId": "phoenix-2024-6",
@@ -3483,7 +3483,7 @@
     "key": "FTA||Uncanny X-Men (2024) #6",
     "arc": "FTA||Uncanny X-Men v6"
    },
-   "seq": 1500
+   "seq": 1800
   },
   {
    "id": "gap-uncanny-x-men-2024-7-gap-note",
@@ -3497,7 +3497,7 @@
    "date": {
     "cover": "2025-01"
    },
-   "seq": 1550
+   "seq": 1850
   },
   {
    "issueId": "x-men-2024-7",
@@ -3649,7 +3649,7 @@
     "key": "FTA||X-Men (2024) #9",
     "arc": "FTA||Raid on Graymalkin"
    },
-   "seq": 1600
+   "seq": 1800
   },
   {
    "issueId": "uncanny-x-men-2024-8",
@@ -3730,7 +3730,7 @@
     "key": "FTA||Exceptional X-Men #4",
     "arc": "FTA||Exceptional X-Men"
    },
-   "seq": 1700
+   "seq": 1900
   },
   {
    "issueId": "wolverine-2024-4",
@@ -3873,7 +3873,7 @@
     "key": "FTA||Deadpool (2024) #7",
     "arc": "FTA||Deadpool (2024): Cody Ziglar"
    },
-   "seq": 300
+   "seq": 400
   },
   {
    "issueId": "phoenix-2024-7",
@@ -3960,7 +3960,7 @@
     "key": "FTA||Deadpool/Wolverine (bundle) Deadpool/Wolverine (2025) + WWIII",
     "arc": "FTA||Deadpool/Wolverine"
    },
-   "seq": 600
+   "seq": 800
   },
   {
    "issueId": "deadpool-wolverine-2025-3",
@@ -3990,7 +3990,7 @@
     "key": "FTA||Deadpool/Wolverine (bundle) Deadpool/Wolverine (2025) + WWIII",
     "arc": "FTA||Deadpool/Wolverine"
    },
-   "seq": 1400
+   "seq": 1800
   },
   {
    "issueId": "deadpool-wolverine-2025-4",
@@ -4020,7 +4020,7 @@
     "key": "FTA||Deadpool/Wolverine (bundle) Deadpool/Wolverine (2025) + WWIII",
     "arc": "FTA||Deadpool/Wolverine"
    },
-   "seq": 1400
+   "seq": 1700
   },
   {
    "issueId": "deadpool-wolverine-2025-5",
@@ -4050,7 +4050,7 @@
     "key": "FTA||Deadpool/Wolverine (bundle) Deadpool/Wolverine (2025) + WWIII",
     "arc": "FTA||Deadpool/Wolverine"
    },
-   "seq": 1600
+   "seq": 1900
   },
   {
    "issueId": "deadpool-wolverine-2025-6",
@@ -4080,7 +4080,7 @@
     "key": "FTA||Deadpool/Wolverine (bundle) Deadpool/Wolverine (2025) + WWIII",
     "arc": "FTA||Deadpool/Wolverine"
    },
-   "seq": 600
+   "seq": 800
   },
   {
    "issueId": "deadpool-wolverine-2025-7",
@@ -4110,7 +4110,7 @@
     "key": "FTA||Deadpool/Wolverine (bundle) Deadpool/Wolverine (2025) + WWIII",
     "arc": "FTA||Deadpool/Wolverine"
    },
-   "seq": 700
+   "seq": 1100
   },
   {
    "issueId": "deadpool-wolverine-2025-8",
@@ -4260,7 +4260,7 @@
     "key": "FTA||Deadpool/Wolverine (bundle) Deadpool/Wolverine (2025) + WWIII",
     "arc": "FTA||Deadpool/Wolverine"
    },
-   "seq": 300
+   "seq": 500
   },
   {
    "issueId": "deadpool-and-wolverine-wwiii-2024-3",
@@ -4290,7 +4290,316 @@
     "key": "FTA||Deadpool/Wolverine (bundle) Deadpool/Wolverine (2025) + WWIII",
     "arc": "FTA||Deadpool/Wolverine"
    },
-   "seq": 500
+   "seq": 1200
+  },
+  {
+   "issueId": "astonishing-x-men-infinity-comic-2024-1",
+   "series": "Astonishing X-Men Infinity Comic",
+   "vol": "2024",
+   "num": "1",
+   "title": "Astonishing X-Men Infinity Comic #1",
+   "era": "from-the-ashes",
+   "arc": "astonishing-x-men-infinity-comic",
+   "date": {
+    "cover": "2024-12",
+    "onsale": "2024-12-02",
+    "source": "Marvel Database, \"Astonishing X-Men Infinity Comic Vol 1 1\" (rev 11305202, fetched 2026-12-30): cover December 2024; Marvel Database, \"Astonishing X-Men Infinity Comic Vol 1 1\" (rev 11305202, fetched 2026-12-30): release date December 2, 2024; on sale 2024-12-02: one source (Marvel Database)"
+   },
+   "credits": {
+    "writers": [
+     "Alex Paknadel"
+    ],
+    "artists": [
+     "Phillip Sevy"
+    ]
+   },
+   "seq": 2000
+  },
+  {
+   "issueId": "dogpool-infinity-comic-2024-2",
+   "series": "Dogpool Infinity Comic",
+   "vol": "2024",
+   "num": "2",
+   "title": "Dogpool Infinity Comic #2",
+   "era": "from-the-ashes",
+   "arc": "dogpool-infinity-comic-from-the-ashes",
+   "date": {
+    "cover": "2024-08",
+    "onsale": "2024-08-02",
+    "source": "Marvel Database, \"Dogpool Infinity Comic Vol 1 2\" (rev 11312831, fetched 2026-12-30): cover August 2024; Marvel Database, \"Dogpool Infinity Comic Vol 1 2\" (rev 11312831, fetched 2026-12-30): release date August 2, 2024; on sale 2024-08-02: one source (Marvel Database)"
+   },
+   "credits": {
+    "writers": [
+     "Mackenzie Cadenhead"
+    ],
+    "artists": [
+     "Enid Balám"
+    ]
+   },
+   "seq": 1400
+  },
+  {
+   "issueId": "avengers-2023-17",
+   "series": "Avengers",
+   "vol": "2023",
+   "num": "17",
+   "title": "Avengers (2023) #17",
+   "era": "from-the-ashes",
+   "arc": "avengers-17",
+   "date": {
+    "cover": "2024-10",
+    "onsale": "2024-08-07",
+    "source": "Marvel Database, \"Avengers Vol 9 17\" (rev 11362829, fetched 2026-12-30): cover October 2024; Marvel Database, \"Avengers Vol 9 17\" (rev 11362829, fetched 2026-12-30): release date August 7, 2024; Grand Comics Database, \"Avengers (2023 series) #17 (783)\" (https://www.comics.org/issue/2650486/, fetched 2026-12-30): on sale 2024-08-07; on sale 2024-08-07: both sources agree"
+   },
+   "credits": {
+    "writers": [
+     "Jed MacKay",
+     "Ryan North"
+    ],
+    "artists": [
+     "Valerio Schiti",
+     "Javier Garrón"
+    ]
+   },
+   "complete": {
+    "source": "John, 21 Dec: every issue from another hero's book added as an extra is Complete only (T-X9); Form 4 Q3: Major guest stories (not cameos) for each of your 31 characters, as the research finds them"
+   },
+   "seq": 300
+  },
+  {
+   "issueId": "captain-america-2023-11",
+   "series": "Captain America",
+   "vol": "2023",
+   "num": "11",
+   "title": "Captain America (2023) #11",
+   "era": "from-the-ashes",
+   "arc": "captain-america-from-the-ashes",
+   "date": {
+    "cover": "2024-09",
+    "onsale": "2024-07-24",
+    "source": "Marvel Database, \"Captain America Vol 13 11\" (rev 11363307, fetched 2026-12-30): cover September 2024; Marvel Database, \"Captain America Vol 13 11\" (rev 11363307, fetched 2026-12-30): release date July 24, 2024; Grand Comics Database, \"Captain America (2023 series) #11 (761)\" (https://www.comics.org/issue/2647692/, fetched 2026-12-30): on sale 2024-07-24; on sale 2024-07-24: both sources agree"
+   },
+   "credits": {
+    "writers": [
+     "J. Michael Straczynski",
+     "Ryan North"
+    ],
+    "artists": [
+     "Jesús Saíz",
+     "Javier Garrón"
+    ]
+   },
+   "complete": {
+    "source": "John, 21 Dec: every issue from another hero's book added as an extra is Complete only (T-X9); Form 4 Q3: Major guest stories (not cameos) for each of your 31 characters, as the research finds them"
+   },
+   "seq": 1300
+  },
+  {
+   "issueId": "dogpool-team-up-infinity-comic-2024-1",
+   "series": "Dogpool Team-Up Infinity Comic",
+   "vol": "2024",
+   "num": "1",
+   "title": "Dogpool Team-Up Infinity Comic #1",
+   "era": "from-the-ashes",
+   "arc": "dogpool-team-up-infinity-comic",
+   "date": {
+    "cover": "2024-08",
+    "onsale": "2024-08-01",
+    "source": "Marvel Database, \"Dogpool Team-Up Infinity Comic Vol 1 1\" (rev 11312836, fetched 2026-12-30): cover August 2024; Marvel Database, \"Dogpool Team-Up Infinity Comic Vol 1 1\" (rev 11312836, fetched 2026-12-30): release date August 1, 2024; on sale 2024-08-01: one source (Marvel Database)"
+   },
+   "credits": {
+    "writers": [
+     "Mackenzie Cadenhead"
+    ],
+    "artists": [
+     "Enid Balám"
+    ]
+   },
+   "seq": 1300
+  },
+  {
+   "issueId": "scarlet-witch-2024-1",
+   "series": "Scarlet Witch",
+   "vol": "2024",
+   "num": "1",
+   "title": "Scarlet Witch (2024) #1",
+   "era": "from-the-ashes",
+   "arc": "scarlet-witch-by-steve-orlando-queen-of-chaos",
+   "date": {
+    "cover": "2024-08",
+    "onsale": "2024-06-12",
+    "source": "Marvel Database, \"Scarlet Witch Vol 4 1\" (rev 11326876, fetched 2026-12-30): cover August 2024; Marvel Database, \"Scarlet Witch Vol 4 1\" (rev 11326876, fetched 2026-12-30): release date June 12, 2024; Grand Comics Database, \"Scarlet Witch (2024 series) #1\" (https://www.comics.org/issue/2636727/, fetched 2026-12-30): on sale 2024-06-12; on sale 2024-06-12: both sources agree"
+   },
+   "credits": {
+    "writers": [
+     "Steve Orlando"
+    ],
+    "artists": [
+     "Jacopo Camagni"
+    ]
+   },
+   "seq": 600
+  },
+  {
+   "issueId": "wolverine-blood-hunt-2024-1",
+   "series": "Wolverine: Blood Hunt",
+   "vol": "2024",
+   "num": "1",
+   "title": "Wolverine: Blood Hunt #1",
+   "era": "from-the-ashes",
+   "arc": "wolverine-blood-hunt",
+   "date": {
+    "cover": "2024-08",
+    "onsale": "2024-06-05",
+    "source": "Marvel Database, \"Wolverine: Blood Hunt Vol 1 1\" (rev 11336979, fetched 2026-12-30): cover August 2024; Marvel Database, \"Wolverine: Blood Hunt Vol 1 1\" (rev 11336979, fetched 2026-12-30): release date June 5, 2024; Grand Comics Database, \"Wolverine: Blood Hunt (2024 series) #1\" (https://www.comics.org/issue/2635866/, fetched 2026-12-30): on sale 2024-06-05; on sale 2024-06-05: both sources agree"
+   },
+   "credits": {
+    "writers": [
+     "Tom Waltz"
+    ],
+    "artists": [
+     "Juan Jose Ryp"
+    ]
+   },
+   "seq": 300
+  },
+  {
+   "issueId": "astonishing-x-men-infinity-comic-2024-2",
+   "series": "Astonishing X-Men Infinity Comic",
+   "vol": "2024",
+   "num": "2",
+   "title": "Astonishing X-Men Infinity Comic #2",
+   "era": "from-the-ashes",
+   "arc": "astonishing-x-men-infinity-comic",
+   "date": {
+    "cover": "2024-12",
+    "onsale": "2024-12-09",
+    "source": "Marvel Database, \"Astonishing X-Men Infinity Comic Vol 1 2\" (rev 11305214, fetched 2026-12-30): cover December 2024; Marvel Database, \"Astonishing X-Men Infinity Comic Vol 1 2\" (rev 11305214, fetched 2026-12-30): release date December 9, 2024; on sale 2024-12-09: one source (Marvel Database)"
+   },
+   "credits": {
+    "writers": [
+     "Alex Paknadel"
+    ],
+    "artists": [
+     "Phillip Sevy"
+    ]
+   },
+   "seq": 2100
+  },
+  {
+   "issueId": "deadpool-team-up-2024-1",
+   "series": "Deadpool Team-Up",
+   "vol": "2024",
+   "num": "1",
+   "title": "Deadpool Team-Up (2024) #1",
+   "era": "from-the-ashes",
+   "arc": "deadpool-team-up-from-the-ashes",
+   "date": {
+    "cover": "2024-10",
+    "onsale": "2024-08-28",
+    "source": "Marvel Database, \"Deadpool Team-Up Vol 3 1\" (rev 11311571, fetched 2026-12-30): cover October 2024; Marvel Database, \"Deadpool Team-Up Vol 3 1\" (rev 11311571, fetched 2026-12-30): release date August 28, 2024; Grand Comics Database, \"Deadpool Team-Up (2024 series) #1\" (https://www.comics.org/issue/2654445/, fetched 2026-12-30): on sale 2024-08-28; on sale 2024-08-28: both sources agree"
+   },
+   "credits": {
+    "writers": [
+     "Rob Liefeld"
+    ],
+    "artists": [
+     "Rob Liefeld"
+    ]
+   },
+   "seq": 1600
+  },
+  {
+   "issueId": "dogpool-infinity-comic-2024-3",
+   "series": "Dogpool Infinity Comic",
+   "vol": "2024",
+   "num": "3",
+   "title": "Dogpool Infinity Comic #3",
+   "era": "from-the-ashes",
+   "arc": "dogpool-infinity-comic-from-the-ashes",
+   "date": {
+    "cover": "2024-08",
+    "onsale": "2024-08-09",
+    "source": "Marvel Database, \"Dogpool Infinity Comic Vol 1 3\" (rev 11312832, fetched 2026-12-30): cover August 2024; Marvel Database, \"Dogpool Infinity Comic Vol 1 3\" (rev 11312832, fetched 2026-12-30): release date August 9, 2024; on sale 2024-08-09: one source (Marvel Database)"
+   },
+   "credits": {
+    "writers": [
+     "Mackenzie Cadenhead"
+    ],
+    "artists": [
+     "Enid Balám"
+    ]
+   },
+   "seq": 1800
+  },
+  {
+   "issueId": "savage-wolverine-infinity-comic-2024-1",
+   "series": "Savage Wolverine Infinity Comic",
+   "vol": "2024",
+   "num": "1",
+   "title": "Savage Wolverine Infinity Comic #1",
+   "era": "from-the-ashes",
+   "arc": "savage-wolverine-infinity-comic",
+   "date": {
+    "cover": "2024-08",
+    "onsale": "2024-08-07",
+    "source": "Marvel Database, \"Savage Wolverine Infinity Comic Vol 1 1\" (rev 11326775, fetched 2026-12-30): cover August 2024; Marvel Database, \"Savage Wolverine Infinity Comic Vol 1 1\" (rev 11326775, fetched 2026-12-30): release date August 7, 2024; on sale 2024-08-07: one source (Marvel Database)"
+   },
+   "credits": {
+    "writers": [
+     "Tom Bloom"
+    ],
+    "artists": [
+     "Devmalya Pramanik"
+    ]
+   },
+   "seq": 1600
+  },
+  {
+   "issueId": "wolverine-blood-hunt-2024-2",
+   "series": "Wolverine: Blood Hunt",
+   "vol": "2024",
+   "num": "2",
+   "title": "Wolverine: Blood Hunt #2",
+   "era": "from-the-ashes",
+   "arc": "wolverine-blood-hunt",
+   "date": {
+    "cover": "2024-08",
+    "onsale": "2024-06-19",
+    "source": "Marvel Database, \"Wolverine: Blood Hunt Vol 1 2\" (rev 11336980, fetched 2026-12-30): cover August 2024; Marvel Database, \"Wolverine: Blood Hunt Vol 1 2\" (rev 11336980, fetched 2026-12-30): release date June 19, 2024; Grand Comics Database, \"Wolverine: Blood Hunt (2024 series) #2\" (https://www.comics.org/issue/2637903/, fetched 2026-12-30): on sale 2024-06-19; on sale 2024-06-19: both sources agree"
+   },
+   "credits": {
+    "writers": [
+     "Tom Waltz"
+    ],
+    "artists": [
+     "Juan Jose Ryp"
+    ]
+   },
+   "seq": 900
+  },
+  {
+   "issueId": "x-men-blood-hunt-jubilee-2024-1",
+   "series": "X-Men: Blood Hunt - Jubilee",
+   "vol": "2024",
+   "num": "1",
+   "title": "X-Men: Blood Hunt - Jubilee #1",
+   "era": "from-the-ashes",
+   "arc": "x-men-blood-hunt-jubilee",
+   "date": {
+    "cover": "2024-08",
+    "onsale": "2024-06-12",
+    "source": "Marvel Database, \"X-Men: Blood Hunt - Jubilee Vol 1 1\" (rev 11339030, fetched 2026-12-30): cover August 2024; Marvel Database, \"X-Men: Blood Hunt - Jubilee Vol 1 1\" (rev 11339030, fetched 2026-12-30): release date June 12, 2024; Grand Comics Database, \"X-Men: Blood Hunt - Jubilee (2024 series) #1\" (https://www.comics.org/issue/2635502/, fetched 2026-12-30): on sale 2024-06-12; on sale 2024-06-12: both sources agree"
+   },
+   "credits": {
+    "writers": [
+     "Preeti Chhibber"
+    ],
+    "artists": [
+     "Enid Balám"
+    ]
+   },
+   "seq": 700
   },
   {
    "issueId": "storm-2024-4",
@@ -4316,6 +4625,282 @@
    "legacy": {
     "key": "FTA||Storm (2024) #4",
     "arc": "FTA||Storm solo"
+   },
+   "seq": 1200
+  },
+  {
+   "issueId": "astonishing-x-men-infinity-comic-2024-3",
+   "series": "Astonishing X-Men Infinity Comic",
+   "vol": "2024",
+   "num": "3",
+   "title": "Astonishing X-Men Infinity Comic #3",
+   "era": "from-the-ashes",
+   "arc": "astonishing-x-men-infinity-comic",
+   "date": {
+    "cover": "2024-12",
+    "onsale": "2024-12-16",
+    "source": "Marvel Database, \"Astonishing X-Men Infinity Comic Vol 1 3\" (rev 11305226, fetched 2026-12-30): cover December 2024; Marvel Database, \"Astonishing X-Men Infinity Comic Vol 1 3\" (rev 11305226, fetched 2026-12-30): release date December 16, 2024; on sale 2024-12-16: one source (Marvel Database)"
+   },
+   "credits": {
+    "writers": [
+     "Alex Paknadel"
+    ],
+    "artists": [
+     "Phillip Sevy"
+    ]
+   },
+   "seq": 2200
+  },
+  {
+   "issueId": "deadpool-team-up-2024-2",
+   "series": "Deadpool Team-Up",
+   "vol": "2024",
+   "num": "2",
+   "title": "Deadpool Team-Up (2024) #2",
+   "era": "from-the-ashes",
+   "arc": "deadpool-team-up-from-the-ashes",
+   "date": {
+    "cover": "2024-11",
+    "onsale": "2024-09-25",
+    "source": "Marvel Database, \"Deadpool Team-Up Vol 3 2\" (rev 11311572, fetched 2026-12-30): cover November 2024; Marvel Database, \"Deadpool Team-Up Vol 3 2\" (rev 11311572, fetched 2026-12-30): release date September 25, 2024; Grand Comics Database, \"Deadpool Team-Up (2024 series) #2\" (https://www.comics.org/issue/2660591/, fetched 2026-12-30): on sale 2024-09-25; on sale 2024-09-25: both sources agree"
+   },
+   "credits": {
+    "writers": [
+     "Rob Liefeld"
+    ],
+    "artists": [
+     "Rob Liefeld"
+    ]
+   },
+   "seq": 1600
+  },
+  {
+   "issueId": "dogpool-infinity-comic-2024-4",
+   "series": "Dogpool Infinity Comic",
+   "vol": "2024",
+   "num": "4",
+   "title": "Dogpool Infinity Comic #4",
+   "era": "from-the-ashes",
+   "arc": "dogpool-infinity-comic-from-the-ashes",
+   "date": {
+    "cover": "2024-08",
+    "onsale": "2024-08-16",
+    "source": "Marvel Database, \"Dogpool Infinity Comic Vol 1 4\" (rev 11312833, fetched 2026-12-30): cover August 2024; Marvel Database, \"Dogpool Infinity Comic Vol 1 4\" (rev 11312833, fetched 2026-12-30): release date August 16, 2024; on sale 2024-08-16: one source (Marvel Database)"
+   },
+   "credits": {
+    "writers": [
+     "Mackenzie Cadenhead"
+    ],
+    "artists": [
+     "Enid Balám"
+    ]
+   },
+   "seq": 2100
+  },
+  {
+   "issueId": "savage-wolverine-infinity-comic-2024-2",
+   "series": "Savage Wolverine Infinity Comic",
+   "vol": "2024",
+   "num": "2",
+   "title": "Savage Wolverine Infinity Comic #2",
+   "era": "from-the-ashes",
+   "arc": "savage-wolverine-infinity-comic",
+   "date": {
+    "cover": "2024-08",
+    "onsale": "2024-08-07",
+    "source": "Marvel Database, \"Savage Wolverine Infinity Comic Vol 1 2\" (rev 11326776, fetched 2026-12-30): cover August 2024; Marvel Database, \"Savage Wolverine Infinity Comic Vol 1 2\" (rev 11326776, fetched 2026-12-30): release date August 7, 2024; on sale 2024-08-07: one source (Marvel Database)"
+   },
+   "credits": {
+    "writers": [
+     "Tom Bloom"
+    ],
+    "artists": [
+     "Devmalya Pramanik"
+    ]
+   },
+   "seq": 1700
+  },
+  {
+   "issueId": "x-men-blood-hunt-magik-2024-1",
+   "series": "X-Men: Blood Hunt - Magik",
+   "vol": "2024",
+   "num": "1",
+   "title": "X-Men: Blood Hunt - Magik #1",
+   "era": "from-the-ashes",
+   "arc": "x-men-blood-hunt-magik",
+   "date": {
+    "cover": "2024-08",
+    "onsale": "2024-06-26",
+    "source": "Marvel Database, \"X-Men: Blood Hunt - Magik Vol 1 1\" (rev 11339033, fetched 2026-12-30): cover August 2024; Marvel Database, \"X-Men: Blood Hunt - Magik Vol 1 1\" (rev 11339033, fetched 2026-12-30): release date June 26, 2024; Grand Comics Database, \"X-Men: Blood Hunt - Magik (2024 series) #1\" (https://www.comics.org/issue/2638083/, fetched 2026-12-30): on sale 2024-06-26; on sale 2024-06-26: both sources agree"
+   },
+   "credits": {
+    "writers": [
+     "Ashley Allen"
+    ],
+    "artists": [
+     "Jesús Hervás"
+    ]
+   },
+   "seq": 1100
+  },
+  {
+   "issueId": "x-men-heir-of-apocalypse-2024-1",
+   "series": "X-Men: Heir of Apocalypse",
+   "vol": "2024",
+   "num": "1",
+   "title": "X-Men: Heir of Apocalypse #1",
+   "era": "from-the-ashes",
+   "arc": "x-men-heir-of-apocalypse",
+   "date": {
+    "cover": "2024-08",
+    "onsale": "2024-06-12",
+    "source": "Marvel Database, \"X-Men: Heir of Apocalypse Vol 1 1\" (rev 11339224, fetched 2026-12-30): cover August 2024; Marvel Database, \"X-Men: Heir of Apocalypse Vol 1 1\" (rev 11339224, fetched 2026-12-30): release date June 12, 2024; Grand Comics Database, \"X-Men: Heir of Apocalypse (2024 series) #1\" (https://www.comics.org/issue/2636271/, fetched 2026-12-30): on sale 2024-06-12; on sale 2024-06-12: both sources agree"
+   },
+   "credits": {
+    "writers": [
+     "Steve Foxe"
+    ],
+    "artists": [
+     "Netho Diaz"
+    ]
+   },
+   "seq": 800
+  },
+  {
+   "issueId": "astonishing-x-men-infinity-comic-2024-4",
+   "series": "Astonishing X-Men Infinity Comic",
+   "vol": "2024",
+   "num": "4",
+   "title": "Astonishing X-Men Infinity Comic #4",
+   "era": "from-the-ashes",
+   "arc": "astonishing-x-men-infinity-comic",
+   "date": {
+    "cover": "2024-12",
+    "onsale": "2024-12-23",
+    "source": "Marvel Database, \"Astonishing X-Men Infinity Comic Vol 1 4\" (rev 11305238, fetched 2026-12-30): cover December 2024; Marvel Database, \"Astonishing X-Men Infinity Comic Vol 1 4\" (rev 11305238, fetched 2026-12-30): release date December 23, 2024; on sale 2024-12-23: one source (Marvel Database)"
+   },
+   "credits": {
+    "writers": [
+     "Alex Paknadel"
+    ],
+    "artists": [
+     "Phillip Sevy"
+    ]
+   },
+   "seq": 2300
+  },
+  {
+   "issueId": "deadpool-team-up-2024-3",
+   "series": "Deadpool Team-Up",
+   "vol": "2024",
+   "num": "3",
+   "title": "Deadpool Team-Up (2024) #3",
+   "era": "from-the-ashes",
+   "arc": "deadpool-team-up-from-the-ashes",
+   "date": {
+    "cover": "2024-12",
+    "onsale": "2024-10-30",
+    "source": "Marvel Database, \"Deadpool Team-Up Vol 3 3\" (rev 11311573, fetched 2026-12-30): cover December 2024; Marvel Database, \"Deadpool Team-Up Vol 3 3\" (rev 11311573, fetched 2026-12-30): release date October 30, 2024; Grand Comics Database, \"Deadpool Team-Up (2024 series) #3\" (https://www.comics.org/issue/2672573/, fetched 2026-12-30): on sale 2024-10-30; on sale 2024-10-30: both sources agree"
+   },
+   "credits": {
+    "writers": [
+     "Rob Liefeld"
+    ],
+    "artists": [
+     "Rob Liefeld"
+    ]
+   },
+   "seq": 1900
+  },
+  {
+   "issueId": "dogpool-infinity-comic-2024-5",
+   "series": "Dogpool Infinity Comic",
+   "vol": "2024",
+   "num": "5",
+   "title": "Dogpool Infinity Comic #5",
+   "era": "from-the-ashes",
+   "arc": "dogpool-infinity-comic-from-the-ashes",
+   "date": {
+    "cover": "2024-08",
+    "onsale": "2024-08-23",
+    "source": "Marvel Database, \"Dogpool Infinity Comic Vol 1 5\" (rev 11312834, fetched 2026-12-30): cover August 2024; Marvel Database, \"Dogpool Infinity Comic Vol 1 5\" (rev 11312834, fetched 2026-12-30): release date August 23, 2024; on sale 2024-08-23: one source (Marvel Database)"
+   },
+   "credits": {
+    "writers": [
+     "Mackenzie Cadenhead"
+    ],
+    "artists": [
+     "Enid Balám"
+    ]
+   },
+   "seq": 2400
+  },
+  {
+   "issueId": "savage-wolverine-infinity-comic-2024-3",
+   "series": "Savage Wolverine Infinity Comic",
+   "vol": "2024",
+   "num": "3",
+   "title": "Savage Wolverine Infinity Comic #3",
+   "era": "from-the-ashes",
+   "arc": "savage-wolverine-infinity-comic",
+   "date": {
+    "cover": "2024-08",
+    "onsale": "2024-08-14",
+    "source": "Marvel Database, \"Savage Wolverine Infinity Comic Vol 1 3\" (rev 11326777, fetched 2026-12-30): cover August 2024; Marvel Database, \"Savage Wolverine Infinity Comic Vol 1 3\" (rev 11326777, fetched 2026-12-30): release date August 14, 2024; on sale 2024-08-14: one source (Marvel Database)"
+   },
+   "credits": {
+    "writers": [
+     "Tom Bloom"
+    ],
+    "artists": [
+     "Guillermo Sanna"
+    ]
+   },
+   "seq": 2000
+  },
+  {
+   "issueId": "x-men-from-the-ashes-infinity-comic-2024-9",
+   "series": "X-Men: From the Ashes Infinity Comic",
+   "vol": "2024",
+   "num": "9",
+   "title": "X-Men: From the Ashes Infinity Comic #9",
+   "era": "from-the-ashes",
+   "arc": "x-men-from-the-ashes-infinity-comic",
+   "date": {
+    "cover": "2024-08",
+    "onsale": "2024-08-05",
+    "source": "Marvel Database, \"X-Men: From the Ashes Infinity Comic Vol 1 9\" (rev 11339172, fetched 2026-12-30): cover August 2024; Marvel Database, \"X-Men: From the Ashes Infinity Comic Vol 1 9\" (rev 11339172, fetched 2026-12-30): release date August 5, 2024; on sale 2024-08-05: one source (Marvel Database)"
+   },
+   "credits": {
+    "writers": [
+     "Alex Paknadel"
+    ],
+    "artists": [
+     "Phillip Sevy"
+    ]
+   },
+   "seq": 1500
+  },
+  {
+   "issueId": "x-men-heir-of-apocalypse-2024-2",
+   "series": "X-Men: Heir of Apocalypse",
+   "vol": "2024",
+   "num": "2",
+   "title": "X-Men: Heir of Apocalypse #2",
+   "era": "from-the-ashes",
+   "arc": "x-men-heir-of-apocalypse",
+   "date": {
+    "cover": "2024-08",
+    "onsale": "2024-06-26",
+    "source": "Marvel Database, \"X-Men: Heir of Apocalypse Vol 1 2\" (rev 11339225, fetched 2026-12-30): cover August 2024; Marvel Database, \"X-Men: Heir of Apocalypse Vol 1 2\" (rev 11339225, fetched 2026-12-30): release date June 26, 2024; Grand Comics Database, \"X-Men: Heir of Apocalypse (2024 series) #2\" (https://www.comics.org/issue/2638080/, fetched 2026-12-30): on sale 2024-06-26; on sale 2024-06-26: both sources agree"
+   },
+   "credits": {
+    "writers": [
+     "Steve Foxe"
+    ],
+    "artists": [
+     "Netho Diaz"
+    ]
    },
    "seq": 1200
   },
@@ -4347,6 +4932,199 @@
    "seq": 1300
   },
   {
+   "issueId": "astonishing-x-men-infinity-comic-2024-5",
+   "series": "Astonishing X-Men Infinity Comic",
+   "vol": "2024",
+   "num": "5",
+   "title": "Astonishing X-Men Infinity Comic #5",
+   "era": "from-the-ashes",
+   "arc": "astonishing-x-men-infinity-comic",
+   "date": {
+    "cover": "2024-12",
+    "onsale": "2024-12-30",
+    "source": "Marvel Database, \"Astonishing X-Men Infinity Comic Vol 1 5\" (rev 11305242, fetched 2026-12-30): cover December 2024; Marvel Database, \"Astonishing X-Men Infinity Comic Vol 1 5\" (rev 11305242, fetched 2026-12-30): release date December 30, 2024; on sale 2024-12-30: one source (Marvel Database)"
+   },
+   "credits": {
+    "writers": [
+     "Alex Paknadel"
+    ],
+    "artists": [
+     "Phillip Sevy"
+    ]
+   },
+   "seq": 2400
+  },
+  {
+   "issueId": "dogpool-infinity-comic-2024-6",
+   "series": "Dogpool Infinity Comic",
+   "vol": "2024",
+   "num": "6",
+   "title": "Dogpool Infinity Comic #6",
+   "era": "from-the-ashes",
+   "arc": "dogpool-infinity-comic-from-the-ashes",
+   "date": {
+    "cover": "2024-08",
+    "onsale": "2024-08-30",
+    "source": "Marvel Database, \"Dogpool Infinity Comic Vol 1 6\" (rev 11312835, fetched 2026-12-30): cover August 2024; Marvel Database, \"Dogpool Infinity Comic Vol 1 6\" (rev 11312835, fetched 2026-12-30): release date August 30, 2024; on sale 2024-08-30: one source (Marvel Database)"
+   },
+   "credits": {
+    "writers": [
+     "Mackenzie Cadenhead"
+    ],
+    "artists": [
+     "Enid Balám"
+    ]
+   },
+   "seq": 2700
+  },
+  {
+   "issueId": "savage-wolverine-infinity-comic-2024-4",
+   "series": "Savage Wolverine Infinity Comic",
+   "vol": "2024",
+   "num": "4",
+   "title": "Savage Wolverine Infinity Comic #4",
+   "era": "from-the-ashes",
+   "arc": "savage-wolverine-infinity-comic",
+   "date": {
+    "cover": "2024-08",
+    "onsale": "2024-08-21",
+    "source": "Marvel Database, \"Savage Wolverine Infinity Comic Vol 1 4\" (rev 11326778, fetched 2026-12-30): cover August 2024; Marvel Database, \"Savage Wolverine Infinity Comic Vol 1 4\" (rev 11326778, fetched 2026-12-30): release date August 21, 2024; on sale 2024-08-21: one source (Marvel Database)"
+   },
+   "credits": {
+    "writers": [
+     "Tom Bloom"
+    ],
+    "artists": [
+     "Guillermo Sanna"
+    ]
+   },
+   "seq": 2300
+  },
+  {
+   "issueId": "x-men-from-the-ashes-infinity-comic-2024-10",
+   "series": "X-Men: From the Ashes Infinity Comic",
+   "vol": "2024",
+   "num": "10",
+   "title": "X-Men: From the Ashes Infinity Comic #10",
+   "era": "from-the-ashes",
+   "arc": "x-men-from-the-ashes-infinity-comic",
+   "date": {
+    "cover": "2024-08",
+    "onsale": "2024-08-12",
+    "source": "Marvel Database, \"X-Men: From the Ashes Infinity Comic Vol 1 10\" (rev 11339146, fetched 2026-12-30): cover August 2024; Marvel Database, \"X-Men: From the Ashes Infinity Comic Vol 1 10\" (rev 11339146, fetched 2026-12-30): release date August 12, 2024; on sale 2024-08-12: one source (Marvel Database)"
+   },
+   "credits": {
+    "writers": [
+     "Alex Paknadel"
+    ],
+    "artists": [
+     "Phillip Sevy"
+    ]
+   },
+   "seq": 1900
+  },
+  {
+   "issueId": "fantastic-four-2023-22",
+   "series": "Fantastic Four",
+   "vol": "2023",
+   "num": "22",
+   "title": "Fantastic Four (2023) #22",
+   "era": "from-the-ashes",
+   "arc": "fantastic-four-by-ryan-north-fortune-favors-the-fantastic",
+   "date": {
+    "cover": "2024-09",
+    "onsale": "2024-07-31",
+    "source": "Marvel Database, \"Fantastic Four Vol 7 22\" (rev 11363322, fetched 2026-12-30): cover September 2024; Marvel Database, \"Fantastic Four Vol 7 22\" (rev 11363322, fetched 2026-12-30): release date July 31, 2024; Grand Comics Database, \"Fantastic Four (2023 series) #22 (715)\" (https://www.comics.org/issue/2649228/, fetched 2026-12-30): on sale 2024-07-31; on sale 2024-07-31: both sources agree"
+   },
+   "credits": {
+    "writers": [
+     "Ryan North"
+    ],
+    "artists": [
+     "Ivan Fiorelli",
+     "Javier Garrón"
+    ]
+   },
+   "complete": {
+    "source": "John, 21 Dec: every issue from another hero's book added as an extra is Complete only (T-X9); Form 4 Q3: Major guest stories (not cameos) for each of your 31 characters, as the research finds them"
+   },
+   "seq": 1700
+  },
+  {
+   "issueId": "incredible-hulk-2023-14",
+   "series": "Incredible Hulk",
+   "vol": "2023",
+   "num": "14",
+   "title": "Incredible Hulk (2023) #14",
+   "era": "from-the-ashes",
+   "arc": "incredible-hulk-soul-cages",
+   "date": {
+    "cover": "2024-09",
+    "onsale": "2024-07-17",
+    "source": "Marvel Database, \"Incredible Hulk Vol 6 14\" (rev 11363392, fetched 2026-12-30): cover September 2024; Marvel Database, \"Incredible Hulk Vol 6 14\" (rev 11363392, fetched 2026-12-30): release date July 17, 2024; Grand Comics Database, \"Incredible Hulk (2023 series) #14 (795)\" (https://www.comics.org/issue/2646832/, fetched 2026-12-30): on sale 2024-07-17; on sale 2024-07-17: both sources agree"
+   },
+   "credits": {
+    "writers": [
+     "Phillip Kennedy Johnson",
+     "Ryan North"
+    ],
+    "artists": [
+     "Nic Klein",
+     "Javier Garrón"
+    ]
+   },
+   "complete": {
+    "source": "John, 21 Dec: every issue from another hero's book added as an extra is Complete only (T-X9); Form 4 Q3: Major guest stories (not cameos) for each of your 31 characters, as the research finds them"
+   },
+   "seq": 800
+  },
+  {
+   "issueId": "savage-wolverine-infinity-comic-2024-5",
+   "series": "Savage Wolverine Infinity Comic",
+   "vol": "2024",
+   "num": "5",
+   "title": "Savage Wolverine Infinity Comic #5",
+   "era": "from-the-ashes",
+   "arc": "savage-wolverine-infinity-comic",
+   "date": {
+    "cover": "2024-08",
+    "onsale": "2024-08-28",
+    "source": "Marvel Database, \"Savage Wolverine Infinity Comic Vol 1 5\" (rev 11326779, fetched 2026-12-30): cover August 2024; Marvel Database, \"Savage Wolverine Infinity Comic Vol 1 5\" (rev 11326779, fetched 2026-12-30): release date August 28, 2024; on sale 2024-08-28: one source (Marvel Database)"
+   },
+   "credits": {
+    "writers": [
+     "Tom Bloom"
+    ],
+    "artists": [
+     "Guillermo Sanna"
+    ]
+   },
+   "seq": 2600
+  },
+  {
+   "issueId": "x-men-from-the-ashes-infinity-comic-2024-11",
+   "series": "X-Men: From the Ashes Infinity Comic",
+   "vol": "2024",
+   "num": "11",
+   "title": "X-Men: From the Ashes Infinity Comic #11",
+   "era": "from-the-ashes",
+   "arc": "x-men-from-the-ashes-infinity-comic",
+   "date": {
+    "cover": "2024-08",
+    "onsale": "2024-08-19",
+    "source": "Marvel Database, \"X-Men: From the Ashes Infinity Comic Vol 1 11\" (rev 11339147, fetched 2026-12-30): cover August 2024; Marvel Database, \"X-Men: From the Ashes Infinity Comic Vol 1 11\" (rev 11339147, fetched 2026-12-30): release date August 19, 2024; on sale 2024-08-19: one source (Marvel Database)"
+   },
+   "credits": {
+    "writers": [
+     "Alex Paknadel"
+    ],
+    "artists": [
+     "Phillip Sevy"
+    ]
+   },
+   "seq": 2200
+  },
+  {
    "issueId": "wolverine-2024-5",
    "series": "Wolverine",
    "vol": "2024",
@@ -4372,6 +5150,281 @@
     "arc": "FTA||Wolverine v8"
    },
    "seq": 800
+  },
+  {
+   "issueId": "immortal-thor-2023-13",
+   "series": "Immortal Thor",
+   "vol": "2023",
+   "num": "13",
+   "title": "Immortal Thor #13",
+   "era": "from-the-ashes",
+   "arc": "immortal-thor-the-end-of-all-songs",
+   "date": {
+    "cover": "2024-09",
+    "onsale": "2024-07-31",
+    "source": "Marvel Database, \"Immortal Thor Vol 1 13\" (rev 11363385, fetched 2026-12-30): cover September 2024; Marvel Database, \"Immortal Thor Vol 1 13\" (rev 11363385, fetched 2026-12-30): release date July 31, 2024; Grand Comics Database, \"Immortal Thor (2023 series) #13 (774)\" (https://www.comics.org/issue/2649229/, fetched 2026-12-30): on sale 2024-07-31; on sale 2024-07-31: both sources agree"
+   },
+   "credits": {
+    "writers": [
+     "Al Ewing",
+     "Ryan North"
+    ],
+    "artists": [
+     "Jan Bazaldua",
+     "Javier Garrón"
+    ]
+   },
+   "complete": {
+    "source": "John, 21 Dec: every issue from another hero's book added as an extra is Complete only (T-X9); Form 4 Q3: Major guest stories (not cameos) for each of your 31 characters, as the research finds them"
+   },
+   "seq": 1800
+  },
+  {
+   "issueId": "scarlet-witch-2024-2",
+   "series": "Scarlet Witch",
+   "vol": "2024",
+   "num": "2",
+   "title": "Scarlet Witch (2024) #2",
+   "era": "from-the-ashes",
+   "arc": "scarlet-witch-by-steve-orlando-queen-of-chaos",
+   "date": {
+    "cover": "2024-09",
+    "onsale": "2024-07-17",
+    "source": "Marvel Database, \"Scarlet Witch Vol 4 2\" (rev 11326878, fetched 2026-12-30): cover September 2024; Marvel Database, \"Scarlet Witch Vol 4 2\" (rev 11326878, fetched 2026-12-30): release date July 17, 2024; Grand Comics Database, \"Scarlet Witch (2024 series) #2\" (https://www.comics.org/issue/2646746/, fetched 2026-12-30): on sale 2024-07-17; on sale 2024-07-17: both sources agree"
+   },
+   "credits": {
+    "writers": [
+     "Steve Orlando"
+    ],
+    "artists": [
+     "Jacopo Camagni"
+    ]
+   },
+   "seq": 900
+  },
+  {
+   "issueId": "wolverine-blood-hunt-2024-3",
+   "series": "Wolverine: Blood Hunt",
+   "vol": "2024",
+   "num": "3",
+   "title": "Wolverine: Blood Hunt #3",
+   "era": "from-the-ashes",
+   "arc": "wolverine-blood-hunt",
+   "date": {
+    "cover": "2024-09",
+    "onsale": "2024-07-10",
+    "source": "Marvel Database, \"Wolverine: Blood Hunt Vol 1 3\" (rev 11336981, fetched 2026-12-30): cover September 2024; Marvel Database, \"Wolverine: Blood Hunt Vol 1 3\" (rev 11336981, fetched 2026-12-30): release date July 10, 2024; Grand Comics Database, \"Wolverine: Blood Hunt (2024 series) #3\" (https://www.comics.org/issue/2645578/, fetched 2026-12-30): on sale 2024-07-10; on sale 2024-07-10: both sources agree"
+   },
+   "credits": {
+    "writers": [
+     "Tom Waltz"
+    ],
+    "artists": [
+     "Juan Jose Ryp"
+    ]
+   },
+   "seq": 500
+  },
+  {
+   "issueId": "x-men-blood-hunt-psylocke-2024-1",
+   "series": "X-Men: Blood Hunt - Psylocke",
+   "vol": "2024",
+   "num": "1",
+   "title": "X-Men: Blood Hunt - Psylocke #1",
+   "era": "from-the-ashes",
+   "arc": "x-men-blood-hunt-psylocke",
+   "date": {
+    "cover": "2024-09",
+    "onsale": "2024-07-03",
+    "source": "Marvel Database, \"X-Men: Blood Hunt - Psylocke Vol 1 1\" (rev 11339034, fetched 2026-12-30): cover September 2024; Marvel Database, \"X-Men: Blood Hunt - Psylocke Vol 1 1\" (rev 11339034, fetched 2026-12-30): release date July 3, 2024; Grand Comics Database, \"X-Men: Blood Hunt - Psylocke (2024 series) #1\" (https://www.comics.org/issue/2641325/, fetched 2026-12-30): on sale 2024-07-03; on sale 2024-07-03: both sources agree"
+   },
+   "credits": {
+    "writers": [
+     "Steve Foxe"
+    ],
+    "artists": [
+     "Lynne Yoshii"
+    ]
+   },
+   "seq": 300
+  },
+  {
+   "issueId": "x-men-from-the-ashes-infinity-comic-2024-12",
+   "series": "X-Men: From the Ashes Infinity Comic",
+   "vol": "2024",
+   "num": "12",
+   "title": "X-Men: From the Ashes Infinity Comic #12",
+   "era": "from-the-ashes",
+   "arc": "x-men-from-the-ashes-infinity-comic",
+   "date": {
+    "cover": "2024-08",
+    "onsale": "2024-08-26",
+    "source": "Marvel Database, \"X-Men: From the Ashes Infinity Comic Vol 1 12\" (rev 11339148, fetched 2026-12-30): cover August 2024; Marvel Database, \"X-Men: From the Ashes Infinity Comic Vol 1 12\" (rev 11339148, fetched 2026-12-30): release date August 26, 2024; on sale 2024-08-26: one source (Marvel Database)"
+   },
+   "credits": {
+    "writers": [
+     "Alex Paknadel"
+    ],
+    "artists": [
+     "Phillip Sevy"
+    ]
+   },
+   "seq": 2500
+  },
+  {
+   "issueId": "iron-fist-50th-anniversary-special-2024-1",
+   "series": "Iron Fist 50th Anniversary Special",
+   "vol": "2024",
+   "num": "1",
+   "title": "Iron Fist 50th Anniversary Special #1",
+   "era": "from-the-ashes",
+   "arc": "iron-fist-50th-anniversary-special",
+   "date": {
+    "cover": "2024-10",
+    "onsale": "2024-08-14",
+    "source": "Marvel Database, \"Iron Fist 50th Anniversary Special Vol 1 1\" (rev 11318338, fetched 2026-12-30): cover October 2024; Marvel Database, \"Iron Fist 50th Anniversary Special Vol 1 1\" (rev 11318338, fetched 2026-12-30): release date August 14, 2024; Grand Comics Database, \"Iron Fist 50th Anniversary Special (2024 series) #1\" (https://www.comics.org/issue/2651759/, fetched 2026-12-30): on sale 2024-08-14; on sale 2024-08-14: both sources agree"
+   },
+   "credits": {
+    "writers": [
+     "Chris Claremont",
+     "Alyssa Wong",
+     "Justina Ireland",
+     "Frank Tieri",
+     "Jason Loo"
+    ],
+    "artists": [
+     "Lan Medina",
+     "Von Randal",
+     "Elena Casagrande",
+     "Ty Templeton",
+     "Whilce Portacio"
+    ]
+   },
+   "complete": {
+    "source": "John, 21 Dec: every issue from another hero's book added as an extra is Complete only (T-X9); Form 4 Q3: Major guest stories (not cameos) for each of your 31 characters, as the research finds them"
+   },
+   "seq": 900
+  },
+  {
+   "issueId": "savage-wolverine-infinity-comic-2024-6",
+   "series": "Savage Wolverine Infinity Comic",
+   "vol": "2024",
+   "num": "6",
+   "title": "Savage Wolverine Infinity Comic #6",
+   "era": "from-the-ashes",
+   "arc": "savage-wolverine-infinity-comic",
+   "date": {
+    "cover": "2024-09",
+    "onsale": "2024-09-04",
+    "source": "Marvel Database, \"Savage Wolverine Infinity Comic Vol 1 6\" (rev 11326780, fetched 2026-12-30): cover September 2024; Marvel Database, \"Savage Wolverine Infinity Comic Vol 1 6\" (rev 11326780, fetched 2026-12-30): release date September 4, 2024; on sale 2024-09-04: one source (Marvel Database)"
+   },
+   "credits": {
+    "writers": [
+     "Tom Bloom"
+    ],
+    "artists": [
+     "Guillermo Sanna"
+    ]
+   },
+   "seq": 2200
+  },
+  {
+   "issueId": "spider-gwen-the-ghost-spider-2024-3",
+   "series": "Spider-Gwen: The Ghost-Spider",
+   "vol": "2024",
+   "num": "3",
+   "title": "Spider-Gwen: The Ghost-Spider #3",
+   "era": "from-the-ashes",
+   "arc": "haunted-from-the-ashes",
+   "date": {
+    "cover": "2024-09",
+    "onsale": "2024-07-31",
+    "source": "Marvel Database, \"Spider-Gwen: The Ghost-Spider Vol 1 3\" (rev 11363442, fetched 2026-12-30): cover September 2024; Marvel Database, \"Spider-Gwen: The Ghost-Spider Vol 1 3\" (rev 11363442, fetched 2026-12-30): release date July 31, 2024; Grand Comics Database, \"Spider-Gwen: The Ghost-Spider (2024 series) #3 (63)\" (https://www.comics.org/issue/2649010/, fetched 2026-12-30): on sale 2024-07-31; on sale 2024-07-31: both sources agree"
+   },
+   "credits": {
+    "writers": [
+     "Stephanie Phillips",
+     "Ryan North"
+    ],
+    "artists": [
+     "Federica Mancin",
+     "Paolo Villanelli",
+     "Javier Garrón"
+    ]
+   },
+   "complete": {
+    "source": "John, 21 Dec: every issue from another hero's book added as an extra is Complete only (T-X9); Form 4 Q3: Major guest stories (not cameos) for each of your 31 characters, as the research finds them"
+   },
+   "seq": 1900
+  },
+  {
+   "issueId": "wolverine-blood-hunt-2024-4",
+   "series": "Wolverine: Blood Hunt",
+   "vol": "2024",
+   "num": "4",
+   "title": "Wolverine: Blood Hunt #4",
+   "era": "from-the-ashes",
+   "arc": "wolverine-blood-hunt",
+   "date": {
+    "cover": "2024-09",
+    "onsale": "2024-07-24",
+    "source": "Marvel Database, \"Wolverine: Blood Hunt Vol 1 4\" (rev 11336982, fetched 2026-12-30): cover September 2024; Marvel Database, \"Wolverine: Blood Hunt Vol 1 4\" (rev 11336982, fetched 2026-12-30): release date July 24, 2024; Grand Comics Database, \"Wolverine: Blood Hunt (2024 series) #4\" (https://www.comics.org/issue/2647774/, fetched 2026-12-30): on sale 2024-07-24; on sale 2024-07-24: both sources agree"
+   },
+   "credits": {
+    "writers": [
+     "Tom Waltz"
+    ],
+    "artists": [
+     "Juan Jose Ryp"
+    ]
+   },
+   "seq": 1400
+  },
+  {
+   "issueId": "x-men-blood-hunt-laura-kinney-the-wolverine-2024-1",
+   "series": "X-Men: Blood Hunt - Laura Kinney the Wolverine",
+   "vol": "2024",
+   "num": "1",
+   "title": "X-Men: Blood Hunt - Laura Kinney the Wolverine #1",
+   "era": "from-the-ashes",
+   "arc": "x-men-blood-hunt-laura-kinney-the-wolverine",
+   "date": {
+    "cover": "2024-09",
+    "onsale": "2024-07-17",
+    "source": "Marvel Database, \"X-Men: Blood Hunt - Laura Kinney the Wolverine Vol 1 1\" (rev 11339032, fetched 2026-12-30): cover September 2024; Marvel Database, \"X-Men: Blood Hunt - Laura Kinney the Wolverine Vol 1 1\" (rev 11339032, fetched 2026-12-30): release date July 17, 2024; Grand Comics Database, \"X-Men: Blood Hunt - Laura Kinney the Wolverine (2024 series) #1\" (https://www.comics.org/issue/2645695/, fetched 2026-12-30): on sale 2024-07-17; on sale 2024-07-17: both sources agree"
+   },
+   "credits": {
+    "writers": [
+     "Stephanie Phillips"
+    ],
+    "artists": [
+     "Robert Gill"
+    ]
+   },
+   "seq": 1000
+  },
+  {
+   "issueId": "x-men-heir-of-apocalypse-2024-3",
+   "series": "X-Men: Heir of Apocalypse",
+   "vol": "2024",
+   "num": "3",
+   "title": "X-Men: Heir of Apocalypse #3",
+   "era": "from-the-ashes",
+   "arc": "x-men-heir-of-apocalypse",
+   "date": {
+    "cover": "2024-09",
+    "onsale": "2024-07-10",
+    "source": "Marvel Database, \"X-Men: Heir of Apocalypse Vol 1 3\" (rev 11339226, fetched 2026-12-30): cover September 2024; Marvel Database, \"X-Men: Heir of Apocalypse Vol 1 3\" (rev 11339226, fetched 2026-12-30): release date July 10, 2024; Grand Comics Database, \"X-Men: Heir of Apocalypse (2024 series) #3\" (https://www.comics.org/issue/2643883/, fetched 2026-12-30): on sale 2024-07-10; on sale 2024-07-10: both sources agree"
+   },
+   "credits": {
+    "writers": [
+     "Steve Foxe"
+    ],
+    "artists": [
+     "Netho Diaz"
+    ]
+   },
+   "seq": 600
   },
   {
    "issueId": "x-factor-2024-6",
@@ -4404,6 +5457,175 @@
    "seq": 300
   },
   {
+   "issueId": "marvel-super-stories-amazing-adventures-2024-1",
+   "series": "Marvel Super Stories Amazing Adventures",
+   "vol": "2024",
+   "num": "1",
+   "title": "Marvel Super Stories Amazing Adventures #1",
+   "era": "from-the-ashes",
+   "arc": "marvel-super-stories-amazing-adventures",
+   "date": {
+    "cover": "2024-11",
+    "onsale": "2024-11-13",
+    "source": "Marvel Database, \"Marvel Super Stories Amazing Adventures Vol 1 1\" (rev 11369590, fetched 2026-12-30): cover November 2024; Marvel Database, \"Marvel Super Stories Amazing Adventures Vol 1 1\" (rev 11369590, fetched 2026-12-30): release date November 13, 2024; on sale 2024-11-13: one source (Marvel Database)"
+   },
+   "credits": {
+    "writers": [
+     "John Jennings",
+     "Jarrett J. Krosoczka",
+     "Dean Haspiel",
+     "Carlisle Robinson",
+     "Ethan M. Aldridge",
+     "Ryan Andrews",
+     "Chan Chau",
+     "Amber Padilla",
+     "Jamar Nicholas",
+     "Mike Cavallaro",
+     "Gabriela Epstein",
+     "Tim Fielder",
+     "Kat Leyh",
+     "Judd Winick",
+     "Brian Fies"
+    ],
+    "artists": [
+     "Jarrett J. Krosoczka",
+     "Dean Haspiel",
+     "Carlisle Robinson",
+     "Ethan M. Aldridge",
+     "Ryan Andrews",
+     "Chan Chau",
+     "Amber Padilla",
+     "Jamar Nicholas",
+     "Mike Cavallaro",
+     "Gabriela Epstein",
+     "Tim Fielder",
+     "Kat Leyh",
+     "Judd Winick",
+     "Brian Fies",
+     "John Jennings"
+    ]
+   },
+   "complete": {
+    "source": "John, 21 Dec: every issue from another hero's book added as an extra is Complete only (T-X9); Form 4 Q3: Major guest stories (not cameos) for each of your 31 characters, as the research finds them"
+   },
+   "seq": 1900
+  },
+  {
+   "issueId": "savage-wolverine-infinity-comic-2024-7",
+   "series": "Savage Wolverine Infinity Comic",
+   "vol": "2024",
+   "num": "7",
+   "title": "Savage Wolverine Infinity Comic #7",
+   "era": "from-the-ashes",
+   "arc": "savage-wolverine-infinity-comic",
+   "date": {
+    "cover": "2024-09",
+    "onsale": "2024-09-11",
+    "source": "Marvel Database, \"Savage Wolverine Infinity Comic Vol 1 7\" (rev 11326781, fetched 2026-12-30): cover September 2024; Marvel Database, \"Savage Wolverine Infinity Comic Vol 1 7\" (rev 11326781, fetched 2026-12-30): release date September 11, 2024; on sale 2024-09-11: one source (Marvel Database)"
+   },
+   "credits": {
+    "writers": [
+     "Tom Bloom"
+    ],
+    "artists": [
+     "Guillermo Sanna"
+    ]
+   },
+   "seq": 2400
+  },
+  {
+   "issueId": "x-men-from-the-ashes-infinity-comic-2024-13",
+   "series": "X-Men: From the Ashes Infinity Comic",
+   "vol": "2024",
+   "num": "13",
+   "title": "X-Men: From the Ashes Infinity Comic #13",
+   "era": "from-the-ashes",
+   "arc": "x-men-from-the-ashes-infinity-comic",
+   "date": {
+    "cover": "2024-09",
+    "onsale": "2024-09-02",
+    "source": "Marvel Database, \"X-Men: From the Ashes Infinity Comic Vol 1 13\" (rev 11339149, fetched 2026-12-30): cover September 2024; Marvel Database, \"X-Men: From the Ashes Infinity Comic Vol 1 13\" (rev 11339149, fetched 2026-12-30): release date September 2, 2024; on sale 2024-09-02: one source (Marvel Database)"
+   },
+   "credits": {
+    "writers": [
+     "Alex Paknadel"
+    ],
+    "artists": [
+     "Diógenes Neves"
+    ]
+   },
+   "seq": 2100
+  },
+  {
+   "issueId": "x-men-heir-of-apocalypse-2024-4",
+   "series": "X-Men: Heir of Apocalypse",
+   "vol": "2024",
+   "num": "4",
+   "title": "X-Men: Heir of Apocalypse #4",
+   "era": "from-the-ashes",
+   "arc": "x-men-heir-of-apocalypse",
+   "date": {
+    "cover": "2024-09",
+    "onsale": "2024-07-31",
+    "source": "Marvel Database, \"X-Men: Heir of Apocalypse Vol 1 4\" (rev 11339227, fetched 2026-12-30): cover September 2024; Marvel Database, \"X-Men: Heir of Apocalypse Vol 1 4\" (rev 11339227, fetched 2026-12-30): release date July 31, 2024; Grand Comics Database, \"X-Men: Heir of Apocalypse (2024 series) #4\" (https://www.comics.org/issue/2647907/, fetched 2026-12-30): on sale 2024-07-31; on sale 2024-07-31: both sources agree"
+   },
+   "credits": {
+    "writers": [
+     "Steve Foxe"
+    ],
+    "artists": [
+     "Netho Diaz"
+    ]
+   },
+   "seq": 2000
+  },
+  {
+   "issueId": "savage-wolverine-infinity-comic-2024-8",
+   "series": "Savage Wolverine Infinity Comic",
+   "vol": "2024",
+   "num": "8",
+   "title": "Savage Wolverine Infinity Comic #8",
+   "era": "from-the-ashes",
+   "arc": "savage-wolverine-infinity-comic",
+   "date": {
+    "cover": "2024-09",
+    "onsale": "2024-09-18",
+    "source": "Marvel Database, \"Savage Wolverine Infinity Comic Vol 1 8\" (rev 11326782, fetched 2026-12-30): cover September 2024; Marvel Database, \"Savage Wolverine Infinity Comic Vol 1 8\" (rev 11326782, fetched 2026-12-30): release date September 18, 2024; on sale 2024-09-18: one source (Marvel Database)"
+   },
+   "credits": {
+    "writers": [
+     "Tom Bloom"
+    ],
+    "artists": [
+     "Guillermo Sanna"
+    ]
+   },
+   "seq": 2600
+  },
+  {
+   "issueId": "x-men-from-the-ashes-infinity-comic-2024-14",
+   "series": "X-Men: From the Ashes Infinity Comic",
+   "vol": "2024",
+   "num": "14",
+   "title": "X-Men: From the Ashes Infinity Comic #14",
+   "era": "from-the-ashes",
+   "arc": "x-men-from-the-ashes-infinity-comic",
+   "date": {
+    "cover": "2024-09",
+    "onsale": "2024-09-09",
+    "source": "Marvel Database, \"X-Men: From the Ashes Infinity Comic Vol 1 14\" (rev 11339150, fetched 2026-12-30): cover September 2024; Marvel Database, \"X-Men: From the Ashes Infinity Comic Vol 1 14\" (rev 11339150, fetched 2026-12-30): release date September 9, 2024; on sale 2024-09-09: one source (Marvel Database)"
+   },
+   "credits": {
+    "writers": [
+     "Alex Paknadel"
+    ],
+    "artists": [
+     "Diógenes Neves"
+    ]
+   },
+   "seq": 2300
+  },
+  {
    "issueId": "nyx-2024-7",
    "series": "NYX",
    "vol": "2024",
@@ -4422,7 +5644,7 @@
      "Jackson Lanzing"
     ],
     "artists": [
-     "Enid Balam"
+     "Enid Balám"
     ]
    },
    "legacy": {
@@ -4430,6 +5652,127 @@
     "arc": "FTA||NYX v2"
    },
    "seq": 900
+  },
+  {
+   "issueId": "scarlet-witch-2024-3",
+   "series": "Scarlet Witch",
+   "vol": "2024",
+   "num": "3",
+   "title": "Scarlet Witch (2024) #3",
+   "era": "from-the-ashes",
+   "arc": "scarlet-witch-by-steve-orlando-queen-of-chaos",
+   "date": {
+    "cover": "2024-10",
+    "onsale": "2024-08-21",
+    "source": "Marvel Database, \"Scarlet Witch Vol 4 3\" (rev 11326879, fetched 2026-12-30): cover October 2024; Marvel Database, \"Scarlet Witch Vol 4 3\" (rev 11326879, fetched 2026-12-30): release date August 21, 2024; Grand Comics Database, \"Scarlet Witch (2024 series) #3\" (https://www.comics.org/issue/2653195/, fetched 2026-12-30): on sale 2024-08-21; on sale 2024-08-21: both sources agree"
+   },
+   "credits": {
+    "writers": [
+     "Steve Orlando"
+    ],
+    "artists": [
+     "Russell Dauterman",
+     "Jacopo Camagni"
+    ]
+   },
+   "seq": 1200
+  },
+  {
+   "issueId": "spectacular-spider-men-2024-6",
+   "series": "Spectacular Spider-Men",
+   "vol": "2024",
+   "num": "6",
+   "title": "Spectacular Spider-Men #6",
+   "era": "from-the-ashes",
+   "arc": "spectacular-spider-men-elementary",
+   "date": {
+    "cover": "2024-10",
+    "onsale": "2024-08-07",
+    "source": "Marvel Database, \"Spectacular Spider-Men Vol 1 6\" (rev 11363440, fetched 2026-12-30): cover October 2024; Marvel Database, \"Spectacular Spider-Men Vol 1 6\" (rev 11363440, fetched 2026-12-30): release date August 7, 2024; Grand Comics Database, \"The Spectacular Spider-Men (2024 series) #6\" (https://www.comics.org/issue/2650487/, fetched 2026-12-30): on sale 2024-08-07; on sale 2024-08-07: both sources agree"
+   },
+   "credits": {
+    "writers": [
+     "Greg Weisman",
+     "Ryan North"
+    ],
+    "artists": [
+     "Humberto Ramos",
+     "Javier Garrón"
+    ]
+   },
+   "complete": {
+    "source": "John, 21 Dec: every issue from another hero's book added as an extra is Complete only (T-X9); Form 4 Q3: Major guest stories (not cameos) for each of your 31 characters, as the research finds them"
+   },
+   "seq": 400
+  },
+  {
+   "issueId": "x-men-from-the-ashes-infinity-comic-2024-15",
+   "series": "X-Men: From the Ashes Infinity Comic",
+   "vol": "2024",
+   "num": "15",
+   "title": "X-Men: From the Ashes Infinity Comic #15",
+   "era": "from-the-ashes",
+   "arc": "x-men-from-the-ashes-infinity-comic",
+   "date": {
+    "cover": "2024-09",
+    "onsale": "2024-09-16",
+    "source": "Marvel Database, \"X-Men: From the Ashes Infinity Comic Vol 1 15\" (rev 11339151, fetched 2026-12-30): cover September 2024; Marvel Database, \"X-Men: From the Ashes Infinity Comic Vol 1 15\" (rev 11339151, fetched 2026-12-30): release date September 16, 2024; on sale 2024-09-16: one source (Marvel Database)"
+   },
+   "credits": {
+    "writers": [
+     "Alex Paknadel"
+    ],
+    "artists": [
+     "Phillip Sevy"
+    ]
+   },
+   "seq": 2500
+  },
+  {
+   "issueId": "scarlet-witch-2024-4",
+   "series": "Scarlet Witch",
+   "vol": "2024",
+   "num": "4",
+   "title": "Scarlet Witch (2024) #4",
+   "era": "from-the-ashes",
+   "arc": "scarlet-witch-by-steve-orlando-queen-of-chaos",
+   "date": {
+    "cover": "2024-11",
+    "onsale": "2024-09-04",
+    "source": "Marvel Database, \"Scarlet Witch Vol 4 4\" (rev 11326880, fetched 2026-12-30): cover November 2024; Marvel Database, \"Scarlet Witch Vol 4 4\" (rev 11326880, fetched 2026-12-30): release date September 4, 2024; Grand Comics Database, \"Scarlet Witch (2024 series) #4\" (https://www.comics.org/issue/2655554/, fetched 2026-12-30): on sale 2024-09-04; on sale 2024-09-04: both sources agree"
+   },
+   "credits": {
+    "writers": [
+     "Steve Orlando"
+    ],
+    "artists": [
+     "Jacopo Camagni"
+    ]
+   },
+   "seq": 300
+  },
+  {
+   "issueId": "x-men-from-the-ashes-infinity-comic-2024-16",
+   "series": "X-Men: From the Ashes Infinity Comic",
+   "vol": "2024",
+   "num": "16",
+   "title": "X-Men: From the Ashes Infinity Comic #16",
+   "era": "from-the-ashes",
+   "arc": "x-men-from-the-ashes-infinity-comic",
+   "date": {
+    "cover": "2024-09",
+    "onsale": "2024-09-23",
+    "source": "Marvel Database, \"X-Men: From the Ashes Infinity Comic Vol 1 16\" (rev 11339153, fetched 2026-12-30): cover September 2024; Marvel Database, \"X-Men: From the Ashes Infinity Comic Vol 1 16\" (rev 11339153, fetched 2026-12-30): release date September 23, 2024; on sale 2024-09-23: one source (Marvel Database)"
+   },
+   "credits": {
+    "writers": [
+     "Alex Paknadel"
+    ],
+    "artists": [
+     "Phillip Sevy"
+    ]
+   },
+   "seq": 2700
   },
   {
    "issueId": "x-force-2024-7",
@@ -4462,6 +5805,169 @@
    "seq": 400
   },
   {
+   "issueId": "scarlet-witch-2024-5",
+   "series": "Scarlet Witch",
+   "vol": "2024",
+   "num": "5",
+   "title": "Scarlet Witch (2024) #5",
+   "era": "from-the-ashes",
+   "arc": "scarlet-witch-by-steve-orlando-queen-of-chaos",
+   "date": {
+    "cover": "2024-12",
+    "onsale": "2024-10-23",
+    "source": "Marvel Database, \"Scarlet Witch Vol 4 5\" (rev 11326881, fetched 2026-12-30): cover December 2024; Marvel Database, \"Scarlet Witch Vol 4 5\" (rev 11326881, fetched 2026-12-30): release date October 23, 2024; Grand Comics Database, \"Scarlet Witch (2024 series) #5\" (https://www.comics.org/issue/2670580/, fetched 2026-12-30): on sale 2024-10-23; on sale 2024-10-23: both sources agree"
+   },
+   "credits": {
+    "writers": [
+     "Steve Orlando"
+    ],
+    "artists": [
+     "Lorenzo Tammetta"
+    ]
+   },
+   "seq": 1700
+  },
+  {
+   "issueId": "venom-war-deadpool-2024-1",
+   "series": "Venom War: Deadpool",
+   "vol": "2024",
+   "num": "1",
+   "title": "Venom War: Deadpool #1",
+   "era": "from-the-ashes",
+   "arc": "venom-war-deadpool",
+   "date": {
+    "cover": "2024-11",
+    "onsale": "2024-09-18",
+    "source": "Marvel Database, \"Venom War: Deadpool Vol 1 1\" (rev 11335111, fetched 2026-12-30): cover November 2024; Marvel Database, \"Venom War: Deadpool Vol 1 1\" (rev 11335111, fetched 2026-12-30): release date September 18, 2024; Grand Comics Database, \"Venom War: Deadpool (2024 series) #1\" (https://www.comics.org/issue/2658307/, fetched 2026-12-30): on sale 2024-09-18; on sale 2024-09-18: both sources agree"
+   },
+   "credits": {
+    "writers": [
+     "Cullen Bunn"
+    ],
+    "artists": [
+     "Roberto Di Salvo"
+    ]
+   },
+   "seq": 1100
+  },
+  {
+   "issueId": "venom-war-wolverine-2024-1",
+   "series": "Venom War: Wolverine",
+   "vol": "2024",
+   "num": "1",
+   "title": "Venom War: Wolverine #1",
+   "era": "from-the-ashes",
+   "arc": "venom-war-wolverine-deadpool",
+   "date": {
+    "cover": "2024-11",
+    "onsale": "2024-09-11",
+    "source": "Marvel Database, \"Venom War: Wolverine Vol 1 1\" (rev 11335127, fetched 2026-12-30): cover November 2024; Marvel Database, \"Venom War: Wolverine Vol 1 1\" (rev 11335127, fetched 2026-12-30): release date September 11, 2024; Grand Comics Database, \"Venom War: Wolverine (2024 series) #1\" (https://www.comics.org/issue/2656665/, fetched 2026-12-30): on sale 2024-09-11; on sale 2024-09-11: both sources agree"
+   },
+   "credits": {
+    "writers": [
+     "Tim Seeley",
+     "Tony Fleecs"
+    ],
+    "artists": [
+     "Kev Walker"
+    ]
+   },
+   "seq": 600
+  },
+  {
+   "issueId": "x-men-from-the-ashes-infinity-comic-2024-17",
+   "series": "X-Men: From the Ashes Infinity Comic",
+   "vol": "2024",
+   "num": "17",
+   "title": "X-Men: From the Ashes Infinity Comic #17",
+   "era": "from-the-ashes",
+   "arc": "x-men-from-the-ashes-infinity-comic",
+   "date": {
+    "cover": "2024-09",
+    "onsale": "2024-09-30",
+    "source": "Marvel Database, \"X-Men: From the Ashes Infinity Comic Vol 1 17\" (rev 11339154, fetched 2026-12-30): cover September 2024; Marvel Database, \"X-Men: From the Ashes Infinity Comic Vol 1 17\" (rev 11339154, fetched 2026-12-30): release date September 30, 2024; on sale 2024-09-30: one source (Marvel Database)"
+   },
+   "credits": {
+    "writers": [
+     "Alex Paknadel"
+    ],
+    "artists": [
+     "Phillip Sevy"
+    ]
+   },
+   "seq": 2800
+  },
+  {
+   "issueId": "venom-war-deadpool-2024-2",
+   "series": "Venom War: Deadpool",
+   "vol": "2024",
+   "num": "2",
+   "title": "Venom War: Deadpool #2",
+   "era": "from-the-ashes",
+   "arc": "venom-war-deadpool",
+   "date": {
+    "cover": "2024-12",
+    "onsale": "2024-10-16",
+    "source": "Marvel Database, \"Venom War: Deadpool Vol 1 2\" (rev 11335112, fetched 2026-12-30): cover December 2024; Marvel Database, \"Venom War: Deadpool Vol 1 2\" (rev 11335112, fetched 2026-12-30): release date October 16, 2024; Grand Comics Database, \"Venom War: Deadpool (2024 series) #2\" (https://www.comics.org/issue/2667853/, fetched 2026-12-30): on sale 2024-10-16; on sale 2024-10-16: both sources agree"
+   },
+   "credits": {
+    "writers": [
+     "Cullen Bunn"
+    ],
+    "artists": [
+     "Roberto Di Salvo"
+    ]
+   },
+   "seq": 1300
+  },
+  {
+   "issueId": "venom-war-wolverine-2024-2",
+   "series": "Venom War: Wolverine",
+   "vol": "2024",
+   "num": "2",
+   "title": "Venom War: Wolverine #2",
+   "era": "from-the-ashes",
+   "arc": "venom-war-wolverine-deadpool",
+   "date": {
+    "cover": "2024-12",
+    "onsale": "2024-10-09",
+    "source": "Marvel Database, \"Venom War: Wolverine Vol 1 2\" (rev 11335128, fetched 2026-12-30): cover December 2024; Marvel Database, \"Venom War: Wolverine Vol 1 2\" (rev 11335128, fetched 2026-12-30): release date October 9, 2024; Grand Comics Database, \"Venom War: Wolverine (2024 series) #2\" (https://www.comics.org/issue/2666365/, fetched 2026-12-30): on sale 2024-10-09; on sale 2024-10-09: both sources agree"
+   },
+   "credits": {
+    "writers": [
+     "Tim Seeley",
+     "Tony Fleecs"
+    ],
+    "artists": [
+     "Kev Walker"
+    ]
+   },
+   "seq": 900
+  },
+  {
+   "issueId": "x-men-from-the-ashes-infinity-comic-2024-18",
+   "series": "X-Men: From the Ashes Infinity Comic",
+   "vol": "2024",
+   "num": "18",
+   "title": "X-Men: From the Ashes Infinity Comic #18",
+   "era": "from-the-ashes",
+   "arc": "x-men-from-the-ashes-infinity-comic",
+   "date": {
+    "cover": "2024-10",
+    "onsale": "2024-10-07",
+    "source": "Marvel Database, \"X-Men: From the Ashes Infinity Comic Vol 1 18\" (rev 11339155, fetched 2026-12-30): cover October 2024; Marvel Database, \"X-Men: From the Ashes Infinity Comic Vol 1 18\" (rev 11339155, fetched 2026-12-30): release date October 7, 2024; on sale 2024-10-07: one source (Marvel Database)"
+   },
+   "credits": {
+    "writers": [
+     "Alex Paknadel"
+    ],
+    "artists": [
+     "Phillip Sevy"
+    ]
+   },
+   "seq": 1700
+  },
+  {
    "issueId": "deadpool-2024-8",
    "series": "Deadpool",
    "vol": "2024",
@@ -4488,6 +5994,220 @@
     "arc": "FTA||Deadpool (2024): Cody Ziglar"
    },
    "seq": 700
+  },
+  {
+   "issueId": "x-men-from-the-ashes-infinity-comic-2024-19",
+   "series": "X-Men: From the Ashes Infinity Comic",
+   "vol": "2024",
+   "num": "19",
+   "title": "X-Men: From the Ashes Infinity Comic #19",
+   "era": "from-the-ashes",
+   "arc": "x-men-from-the-ashes-infinity-comic",
+   "date": {
+    "cover": "2024-10",
+    "onsale": "2024-10-14",
+    "source": "Marvel Database, \"X-Men: From the Ashes Infinity Comic Vol 1 19\" (rev 11339156, fetched 2026-12-30): cover October 2024; Marvel Database, \"X-Men: From the Ashes Infinity Comic Vol 1 19\" (rev 11339156, fetched 2026-12-30): release date October 14, 2024; on sale 2024-10-14: one source (Marvel Database)"
+   },
+   "credits": {
+    "writers": [
+     "Alex Paknadel"
+    ],
+    "artists": [
+     "Diógenes Neves"
+    ]
+   },
+   "seq": 1800
+  },
+  {
+   "issueId": "astonishing-avengers-infinity-comic-2025-1",
+   "series": "Astonishing Avengers Infinity Comic",
+   "vol": "2025",
+   "num": "1",
+   "title": "Astonishing Avengers Infinity Comic #1",
+   "era": "from-the-ashes",
+   "arc": "astonishing-avengers-infinity-comic-1-2",
+   "date": {
+    "cover": "2025-01",
+    "onsale": "2025-01-15",
+    "source": "Marvel Database, \"Astonishing Avengers Infinity Comic Vol 1 1\" (rev 11305017, fetched 2026-12-30): cover January 2025; Marvel Database, \"Astonishing Avengers Infinity Comic Vol 1 1\" (rev 11305017, fetched 2026-12-30): release date January 15, 2025; on sale 2025-01-15: one source (Marvel Database)"
+   },
+   "credits": {
+    "writers": [
+     "Steve Orlando"
+    ],
+    "artists": [
+     "Francesco Archidiacono"
+    ]
+   },
+   "complete": {
+    "source": "John, 21 Dec: every issue from another hero's book added as an extra is Complete only (T-X9); Form 4 Q3: Major guest stories (not cameos) for each of your 31 characters, as the research finds them"
+   },
+   "seq": 2000
+  },
+  {
+   "issueId": "astonishing-x-men-infinity-comic-2024-6",
+   "series": "Astonishing X-Men Infinity Comic",
+   "vol": "2024",
+   "num": "6",
+   "title": "Astonishing X-Men Infinity Comic #6",
+   "era": "from-the-ashes",
+   "arc": "astonishing-x-men-infinity-comic",
+   "date": {
+    "cover": "2025-01",
+    "onsale": "2025-01-06",
+    "source": "Marvel Database, \"Astonishing X-Men Infinity Comic Vol 1 6\" (rev 11305244, fetched 2026-12-30): cover January 2025; Marvel Database, \"Astonishing X-Men Infinity Comic Vol 1 6\" (rev 11305244, fetched 2026-12-30): release date January 6, 2025; on sale 2025-01-06: one source (Marvel Database)"
+   },
+   "credits": {
+    "writers": [
+     "Alex Paknadel"
+    ],
+    "artists": [
+     "Phillip Sevy"
+    ]
+   },
+   "seq": 1900
+  },
+  {
+   "issueId": "scarlet-witch-2024-6",
+   "series": "Scarlet Witch",
+   "vol": "2024",
+   "num": "6",
+   "title": "Scarlet Witch (2024) #6",
+   "era": "from-the-ashes",
+   "arc": "scarlet-witch-by-steve-orlando-amaranth-rising",
+   "date": {
+    "cover": "2025-01",
+    "onsale": "2024-11-20",
+    "source": "Marvel Database, \"Scarlet Witch Vol 4 6\" (rev 11326882, fetched 2026-12-30): cover January 2025; Marvel Database, \"Scarlet Witch Vol 4 6\" (rev 11326882, fetched 2026-12-30): release date November 20, 2024; Grand Comics Database, \"Scarlet Witch (2024 series) #6\" (https://www.comics.org/issue/2681568/, fetched 2026-12-30): on sale 2024-11-20; on sale 2024-11-20: both sources agree"
+   },
+   "credits": {
+    "writers": [
+     "Steve Orlando"
+    ],
+    "artists": [
+     "Lorenzo Tammetta"
+    ]
+   },
+   "seq": 1500
+  },
+  {
+   "issueId": "venom-war-deadpool-2024-3",
+   "series": "Venom War: Deadpool",
+   "vol": "2024",
+   "num": "3",
+   "title": "Venom War: Deadpool #3",
+   "era": "from-the-ashes",
+   "arc": "venom-war-deadpool",
+   "date": {
+    "cover": "2025-01",
+    "onsale": "2024-11-13",
+    "source": "Marvel Database, \"Venom War: Deadpool Vol 1 3\" (rev 11335113, fetched 2026-12-30): cover January 2025; Marvel Database, \"Venom War: Deadpool Vol 1 3\" (rev 11335113, fetched 2026-12-30): release date November 13, 2024; Grand Comics Database, \"Venom War: Deadpool (2024 series) #3\" (https://www.comics.org/issue/2679013/, fetched 2026-12-30): on sale 2024-11-13; on sale 2024-11-13: both sources agree"
+   },
+   "credits": {
+    "writers": [
+     "Cullen Bunn"
+    ],
+    "artists": [
+     "Roi Mercado"
+    ]
+   },
+   "seq": 800
+  },
+  {
+   "issueId": "x-men-from-the-ashes-infinity-comic-2024-20",
+   "series": "X-Men: From the Ashes Infinity Comic",
+   "vol": "2024",
+   "num": "20",
+   "title": "X-Men: From the Ashes Infinity Comic #20",
+   "era": "from-the-ashes",
+   "arc": "x-men-from-the-ashes-infinity-comic",
+   "date": {
+    "cover": "2024-10",
+    "onsale": "2024-10-21",
+    "source": "Marvel Database, \"X-Men: From the Ashes Infinity Comic Vol 1 20\" (rev 11339159, fetched 2026-12-30): cover October 2024; Marvel Database, \"X-Men: From the Ashes Infinity Comic Vol 1 20\" (rev 11339159, fetched 2026-12-30): release date October 21, 2024; on sale 2024-10-21: one source (Marvel Database)"
+   },
+   "credits": {
+    "writers": [
+     "Alex Paknadel"
+    ],
+    "artists": [
+     "Diógenes Neves"
+    ]
+   },
+   "seq": 1900
+  },
+  {
+   "issueId": "astonishing-avengers-infinity-comic-2025-2",
+   "series": "Astonishing Avengers Infinity Comic",
+   "vol": "2025",
+   "num": "2",
+   "title": "Astonishing Avengers Infinity Comic #2",
+   "era": "from-the-ashes",
+   "arc": "astonishing-avengers-infinity-comic-1-2",
+   "date": {
+    "cover": "2025-01",
+    "onsale": "2025-01-23",
+    "source": "Marvel Database, \"Astonishing Avengers Infinity Comic Vol 1 2\" (rev 11305028, fetched 2026-12-30): cover January 2025; Marvel Database, \"Astonishing Avengers Infinity Comic Vol 1 2\" (rev 11305028, fetched 2026-12-30): release date January 23, 2025; on sale 2025-01-23: one source (Marvel Database)"
+   },
+   "credits": {
+    "writers": [
+     "Steve Orlando"
+    ],
+    "artists": [
+     "Francesco Archidiacono"
+    ]
+   },
+   "complete": {
+    "source": "John, 21 Dec: every issue from another hero's book added as an extra is Complete only (T-X9); Form 4 Q3: Major guest stories (not cameos) for each of your 31 characters, as the research finds them"
+   },
+   "seq": 2200
+  },
+  {
+   "issueId": "astonishing-x-men-infinity-comic-2024-7",
+   "series": "Astonishing X-Men Infinity Comic",
+   "vol": "2024",
+   "num": "7",
+   "title": "Astonishing X-Men Infinity Comic #7",
+   "era": "from-the-ashes",
+   "arc": "astonishing-x-men-infinity-comic",
+   "date": {
+    "cover": "2025-01",
+    "onsale": "2025-01-20",
+    "source": "Marvel Database, \"Astonishing X-Men Infinity Comic Vol 1 7\" (rev 11305245, fetched 2026-12-30): cover January 2025; Marvel Database, \"Astonishing X-Men Infinity Comic Vol 1 7\" (rev 11305245, fetched 2026-12-30): release date January 20, 2025; on sale 2025-01-20: one source (Marvel Database)"
+   },
+   "credits": {
+    "writers": [
+     "Tim Seeley"
+    ],
+    "artists": [
+     "Edoardo Audino"
+    ]
+   },
+   "seq": 2100
+  },
+  {
+   "issueId": "venom-war-wolverine-2024-3",
+   "series": "Venom War: Wolverine",
+   "vol": "2024",
+   "num": "3",
+   "title": "Venom War: Wolverine #3",
+   "era": "from-the-ashes",
+   "arc": "venom-war-wolverine-deadpool",
+   "date": {
+    "cover": "2025-01",
+    "onsale": "2024-11-13",
+    "source": "Marvel Database, \"Venom War: Wolverine Vol 1 3\" (rev 11335129, fetched 2026-12-30): cover January 2025; Marvel Database, \"Venom War: Wolverine Vol 1 3\" (rev 11335129, fetched 2026-12-30): release date November 13, 2024; Grand Comics Database, \"Venom War: Wolverine (2024 series) #3\" (https://www.comics.org/issue/2679014/, fetched 2026-12-30): on sale 2024-11-13; on sale 2024-11-13: both sources agree"
+   },
+   "credits": {
+    "writers": [
+     "Tim Seeley",
+     "Tony Fleecs"
+    ],
+    "artists": [
+     "Kev Walker"
+    ]
+   },
+   "seq": 900
   },
   {
    "issueId": "phoenix-2024-8",
@@ -4517,6 +6237,98 @@
    "seq": 100
   },
   {
+   "issueId": "x-men-from-the-ashes-infinity-comic-2024-21",
+   "series": "X-Men: From the Ashes Infinity Comic",
+   "vol": "2024",
+   "num": "21",
+   "title": "X-Men: From the Ashes Infinity Comic #21",
+   "era": "from-the-ashes",
+   "arc": "x-men-from-the-ashes-infinity-comic",
+   "date": {
+    "cover": "2024-10",
+    "onsale": "2024-10-28",
+    "source": "Marvel Database, \"X-Men: From the Ashes Infinity Comic Vol 1 21\" (rev 11339160, fetched 2026-12-30): cover October 2024; Marvel Database, \"X-Men: From the Ashes Infinity Comic Vol 1 21\" (rev 11339160, fetched 2026-12-30): release date October 28, 2024; on sale 2024-10-28: one source (Marvel Database)"
+   },
+   "credits": {
+    "writers": [
+     "Alex Paknadel"
+    ],
+    "artists": [
+     "Diógenes Neves"
+    ]
+   },
+   "seq": 2000
+  },
+  {
+   "issueId": "astonishing-x-men-infinity-comic-2024-8",
+   "series": "Astonishing X-Men Infinity Comic",
+   "vol": "2024",
+   "num": "8",
+   "title": "Astonishing X-Men Infinity Comic #8",
+   "era": "from-the-ashes",
+   "arc": "astonishing-x-men-infinity-comic",
+   "date": {
+    "cover": "2025-01",
+    "onsale": "2025-01-27",
+    "source": "Marvel Database, \"Astonishing X-Men Infinity Comic Vol 1 8\" (rev 11305246, fetched 2026-12-30): cover January 2025; Marvel Database, \"Astonishing X-Men Infinity Comic Vol 1 8\" (rev 11305246, fetched 2026-12-30): release date January 27, 2025; on sale 2025-01-27: one source (Marvel Database)"
+   },
+   "credits": {
+    "writers": [
+     "Tim Seeley"
+    ],
+    "artists": [
+     "Edoardo Audino"
+    ]
+   },
+   "seq": 2300
+  },
+  {
+   "issueId": "x-men-from-the-ashes-infinity-comic-2024-22",
+   "series": "X-Men: From the Ashes Infinity Comic",
+   "vol": "2024",
+   "num": "22",
+   "title": "X-Men: From the Ashes Infinity Comic #22",
+   "era": "from-the-ashes",
+   "arc": "x-men-from-the-ashes-infinity-comic",
+   "date": {
+    "cover": "2024-11",
+    "onsale": "2024-11-04",
+    "source": "Marvel Database, \"X-Men: From the Ashes Infinity Comic Vol 1 22\" (rev 11339161, fetched 2026-12-30): cover November 2024; Marvel Database, \"X-Men: From the Ashes Infinity Comic Vol 1 22\" (rev 11339161, fetched 2026-12-30): release date November 4, 2024; on sale 2024-11-04: one source (Marvel Database)"
+   },
+   "credits": {
+    "writers": [
+     "Tim Seeley"
+    ],
+    "artists": [
+     "Eric Koda"
+    ]
+   },
+   "seq": 1700
+  },
+  {
+   "issueId": "deadpool-team-up-2024-4",
+   "series": "Deadpool Team-Up",
+   "vol": "2024",
+   "num": "4",
+   "title": "Deadpool Team-Up (2024) #4",
+   "era": "from-the-ashes",
+   "arc": "deadpool-team-up-from-the-ashes",
+   "date": {
+    "cover": "2025-02",
+    "onsale": "2024-12-11",
+    "source": "Marvel Database, \"Deadpool Team-Up Vol 3 4\" (rev 11311574, fetched 2026-12-30): cover February 2025; Marvel Database, \"Deadpool Team-Up Vol 3 4\" (rev 11311574, fetched 2026-12-30): release date December 11, 2024; Grand Comics Database, \"Deadpool Team-Up (2024 series) #4\" (https://www.comics.org/issue/2686848/, fetched 2026-12-30): on sale 2024-12-11; on sale 2024-12-11: both sources agree"
+   },
+   "credits": {
+    "writers": [
+     "Rob Liefeld"
+    ],
+    "artists": [
+     "Rob Liefeld"
+    ]
+   },
+   "seq": 1100
+  },
+  {
    "issueId": "uncanny-x-men-2024-9",
    "series": "Uncanny X-Men",
    "vol": "2024",
@@ -4544,6 +6356,75 @@
    "seq": 1700
   },
   {
+   "issueId": "x-men-from-the-ashes-infinity-comic-2024-23",
+   "series": "X-Men: From the Ashes Infinity Comic",
+   "vol": "2024",
+   "num": "23",
+   "title": "X-Men: From the Ashes Infinity Comic #23",
+   "era": "from-the-ashes",
+   "arc": "x-men-from-the-ashes-infinity-comic",
+   "date": {
+    "cover": "2024-11",
+    "onsale": "2024-11-11",
+    "source": "Marvel Database, \"X-Men: From the Ashes Infinity Comic Vol 1 23\" (rev 11339162, fetched 2026-12-30): cover November 2024; Marvel Database, \"X-Men: From the Ashes Infinity Comic Vol 1 23\" (rev 11339162, fetched 2026-12-30): release date November 11, 2024; on sale 2024-11-11: one source (Marvel Database)"
+   },
+   "credits": {
+    "writers": [
+     "Tim Seeley"
+    ],
+    "artists": [
+     "Eric Koda"
+    ]
+   },
+   "seq": 1800
+  },
+  {
+   "issueId": "scarlet-witch-2024-7",
+   "series": "Scarlet Witch",
+   "vol": "2024",
+   "num": "7",
+   "title": "Scarlet Witch (2024) #7",
+   "era": "from-the-ashes",
+   "arc": "scarlet-witch-by-steve-orlando-amaranth-rising",
+   "date": {
+    "cover": "2025-02",
+    "onsale": "2024-12-11",
+    "source": "Marvel Database, \"Scarlet Witch Vol 4 7\" (rev 11326883, fetched 2026-12-30): cover February 2025; Marvel Database, \"Scarlet Witch Vol 4 7\" (rev 11326883, fetched 2026-12-30): release date December 11, 2024; Grand Comics Database, \"Scarlet Witch (2024 series) #7\" (https://www.comics.org/issue/2686849/, fetched 2026-12-30): on sale 2024-12-11; on sale 2024-12-11: both sources agree"
+   },
+   "credits": {
+    "writers": [
+     "Steve Orlando"
+    ],
+    "artists": [
+     "Lorenzo Tammetta"
+    ]
+   },
+   "seq": 1200
+  },
+  {
+   "issueId": "x-men-from-the-ashes-infinity-comic-2024-24",
+   "series": "X-Men: From the Ashes Infinity Comic",
+   "vol": "2024",
+   "num": "24",
+   "title": "X-Men: From the Ashes Infinity Comic #24",
+   "era": "from-the-ashes",
+   "arc": "x-men-from-the-ashes-infinity-comic",
+   "date": {
+    "cover": "2024-11",
+    "onsale": "2024-11-18",
+    "source": "Marvel Database, \"X-Men: From the Ashes Infinity Comic Vol 1 24\" (rev 11339163, fetched 2026-12-30): cover November 2024; Marvel Database, \"X-Men: From the Ashes Infinity Comic Vol 1 24\" (rev 11339163, fetched 2026-12-30): release date November 18, 2024; on sale 2024-11-18: one source (Marvel Database)"
+   },
+   "credits": {
+    "writers": [
+     "Tim Seeley"
+    ],
+    "artists": [
+     "Eric Koda"
+    ]
+   },
+   "seq": 2000
+  },
+  {
    "issueId": "x-men-2024-10",
    "series": "X-Men",
    "vol": "2024",
@@ -4568,7 +6449,30 @@
     "key": "FTA||X-Men (2024) #10",
     "arc": "FTA||X-Men v7"
    },
-   "seq": 1800
+   "seq": 1900
+  },
+  {
+   "issueId": "x-men-from-the-ashes-infinity-comic-2024-25",
+   "series": "X-Men: From the Ashes Infinity Comic",
+   "vol": "2024",
+   "num": "25",
+   "title": "X-Men: From the Ashes Infinity Comic #25",
+   "era": "from-the-ashes",
+   "arc": "x-men-from-the-ashes-infinity-comic",
+   "date": {
+    "cover": "2024-11",
+    "onsale": "2024-11-25",
+    "source": "Marvel Database, \"X-Men: From the Ashes Infinity Comic Vol 1 25\" (rev 11339164, fetched 2026-12-30): cover November 2024; Marvel Database, \"X-Men: From the Ashes Infinity Comic Vol 1 25\" (rev 11339164, fetched 2026-12-30): release date November 25, 2024; on sale 2024-11-25: one source (Marvel Database)"
+   },
+   "credits": {
+    "writers": [
+     "Tim Seeley"
+    ],
+    "artists": [
+     "Eric Koda"
+    ]
+   },
+   "seq": 2100
   },
   {
    "issueId": "x-men-2024-11",
@@ -4595,7 +6499,7 @@
     "key": "FTA||X-Men (2024) #11",
     "arc": "FTA||X-Men v7"
    },
-   "seq": 700
+   "seq": 900
   },
   {
    "issueId": "storm-2024-5",
@@ -4622,7 +6526,7 @@
     "key": "FTA||Storm (2024) #5",
     "arc": "FTA||Storm solo"
    },
-   "seq": 1200
+   "seq": 1600
   },
   {
    "id": "gap-storm-2024-6-gap-note",
@@ -4636,7 +6540,7 @@
    "date": {
     "cover": "2025-04"
    },
-   "seq": 1250
+   "seq": 1650
   },
   {
    "issueId": "exceptional-x-men-2024-6",
@@ -4663,7 +6567,7 @@
     "key": "FTA||Exceptional X-Men #6",
     "arc": "FTA||Exceptional X-Men"
    },
-   "seq": 1300
+   "seq": 1700
   },
   {
    "id": "gap-exceptional-x-men-7-gap-note",
@@ -4677,7 +6581,7 @@
    "date": {
     "cover": "2025-04"
    },
-   "seq": 1350
+   "seq": 1750
   },
   {
    "issueId": "wolverine-2024-6",
@@ -4734,7 +6638,7 @@
     "key": "FTA||X-Factor (2024) #7",
     "arc": "FTA||X-Factor v5"
    },
-   "seq": 1400
+   "seq": 1800
   },
   {
    "id": "gap-x-factor-2024-8-gap-note",
@@ -4748,7 +6652,7 @@
    "date": {
     "cover": "2025-04"
    },
-   "seq": 1450
+   "seq": 1850
   },
   {
    "issueId": "nyx-2024-8",
@@ -4776,7 +6680,7 @@
     "key": "FTA||NYX #8",
     "arc": "FTA||NYX v2"
    },
-   "seq": 1500
+   "seq": 1900
   },
   {
    "id": "gap-nyx-9-gap-note",
@@ -4790,7 +6694,7 @@
    "date": {
     "cover": "2025-04"
    },
-   "seq": 1550
+   "seq": 1950
   },
   {
    "issueId": "x-force-2024-8",
@@ -4820,7 +6724,7 @@
     "key": "FTA||X-Force (2024) #8",
     "arc": "FTA||X-Force v7"
    },
-   "seq": 1600
+   "seq": 2000
   },
   {
    "id": "gap-x-force-2024-9-gap-note",
@@ -4834,7 +6738,7 @@
    "date": {
     "cover": "2025-04"
    },
-   "seq": 1650
+   "seq": 2050
   },
   {
    "issueId": "deadpool-2024-9",
@@ -4862,7 +6766,102 @@
     "key": "FTA||Deadpool (2024) #9",
     "arc": "FTA||Deadpool (2024): Cody Ziglar"
    },
-   "seq": 1400
+   "seq": 1600
+  },
+  {
+   "issueId": "astonishing-x-men-infinity-comic-2024-9",
+   "series": "Astonishing X-Men Infinity Comic",
+   "vol": "2024",
+   "num": "9",
+   "title": "Astonishing X-Men Infinity Comic #9",
+   "era": "from-the-ashes",
+   "arc": "astonishing-x-men-infinity-comic",
+   "date": {
+    "cover": "2025-02",
+    "onsale": "2025-02-03",
+    "source": "Marvel Database, \"Astonishing X-Men Infinity Comic Vol 1 9\" (rev 11305247, fetched 2026-12-30): cover February 2025; Marvel Database, \"Astonishing X-Men Infinity Comic Vol 1 9\" (rev 11305247, fetched 2026-12-30): release date February 3, 2025; on sale 2025-02-03: one source (Marvel Database)"
+   },
+   "credits": {
+    "writers": [
+     "Tim Seeley"
+    ],
+    "artists": [
+     "Edoardo Audino"
+    ]
+   },
+   "seq": 2200
+  },
+  {
+   "issueId": "sabretooth-the-dead-dont-talk-2025-1",
+   "series": "Sabretooth: The Dead Don’t Talk",
+   "vol": "2025",
+   "num": "1",
+   "title": "Sabretooth: The Dead Don’t Talk #1",
+   "era": "from-the-ashes",
+   "arc": "sabretooth-the-dead-dont-talk",
+   "date": {
+    "cover": "2025-02",
+    "onsale": "2024-12-25",
+    "source": "Marvel Database, \"Sabretooth: The Dead Don’t Talk Vol 1 1\" (rev 11326706, fetched 2026-12-30): cover February 2025; Marvel Database, \"Sabretooth: The Dead Don’t Talk Vol 1 1\" (rev 11326706, fetched 2026-12-30): release date December 25, 2024; Grand Comics Database, \"Sabretooth: The Dead Don’t Talk (2025 series) #1\" (https://www.comics.org/issue/2689917/, fetched 2026-12-30): on sale 2024-12-25; on sale 2024-12-25: both sources agree"
+   },
+   "credits": {
+    "writers": [
+     "Frank Tieri"
+    ],
+    "artists": [
+     "Michael Sta. Maria"
+    ]
+   },
+   "seq": 2000
+  },
+  {
+   "issueId": "astonishing-x-men-infinity-comic-2024-10",
+   "series": "Astonishing X-Men Infinity Comic",
+   "vol": "2024",
+   "num": "10",
+   "title": "Astonishing X-Men Infinity Comic #10",
+   "era": "from-the-ashes",
+   "arc": "astonishing-x-men-infinity-comic",
+   "date": {
+    "cover": "2025-02",
+    "onsale": "2025-02-10",
+    "source": "Marvel Database, \"Astonishing X-Men Infinity Comic Vol 1 10\" (rev 11305203, fetched 2026-12-30): cover February 2025; Marvel Database, \"Astonishing X-Men Infinity Comic Vol 1 10\" (rev 11305203, fetched 2026-12-30): release date February 10, 2025; on sale 2025-02-10: one source (Marvel Database)"
+   },
+   "credits": {
+    "writers": [
+     "Tim Seeley"
+    ],
+    "artists": [
+     "Edoardo Audino"
+    ]
+   },
+   "seq": 2300
+  },
+  {
+   "issueId": "timeslide-2025-1",
+   "series": "Timeslide",
+   "vol": "2025",
+   "num": "1",
+   "title": "Timeslide #1",
+   "era": "from-the-ashes",
+   "arc": "timeslide",
+   "date": {
+    "cover": "2025-02",
+    "onsale": "2024-12-25",
+    "source": "Marvel Database, \"Timeslide Vol 1 1\" (rev 11332731, fetched 2026-12-30): cover February 2025; Marvel Database, \"Timeslide Vol 1 1\" (rev 11332731, fetched 2026-12-30): release date December 25, 2024; Grand Comics Database, \"Timeslide (2025 series) #1\" (https://www.comics.org/issue/2689185/, fetched 2026-12-30): on sale 2024-12-25; on sale 2024-12-25: both sources agree"
+   },
+   "credits": {
+    "writers": [
+     "Steve Foxe"
+    ],
+    "artists": [
+     "Ivan Fiorelli"
+    ]
+   },
+   "complete": {
+    "source": "John, 21 Dec: every issue from another hero's book added as an extra is Complete only (T-X9); Form 4 Q3: Major guest stories (not cameos) for each of your 31 characters, as the research finds them"
+   },
+   "seq": 2100
   },
   {
    "issueId": "phoenix-2024-9",
@@ -4889,7 +6888,53 @@
     "key": "FTA||Phoenix #9",
     "arc": "FTA||Phoenix"
    },
-   "seq": 700
+   "seq": 800
+  },
+  {
+   "issueId": "astonishing-x-men-infinity-comic-2024-11",
+   "series": "Astonishing X-Men Infinity Comic",
+   "vol": "2024",
+   "num": "11",
+   "title": "Astonishing X-Men Infinity Comic #11",
+   "era": "from-the-ashes",
+   "arc": "astonishing-x-men-infinity-comic",
+   "date": {
+    "cover": "2025-02",
+    "onsale": "2025-02-17",
+    "source": "Marvel Database, \"Astonishing X-Men Infinity Comic Vol 1 11\" (rev 11305204, fetched 2026-12-30): cover February 2025; Marvel Database, \"Astonishing X-Men Infinity Comic Vol 1 11\" (rev 11305204, fetched 2026-12-30): release date February 17, 2025; on sale 2025-02-17: one source (Marvel Database)"
+   },
+   "credits": {
+    "writers": [
+     "Tim Seeley"
+    ],
+    "artists": [
+     "Edoardo Audino"
+    ]
+   },
+   "seq": 2400
+  },
+  {
+   "issueId": "astonishing-x-men-infinity-comic-2024-12",
+   "series": "Astonishing X-Men Infinity Comic",
+   "vol": "2024",
+   "num": "12",
+   "title": "Astonishing X-Men Infinity Comic #12",
+   "era": "from-the-ashes",
+   "arc": "astonishing-x-men-infinity-comic",
+   "date": {
+    "cover": "2025-02",
+    "onsale": "2025-02-24",
+    "source": "Marvel Database, \"Astonishing X-Men Infinity Comic Vol 1 12\" (rev 11305205, fetched 2026-12-30): cover February 2025; Marvel Database, \"Astonishing X-Men Infinity Comic Vol 1 12\" (rev 11305205, fetched 2026-12-30): release date February 24, 2025; on sale 2025-02-24: one source (Marvel Database)"
+   },
+   "credits": {
+    "writers": [
+     "Tim Seeley"
+    ],
+    "artists": [
+     "Edoardo Audino"
+    ]
+   },
+   "seq": 2500
   },
   {
    "issueId": "uncanny-x-men-2024-10",
@@ -4916,7 +6961,30 @@
     "key": "FTA||Uncanny X-Men (2024) #10",
     "arc": "FTA||Uncanny X-Men v6"
    },
-   "seq": 1700
+   "seq": 2100
+  },
+  {
+   "issueId": "scarlet-witch-2024-8",
+   "series": "Scarlet Witch",
+   "vol": "2024",
+   "num": "8",
+   "title": "Scarlet Witch (2024) #8",
+   "era": "from-the-ashes",
+   "arc": "scarlet-witch-by-steve-orlando-amaranth-rising",
+   "date": {
+    "cover": "2025-03",
+    "onsale": "2025-01-22",
+    "source": "Marvel Database, \"Scarlet Witch Vol 4 8\" (rev 11326884, fetched 2026-12-30): cover March 2025; Marvel Database, \"Scarlet Witch Vol 4 8\" (rev 11326884, fetched 2026-12-30): release date January 22, 2025; Grand Comics Database, \"Scarlet Witch (2024 series) #8\" (https://www.comics.org/issue/2704127/, fetched 2026-12-30): on sale 2025-01-22; on sale 2025-01-22: both sources agree"
+   },
+   "credits": {
+    "writers": [
+     "Steve Orlando"
+    ],
+    "artists": [
+     "Lorenzo Tammetta"
+    ]
+   },
+   "seq": 1800
   },
   {
    "id": "gap-uncanny-x-men-2024-11-gap-note",
@@ -4930,7 +6998,7 @@
    "date": {
     "cover": "2025-04"
    },
-   "seq": 1750
+   "seq": 2150
   },
   {
    "issueId": "x-men-2024-12",
@@ -4957,7 +7025,7 @@
     "key": "FTA||X-Men (2024) #12",
     "arc": "FTA||X-Men v7"
    },
-   "seq": 2000
+   "seq": 2500
   },
   {
    "id": "gap-x-men-2024-13-gap-note",
@@ -4971,7 +7039,7 @@
    "date": {
     "cover": "2025-04"
    },
-   "seq": 2050
+   "seq": 2550
   },
   {
    "issueId": "uncanny-x-men-2024-11",
@@ -5081,7 +7149,7 @@
     "key": "FTA||X-Men (2024) #13",
     "arc": "FTA||X-Manhunt"
    },
-   "seq": 800
+   "seq": 900
   },
   {
    "issueId": "x-factor-2024-8",
@@ -5108,7 +7176,7 @@
     "key": "FTA||X-Factor (2024) #8",
     "arc": "FTA||X-Manhunt"
    },
-   "seq": 900
+   "seq": 1000
   },
   {
    "issueId": "x-force-2024-9",
@@ -5135,7 +7203,7 @@
     "key": "FTA||X-Force (2024) #9",
     "arc": "FTA||X-Manhunt"
    },
-   "seq": 1500
+   "seq": 1900
   },
   {
    "issueId": "exceptional-x-men-2024-7",
@@ -5163,7 +7231,7 @@
     "key": "FTA||Exceptional X-Men #7",
     "arc": "FTA||X-Manhunt"
    },
-   "seq": 1600
+   "seq": 2000
   },
   {
    "issueId": "x-manhunt-omega-2025-1",
@@ -5186,7 +7254,7 @@
     "artists": [
      "Gleb Melnikov",
      "Federica Mancin",
-     "Enid Balam"
+     "Enid Balám"
     ]
    },
    "note": "Xavier departs with Lilandra - the Age of Xavier ends",
@@ -5194,7 +7262,7 @@
     "key": "FTA||X-Manhunt Omega #1",
     "arc": "FTA||X-Manhunt"
    },
-   "seq": 2000
+   "seq": 2500
   },
   {
    "issueId": "wolverine-2024-7",
@@ -5248,7 +7316,105 @@
     "key": "FTA||Deadpool (2024) #10",
     "arc": "FTA||Deadpool (2024): Cody Ziglar"
    },
-   "seq": 1900
+   "seq": 2000
+  },
+  {
+   "issueId": "astonishing-x-men-infinity-comic-2024-13",
+   "series": "Astonishing X-Men Infinity Comic",
+   "vol": "2024",
+   "num": "13",
+   "title": "Astonishing X-Men Infinity Comic #13",
+   "era": "from-the-ashes",
+   "arc": "astonishing-x-men-infinity-comic",
+   "date": {
+    "cover": "2025-03",
+    "onsale": "2025-03-10",
+    "source": "Marvel Database, \"Astonishing X-Men Infinity Comic Vol 1 13\" (rev 11305207, fetched 2026-12-30): cover March 2025; Marvel Database, \"Astonishing X-Men Infinity Comic Vol 1 13\" (rev 11305207, fetched 2026-12-30): release date March 10, 2025; on sale 2025-03-10: one source (Marvel Database)"
+   },
+   "credits": {
+    "writers": [
+     "Alex Paknadel"
+    ],
+    "artists": [
+     "Phillip Sevy"
+    ]
+   },
+   "seq": 2400
+  },
+  {
+   "issueId": "sabretooth-the-dead-dont-talk-2025-2",
+   "series": "Sabretooth: The Dead Don’t Talk",
+   "vol": "2025",
+   "num": "2",
+   "title": "Sabretooth: The Dead Don’t Talk #2",
+   "era": "from-the-ashes",
+   "arc": "sabretooth-the-dead-dont-talk",
+   "date": {
+    "cover": "2025-03",
+    "onsale": "2025-01-29",
+    "source": "Marvel Database, \"Sabretooth: The Dead Don’t Talk Vol 1 2\" (rev 11326707, fetched 2026-12-30): cover March 2025; Marvel Database, \"Sabretooth: The Dead Don’t Talk Vol 1 2\" (rev 11326707, fetched 2026-12-30): release date January 29, 2025; Grand Comics Database, \"Sabretooth: The Dead Don’t Talk (2025 series) #2\" (https://www.comics.org/issue/2706995/, fetched 2026-12-30): on sale 2025-01-29; on sale 2025-01-29: both sources agree"
+   },
+   "credits": {
+    "writers": [
+     "Frank Tieri"
+    ],
+    "artists": [
+     "Michael Sta. Maria"
+    ]
+   },
+   "seq": 2100
+  },
+  {
+   "issueId": "astonishing-x-men-infinity-comic-2024-14",
+   "series": "Astonishing X-Men Infinity Comic",
+   "vol": "2024",
+   "num": "14",
+   "title": "Astonishing X-Men Infinity Comic #14",
+   "era": "from-the-ashes",
+   "arc": "astonishing-x-men-infinity-comic",
+   "date": {
+    "cover": "2025-03",
+    "onsale": "2025-03-17",
+    "source": "Marvel Database, \"Astonishing X-Men Infinity Comic Vol 1 14\" (rev 11305208, fetched 2026-12-30): cover March 2025; Marvel Database, \"Astonishing X-Men Infinity Comic Vol 1 14\" (rev 11305208, fetched 2026-12-30): release date March 17, 2025; on sale 2025-03-17: one source (Marvel Database)"
+   },
+   "credits": {
+    "writers": [
+     "Alex Paknadel"
+    ],
+    "artists": [
+     "Phillip Sevy"
+    ]
+   },
+   "seq": 2500
+  },
+  {
+   "issueId": "storm-lifedream-2025-1",
+   "series": "Storm: Lifedream",
+   "vol": "2025",
+   "num": "1",
+   "title": "Storm: Lifedream #1",
+   "era": "from-the-ashes",
+   "arc": "storm-lifedream",
+   "date": {
+    "cover": "2025-03",
+    "onsale": "2025-01-29",
+    "source": "Marvel Database, \"Storm: Lifedream Vol 1 1\" (rev 11330621, fetched 2026-12-30): cover March 2025; Marvel Database, \"Storm: Lifedream Vol 1 1\" (rev 11330621, fetched 2026-12-30): release date January 29, 2025; Grand Comics Database, \"Storm: Lifedream (2025 series) #1\" (https://www.comics.org/issue/2706600/, fetched 2026-12-30): on sale 2025-01-29; on sale 2025-01-29: both sources agree"
+   },
+   "credits": {
+    "writers": [
+     "John Jennings",
+     "Angélique Roché",
+     "Brittney Morris",
+     "Curtis Baxter"
+    ],
+    "artists": [
+     "Edwin Galmon",
+     "Alitha E. Martinez",
+     "Charles Stewart III",
+     "Karen S. Darboe"
+    ]
+   },
+   "seq": 2200
   },
   {
    "issueId": "phoenix-2024-10",
@@ -5275,7 +7441,53 @@
     "key": "FTA||Phoenix #10",
     "arc": "FTA||Phoenix"
    },
-   "seq": 600
+   "seq": 900
+  },
+  {
+   "issueId": "astonishing-x-men-infinity-comic-2024-15",
+   "series": "Astonishing X-Men Infinity Comic",
+   "vol": "2024",
+   "num": "15",
+   "title": "Astonishing X-Men Infinity Comic #15",
+   "era": "from-the-ashes",
+   "arc": "astonishing-x-men-infinity-comic",
+   "date": {
+    "cover": "2025-03",
+    "onsale": "2025-03-24",
+    "source": "Marvel Database, \"Astonishing X-Men Infinity Comic Vol 1 15\" (rev 11305209, fetched 2026-12-30): cover March 2025; Marvel Database, \"Astonishing X-Men Infinity Comic Vol 1 15\" (rev 11305209, fetched 2026-12-30): release date March 24, 2025; on sale 2025-03-24: one source (Marvel Database)"
+   },
+   "credits": {
+    "writers": [
+     "Alex Paknadel"
+    ],
+    "artists": [
+     "Phillip Sevy"
+    ]
+   },
+   "seq": 2600
+  },
+  {
+   "issueId": "astonishing-x-men-infinity-comic-2024-16",
+   "series": "Astonishing X-Men Infinity Comic",
+   "vol": "2024",
+   "num": "16",
+   "title": "Astonishing X-Men Infinity Comic #16",
+   "era": "from-the-ashes",
+   "arc": "astonishing-x-men-infinity-comic",
+   "date": {
+    "cover": "2025-03",
+    "onsale": "2025-03-31",
+    "source": "Marvel Database, \"Astonishing X-Men Infinity Comic Vol 1 16\" (rev 11305210, fetched 2026-12-30): cover March 2025; Marvel Database, \"Astonishing X-Men Infinity Comic Vol 1 16\" (rev 11305210, fetched 2026-12-30): release date March 31, 2025; on sale 2025-03-31: one source (Marvel Database)"
+   },
+   "credits": {
+    "writers": [
+     "Alex Paknadel"
+    ],
+    "artists": [
+     "Phillip Sevy"
+    ]
+   },
+   "seq": 2700
   },
   {
    "issueId": "storm-2024-7",
@@ -5302,7 +7514,56 @@
     "key": "FTA||Storm (2024) #7",
     "arc": "FTA||Storm solo"
    },
-   "seq": 700
+   "seq": 1000
+  },
+  {
+   "issueId": "avengers-2023-23",
+   "series": "Avengers",
+   "vol": "2023",
+   "num": "23",
+   "title": "Avengers (2023) #23",
+   "era": "from-the-ashes",
+   "arc": "the-casino-job",
+   "date": {
+    "cover": "2025-04",
+    "onsale": "2025-02-05",
+    "source": "Marvel Database, \"Avengers Vol 9 23\" (rev 11306796, fetched 2026-12-30): cover April 2025; Marvel Database, \"Avengers Vol 9 23\" (rev 11306796, fetched 2026-12-30): release date February 5, 2025; Grand Comics Database, \"Avengers (2023 series) #23 (789)\" (https://www.comics.org/issue/2709350/, fetched 2026-12-30): on sale 2025-02-05; on sale 2025-02-05: both sources agree"
+   },
+   "credits": {
+    "writers": [
+     "Jed MacKay"
+    ],
+    "artists": [
+     "Farid Karami"
+    ]
+   },
+   "complete": {
+    "source": "John, 21 Dec: every issue from another hero's book added as an extra is Complete only (T-X9); Form 4 Q3: Major guest stories (not cameos) for each of your 31 characters, as the research finds them"
+   },
+   "seq": 300
+  },
+  {
+   "issueId": "scarlet-witch-2024-9",
+   "series": "Scarlet Witch",
+   "vol": "2024",
+   "num": "9",
+   "title": "Scarlet Witch (2024) #9",
+   "era": "from-the-ashes",
+   "arc": "scarlet-witch-by-steve-orlando-amaranth-rising",
+   "date": {
+    "cover": "2025-04",
+    "onsale": "2025-02-05",
+    "source": "Marvel Database, \"Scarlet Witch Vol 4 9\" (rev 11326885, fetched 2026-12-30): cover April 2025; Marvel Database, \"Scarlet Witch Vol 4 9\" (rev 11326885, fetched 2026-12-30): release date February 5, 2025; Grand Comics Database, \"Scarlet Witch (2024 series) #9\" (https://www.comics.org/issue/2709355/, fetched 2026-12-30): on sale 2025-02-05; on sale 2025-02-05: both sources agree"
+   },
+   "credits": {
+    "writers": [
+     "Steve Orlando"
+    ],
+    "artists": [
+     "Jacopo Camagni"
+    ]
+   },
+   "seq": 400
   },
   {
    "issueId": "exceptional-x-men-2024-8",
@@ -5329,7 +7590,7 @@
     "key": "FTA||Exceptional X-Men #8",
     "arc": "FTA||Exceptional X-Men"
    },
-   "seq": 1000
+   "seq": 1300
   },
   {
    "issueId": "wolverine-2024-8",
@@ -5358,7 +7619,7 @@
     "key": "FTA||Wolverine (2024) #8",
     "arc": "FTA||Wolverine v8"
    },
-   "seq": 1100
+   "seq": 1400
   },
   {
    "issueId": "x-factor-2024-9",
@@ -5388,7 +7649,7 @@
     "key": "FTA||X-Factor (2024) #9",
     "arc": "FTA||X-Factor v5"
    },
-   "seq": 1200
+   "seq": 1500
   },
   {
    "issueId": "nyx-2024-10",
@@ -5416,7 +7677,7 @@
     "key": "FTA||NYX #10",
     "arc": "FTA||NYX v2"
    },
-   "seq": 1900
+   "seq": 2400
   },
   {
    "issueId": "x-force-2024-10",
@@ -5448,7 +7709,7 @@
     "key": "FTA||X-Force (2024) #10",
     "arc": "FTA||X-Force v7"
    },
-   "seq": 1500
+   "seq": 1800
   },
   {
    "issueId": "deadpool-2024-11",
@@ -5475,7 +7736,131 @@
     "key": "FTA||Deadpool (2024) #11",
     "arc": "FTA||Deadpool (2024): Cody Ziglar"
    },
-   "seq": 800
+   "seq": 1000
+  },
+  {
+   "issueId": "amazing-spider-man-2022-68-deaths",
+   "series": "Amazing Spider-Man",
+   "vol": "2022",
+   "num": "68.DEATHS",
+   "title": "Amazing Spider-Man (2022) #68.DEATHS",
+   "era": "from-the-ashes",
+   "arc": "amazing-spider-man-8-deaths-of-spider-man",
+   "date": {
+    "cover": "2025-04",
+    "onsale": "2025-02-26",
+    "source": "Marvel Database, \"Amazing Spider-Man Vol 6 68.DEATHS\" (rev 11304634, fetched 2026-12-30): cover April 2025; Marvel Database, \"Amazing Spider-Man Vol 6 68.DEATHS\" (rev 11304634, fetched 2026-12-30): release date February 26, 2025; on sale 2025-02-26: one source (Marvel Database)"
+   },
+   "credits": {
+    "writers": [
+     "Christos Gage"
+    ],
+    "artists": [
+     "Mark Buckingham"
+    ]
+   },
+   "complete": {
+    "source": "John, 21 Dec: every issue from another hero's book added as an extra is Complete only (T-X9); Form 4 Q3: Major guest stories (not cameos) for each of your 31 characters, as the research finds them"
+   },
+   "seq": 2600
+  },
+  {
+   "issueId": "deadpool-team-up-2024-5",
+   "series": "Deadpool Team-Up",
+   "vol": "2024",
+   "num": "5",
+   "title": "Deadpool Team-Up (2024) #5",
+   "era": "from-the-ashes",
+   "arc": "deadpool-team-up-from-the-ashes",
+   "date": {
+    "cover": "2025-04",
+    "onsale": "2025-02-12",
+    "source": "Marvel Database, \"Deadpool Team-Up Vol 3 5\" (rev 11311575, fetched 2026-12-30): cover April 2025; Marvel Database, \"Deadpool Team-Up Vol 3 5\" (rev 11311575, fetched 2026-12-30): release date February 12, 2025; Grand Comics Database, \"Deadpool Team-Up (2024 series) #5\" (https://www.comics.org/issue/2710022/, fetched 2026-12-30): on sale 2025-02-12; on sale 2025-02-12: both sources agree"
+   },
+   "credits": {
+    "writers": [
+     "Rob Liefeld"
+    ],
+    "artists": [
+     "Rob Liefeld"
+    ]
+   },
+   "seq": 1100
+  },
+  {
+   "issueId": "astonishing-x-men-infinity-comic-2024-17",
+   "series": "Astonishing X-Men Infinity Comic",
+   "vol": "2024",
+   "num": "17",
+   "title": "Astonishing X-Men Infinity Comic #17",
+   "era": "from-the-ashes",
+   "arc": "astonishing-x-men-infinity-comic",
+   "date": {
+    "cover": "2025-04",
+    "onsale": "2025-04-07",
+    "source": "Marvel Database, \"Astonishing X-Men Infinity Comic Vol 1 17\" (rev 11305211, fetched 2026-12-30): cover April 2025; Marvel Database, \"Astonishing X-Men Infinity Comic Vol 1 17\" (rev 11305211, fetched 2026-12-30): release date April 7, 2025; on sale 2025-04-07: one source (Marvel Database)"
+   },
+   "credits": {
+    "writers": [
+     "Alex Paknadel"
+    ],
+    "artists": [
+     "Phillip Sevy"
+    ]
+   },
+   "seq": 2800
+  },
+  {
+   "issueId": "miles-morales-spider-man-2023-30",
+   "series": "Miles Morales: Spider-Man",
+   "vol": "2023",
+   "num": "30",
+   "title": "Miles Morales: Spider-Man (2023) #30",
+   "era": "from-the-ashes",
+   "arc": "miles-morales-spider-man-deadpool-pools-of-blood",
+   "date": {
+    "cover": "2025-04",
+    "onsale": "2025-02-19",
+    "source": "Marvel Database, \"Miles Morales: Spider-Man Vol 2 30\" (rev 11322772, fetched 2026-12-30): cover April 2025; Marvel Database, \"Miles Morales: Spider-Man Vol 2 30\" (rev 11322772, fetched 2026-12-30): release date February 19, 2025; Grand Comics Database, \"Miles Morales: Spider-Man (2023 series) #30 (312)\" (https://www.comics.org/issue/2711662/, fetched 2026-12-30): on sale 2025-02-19; on sale 2025-02-19: both sources agree"
+   },
+   "credits": {
+    "writers": [
+     "Cody Ziglar"
+    ],
+    "artists": [
+     "Luigi Zagaria"
+    ]
+   },
+   "complete": {
+    "source": "John, 21 Dec: every issue from another hero's book added as an extra is Complete only (T-X9); Form 4 Q3: Major guest stories (not cameos) for each of your 31 characters, as the research finds them"
+   },
+   "seq": 2200
+  },
+  {
+   "issueId": "one-world-under-doom-2025-1",
+   "series": "One World Under Doom",
+   "vol": "2025",
+   "num": "1",
+   "title": "One World Under Doom #1",
+   "era": "from-the-ashes",
+   "arc": "one-world-under-doom",
+   "date": {
+    "cover": "2025-04",
+    "onsale": "2025-02-12",
+    "source": "Marvel Database, \"One World Under Doom Vol 1 1\" (rev 11324901, fetched 2026-12-30): cover April 2025; Marvel Database, \"One World Under Doom Vol 1 1\" (rev 11324901, fetched 2026-12-30): release date February 12, 2025; Grand Comics Database, \"One World Under Doom (2025 series) #1\" (https://www.comics.org/issue/2710478/, fetched 2026-12-30): on sale 2025-02-12; on sale 2025-02-12: both sources agree"
+   },
+   "credits": {
+    "writers": [
+     "Ryan North"
+    ],
+    "artists": [
+     "R.B. Silva"
+    ]
+   },
+   "complete": {
+    "source": "John, 21 Dec: every issue from another hero's book added as an extra is Complete only (T-X9); Form 4 Q3: Major guest stories (not cameos) for each of your 31 characters, as the research finds them"
+   },
+   "seq": 1200
   },
   {
    "issueId": "phoenix-2024-11",
@@ -5502,7 +7887,76 @@
     "key": "FTA||Phoenix #11",
     "arc": "FTA||Phoenix"
    },
-   "seq": 700
+   "seq": 900
+  },
+  {
+   "issueId": "astonishing-x-men-infinity-comic-2024-18",
+   "series": "Astonishing X-Men Infinity Comic",
+   "vol": "2024",
+   "num": "18",
+   "title": "Astonishing X-Men Infinity Comic #18",
+   "era": "from-the-ashes",
+   "arc": "astonishing-x-men-infinity-comic",
+   "date": {
+    "cover": "2025-04",
+    "onsale": "2025-04-14",
+    "source": "Marvel Database, \"Astonishing X-Men Infinity Comic Vol 1 18\" (rev 11305212, fetched 2026-12-30): cover April 2025; Marvel Database, \"Astonishing X-Men Infinity Comic Vol 1 18\" (rev 11305212, fetched 2026-12-30): release date April 14, 2025; on sale 2025-04-14: one source (Marvel Database)"
+   },
+   "credits": {
+    "writers": [
+     "Alex Paknadel"
+    ],
+    "artists": [
+     "Phillip Sevy"
+    ]
+   },
+   "seq": 2900
+  },
+  {
+   "issueId": "sabretooth-the-dead-dont-talk-2025-3",
+   "series": "Sabretooth: The Dead Don’t Talk",
+   "vol": "2025",
+   "num": "3",
+   "title": "Sabretooth: The Dead Don’t Talk #3",
+   "era": "from-the-ashes",
+   "arc": "sabretooth-the-dead-dont-talk",
+   "date": {
+    "cover": "2025-04",
+    "onsale": "2025-02-26",
+    "source": "Marvel Database, \"Sabretooth: The Dead Don’t Talk Vol 1 3\" (rev 11326709, fetched 2026-12-30): cover April 2025; Marvel Database, \"Sabretooth: The Dead Don’t Talk Vol 1 3\" (rev 11326709, fetched 2026-12-30): release date February 26, 2025; Grand Comics Database, \"Sabretooth: The Dead Don’t Talk (2025 series) #3\" (https://www.comics.org/issue/2714290/, fetched 2026-12-30): on sale 2025-02-26; on sale 2025-02-26: both sources agree"
+   },
+   "credits": {
+    "writers": [
+     "Frank Tieri"
+    ],
+    "artists": [
+     "Michael Sta. Maria"
+    ]
+   },
+   "seq": 2700
+  },
+  {
+   "issueId": "astonishing-x-men-infinity-comic-2024-19",
+   "series": "Astonishing X-Men Infinity Comic",
+   "vol": "2024",
+   "num": "19",
+   "title": "Astonishing X-Men Infinity Comic #19",
+   "era": "from-the-ashes",
+   "arc": "astonishing-x-men-infinity-comic",
+   "date": {
+    "cover": "2025-04",
+    "onsale": "2025-04-28",
+    "source": "Marvel Database, \"Astonishing X-Men Infinity Comic Vol 1 19\" (rev 11305213, fetched 2026-12-30): cover April 2025; Marvel Database, \"Astonishing X-Men Infinity Comic Vol 1 19\" (rev 11305213, fetched 2026-12-30): release date April 28, 2025; on sale 2025-04-28: one source (Marvel Database)"
+   },
+   "credits": {
+    "writers": [
+     "Tim Seeley"
+    ],
+    "artists": [
+     "Edoardo Audino"
+    ]
+   },
+   "seq": 3000
   },
   {
    "issueId": "uncanny-x-men-2024-12",
@@ -5529,7 +7983,31 @@
     "key": "FTA||Uncanny X-Men (2024) #12",
     "arc": "FTA||Uncanny X-Men v6"
    },
-   "seq": 2100
+   "seq": 2600
+  },
+  {
+   "issueId": "scarlet-witch-2024-10",
+   "series": "Scarlet Witch",
+   "vol": "2024",
+   "num": "10",
+   "title": "Scarlet Witch (2024) #10",
+   "era": "from-the-ashes",
+   "arc": "scarlet-witch-by-steve-orlando-amaranth-rising",
+   "date": {
+    "cover": "2025-05",
+    "onsale": "2025-03-05",
+    "source": "Marvel Database, \"Scarlet Witch Vol 4 10\" (rev 11326877, fetched 2026-12-30): cover May 2025; Marvel Database, \"Scarlet Witch Vol 4 10\" (rev 11326877, fetched 2026-12-30): release date March 5, 2025; Grand Comics Database, \"Scarlet Witch (2024 series) #10\" (https://www.comics.org/issue/2716704/, fetched 2026-12-30): on sale 2025-03-05; on sale 2025-03-05: both sources agree"
+   },
+   "credits": {
+    "writers": [
+     "Steve Orlando"
+    ],
+    "artists": [
+     "Jacopo Camagni",
+     "Russell Dauterman"
+    ]
+   },
+   "seq": 600
   },
   {
    "issueId": "x-men-2024-14",
@@ -5556,7 +8034,7 @@
     "key": "FTA||X-Men (2024) #14",
     "arc": "FTA||X-Men v7"
    },
-   "seq": 300
+   "seq": 400
   },
   {
    "issueId": "giant-size-x-men-2025-1",
@@ -5587,7 +8065,7 @@
     "key": "FTA||Giant-Size X-Men (2025) #1 ",
     "arc": "FTA||Giant-Size X-Men (2025) specials"
    },
-   "seq": 1700
+   "seq": 2000
   },
   {
    "issueId": "storm-2024-8",
@@ -5615,7 +8093,7 @@
     "key": "FTA||Storm (2024) #8",
     "arc": "FTA||Storm solo"
    },
-   "seq": 300
+   "seq": 500
   },
   {
    "issueId": "exceptional-x-men-2024-9",
@@ -5642,7 +8120,7 @@
     "key": "FTA||Exceptional X-Men #9",
     "arc": "FTA||Exceptional X-Men"
    },
-   "seq": 1200
+   "seq": 1400
   },
   {
    "issueId": "wolverine-2024-9",
@@ -5669,7 +8147,7 @@
     "key": "FTA||Wolverine (2024) #9",
     "arc": "FTA||Wolverine v8"
    },
-   "seq": 800
+   "seq": 1000
   },
   {
    "issueId": "x-factor-2024-10",
@@ -5699,7 +8177,7 @@
     "key": "FTA||X-Factor (2024) #10",
     "arc": "FTA||X-Factor v5"
    },
-   "seq": 900
+   "seq": 1100
   },
   {
    "issueId": "deadpool-2024-12",
@@ -5726,7 +8204,82 @@
     "key": "FTA||Deadpool (2024) #12",
     "arc": "FTA||Deadpool (2024): Cody Ziglar"
    },
-   "seq": 1000
+   "seq": 1100
+  },
+  {
+   "issueId": "amazing-spider-man-2022-69",
+   "series": "Amazing Spider-Man",
+   "vol": "2022",
+   "num": "69",
+   "title": "Amazing Spider-Man (2022) #69",
+   "era": "from-the-ashes",
+   "arc": "amazing-spider-man-8-deaths-of-spider-man",
+   "date": {
+    "cover": "2025-05",
+    "onsale": "2025-03-12",
+    "source": "Marvel Database, \"Amazing Spider-Man Vol 6 69\" (rev 11304635, fetched 2026-12-30): cover May 2025; Marvel Database, \"Amazing Spider-Man Vol 6 69\" (rev 11304635, fetched 2026-12-30): release date March 12, 2025; Grand Comics Database, \"The Amazing Spider-Man (2022 series) #69 (963)\" (https://www.comics.org/issue/2717334/, fetched 2026-12-30): on sale 2025-03-12; on sale 2025-03-12: both sources agree"
+   },
+   "credits": {
+    "writers": [
+     "Joe Kelly"
+    ],
+    "artists": [
+     "Ed McGuinness"
+    ]
+   },
+   "complete": {
+    "source": "John, 21 Dec: every issue from another hero's book added as an extra is Complete only (T-X9); Form 4 Q3: Major guest stories (not cameos) for each of your 31 characters, as the research finds them"
+   },
+   "seq": 1200
+  },
+  {
+   "issueId": "astonishing-x-men-infinity-comic-2024-20",
+   "series": "Astonishing X-Men Infinity Comic",
+   "vol": "2024",
+   "num": "20",
+   "title": "Astonishing X-Men Infinity Comic #20",
+   "era": "from-the-ashes",
+   "arc": "astonishing-x-men-infinity-comic",
+   "date": {
+    "cover": "2025-05",
+    "onsale": "2025-05-05",
+    "source": "Marvel Database, \"Astonishing X-Men Infinity Comic Vol 1 20\" (rev 11305216, fetched 2026-12-30): cover May 2025; Marvel Database, \"Astonishing X-Men Infinity Comic Vol 1 20\" (rev 11305216, fetched 2026-12-30): release date May 5, 2025; on sale 2025-05-05: one source (Marvel Database)"
+   },
+   "credits": {
+    "writers": [
+     "Tim Seeley"
+    ],
+    "artists": [
+     "Edoardo Audino"
+    ]
+   },
+   "seq": 2800
+  },
+  {
+   "issueId": "hellhunters-2025-4",
+   "series": "Hellhunters",
+   "vol": "2025",
+   "num": "4",
+   "title": "Hellhunters #4",
+   "era": "from-the-ashes",
+   "arc": "hellhunters",
+   "date": {
+    "cover": "2025-05",
+    "onsale": "2025-03-12",
+    "source": "Marvel Database, \"Hellhunters Vol 1 4\" (rev 11357889, fetched 2026-12-30): cover May 2025; Marvel Database, \"Hellhunters Vol 1 4\" (rev 11357889, fetched 2026-12-30): release date March 12, 2025; Grand Comics Database, \"Hellhunters (2025 series) #4\" (https://www.comics.org/issue/2717342/, fetched 2026-12-30): on sale 2025-03-12; on sale 2025-03-12: both sources agree"
+   },
+   "credits": {
+    "writers": [
+     "Phillip Kennedy Johnson"
+    ],
+    "artists": [
+     "Adam Gorham"
+    ]
+   },
+   "complete": {
+    "source": "John, 21 Dec: every issue from another hero's book added as an extra is Complete only (T-X9); Form 4 Q3: Major guest stories (not cameos) for each of your 31 characters, as the research finds them"
+   },
+   "seq": 1300
   },
   {
    "issueId": "phoenix-2024-12",
@@ -5753,7 +8306,130 @@
     "key": "FTA||Phoenix #12",
     "arc": "FTA||Phoenix"
    },
-   "seq": 700
+   "seq": 900
+  },
+  {
+   "issueId": "astonishing-x-men-infinity-comic-2024-21",
+   "series": "Astonishing X-Men Infinity Comic",
+   "vol": "2024",
+   "num": "21",
+   "title": "Astonishing X-Men Infinity Comic #21",
+   "era": "from-the-ashes",
+   "arc": "astonishing-x-men-infinity-comic",
+   "date": {
+    "cover": "2025-05",
+    "onsale": "2025-05-12",
+    "source": "Marvel Database, \"Astonishing X-Men Infinity Comic Vol 1 21\" (rev 11305217, fetched 2026-12-30): cover May 2025; Marvel Database, \"Astonishing X-Men Infinity Comic Vol 1 21\" (rev 11305217, fetched 2026-12-30): release date May 12, 2025; on sale 2025-05-12: one source (Marvel Database)"
+   },
+   "credits": {
+    "writers": [
+     "Tim Seeley"
+    ],
+    "artists": [
+     "Edoardo Audino"
+    ]
+   },
+   "seq": 2900
+  },
+  {
+   "issueId": "miles-morales-spider-man-2023-31",
+   "series": "Miles Morales: Spider-Man",
+   "vol": "2023",
+   "num": "31",
+   "title": "Miles Morales: Spider-Man (2023) #31",
+   "era": "from-the-ashes",
+   "arc": "miles-morales-spider-man-deadpool-pools-of-blood",
+   "date": {
+    "cover": "2025-05",
+    "onsale": "2025-03-19",
+    "source": "Marvel Database, \"Miles Morales: Spider-Man Vol 2 31\" (rev 11322773, fetched 2026-12-30): cover May 2025; Marvel Database, \"Miles Morales: Spider-Man Vol 2 31\" (rev 11322773, fetched 2026-12-30): release date March 19, 2025; Grand Comics Database, \"Miles Morales: Spider-Man (2023 series) #31 (313)\" (https://www.comics.org/issue/2718415/, fetched 2026-12-30): on sale 2025-03-19; on sale 2025-03-19: both sources agree"
+   },
+   "credits": {
+    "writers": [
+     "Cody Ziglar"
+    ],
+    "artists": [
+     "Luigi Zagaria"
+    ]
+   },
+   "complete": {
+    "source": "John, 21 Dec: every issue from another hero's book added as an extra is Complete only (T-X9); Form 4 Q3: Major guest stories (not cameos) for each of your 31 characters, as the research finds them"
+   },
+   "seq": 2100
+  },
+  {
+   "issueId": "sabretooth-the-dead-dont-talk-2025-4",
+   "series": "Sabretooth: The Dead Don’t Talk",
+   "vol": "2025",
+   "num": "4",
+   "title": "Sabretooth: The Dead Don’t Talk #4",
+   "era": "from-the-ashes",
+   "arc": "sabretooth-the-dead-dont-talk",
+   "date": {
+    "cover": "2025-05",
+    "onsale": "2025-03-12",
+    "source": "Marvel Database, \"Sabretooth: The Dead Don’t Talk Vol 1 4\" (rev 11326710, fetched 2026-12-30): cover May 2025; Marvel Database, \"Sabretooth: The Dead Don’t Talk Vol 1 4\" (rev 11326710, fetched 2026-12-30): release date March 12, 2025; Grand Comics Database, \"Sabretooth: The Dead Don’t Talk (2025 series) #4\" (https://www.comics.org/issue/2717347/, fetched 2026-12-30): on sale 2025-03-12; on sale 2025-03-12: both sources agree"
+   },
+   "credits": {
+    "writers": [
+     "Frank Tieri"
+    ],
+    "artists": [
+     "Michael Sta. Maria"
+    ]
+   },
+   "seq": 1400
+  },
+  {
+   "issueId": "astonishing-x-men-infinity-comic-2024-22",
+   "series": "Astonishing X-Men Infinity Comic",
+   "vol": "2024",
+   "num": "22",
+   "title": "Astonishing X-Men Infinity Comic #22",
+   "era": "from-the-ashes",
+   "arc": "astonishing-x-men-infinity-comic",
+   "date": {
+    "cover": "2025-05",
+    "onsale": "2025-05-19",
+    "source": "Marvel Database, \"Astonishing X-Men Infinity Comic Vol 1 22\" (rev 11305218, fetched 2026-12-30): cover May 2025; Marvel Database, \"Astonishing X-Men Infinity Comic Vol 1 22\" (rev 11305218, fetched 2026-12-30): release date May 19, 2025; on sale 2025-05-19: one source (Marvel Database)"
+   },
+   "credits": {
+    "writers": [
+     "Tim Seeley"
+    ],
+    "artists": [
+     "Edoardo Audino"
+    ]
+   },
+   "seq": 3000
+  },
+  {
+   "issueId": "pooluminati-2025-1",
+   "series": "Pooluminati",
+   "vol": "2025",
+   "num": "1",
+   "title": "Pooluminati #1",
+   "era": "from-the-ashes",
+   "arc": "pooluminati",
+   "date": {
+    "cover": "2025-05",
+    "onsale": "2025-03-26",
+    "source": "Marvel Database, \"Pooluminati Vol 1 1\" (rev 11325383, fetched 2026-12-30): cover May 2025; Marvel Database, \"Pooluminati Vol 1 1\" (rev 11325383, fetched 2026-12-30): release date March 26, 2025; Grand Comics Database, \"Pooluminati (2025 series) #1\" (https://www.comics.org/issue/2720138/, fetched 2026-12-30): on sale 2025-03-26; on sale 2025-03-26: both sources agree"
+   },
+   "credits": {
+    "writers": [
+     "Zac Gorman",
+     "Alexis Quasarano"
+    ],
+    "artists": [
+     "Todd Nauck",
+     "Enid Balám"
+    ]
+   },
+   "complete": {
+    "source": "John, 21 Dec: every issue from another hero's book added as an extra is Complete only (T-X9); Form 4 Q3: Major guest stories (not cameos) for each of your 31 characters, as the research finds them"
+   },
+   "seq": 2700
   },
   {
    "issueId": "phoenix-2024-13",
@@ -5780,7 +8456,30 @@
     "key": "FTA||Phoenix #13",
     "arc": "FTA||Phoenix"
    },
-   "seq": 1200
+   "seq": 1600
+  },
+  {
+   "issueId": "astonishing-x-men-infinity-comic-2024-23",
+   "series": "Astonishing X-Men Infinity Comic",
+   "vol": "2024",
+   "num": "23",
+   "title": "Astonishing X-Men Infinity Comic #23",
+   "era": "from-the-ashes",
+   "arc": "astonishing-x-men-infinity-comic",
+   "date": {
+    "cover": "2025-05",
+    "onsale": "2025-05-26",
+    "source": "Marvel Database, \"Astonishing X-Men Infinity Comic Vol 1 23\" (rev 11305219, fetched 2026-12-30): cover May 2025; Marvel Database, \"Astonishing X-Men Infinity Comic Vol 1 23\" (rev 11305219, fetched 2026-12-30): release date May 26, 2025; on sale 2025-05-26: one source (Marvel Database)"
+   },
+   "credits": {
+    "writers": [
+     "Tim Seeley"
+    ],
+    "artists": [
+     "Edoardo Audino"
+    ]
+   },
+   "seq": 3100
   },
   {
    "issueId": "uncanny-x-men-2024-13",
@@ -5807,7 +8506,7 @@
     "key": "FTA||Uncanny X-Men (2024) #13",
     "arc": "FTA||Uncanny X-Men v6"
    },
-   "seq": 800
+   "seq": 1100
   },
   {
    "issueId": "uncanny-x-men-2024-14",
@@ -5834,7 +8533,7 @@
     "key": "FTA||Uncanny X-Men (2024) #14",
     "arc": "FTA||Uncanny X-Men v6"
    },
-   "seq": 1000
+   "seq": 1200
   },
   {
    "issueId": "x-men-2024-15",
@@ -5862,7 +8561,7 @@
     "key": "FTA||X-Men (2024) #15",
     "arc": "FTA||X-Men v7"
    },
-   "seq": 1600
+   "seq": 1900
   },
   {
    "issueId": "giant-size-dark-phoenix-saga-2025-1",
@@ -5892,7 +8591,7 @@
     "key": "FTA||Giant-Size Dark Phoenix Saga #1 ",
     "arc": "FTA||Giant-Size X-Men (2025) specials"
    },
-   "seq": 800
+   "seq": 1000
   },
   {
    "issueId": "storm-2024-9",
@@ -5919,7 +8618,7 @@
     "key": "FTA||Storm (2024) #9",
     "arc": "FTA||Storm solo"
    },
-   "seq": 300
+   "seq": 500
   },
   {
    "issueId": "exceptional-x-men-2024-10",
@@ -5947,7 +8646,7 @@
     "key": "FTA||Exceptional X-Men #10",
     "arc": "FTA||Exceptional X-Men"
    },
-   "seq": 900
+   "seq": 1100
   },
   {
    "issueId": "wolverine-2024-10",
@@ -5974,7 +8673,7 @@
     "key": "FTA||Wolverine (2024) #10",
     "arc": "FTA||Wolverine v8"
    },
-   "seq": 1200
+   "seq": 1400
   },
   {
    "issueId": "deadpool-2024-13",
@@ -6001,7 +8700,158 @@
     "key": "FTA||Deadpool (2024) #13",
     "arc": "FTA||Deadpool (2024): Cody Ziglar"
    },
-   "seq": 400
+   "seq": 500
+  },
+  {
+   "issueId": "astonishing-x-men-infinity-comic-2024-24",
+   "series": "Astonishing X-Men Infinity Comic",
+   "vol": "2024",
+   "num": "24",
+   "title": "Astonishing X-Men Infinity Comic #24",
+   "era": "from-the-ashes",
+   "arc": "astonishing-x-men-infinity-comic",
+   "date": {
+    "cover": "2025-06",
+    "onsale": "2025-06-02",
+    "source": "Marvel Database, \"Astonishing X-Men Infinity Comic Vol 1 24\" (rev 11305220, fetched 2026-12-30): cover June 2025; Marvel Database, \"Astonishing X-Men Infinity Comic Vol 1 24\" (rev 11305220, fetched 2026-12-30): release date June 2, 2025; on sale 2025-06-02: one source (Marvel Database)"
+   },
+   "credits": {
+    "writers": [
+     "Tim Seeley"
+    ],
+    "artists": [
+     "Edoardo Audino"
+    ]
+   },
+   "seq": 2600
+  },
+  {
+   "issueId": "concert-of-champions-2025-1",
+   "series": "Concert of Champions",
+   "vol": "2025",
+   "num": "1",
+   "title": "Concert of Champions #1",
+   "era": "from-the-ashes",
+   "arc": "concert-of-champions",
+   "date": {
+    "cover": "2025-06",
+    "onsale": "2025-04-02",
+    "source": "Marvel Database, \"Concert of Champions Vol 1 1\" (rev 11310022, fetched 2026-12-30): cover June 2025; Marvel Database, \"Concert of Champions Vol 1 1\" (rev 11310022, fetched 2026-12-30): release date April 2, 2025; Grand Comics Database, \"Concert of Champions (2025 series) #1\" (https://www.comics.org/issue/2717845/, fetched 2026-12-30): on sale 2025-04-02; on sale 2025-04-02: both sources agree"
+   },
+   "credits": {
+    "writers": [
+     "Jason Loo"
+    ],
+    "artists": [
+     "Rafael Loureiro",
+     "Ruairí Coleman"
+    ]
+   },
+   "complete": {
+    "source": "John, 21 Dec: every issue from another hero's book added as an extra is Complete only (T-X9); Form 4 Q3: Major guest stories (not cameos) for each of your 31 characters, as the research finds them"
+   },
+   "seq": 600
+  },
+  {
+   "issueId": "astonishing-x-men-infinity-comic-2024-25",
+   "series": "Astonishing X-Men Infinity Comic",
+   "vol": "2024",
+   "num": "25",
+   "title": "Astonishing X-Men Infinity Comic #25",
+   "era": "from-the-ashes",
+   "arc": "astonishing-x-men-infinity-comic",
+   "date": {
+    "cover": "2025-06",
+    "onsale": "2025-06-16",
+    "source": "Marvel Database, \"Astonishing X-Men Infinity Comic Vol 1 25\" (rev 11305221, fetched 2026-12-30): cover June 2025; Marvel Database, \"Astonishing X-Men Infinity Comic Vol 1 25\" (rev 11305221, fetched 2026-12-30): release date June 16, 2025; on sale 2025-06-16: one source (Marvel Database)"
+   },
+   "credits": {
+    "writers": [
+     "Alex Paknadel"
+    ],
+    "artists": [
+     "Phillip Sevy"
+    ]
+   },
+   "seq": 2700
+  },
+  {
+   "issueId": "hellhunters-2025-5",
+   "series": "Hellhunters",
+   "vol": "2025",
+   "num": "5",
+   "title": "Hellhunters #5",
+   "era": "from-the-ashes",
+   "arc": "hellhunters",
+   "date": {
+    "cover": "2025-06",
+    "onsale": "2025-04-30",
+    "source": "Marvel Database, \"Hellhunters Vol 1 5\" (rev 11357744, fetched 2026-12-30): cover June 2025; Marvel Database, \"Hellhunters Vol 1 5\" (rev 11357744, fetched 2026-12-30): release date April 30, 2025; Grand Comics Database, \"Hellhunters (2025 series) #5\" (https://www.comics.org/issue/2730013/, fetched 2026-12-30): on sale 2025-04-30; on sale 2025-04-30: both sources agree"
+   },
+   "credits": {
+    "writers": [
+     "Phillip Kennedy Johnson"
+    ],
+    "artists": [
+     "Adam Gorham"
+    ]
+   },
+   "complete": {
+    "source": "John, 21 Dec: every issue from another hero's book added as an extra is Complete only (T-X9); Form 4 Q3: Major guest stories (not cameos) for each of your 31 characters, as the research finds them"
+   },
+   "seq": 2500
+  },
+  {
+   "issueId": "one-world-under-doom-2025-3",
+   "series": "One World Under Doom",
+   "vol": "2025",
+   "num": "3",
+   "title": "One World Under Doom #3",
+   "era": "from-the-ashes",
+   "arc": "one-world-under-doom",
+   "date": {
+    "cover": "2025-06",
+    "onsale": "2025-04-23",
+    "source": "Marvel Database, \"One World Under Doom Vol 1 3\" (rev 11374198, fetched 2026-12-30): cover June 2025; Marvel Database, \"One World Under Doom Vol 1 3\" (rev 11374198, fetched 2026-12-30): release date April 23, 2025; Grand Comics Database, \"One World Under Doom (2025 series) #3\" (https://www.comics.org/issue/2728857/, fetched 2026-12-30): on sale 2025-04-23; on sale 2025-04-23: both sources agree"
+   },
+   "credits": {
+    "writers": [
+     "Ryan North"
+    ],
+    "artists": [
+     "R.B. Silva"
+    ]
+   },
+   "complete": {
+    "source": "John, 21 Dec: every issue from another hero's book added as an extra is Complete only (T-X9); Form 4 Q3: Major guest stories (not cameos) for each of your 31 characters, as the research finds them"
+   },
+   "seq": 2000
+  },
+  {
+   "issueId": "west-coast-avengers-2025-6",
+   "series": "West Coast Avengers",
+   "vol": "2025",
+   "num": "6",
+   "title": "West Coast Avengers (2025) #6",
+   "era": "from-the-ashes",
+   "arc": "west-coast-avengers",
+   "date": {
+    "cover": "2025-06",
+    "onsale": "2025-04-02",
+    "source": "Marvel Database, \"West Coast Avengers Vol 4 6\" (rev 11335984, fetched 2026-12-30): cover June 2025; Marvel Database, \"West Coast Avengers Vol 4 6\" (rev 11335984, fetched 2026-12-30): release date April 2, 2025; Grand Comics Database, \"West Coast Avengers (2025 series) #6\" (https://www.comics.org/issue/2721847/, fetched 2026-12-30): on sale 2025-04-02; on sale 2025-04-02: both sources agree"
+   },
+   "credits": {
+    "writers": [
+     "Gerry Duggan"
+    ],
+    "artists": [
+     "Ton Lima"
+    ]
+   },
+   "complete": {
+    "source": "John, 21 Dec: every issue from another hero's book added as an extra is Complete only (T-X9); Form 4 Q3: Major guest stories (not cameos) for each of your 31 characters, as the research finds them"
+   },
+   "seq": 700
   },
   {
    "issueId": "phoenix-2024-14",
@@ -6031,6 +8881,75 @@
    "seq": 1100
   },
   {
+   "issueId": "astonishing-x-men-infinity-comic-2024-26",
+   "series": "Astonishing X-Men Infinity Comic",
+   "vol": "2024",
+   "num": "26",
+   "title": "Astonishing X-Men Infinity Comic #26",
+   "era": "from-the-ashes",
+   "arc": "astonishing-x-men-infinity-comic",
+   "date": {
+    "cover": "2025-06",
+    "onsale": "2025-06-23",
+    "source": "Marvel Database, \"Astonishing X-Men Infinity Comic Vol 1 26\" (rev 11305222, fetched 2026-12-30): cover June 2025; Marvel Database, \"Astonishing X-Men Infinity Comic Vol 1 26\" (rev 11305222, fetched 2026-12-30): release date June 23, 2025; on sale 2025-06-23: one source (Marvel Database)"
+   },
+   "credits": {
+    "writers": [
+     "Alex Paknadel"
+    ],
+    "artists": [
+     "Phillip Sevy"
+    ]
+   },
+   "seq": 2800
+  },
+  {
+   "issueId": "sabretooth-the-dead-dont-talk-2025-5",
+   "series": "Sabretooth: The Dead Don’t Talk",
+   "vol": "2025",
+   "num": "5",
+   "title": "Sabretooth: The Dead Don’t Talk #5",
+   "era": "from-the-ashes",
+   "arc": "sabretooth-the-dead-dont-talk",
+   "date": {
+    "cover": "2025-06",
+    "onsale": "2025-04-23",
+    "source": "Marvel Database, \"Sabretooth: The Dead Don’t Talk Vol 1 5\" (rev 11326711, fetched 2026-12-30): cover June 2025; Marvel Database, \"Sabretooth: The Dead Don’t Talk Vol 1 5\" (rev 11326711, fetched 2026-12-30): release date April 23, 2025; Grand Comics Database, \"Sabretooth: The Dead Don’t Talk (2025 series) #5\" (https://www.comics.org/issue/2728874/, fetched 2026-12-30): on sale 2025-04-23; on sale 2025-04-23: both sources agree"
+   },
+   "credits": {
+    "writers": [
+     "Frank Tieri"
+    ],
+    "artists": [
+     "Michael Sta. Maria"
+    ]
+   },
+   "seq": 2100
+  },
+  {
+   "issueId": "astonishing-x-men-infinity-comic-2024-27",
+   "series": "Astonishing X-Men Infinity Comic",
+   "vol": "2024",
+   "num": "27",
+   "title": "Astonishing X-Men Infinity Comic #27",
+   "era": "from-the-ashes",
+   "arc": "astonishing-x-men-infinity-comic",
+   "date": {
+    "cover": "2025-06",
+    "onsale": "2025-06-30",
+    "source": "Marvel Database, \"Astonishing X-Men Infinity Comic Vol 1 27\" (rev 11305223, fetched 2026-12-30): cover June 2025; Marvel Database, \"Astonishing X-Men Infinity Comic Vol 1 27\" (rev 11305223, fetched 2026-12-30): release date June 30, 2025; on sale 2025-06-30: one source (Marvel Database)"
+   },
+   "credits": {
+    "writers": [
+     "Alex Paknadel"
+    ],
+    "artists": [
+     "Phillip Sevy"
+    ]
+   },
+   "seq": 2900
+  },
+  {
    "issueId": "uncanny-x-men-2024-15",
    "series": "Uncanny X-Men",
    "vol": "2024",
@@ -6055,7 +8974,35 @@
     "key": "FTA||Uncanny X-Men (2024) #15",
     "arc": "FTA||Uncanny X-Men v6"
    },
-   "seq": 1800
+   "seq": 2100
+  },
+  {
+   "issueId": "free-comic-book-day-2025-fantastic-four-x-men-2025-1",
+   "series": "Free Comic Book Day 2025: Fantastic Four/X-Men",
+   "vol": "2025",
+   "num": "1",
+   "title": "Free Comic Book Day 2025: Fantastic Four/X-Men #1",
+   "era": "from-the-ashes",
+   "arc": "free-comic-book-day-2025-fantastic-four-x-men",
+   "date": {
+    "cover": "2025-07",
+    "onsale": "2025-05-03",
+    "source": "Marvel Database, \"Free Comic Book Day 2025: Fantastic Four/X-Men Vol 1 1\" (rev 11315026, fetched 2026-12-30): cover July 2025; Marvel Database, \"Free Comic Book Day 2025: Fantastic Four/X-Men Vol 1 1\" (rev 11315026, fetched 2026-12-30): release date May 03, 2025; Grand Comics Database, \"Free Comic Book Day 2025: Fantastic Four / Giant-Size X-Men (2025 series) #1\" (https://www.comics.org/issue/2724265/, fetched 2026-12-30): on sale 2025-05-03; on sale 2025-05-03: both sources agree"
+   },
+   "credits": {
+    "writers": [
+     "Ryan North",
+     "Collin Kelly",
+     "Jackson Lanzing",
+     "Chip Zdarsky"
+    ],
+    "artists": [
+     "Humberto Ramos",
+     "Iban Coello",
+     "Chip Zdarsky"
+    ]
+   },
+   "seq": 200
   },
   {
    "issueId": "uncanny-x-men-2024-16",
@@ -6083,7 +9030,7 @@
     "key": "FTA||Uncanny X-Men (2024) #16",
     "arc": "FTA||Uncanny X-Men v6"
    },
-   "seq": 1400
+   "seq": 1600
   },
   {
    "issueId": "x-men-2024-16",
@@ -6110,7 +9057,7 @@
     "key": "FTA||X-Men (2024) #16",
     "arc": "FTA||X-Men v7"
    },
-   "seq": 400
+   "seq": 600
   },
   {
    "issueId": "x-men-hellfire-vigil-2025-1",
@@ -6154,7 +9101,7 @@
     "key": "FTA||X-Men: Hellfire Vigil #1",
     "arc": "FTA||Hellfire Vigil (2025)"
    },
-   "seq": 200
+   "seq": 400
   },
   {
    "issueId": "giant-size-age-of-apocalypse-2025-1",
@@ -6185,7 +9132,7 @@
     "key": "FTA||Giant-Size Age of Apocalypse #1 ",
     "arc": "FTA||Giant-Size X-Men (2025) specials"
    },
-   "seq": 1500
+   "seq": 1700
   },
   {
    "issueId": "storm-2024-10",
@@ -6212,7 +9159,7 @@
     "key": "FTA||Storm (2024) #10",
     "arc": "FTA||Storm solo"
    },
-   "seq": 1300
+   "seq": 1700
   },
   {
    "issueId": "exceptional-x-men-2024-11",
@@ -6239,7 +9186,7 @@
     "key": "FTA||Exceptional X-Men #11",
     "arc": "FTA||Exceptional X-Men"
    },
-   "seq": 800
+   "seq": 1200
   },
   {
    "issueId": "wolverine-2024-11",
@@ -6266,7 +9213,7 @@
     "key": "FTA||Wolverine (2024) #11",
     "arc": "FTA||Wolverine v8"
    },
-   "seq": 1400
+   "seq": 1800
   },
   {
    "issueId": "deadpool-2024-14",
@@ -6293,7 +9240,76 @@
     "key": "FTA||Deadpool (2024) #14",
     "arc": "FTA||Deadpool (2024): Cody Ziglar"
    },
-   "seq": 500
+   "seq": 700
+  },
+  {
+   "issueId": "astonishing-x-men-infinity-comic-2024-28",
+   "series": "Astonishing X-Men Infinity Comic",
+   "vol": "2024",
+   "num": "28",
+   "title": "Astonishing X-Men Infinity Comic #28",
+   "era": "from-the-ashes",
+   "arc": "astonishing-x-men-infinity-comic",
+   "date": {
+    "cover": "2025-07",
+    "onsale": "2025-07-07",
+    "source": "Marvel Database, \"Astonishing X-Men Infinity Comic Vol 1 28\" (rev 11305224, fetched 2026-12-30): cover July 2025; Marvel Database, \"Astonishing X-Men Infinity Comic Vol 1 28\" (rev 11305224, fetched 2026-12-30): release date July 7, 2025; on sale 2025-07-07: one source (Marvel Database)"
+   },
+   "credits": {
+    "writers": [
+     "Alex Paknadel"
+    ],
+    "artists": [
+     "Phillip Sevy"
+    ]
+   },
+   "seq": 2200
+  },
+  {
+   "issueId": "spider-man-and-wolverine-2025-1",
+   "series": "Spider-Man & Wolverine",
+   "vol": "2025",
+   "num": "1",
+   "title": "Spider-Man & Wolverine #1",
+   "era": "from-the-ashes",
+   "arc": "spider-man-and-wolverine-the-janus-directory",
+   "date": {
+    "cover": "2025-07",
+    "onsale": "2025-05-21",
+    "source": "Marvel Database, \"Spider-Man & Wolverine Vol 1 1\" (rev 11328555, fetched 2026-12-30): cover July 2025; Marvel Database, \"Spider-Man & Wolverine Vol 1 1\" (rev 11328555, fetched 2026-12-30): release date May 21, 2025; Grand Comics Database, \"Spider-Man & Wolverine (2025 series) #1\" (https://www.comics.org/issue/2738491/, fetched 2026-12-30): on sale 2025-05-21; on sale 2025-05-21: both sources agree"
+   },
+   "credits": {
+    "writers": [
+     "Marc Guggenheim"
+    ],
+    "artists": [
+     "Kaare Andrews"
+    ]
+   },
+   "seq": 1500
+  },
+  {
+   "issueId": "astonishing-x-men-infinity-comic-2024-29",
+   "series": "Astonishing X-Men Infinity Comic",
+   "vol": "2024",
+   "num": "29",
+   "title": "Astonishing X-Men Infinity Comic #29",
+   "era": "from-the-ashes",
+   "arc": "astonishing-x-men-infinity-comic",
+   "date": {
+    "cover": "2025-07",
+    "onsale": "2025-07-14",
+    "source": "Marvel Database, \"Astonishing X-Men Infinity Comic Vol 1 29\" (rev 11305225, fetched 2026-12-30): cover July 2025; Marvel Database, \"Astonishing X-Men Infinity Comic Vol 1 29\" (rev 11305225, fetched 2026-12-30): release date July 14, 2025; on sale 2025-07-14: one source (Marvel Database)"
+   },
+   "credits": {
+    "writers": [
+     "Alex Paknadel"
+    ],
+    "artists": [
+     "Phillip Sevy"
+    ]
+   },
+   "seq": 2300
   },
   {
    "issueId": "phoenix-2024-15",
@@ -6323,6 +9339,29 @@
    "seq": 800
   },
   {
+   "issueId": "astonishing-x-men-infinity-comic-2024-30",
+   "series": "Astonishing X-Men Infinity Comic",
+   "vol": "2024",
+   "num": "30",
+   "title": "Astonishing X-Men Infinity Comic #30",
+   "era": "from-the-ashes",
+   "arc": "astonishing-x-men-infinity-comic",
+   "date": {
+    "cover": "2025-07",
+    "onsale": "2025-07-21",
+    "source": "Marvel Database, \"Astonishing X-Men Infinity Comic Vol 1 30\" (rev 11305227, fetched 2026-12-30): cover July 2025; Marvel Database, \"Astonishing X-Men Infinity Comic Vol 1 30\" (rev 11305227, fetched 2026-12-30): release date July 21, 2025; on sale 2025-07-21: one source (Marvel Database)"
+   },
+   "credits": {
+    "writers": [
+     "Alex Paknadel"
+    ],
+    "artists": [
+     "Phillip Sevy"
+    ]
+   },
+   "seq": 2400
+  },
+  {
    "issueId": "uncanny-x-men-2024-17",
    "series": "Uncanny X-Men",
    "vol": "2024",
@@ -6347,7 +9386,7 @@
     "key": "FTA||Uncanny X-Men (2024) #17",
     "arc": "FTA||Uncanny X-Men v6"
    },
-   "seq": 600
+   "seq": 900
   },
   {
    "issueId": "x-men-2024-17",
@@ -6374,7 +9413,7 @@
     "key": "FTA||X-Men (2024) #17",
     "arc": "FTA||X-Men v7"
    },
-   "seq": 400
+   "seq": 600
   },
   {
    "issueId": "uncanny-x-men-2024-18",
@@ -6401,7 +9440,7 @@
     "key": "FTA||Uncanny X-Men (2024) #18",
     "arc": "FTA||Uncanny X-Men v6"
    },
-   "seq": 1500
+   "seq": 1900
   },
   {
    "issueId": "giant-size-house-of-m-2025-1",
@@ -6431,7 +9470,7 @@
     "key": "FTA||Giant-Size House of M #1 ",
     "arc": "FTA||Giant-Size X-Men (2025) specials"
    },
-   "seq": 900
+   "seq": 1300
   },
   {
    "issueId": "storm-2024-11",
@@ -6545,7 +9584,7 @@
     "key": "FTA||Deadpool (2024) #15",
     "arc": "FTA||Deadpool (2024): Cody Ziglar"
    },
-   "seq": 1600
+   "seq": 1800
   },
   {
    "issueId": "x-men-2024-18",
@@ -6572,7 +9611,103 @@
     "key": "FTA||X-Men (2024) #18",
     "arc": "FTA||X-Men v7"
    },
-   "seq": 1300
+   "seq": 1500
+  },
+  {
+   "issueId": "astonishing-x-men-infinity-comic-2024-31",
+   "series": "Astonishing X-Men Infinity Comic",
+   "vol": "2024",
+   "num": "31",
+   "title": "Astonishing X-Men Infinity Comic #31",
+   "era": "from-the-ashes",
+   "arc": "astonishing-x-men-infinity-comic",
+   "date": {
+    "cover": "2025-08",
+    "onsale": "2025-08-04",
+    "source": "Marvel Database, \"Astonishing X-Men Infinity Comic Vol 1 31\" (rev 11305228, fetched 2026-12-30): cover August 2025; Marvel Database, \"Astonishing X-Men Infinity Comic Vol 1 31\" (rev 11305228, fetched 2026-12-30): release date August 4, 2025; on sale 2025-08-04: one source (Marvel Database)"
+   },
+   "credits": {
+    "writers": [
+     "Alex Paknadel"
+    ],
+    "artists": [
+     "Phillip Sevy"
+    ]
+   },
+   "seq": 2100
+  },
+  {
+   "issueId": "spider-man-and-wolverine-2025-2",
+   "series": "Spider-Man & Wolverine",
+   "vol": "2025",
+   "num": "2",
+   "title": "Spider-Man & Wolverine #2",
+   "era": "from-the-ashes",
+   "arc": "spider-man-and-wolverine-the-janus-directory",
+   "date": {
+    "cover": "2025-08",
+    "onsale": "2025-06-25",
+    "source": "Marvel Database, \"Spider-Man & Wolverine Vol 1 2\" (rev 11328557, fetched 2026-12-30): cover August 2025; Marvel Database, \"Spider-Man & Wolverine Vol 1 2\" (rev 11328557, fetched 2026-12-30): release date June 25, 2025; Grand Comics Database, \"Spider-Man & Wolverine (2025 series) #2\" (https://www.comics.org/issue/2749782/, fetched 2026-12-30): on sale 2025-06-25; on sale 2025-06-25: both sources agree"
+   },
+   "credits": {
+    "writers": [
+     "Marc Guggenheim"
+    ],
+    "artists": [
+     "Kaare Andrews"
+    ]
+   },
+   "seq": 1900
+  },
+  {
+   "issueId": "astonishing-x-men-infinity-comic-2024-32",
+   "series": "Astonishing X-Men Infinity Comic",
+   "vol": "2024",
+   "num": "32",
+   "title": "Astonishing X-Men Infinity Comic #32",
+   "era": "from-the-ashes",
+   "arc": "astonishing-x-men-infinity-comic",
+   "date": {
+    "cover": "2025-08",
+    "onsale": "2025-08-11",
+    "source": "Marvel Database, \"Astonishing X-Men Infinity Comic Vol 1 32\" (rev 11305229, fetched 2026-12-30): cover August 2025; Marvel Database, \"Astonishing X-Men Infinity Comic Vol 1 32\" (rev 11305229, fetched 2026-12-30): release date August 11, 2025; on sale 2025-08-11: one source (Marvel Database)"
+   },
+   "credits": {
+    "writers": [
+     "Tim Seeley"
+    ],
+    "artists": [
+     "Edoardo Audino"
+    ]
+   },
+   "seq": 2200
+  },
+  {
+   "issueId": "superior-avengers-2025-3",
+   "series": "Superior Avengers",
+   "vol": "2025",
+   "num": "3",
+   "title": "Superior Avengers #3",
+   "era": "from-the-ashes",
+   "arc": "superior-avengers",
+   "date": {
+    "cover": "2025-08",
+    "onsale": "2025-06-25",
+    "source": "Marvel Database, \"Superior Avengers Vol 1 3\" (rev 11331038, fetched 2026-12-30): cover August 2025; Marvel Database, \"Superior Avengers Vol 1 3\" (rev 11331038, fetched 2026-12-30): release date June 25, 2025; Grand Comics Database, \"Superior Avengers (2025 series) #3\" (https://www.comics.org/issue/2749783/, fetched 2026-12-30): on sale 2025-06-25; on sale 2025-06-25: both sources agree"
+   },
+   "credits": {
+    "writers": [
+     "Steve Foxe"
+    ],
+    "artists": [
+     "Luca Maresca",
+     "Kyle Hotz"
+    ]
+   },
+   "complete": {
+    "source": "John, 21 Dec: every issue from another hero's book added as an extra is Complete only (T-X9); Form 4 Q3: Major guest stories (not cameos) for each of your 31 characters, as the research finds them"
+   },
+   "seq": 2000
   },
   {
    "issueId": "uncanny-x-men-2024-19",
@@ -6600,6 +9735,52 @@
     "arc": "FTA||Uncanny X-Men v6"
    },
    "seq": 300
+  },
+  {
+   "issueId": "astonishing-x-men-infinity-comic-2024-33",
+   "series": "Astonishing X-Men Infinity Comic",
+   "vol": "2024",
+   "num": "33",
+   "title": "Astonishing X-Men Infinity Comic #33",
+   "era": "from-the-ashes",
+   "arc": "astonishing-x-men-infinity-comic",
+   "date": {
+    "cover": "2025-08",
+    "onsale": "2025-08-18",
+    "source": "Marvel Database, \"Astonishing X-Men Infinity Comic Vol 1 33\" (rev 11305230, fetched 2026-12-30): cover August 2025; Marvel Database, \"Astonishing X-Men Infinity Comic Vol 1 33\" (rev 11305230, fetched 2026-12-30): release date August 18, 2025; on sale 2025-08-18: one source (Marvel Database)"
+   },
+   "credits": {
+    "writers": [
+     "Tim Seeley"
+    ],
+    "artists": [
+     "Edoardo Audino"
+    ]
+   },
+   "seq": 2300
+  },
+  {
+   "issueId": "astonishing-x-men-infinity-comic-2024-34",
+   "series": "Astonishing X-Men Infinity Comic",
+   "vol": "2024",
+   "num": "34",
+   "title": "Astonishing X-Men Infinity Comic #34",
+   "era": "from-the-ashes",
+   "arc": "astonishing-x-men-infinity-comic",
+   "date": {
+    "cover": "2025-08",
+    "onsale": "2025-08-25",
+    "source": "Marvel Database, \"Astonishing X-Men Infinity Comic Vol 1 34\" (rev 11305232, fetched 2026-12-30): cover August 2025; Marvel Database, \"Astonishing X-Men Infinity Comic Vol 1 34\" (rev 11305232, fetched 2026-12-30): release date August 25, 2025; on sale 2025-08-25: one source (Marvel Database)"
+   },
+   "credits": {
+    "writers": [
+     "Tim Seeley"
+    ],
+    "artists": [
+     "Edoardo Audino"
+    ]
+   },
+   "seq": 2400
   },
   {
    "issueId": "uncanny-x-men-2024-20",
@@ -6738,7 +9919,57 @@
     "key": "FTA||X-Men (2024) #19",
     "arc": "FTA||X-Men v7"
    },
-   "seq": 300
+   "seq": 500
+  },
+  {
+   "issueId": "marvel-swimsuit-special-friends-foes-and-rivals-2025-1",
+   "series": "Marvel Swimsuit Special: Friends, Foes & Rivals",
+   "vol": "2025",
+   "num": "1",
+   "title": "Marvel Swimsuit Special: Friends, Foes & Rivals #1",
+   "era": "from-the-ashes",
+   "arc": "marvel-swimsuit-special-friends-foes-and-rivals",
+   "date": {
+    "cover": "2025-09",
+    "onsale": "2025-07-09",
+    "source": "Marvel Database, \"Marvel Swimsuit Special: Friends, Foes & Rivals Vol 1 1\" (rev 11321623, fetched 2026-12-30): cover September 2025; Marvel Database, \"Marvel Swimsuit Special: Friends, Foes & Rivals Vol 1 1\" (rev 11321623, fetched 2026-12-30): release date July 9, 2025; Grand Comics Database, \"Marvel Swimsuit Special: Friends, Foes & Rivals (2025 series) #1\" (https://www.comics.org/issue/2747630/, fetched 2026-12-30): on sale 2025-07-09; on sale 2025-07-09: both sources agree"
+   },
+   "credits": {
+    "writers": [
+     "Tim Seeley",
+     "Tony Fleecs"
+    ],
+    "artists": [
+     "Nick Bradshaw"
+    ]
+   },
+   "complete": {
+    "source": "John, 21 Dec: every issue from another hero's book added as an extra is Complete only (default S5-D2: a tagged Marvel-wide special is such a book) (T-X9); John, 26 Dec (Repeated events, rule 3): a tagged book X-Men lacks, with an X-Men member in a new story (repeated-events.json): Swimsuit Specials"
+   },
+   "seq": 1000
+  },
+  {
+   "issueId": "wolverines-and-deadpools-2025-1",
+   "series": "Wolverines & Deadpools",
+   "vol": "2025",
+   "num": "1",
+   "title": "Wolverines & Deadpools #1",
+   "era": "from-the-ashes",
+   "arc": "wolverines-and-deadpools-claws-and-mercs",
+   "date": {
+    "cover": "2025-09",
+    "onsale": "2025-07-02",
+    "source": "Marvel Database, \"Wolverines & Deadpools Vol 1 1\" (rev 11337186, fetched 2026-12-30): cover September 2025; Marvel Database, \"Wolverines & Deadpools Vol 1 1\" (rev 11337186, fetched 2026-12-30): release date July 2, 2025; Grand Comics Database, \"Wolverines & Deadpools (2025 series) #1\" (https://www.comics.org/issue/2752143/, fetched 2026-12-30): on sale 2025-07-02; on sale 2025-07-02: both sources agree"
+   },
+   "credits": {
+    "writers": [
+     "Cody Ziglar"
+    ],
+    "artists": [
+     "Rogê Antônio"
+    ]
+   },
+   "seq": 600
   },
   {
    "issueId": "uncanny-x-men-2024-21",
@@ -6798,7 +10029,174 @@
    "flags": [
     "SPECIAL_NUMBERING"
    ],
-   "seq": 1000
+   "seq": 1400
+  },
+  {
+   "issueId": "astonishing-avengers-infinity-comic-2025-29",
+   "series": "Astonishing Avengers Infinity Comic",
+   "vol": "2025",
+   "num": "29",
+   "title": "Astonishing Avengers Infinity Comic #29",
+   "era": "from-the-ashes",
+   "arc": "astonishing-avengers-infinity-comic-29-30",
+   "date": {
+    "cover": "2025-09",
+    "onsale": "2025-09-18",
+    "source": "Marvel Database, \"Astonishing Avengers Infinity Comic Vol 1 29\" (rev 11305039, fetched 2026-12-30): cover September 2025; Marvel Database, \"Astonishing Avengers Infinity Comic Vol 1 29\" (rev 11305039, fetched 2026-12-30): release date September 18, 2025; on sale 2025-09-18: one source (Marvel Database)"
+   },
+   "credits": {
+    "writers": [
+     "Steve Orlando"
+    ],
+    "artists": [
+     "Francesco Archidiacono"
+    ]
+   },
+   "complete": {
+    "source": "John, 21 Dec: every issue from another hero's book added as an extra is Complete only (T-X9); Form 4 Q3: Major guest stories (not cameos) for each of your 31 characters, as the research finds them"
+   },
+   "seq": 2300
+  },
+  {
+   "issueId": "astonishing-x-men-infinity-comic-2024-35",
+   "series": "Astonishing X-Men Infinity Comic",
+   "vol": "2024",
+   "num": "35",
+   "title": "Astonishing X-Men Infinity Comic #35",
+   "era": "from-the-ashes",
+   "arc": "astonishing-x-men-infinity-comic",
+   "date": {
+    "cover": "2025-09",
+    "onsale": "2025-09-01",
+    "source": "Marvel Database, \"Astonishing X-Men Infinity Comic Vol 1 35\" (rev 11305233, fetched 2026-12-30): cover September 2025; Marvel Database, \"Astonishing X-Men Infinity Comic Vol 1 35\" (rev 11305233, fetched 2026-12-30): release date September 1, 2025; on sale 2025-09-01: one source (Marvel Database)"
+   },
+   "credits": {
+    "writers": [
+     "Tim Seeley"
+    ],
+    "artists": [
+     "Edoardo Audino"
+    ]
+   },
+   "seq": 2100
+  },
+  {
+   "issueId": "spider-man-and-wolverine-2025-3",
+   "series": "Spider-Man & Wolverine",
+   "vol": "2025",
+   "num": "3",
+   "title": "Spider-Man & Wolverine #3",
+   "era": "from-the-ashes",
+   "arc": "spider-man-and-wolverine-the-janus-directory",
+   "date": {
+    "cover": "2025-09",
+    "onsale": "2025-07-30",
+    "source": "Marvel Database, \"Spider-Man & Wolverine Vol 1 3\" (rev 11328558, fetched 2026-12-30): cover September 2025; Marvel Database, \"Spider-Man & Wolverine Vol 1 3\" (rev 11328558, fetched 2026-12-30): release date July 30, 2025; Grand Comics Database, \"Spider-Man & Wolverine (2025 series) #3\" (https://www.comics.org/issue/2759525/, fetched 2026-12-30): on sale 2025-07-30; on sale 2025-07-30: both sources agree"
+   },
+   "credits": {
+    "writers": [
+     "Marc Guggenheim"
+    ],
+    "artists": [
+     "Kaare Andrews"
+    ]
+   },
+   "seq": 2000
+  },
+  {
+   "issueId": "astonishing-avengers-infinity-comic-2025-30",
+   "series": "Astonishing Avengers Infinity Comic",
+   "vol": "2025",
+   "num": "30",
+   "title": "Astonishing Avengers Infinity Comic #30",
+   "era": "from-the-ashes",
+   "arc": "astonishing-avengers-infinity-comic-29-30",
+   "date": {
+    "cover": "2025-09",
+    "onsale": "2025-09-25",
+    "source": "Marvel Database, \"Astonishing Avengers Infinity Comic Vol 1 30\" (rev 11305041, fetched 2026-12-30): cover September 2025; Marvel Database, \"Astonishing Avengers Infinity Comic Vol 1 30\" (rev 11305041, fetched 2026-12-30): release date September 25, 2025; on sale 2025-09-25: one source (Marvel Database)"
+   },
+   "credits": {
+    "writers": [
+     "Steve Orlando"
+    ],
+    "artists": [
+     "Francesco Archidiacono"
+    ]
+   },
+   "complete": {
+    "source": "John, 21 Dec: every issue from another hero's book added as an extra is Complete only (T-X9); Form 4 Q3: Major guest stories (not cameos) for each of your 31 characters, as the research finds them"
+   },
+   "seq": 2500
+  },
+  {
+   "issueId": "astonishing-x-men-infinity-comic-2024-36",
+   "series": "Astonishing X-Men Infinity Comic",
+   "vol": "2024",
+   "num": "36",
+   "title": "Astonishing X-Men Infinity Comic #36",
+   "era": "from-the-ashes",
+   "arc": "astonishing-x-men-infinity-comic",
+   "date": {
+    "cover": "2025-09",
+    "onsale": "2025-09-08",
+    "source": "Marvel Database, \"Astonishing X-Men Infinity Comic Vol 1 36\" (rev 11305234, fetched 2026-12-30): cover September 2025; Marvel Database, \"Astonishing X-Men Infinity Comic Vol 1 36\" (rev 11305234, fetched 2026-12-30): release date September 8, 2025; on sale 2025-09-08: one source (Marvel Database)"
+   },
+   "credits": {
+    "writers": [
+     "Tim Seeley"
+    ],
+    "artists": [
+     "Edoardo Audino"
+    ]
+   },
+   "seq": 2200
+  },
+  {
+   "issueId": "astonishing-x-men-infinity-comic-2024-37",
+   "series": "Astonishing X-Men Infinity Comic",
+   "vol": "2024",
+   "num": "37",
+   "title": "Astonishing X-Men Infinity Comic #37",
+   "era": "from-the-ashes",
+   "arc": "astonishing-x-men-infinity-comic",
+   "date": {
+    "cover": "2025-09",
+    "onsale": "2025-09-22",
+    "source": "Marvel Database, \"Astonishing X-Men Infinity Comic Vol 1 37\" (rev 11305235, fetched 2026-12-30): cover September 2025; Marvel Database, \"Astonishing X-Men Infinity Comic Vol 1 37\" (rev 11305235, fetched 2026-12-30): release date September 22, 2025; on sale 2025-09-22: one source (Marvel Database)"
+   },
+   "credits": {
+    "writers": [
+     "Tim Seeley"
+    ],
+    "artists": [
+     "Edoardo Audino"
+    ]
+   },
+   "seq": 2400
+  },
+  {
+   "issueId": "astonishing-x-men-infinity-comic-2024-38",
+   "series": "Astonishing X-Men Infinity Comic",
+   "vol": "2024",
+   "num": "38",
+   "title": "Astonishing X-Men Infinity Comic #38",
+   "era": "from-the-ashes",
+   "arc": "astonishing-x-men-infinity-comic",
+   "date": {
+    "cover": "2025-09",
+    "onsale": "2025-09-29",
+    "source": "Marvel Database, \"Astonishing X-Men Infinity Comic Vol 1 38\" (rev 11305236, fetched 2026-12-30): cover September 2025; Marvel Database, \"Astonishing X-Men Infinity Comic Vol 1 38\" (rev 11305236, fetched 2026-12-30): release date September 29, 2025; on sale 2025-09-29: one source (Marvel Database)"
+   },
+   "credits": {
+    "writers": [
+     "Tim Seeley"
+    ],
+    "artists": [
+     "Edoardo Audino"
+    ]
+   },
+   "seq": 2600
   }
  ]
 }

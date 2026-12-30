@@ -22337,6 +22337,567 @@
    "year": "2023"
   },
   {
+   "id": "amazing-spider-man-8-deaths-of-spider-man",
+   "name": "Amazing Spider-Man: 8 Deaths of Spider-Man",
+   "era": "from-the-ashes",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2025",
+   "blurb": "Cyttorak finds that being a hero has weakened the Juggernaut, but Cain Marko won't leave his friends, and Cyttorak, respecting that, empowers him to fight on."
+  },
+  {
+   "id": "astonishing-avengers-infinity-comic-1-2",
+   "name": "Astonishing Avengers Infinity Comic #1–2",
+   "era": "from-the-ashes",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2025",
+   "blurb": "A charity soccer game between the Avengers and their Emergency Response Squad is cut short by a mysterious obelisk on Staten Island."
+  },
+  {
+   "id": "astonishing-avengers-infinity-comic-29-30",
+   "name": "Astonishing Avengers Infinity Comic #29–30",
+   "era": "from-the-ashes",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2025"
+  },
+  {
+   "id": "astonishing-x-men-infinity-comic",
+   "name": "Astonishing X-Men Infinity Comic",
+   "era": "from-the-ashes",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SPIN-OFF",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2024"
+  },
+  {
+   "id": "avengers-17",
+   "name": "Avengers #17",
+   "era": "from-the-ashes",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2024"
+  },
+  {
+   "id": "the-casino-job",
+   "name": "The Casino Job",
+   "era": "from-the-ashes",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2025"
+  },
+  {
+   "id": "captain-america-from-the-ashes",
+   "name": "Captain America",
+   "era": "from-the-ashes",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2024"
+  },
+  {
+   "id": "concert-of-champions",
+   "name": "Concert of Champions",
+   "era": "from-the-ashes",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2025"
+  },
+  {
+   "id": "deadpool-team-up-from-the-ashes",
+   "name": "Deadpool Team-Up",
+   "era": "from-the-ashes",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SOLO",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2024"
+  },
+  {
+   "id": "dogpool-infinity-comic-from-the-ashes",
+   "name": "Dogpool Infinity Comic",
+   "era": "from-the-ashes",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SOLO",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2024"
+  },
+  {
+   "id": "dogpool-team-up-infinity-comic",
+   "name": "Dogpool Team-Up Infinity Comic",
+   "era": "from-the-ashes",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SOLO",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2024"
+  },
+  {
+   "id": "emma-frost-the-white-queen-all-hail-the-queen",
+   "name": "Emma Frost: The White Queen - All Hail the Queen",
+   "era": "claremont-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SOLO",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2025"
+  },
+  {
+   "id": "fantastic-four-by-ryan-north-fortune-favors-the-fantastic",
+   "name": "Fantastic Four by Ryan North: Fortune Favors the Fantastic",
+   "era": "from-the-ashes",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2024"
+  },
+  {
+   "id": "free-comic-book-day-2025-fantastic-four-x-men",
+   "name": "Free Comic Book Day 2025: Fantastic Four/X-Men",
+   "era": "from-the-ashes",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "MINI",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2025"
+  },
+  {
+   "id": "hellhunters",
+   "name": "Hellhunters",
+   "era": "from-the-ashes",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2025"
+  },
+  {
+   "id": "immortal-thor-the-end-of-all-songs",
+   "name": "Immortal Thor: The End of All Songs",
+   "era": "from-the-ashes",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2024"
+  },
+  {
+   "id": "incredible-hulk-soul-cages",
+   "name": "Incredible Hulk: Soul Cages",
+   "era": "from-the-ashes",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2024"
+  },
+  {
+   "id": "iron-fist-50th-anniversary-special",
+   "name": "Iron Fist 50th Anniversary Special",
+   "era": "from-the-ashes",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2024"
+  },
+  {
+   "id": "marvel-super-stories-amazing-adventures",
+   "name": "Marvel Super Stories Amazing Adventures",
+   "era": "from-the-ashes",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2024"
+  },
+  {
+   "id": "marvel-swimsuit-special-friends-foes-and-rivals",
+   "name": "Marvel Swimsuit Special: Friends, Foes & Rivals",
+   "era": "from-the-ashes",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2025"
+  },
+  {
+   "id": "miles-morales-spider-man-deadpool-pools-of-blood",
+   "name": "Miles Morales: Spider-Man/Deadpool - Pools of Blood",
+   "era": "from-the-ashes",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2025"
+  },
+  {
+   "id": "one-world-under-doom",
+   "name": "One World Under Doom",
+   "era": "from-the-ashes",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2025",
+   "blurb": "Doctor Doom tells the United Nations that every nation has sworn fealty to him, and Earth is now \"United Latveria\"."
+  },
+  {
+   "id": "pooluminati",
+   "name": "Pooluminati",
+   "era": "from-the-ashes",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2025"
+  },
+  {
+   "id": "sabretooth-the-dead-dont-talk",
+   "name": "Sabretooth: The Dead Don’t Talk",
+   "era": "from-the-ashes",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SOLO",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2025",
+   "blurb": "In an old New York tavern, Logan finds a photograph of Victor Creed among the city's early-1900s gangsters, known then as \"Mad Dog Murphy\"."
+  },
+  {
+   "id": "savage-wolverine-infinity-comic",
+   "name": "Savage Wolverine Infinity Comic",
+   "era": "from-the-ashes",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SOLO",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2024"
+  },
+  {
+   "id": "scarlet-witch-by-steve-orlando-queen-of-chaos",
+   "name": "Scarlet Witch by Steve Orlando: Queen of Chaos",
+   "era": "from-the-ashes",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2024"
+  },
+  {
+   "id": "scarlet-witch-by-steve-orlando-amaranth-rising",
+   "name": "Scarlet Witch by Steve Orlando: Amaranth Rising",
+   "era": "from-the-ashes",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2025"
+  },
+  {
+   "id": "spectacular-spider-men-elementary",
+   "name": "Spectacular Spider-Men: Elementary",
+   "era": "from-the-ashes",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2024",
+   "blurb": "The two Spider-Men face Hammerhead's robots, while Miles Warren helps the Arcadium's artificial intelligence take physical form."
+  },
+  {
+   "id": "haunted-from-the-ashes",
+   "name": "Haunted",
+   "era": "from-the-ashes",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2024"
+  },
+  {
+   "id": "spider-man-and-wolverine-the-janus-directory",
+   "name": "Spider-Man & Wolverine: The Janus Directory",
+   "era": "from-the-ashes",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "MINI",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2025",
+   "blurb": "In a HYDRA safe house in Berlin, the spy Bill Branscome tells Wolverine about the Janus Directory, a database naming every undercover agent."
+  },
+  {
+   "id": "storm-lifedream",
+   "name": "Storm: Lifedream",
+   "era": "from-the-ashes",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SOLO",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2025",
+   "blurb": "Beings who archive the multiverse choose Storm as the life to record, to inspire countless generations."
+  },
+  {
+   "id": "superior-avengers",
+   "name": "Superior Avengers",
+   "era": "from-the-ashes",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2025"
+  },
+  {
+   "id": "timeslide",
+   "name": "Timeslide",
+   "era": "from-the-ashes",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2025",
+   "blurb": "An older Tempus pulls Bishop out of a fight with Emplate and into the far future, to face the Children of the Vault's latest weapon with Cable."
+  },
+  {
+   "id": "venom-war-deadpool",
+   "name": "Venom War: Deadpool",
+   "era": "from-the-ashes",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SOLO",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2024"
+  },
+  {
+   "id": "venom-war-wolverine-deadpool",
+   "name": "Venom War: Wolverine/Deadpool",
+   "era": "from-the-ashes",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SOLO",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2024"
+  },
+  {
+   "id": "west-coast-avengers",
+   "name": "West Coast Avengers",
+   "era": "from-the-ashes",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2025"
+  },
+  {
+   "id": "wolverine-and-kitty-pryde",
+   "name": "Wolverine and Kitty Pryde",
+   "era": "claremont-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "MINI",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2025"
+  },
+  {
+   "id": "wolverine-blood-hunt",
+   "name": "Wolverine: Blood Hunt",
+   "era": "from-the-ashes",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SOLO",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2024"
+  },
+  {
+   "id": "wolverine-deep-cut",
+   "name": "Wolverine: Deep Cut",
+   "era": "claremont-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SOLO",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2024"
+  },
+  {
+   "id": "wolverines-and-deadpools-claws-and-mercs",
+   "name": "Wolverines & Deadpools: Claws & Mercs",
+   "era": "from-the-ashes",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "MINI",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2025"
+  },
+  {
+   "id": "x-men-blood-hunt-jubilee",
+   "name": "X-Men: Blood Hunt - Jubilee",
+   "era": "from-the-ashes",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SOLO",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2024"
+  },
+  {
+   "id": "x-men-blood-hunt-laura-kinney-the-wolverine",
+   "name": "X-Men: Blood Hunt - Laura Kinney the Wolverine",
+   "era": "from-the-ashes",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SOLO",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2024"
+  },
+  {
+   "id": "x-men-blood-hunt-magik",
+   "name": "X-Men: Blood Hunt - Magik",
+   "era": "from-the-ashes",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SOLO",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2024"
+  },
+  {
+   "id": "x-men-blood-hunt-psylocke",
+   "name": "X-Men: Blood Hunt - Psylocke",
+   "era": "from-the-ashes",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SOLO",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2024"
+  },
+  {
+   "id": "x-men-from-the-ashes-infinity-comic",
+   "name": "X-Men: From the Ashes Infinity Comic",
+   "era": "from-the-ashes",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SPIN-OFF",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2024",
+   "blurb": "In 1967, the young mutant Arkady Rossovich, driven to attack living things, kills a girl's dog; his friend Anastasia tells him he is no monster."
+  },
+  {
+   "id": "x-men-heir-of-apocalypse",
+   "name": "X-Men: Heir of Apocalypse",
+   "era": "from-the-ashes",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "MINI",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2024"
+  },
+  {
    "id": "secret-wars-1984-tie-ins",
    "name": "Secret Wars (1984): the tie-ins",
    "era": "claremont-era",
@@ -22884,6 +23445,6 @@
   }
  ],
  "maintenance": [
-  "Every cover month is cited from Marvel Database and every on-sale date from GCD and Marvel Database (the date most sources agree on; a tie goes to GCD)."
+  "Every cover month is cited from Marvel Database (a few, where its page contradicts itself, from GCD or the release date, each cited) and every on-sale date from GCD and Marvel Database: where they disagree, the one that falls 0-4 months before the cover month (John, 30 Dec); where both or neither do, Marvel.com, else GCD."
  ]
 }
