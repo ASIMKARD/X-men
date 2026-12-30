@@ -34,7 +34,51 @@ approved plan and John's answers are Research-Repo `sessions/2026-12-16-x-men-1/
     take a letter after the year) and #37 (the event masters after stage 8) on 29 Dec. T-X14's five files and every
     event file equal this repo's `main` byte for byte (checked 29 Dec).
 
-## Where it stands (29 Dec): stage 9, ResurrXion, built as v9; John's answers in; CI green; waiting for his merges
+## Where it stands (29 Dec): stage 10, the Krakoa era, built as v10 with John's issue audit, his answers and T-X15
+
+**Stage 10 adds the Krakoa era** (cover months October 2019 to July 2024), worked through on defaults and asked together
+at the end (John, 20 Dec). The research, scripts and reports are Research-Repo `sessions/2026-12-16-x-men-1` ("Stage 10").
+- **The build** (`af19a28842e7`, v10): 8,977 rows (8,875 checkable), 12 eras, 47 events, 2,028 creators.
+  - 499 rows added: the plan's 456 less Giant-Size X-Men: Tribute to Wein & Cockrum (a retelling, S10-D5), 43 by
+    Repeated events rule 3 (30 of them Marvel's Voices Infinity Comic issues), and X-Corp #3, an event chapter that
+    joins its run (S4-D7). X-Men Unlimited Infinity Comic's 142 issues are among them.
+  - 485 rows already here change by `seq` alone. No live id is lost but the one retired below, and no live title changes.
+  - Two lone one-shots of 2022 take T-X14's letter: Marvel's Voices: Community (2022A) and (2022B). Wolverine Annual
+    (2019) #1 and X-Men Annual (2023) #1 take their own volumes' titles.
+- **Stories set in the past** (John, 29 Dec; his 18 Dec rule): 38 rows read at their story time, each in its target's
+  era by a cited place, flagged `FB`; their dates and Publication order stay as published. X-Men Legends (2021) and
+  (2022), Gambit (2022), Wolverine: Madripoor Knights, Wolverine: Patch (before Wolverine #31, S10-D4), X-23: Deadly
+  Regenesis and X-Men: Marvels Snapshots. Storm (2023) has no source for its exact place: it stays at its date, listed.
+- **T-X15** (template PR #40; John: "A, with two conditions"): X-Men Legends' 18 rows are flagged `ANTHOLOGY`, so their
+  numbers are checked in Publication order, not Story order; they stay SPIN-OFF. `schema/dataset.schema.json`,
+  `tools/build.py`, `tools/verify_gate.py`, `test/suites/23-verify-gate.test.js` and `BUILD-NOTES.md` are the template
+  PR's files byte for byte (`BUILD-NOTES.md` also brings T-X11's and T-X14's paragraphs, missing here until now).
+- **The order rule:** four orders move, all in Sins of Sinister, each a cited place (4 sources agree, none disagrees).
+- **John's issue audit (29 Dec):** Giant-Size Astonishing X-Men #2 is a reprint of #1, so its row is removed and
+  `giant-size-astonishing-x-men-2008-2` is in `retiredIds`; the other 30 single-source issues cite their second sources
+  in `date.source` (27 match, 3 year or range only). No date changes.
+- **Event files:** Sins of Sinister, Secret Wars (Armor Wars #½'s second source), and five by `seq`; master copy
+  template PR #39 (updated, `f945fb7`).
+- **Gates** on `af19a28842e7`: `--check` fresh; harness 2225 (T-X15's two tests), 0 failed; the verify gate passes (26
+  warnings); the upgrade proof from v1 in Chromium, 53 checks, 0 failed; the layout suite (on a copy of this tree), 753 assertions, 0 failed, in 51 minutes.
+- **John's answers (29 Dec)** (Research-Repo `stage10-questions.md`): S10-D1 to S10-D5 "A", every default kept; T-X15 "A,
+  with two conditions". Merge: template #40 (T-X15) and #39 (event masters) with this repo's PR #9.
+
+## Stage 9 live as v9 (29 Dec, 10:51 UTC)
+
+**Stage 9 is merged and live as v9.** John merged X-Men PR #8 (https://github.com/ASIMKARD/X-men/pull/8) at 10:49 UTC on
+29 Dec, as `d174d16`, and template PR #38 (the stage 9 event masters, `d9e03f6`).
+- The merge's tree is exactly that of `21ab4c7`, the PR's last commit (CI passed twice on it, and twice on `718cdfb`, the
+  build: harness 2223 and layout 753, 0 failed).
+- `version-tag.yml` tagged it `v9` (build `6fbe886b8f6a`). `v1` stays at `663fe46`, John's rollback.
+- Every live file, by hash (Research-Repo `proofs/live-v9.json`): all 312 files GitHub Pages serves match their blob's
+  SHA-256; the two not served are the workflow files.
+- In Chromium the live page opens as v9, build `6fbe886b8f6a`; its worker controls the page, its only cache is
+  `x-men-6fbe886b8f6a`, and no script error is logged (`proofs/live-v9-page.json`).
+- **The template:** `main` at `d9e03f6`; every event file equals this repo's `main` byte for byte.
+- The branch `claude/x-men-code-1` restarted from `main` `d174d16` for stage 10.
+
+## Stage 9 (29 Dec): ResurrXion, built as v9 with John's answers; merged as v9
 
 **Stage 9 adds ResurrXion** (cover months June 2017 to September 2019), worked through on defaults and asked together at
 the end (John, 20 Dec). The research, scripts and reports are Research-Repo `sessions/2026-12-16-x-men-1` ("Stage 9").

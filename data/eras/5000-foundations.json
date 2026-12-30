@@ -4510,6 +4510,98 @@
     "source": "John, 21 Dec: every issue from another hero's book added as an extra is Complete only (T-X9); Form 3 Q4: Every other first appearance the research finds"
    },
    "seq": 200
+  },
+  {
+   "issueId": "x-men-legends-2022-1",
+   "series": "X-Men Legends",
+   "vol": "2022",
+   "num": "1",
+   "title": "X-Men Legends (2022) #1",
+   "era": "foundations",
+   "arc": "x-men-legends-2022-1-2",
+   "date": {
+    "cover": "2022-07",
+    "onsale": "2022-08-10",
+    "source": "Marvel Database, \"X-Men Legends Vol 2 1\" (rev 11338265, fetched 2026-12-29): cover July 2022; Marvel Database, \"X-Men Legends Vol 2 1\" (rev 11338265, fetched 2026-12-29): release date August 10, 2022; Grand Comics Database, \"X-Men Legends (2022 series) #1\" (https://www.comics.org/issue/2425719/, fetched 2026-12-29): on sale 2022-08-10; on sale 2022-08-10: both sources agree"
+   },
+   "credits": {
+    "writers": [
+     "Roy Thomas"
+    ],
+    "artists": [
+     "David Wachter"
+    ]
+   },
+   "place": {
+    "before": "giant-size-x-men-1975-1",
+    "source": "John, 29 Dec (his 18 Dec rule: \"Story order should always put them at story time and publication order to put them at cover time or publication time\"); Marvel Database, \"X-Men Legends Vol 2 1\" (rev 11338265, fetched 2026-12-29): its solicit, \"AN ALL-NEW TALE SET BEFORE GIANT-SIZE X-MEN #1\"; #2's solicit (rev 11338266), \"a missing link between Wolverine's appearance in HULK #182 and joining the X-Men in GIANT-SIZE X-MEN\""
+   },
+   "flags": [
+    "FB",
+    "ANTHOLOGY"
+   ],
+   "seq": 100
+  },
+  {
+   "issueId": "x-men-marvels-snapshots-2020-1",
+   "series": "X-Men: Marvels Snapshots",
+   "vol": "2020",
+   "num": "1",
+   "title": "X-Men: Marvels Snapshots #1",
+   "era": "foundations",
+   "arc": "x-men-marvels-snapshots",
+   "date": {
+    "cover": "2020-11",
+    "onsale": "2020-09-16",
+    "source": "Marvel Database, \"X-Men: Marvels Snapshots Vol 1 1\" (rev 11339355, fetched 2026-12-29): cover November 2020; Marvel Database, \"X-Men: Marvels Snapshots Vol 1 1\" (rev 11339355, fetched 2026-12-29): release date September 16, 2020; Grand Comics Database, \"X-Men: Marvels Snapshots (2020 series) #[nn]\" (https://www.comics.org/issue/2148487/, fetched 2026-12-29): on sale 2020-09-16; on sale 2020-09-16: both sources agree"
+   },
+   "credits": {
+    "writers": [
+     "Jay Edidin"
+    ],
+    "artists": [
+     "Tom Reilly"
+    ]
+   },
+   "place": {
+    "before": "x-men-1963-1",
+    "source": "John, 29 Dec (his 18 Dec rule: \"Story order should always put them at story time and publication order to put them at cover time or publication time\"); Marvel Database, \"X-Men: Marvels Snapshots Vol 1 1\" (rev 11339355, fetched 2026-12-29): its solicit, \"teenaged Scott Summers, witnessing the dawn of the Marvel Age from a Nebraska orphanage\": it reads before X-Men #1"
+   },
+   "flags": [
+    "FB"
+   ],
+   "seq": 100
+  },
+  {
+   "issueId": "x-men-legends-2022-2",
+   "series": "X-Men Legends",
+   "vol": "2022",
+   "num": "2",
+   "title": "X-Men Legends (2022) #2",
+   "era": "foundations",
+   "arc": "x-men-legends-2022-1-2",
+   "date": {
+    "cover": "2022-11",
+    "onsale": "2022-09-21",
+    "source": "Marvel Database, \"X-Men Legends Vol 2 2\" (rev 11338266, fetched 2026-12-29): cover November 2022; Marvel Database, \"X-Men Legends Vol 2 2\" (rev 11338266, fetched 2026-12-29): release date September 21, 2022; Grand Comics Database, \"X-Men Legends (2022 series) #2\" (https://www.comics.org/issue/2437726/, fetched 2026-12-29): on sale 2022-09-21; on sale 2022-09-21: both sources agree"
+   },
+   "credits": {
+    "writers": [
+     "Roy Thomas"
+    ],
+    "artists": [
+     "David Wachter"
+    ]
+   },
+   "place": {
+    "after": "x-men-legends-2022-1",
+    "source": "John, 29 Dec (his 18 Dec rule: \"Story order should always put them at story time and publication order to put them at cover time or publication time\"); the same story as X-Men Legends (2022) # 1, which it follows"
+   },
+   "flags": [
+    "FB",
+    "ANTHOLOGY"
+   ],
+   "seq": 100
   }
  ]
 }

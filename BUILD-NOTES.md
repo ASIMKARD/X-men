@@ -23,6 +23,10 @@ are in `schema/dataset.schema.json`.
 - `id` is the saved-progress key and never changes; `issueId` is the
   cross-tracker identity. A removed `id` fails the build until it is listed in
   `retiredIds`.
+- **Two volumes of one series that start in the same year** (T-X14): each takes one
+  letter after its year in the `issueId`, in volume order: `uncanny-avengers-2015a-1`
+  and `uncanny-avengers-2015b-1`. The row's `vol` is `2015a`, and its title says
+  "(2015A)". Any other volume keeps its plain year.
 - Sort keys (`RRRR·YYYYMM·NNN`) and the publication-order `altKey` are derived.
   Era ranks start at 5000, spaced 10; add an earlier era with a lower rank.
 - Every date names its source. "Cadence", "interpolated" or "assumed" is not a
@@ -837,6 +841,12 @@ spectrum order. Each re-colours the accent; a signature skin can let its whole l
     Without that, a #900 read between #12 and #13 failed #13.
   - A flashback (`FB`) reads at its story time by design, so the order shown leaves it out of the interleave check,
     as it does ALT rows. Its number is still checked: a flashback series read out of order still fails.
+- **An anthology read at its story times (T-X15; John, 29 Dec, from X-Men Code #1).** A row flagged `ANTHOLOGY`
+  belongs to a series whose issues are set at different times, each read at its own story time by a cited place
+  (X-Men Legends: one issue before X-Factor #43, the next after X-Men (1991) #39). In Story order its numbers can't
+  rise, so the build's number check and the order shown pass over it there, and check it in Publication order
+  (`altKey`) instead: a wrongly dated issue still fails ("numbering goes backwards in Publication order"). `ANTHOLOGY`
+  is a flag, not a type: the series keeps its own type, and its rows keep `FB` where they read before their release.
 - **One or two issues can't interleave (T-X10; John, 18 Dec).** `tools/verify.py` calls two series "blocked, not
   interleaved" when, inside the window they share, every issue of one reads after every issue of the other. A series
   with only one or two issues in that window (an event chapter from another line, read at its on-sale date) is called
@@ -845,6 +855,13 @@ spectrum order. Each re-colours the accent; a signature skin can let its whole l
   finding. It works the pairs out by `tools/verify.py`'s own steps, on the same rows in its order, so two pairs that give the
   same text are told apart. The order shown already skips such a pair by the same rule (fewer than 3 on a side).
   `tools/verify.py` itself is unchanged.
+- **Published apart is not read apart (T-X11; from X-Men Code #1).** The order shown calls two series "shown as
+  blocks" when, inside the window they share, they switch fewer than a quarter as often as the shorter has issues. A
+  tracker that carries one hero's years in a book, then another book's (X-Men: the Beast in Avengers (1963), 1975-81,
+  then the Defenders (1972), 1982-85), meets that with every row at its cover month. The gate puts the same rows in
+  cover-month order (a month's own order kept) and counts their switches there: when the order shown switches no less
+  often, the pair was published apart, and the finding is listed as a warning naming both counts (`not a failure
+  (T-X11: …)`). Rows moved into blocks against their dates (a cited place, an event's order) still fail.
 
 ## Testing
 
