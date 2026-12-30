@@ -34,7 +34,7 @@ approved plan and John's answers are Research-Repo `sessions/2026-12-16-x-men-1/
     take a letter after the year) and #37 (the event masters after stage 8) on 29 Dec. T-X14's five files and every
     event file equal this repo's `main` byte for byte (checked 29 Dec).
 
-## Where it stands (30 Dec): stage 11, From the Ashes, built as v11 with John's date fixes, new on-sale rule and answers
+## Where it stands (30 Dec): stage 11, From the Ashes, built as v11 with John's date fixes, new on-sale rule, answers and Rogue fix
 
 **Stage 11 adds From the Ashes** (cover months August 2024 to September 2025), worked through on defaults and asked
 together at the end (John, 20 Dec). The research, scripts and reports are Research-Repo `sessions/2026-12-16-x-men-1`
@@ -46,7 +46,7 @@ together at the end (John, 20 Dec). The research, scripts and reports are Resear
   month. It decides 22 of 556 disagreements; the 534 where both fit or neither does should go to Marvel.com, which
   refuses this session (403), so they keep GCD's date, as the old tie rule took it (default S11-D1). Every one of them
   names its reason in its citation.
-- **The build** (`1f94be45c51c`, v11): 9,129 rows (9,027 checkable), 12 eras, 47 events, 2,056 creators.
+- **The build** (`709249da1a76`, v11): 9,129 rows (9,027 checkable), 12 eras, 47 events, 2,056 creators.
   - 152 rows added: the plan's 151 and Marvel Swimsuit Special: Friends, Foes & Rivals (2025) by Repeated events rule 3.
   - 11 rows read at their story time, flagged FB: Wolverine and Kitty Pryde (after Kitty Pryde and Wolverine #6),
     Wolverine: Deep Cut (after Uncanny X-Men #246), Wolverine: Madripoor Knights #5 (after #4) and Emma Frost: The White
@@ -55,11 +55,16 @@ together at the end (John, 20 Dec). The research, scripts and reports are Resear
 - **The order rule:** 6 orders 4+ sources agree on, all X-Men's already.
 - **Event files:** 17, by citation text and `seq`, one accent; master copy template PR #41 (S4-D15). Template PR #39
   is merged (`a1f2c37`): every event file matched this repo's `main` before this stage.
-- **Gates** on `1f94be45c51c`: `--check` fresh; harness 2225, 0 failed; the verify gate passes (26 warnings); the upgrade
-  proof from v1 in Chromium, 53 checks, 0 failed; the layout suite (on a copy of this tree), 753 assertions, 0 failed, in 53 minutes.
+- **Gates** on `709249da1a76`: `--check` fresh; harness 2225, 0 failed; the verify gate passes (26 warnings); the upgrade
+  proof from v1 in Chromium, 53 checks, 0 failed; the layout suite (on a copy of this tree), 753 assertions, 0 failed, in 52 minutes.
 - **John's answers (30 Dec)** (Research-Repo `stage11-questions.md`): S11-D1 "A" (the ties keep GCD until Marvel.com);
   S11-D2 "A" (Hellfire Vigil under the Hellfire Gala tag); S11-D3 changed: the White Queen reads after Uncanny X-Men #152,
-  "so #151-152 is one story" (built first after #151). Merge: template #41 with this repo's PR #10.
+  "so #151-152 is one story" (built first after #151). Template #41 is merged.
+- **John's fix before the merge (30 Dec):** Rogue: The Savage Land (2025) #1-5, here since v1, now reads right after Uncanny
+  X-Men #269, the issue its Marvel Database note says it "takes place during" (his 18 Dec rule and S10-D3). Its five rows
+  sit in the Claremont era, flagged FB, and its arc moves with them; no id changes. The same check on every live row found
+  13 more set in the past by their notes; none is moved, and they're listed for John (Research-Repo
+  `past-set-scan-30dec.md`).
 
 ## Stage 10 live as v10 (30 Dec, 08:23 UTC)
 

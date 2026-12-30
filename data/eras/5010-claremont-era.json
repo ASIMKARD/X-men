@@ -31244,66 +31244,6 @@
    "seq": 100
   },
   {
-   "issueId": "emma-frost-the-white-queen-2025-1",
-   "series": "Emma Frost: The White Queen",
-   "vol": "2025",
-   "num": "1",
-   "title": "Emma Frost: The White Queen #1",
-   "era": "claremont-era",
-   "arc": "emma-frost-the-white-queen-all-hail-the-queen",
-   "date": {
-    "cover": "2025-08",
-    "onsale": "2025-06-18",
-    "source": "Marvel Database, \"Emma Frost: The White Queen Vol 1 1\" (rev 11313176, fetched 2026-12-30): cover August 2025; Marvel Database, \"Emma Frost: The White Queen Vol 1 1\" (rev 11313176, fetched 2026-12-30): release date June 18, 2025; Grand Comics Database, \"Emma Frost: The White Queen (2025 series) #1\" (https://www.comics.org/issue/2747732/, fetched 2026-12-30): on sale 2025-06-18; on sale 2025-06-18: both sources agree"
-   },
-   "credits": {
-    "writers": [
-     "Amy Chu"
-    ],
-    "artists": [
-     "Andrea Di Vito"
-    ]
-   },
-   "place": {
-    "after": "uncanny-x-men-1981-152",
-    "source": "John, 29 Dec (his 18 Dec rule: \"Story order should always put them at story time and publication order to put them at cover time or publication time\"), standing for the later stages; John, 30 Dec (S11-D3): \"Read Emma Frost: The White Queen (2025) #1-2 right after Uncanny X-Men #152, not #151. The swap starts in #151 and is resolved in #152 ... so #151-152 is one story\"; Marvel Database, \"Uncanny X-Men Vol 1 152\" (rev 11334171, fetched 2026-12-16): \"Storm and Emma frost switched bodies last issue\"; Marvel Database, \"Emma Frost: The White Queen Vol 1 1\" (rev 11313176, fetched 2026-12-30): \"It's also implied that this takes place after Emma Frost and Storm swap bodies in Uncanny X-Men Vol 1 151\", and the X-Men's roster and uniforms \"are consistent with what is seen from X-Men Vol 1 138 until Uncanny X-Men Vol 1 168\""
-   },
-   "flags": [
-    "FB"
-   ],
-   "seq": 100
-  },
-  {
-   "issueId": "wolverine-and-kitty-pryde-2025-1",
-   "series": "Wolverine and Kitty Pryde",
-   "vol": "2025",
-   "num": "1",
-   "title": "Wolverine and Kitty Pryde #1",
-   "era": "claremont-era",
-   "arc": "wolverine-and-kitty-pryde",
-   "date": {
-    "cover": "2025-06",
-    "onsale": "2025-04-30",
-    "source": "Marvel Database, \"Wolverine and Kitty Pryde Vol 1 1\" (rev 11336914, fetched 2026-12-30): cover June 2025; Marvel Database, \"Wolverine and Kitty Pryde Vol 1 1\" (rev 11336914, fetched 2026-12-30): release date April 30, 2025; Grand Comics Database, \"Wolverine and Kitty Pryde (2025 series) #1\" (https://www.comics.org/issue/2729786/, fetched 2026-12-30): on sale 2025-04-30; on sale 2025-04-30: both sources agree"
-   },
-   "credits": {
-    "writers": [
-     "Chris Claremont"
-    ],
-    "artists": [
-     "Damian Couceiro"
-    ]
-   },
-   "place": {
-    "after": "kitty-pryde-and-wolverine-1984-6",
-    "source": "John, 29 Dec (his 18 Dec rule: \"Story order should always put them at story time and publication order to put them at cover time or publication time\"), standing for the later stages; Marvel Database, \"Wolverine and Kitty Pryde Vol 1 1\" (rev 11336914, fetched 2026-12-30): \"Per an editor's note on the credits page, this miniseries happens between Kitty Pryde and Wolverine Vol 1 6 and Uncanny X-Men Vol 1 192\"; its solicit, \"set in the aftermath of Chris Claremont's legendary KITTY PRYDE & WOLVERINE limited series\""
-   },
-   "flags": [
-    "FB"
-   ],
-   "seq": 100
-  },
-  {
    "issueId": "wolverine-deep-cut-2024-1",
    "series": "Wolverine: Deep Cut",
    "vol": "2024",
@@ -31364,6 +31304,331 @@
    "seq": 100
   },
   {
+   "issueId": "wolverine-deep-cut-2024-2",
+   "series": "Wolverine: Deep Cut",
+   "vol": "2024",
+   "num": "2",
+   "title": "Wolverine: Deep Cut #2",
+   "era": "claremont-era",
+   "arc": "wolverine-deep-cut",
+   "date": {
+    "cover": "2024-10",
+    "onsale": "2024-08-07",
+    "source": "Marvel Database, \"Wolverine: Deep Cut Vol 1 2\" (rev 11336992, fetched 2026-12-30): cover October 2024; Marvel Database, \"Wolverine: Deep Cut Vol 1 2\" (rev 11336992, fetched 2026-12-30): release date August 7, 2024; Grand Comics Database, \"Wolverine: Deep Cut (2024 series) #2\" (https://www.comics.org/issue/2650139/, fetched 2026-12-30): on sale 2024-08-07; on sale 2024-08-07: both sources agree"
+   },
+   "credits": {
+    "writers": [
+     "Chris Claremont"
+    ],
+    "artists": [
+     "Edgar Salazar"
+    ]
+   },
+   "place": {
+    "after": "wolverine-deep-cut-2024-1",
+    "source": "John, 29 Dec (his 18 Dec rule: \"Story order should always put them at story time and publication order to put them at cover time or publication time\"), standing for the later stages; the same story as Wolverine: Deep Cut #1, which it follows"
+   },
+   "flags": [
+    "FB"
+   ],
+   "seq": 100
+  },
+  {
+   "issueId": "wolverine-deep-cut-2024-3",
+   "series": "Wolverine: Deep Cut",
+   "vol": "2024",
+   "num": "3",
+   "title": "Wolverine: Deep Cut #3",
+   "era": "claremont-era",
+   "arc": "wolverine-deep-cut",
+   "date": {
+    "cover": "2024-11",
+    "onsale": "2024-09-18",
+    "source": "Marvel Database, \"Wolverine: Deep Cut Vol 1 3\" (rev 11336993, fetched 2026-12-30): cover November 2024; Marvel Database, \"Wolverine: Deep Cut Vol 1 3\" (rev 11336993, fetched 2026-12-30): release date September 18, 2024; Grand Comics Database, \"Wolverine: Deep Cut (2024 series) #3\" (https://www.comics.org/issue/2658311/, fetched 2026-12-30): on sale 2024-09-18; on sale 2024-09-18: both sources agree"
+   },
+   "credits": {
+    "writers": [
+     "Chris Claremont"
+    ],
+    "artists": [
+     "Edgar Salazar"
+    ]
+   },
+   "place": {
+    "after": "wolverine-deep-cut-2024-2",
+    "source": "John, 29 Dec (his 18 Dec rule: \"Story order should always put them at story time and publication order to put them at cover time or publication time\"), standing for the later stages; the same story as Wolverine: Deep Cut #2, which it follows"
+   },
+   "flags": [
+    "FB"
+   ],
+   "seq": 100
+  },
+  {
+   "issueId": "wolverine-deep-cut-2024-4",
+   "series": "Wolverine: Deep Cut",
+   "vol": "2024",
+   "num": "4",
+   "title": "Wolverine: Deep Cut #4",
+   "era": "claremont-era",
+   "arc": "wolverine-deep-cut",
+   "date": {
+    "cover": "2024-12",
+    "onsale": "2024-10-02",
+    "source": "Marvel Database, \"Wolverine: Deep Cut Vol 1 4\" (rev 11336994, fetched 2026-12-30): cover December 2024; Marvel Database, \"Wolverine: Deep Cut Vol 1 4\" (rev 11336994, fetched 2026-12-30): release date October 2, 2024; Grand Comics Database, \"Wolverine: Deep Cut (2024 series) #4\" (https://www.comics.org/issue/2662237/, fetched 2026-12-30): on sale 2024-10-02; on sale 2024-10-02: both sources agree"
+   },
+   "credits": {
+    "writers": [
+     "Chris Claremont"
+    ],
+    "artists": [
+     "Edgar Salazar"
+    ]
+   },
+   "place": {
+    "after": "wolverine-deep-cut-2024-3",
+    "source": "John, 29 Dec (his 18 Dec rule: \"Story order should always put them at story time and publication order to put them at cover time or publication time\"), standing for the later stages; the same story as Wolverine: Deep Cut #3, which it follows"
+   },
+   "flags": [
+    "FB"
+   ],
+   "seq": 100
+  },
+  {
+   "issueId": "rogue-the-savage-land-2025-1",
+   "series": "Rogue: The Savage Land",
+   "vol": "2025",
+   "num": "1",
+   "title": "Rogue: The Savage Land #1",
+   "era": "claremont-era",
+   "arc": "heroes-never-come-home-so-alive",
+   "date": {
+    "cover": "2025-03",
+    "onsale": "2025-01-15",
+    "source": "Marvel Database, \"Rogue: The Savage Land Vol 1 1\" (rev 11326480, fetched 2026-12-18): cover March 2025; Marvel Database, \"Rogue: The Savage Land Vol 1 1\" (rev 11326480, fetched 2026-12-18): release date January 15, 2025; Grand Comics Database, \"Rogue: The Savage Land (2025 series) #1\" (https://www.comics.org/issue/2702007/, fetched 2026-12-17): on sale 2025-01-15; on sale 2025-01-15: both sources agree"
+   },
+   "credits": {
+    "writers": [
+     "Tim Seeley"
+    ],
+    "artists": [
+     "Zulema Lavina"
+    ]
+   },
+   "flags": [
+    "SKIP",
+    "FB"
+   ],
+   "legacy": {
+    "key": "FTA||From the Ashes minis and solos (bundle) Dazzler + Mystique + Sentinels + Psylocke + Magik + Rogue: Savage Land + Laura Kinney: Wolverine + Hellverine + Cable: Love and Chrome + Weapon X-Men",
+    "arc": "FTA||FtA minis and solos"
+   },
+   "place": {
+    "after": "uncanny-x-men-1981-269",
+    "source": "John, 29 Dec (his 18 Dec rule: \"Story order should always put them at story time and publication order to put them at cover time or publication time\"), standing for the later stages; John, 30 Dec: \"Rogue: The Savage Land (2025) #1-5 sits at 2025, but Marvel Database's note on #1 says it 'takes place during Uncanny X-Men Vol 1 269'. Under my 18 Dec rule and S10-D3 (a story set during an issue reads right after it), read #1-5 right after Uncanny X-Men #269\"; Marvel Database, \"Rogue: The Savage Land Vol 1 1\" (rev 11326480, fetched 2026-12-18): \"This issue recaps the events of Uncanny X-Men Vol 1 247 and takes place during Uncanny X-Men Vol 1 269\""
+   },
+   "seq": 100
+  },
+  {
+   "issueId": "rogue-the-savage-land-2025-2",
+   "series": "Rogue: The Savage Land",
+   "vol": "2025",
+   "num": "2",
+   "title": "Rogue: The Savage Land #2",
+   "era": "claremont-era",
+   "arc": "heroes-never-come-home-so-alive",
+   "date": {
+    "cover": "2025-04",
+    "onsale": "2025-02-26",
+    "source": "Marvel Database, \"Rogue: The Savage Land Vol 1 2\" (rev 11326481, fetched 2026-12-18): cover April 2025; Marvel Database, \"Rogue: The Savage Land Vol 1 2\" (rev 11326481, fetched 2026-12-18): release date February 26, 2025; Grand Comics Database, \"Rogue: The Savage Land (2025 series) #2\" (https://www.comics.org/issue/2714289/, fetched 2026-12-17): on sale 2025-02-26; on sale 2025-02-26: both sources agree"
+   },
+   "credits": {
+    "writers": [
+     "Tim Seeley"
+    ],
+    "artists": [
+     "Zulema Lavina"
+    ]
+   },
+   "flags": [
+    "SKIP",
+    "FB"
+   ],
+   "legacy": {
+    "key": "FTA||From the Ashes minis and solos (bundle) Dazzler + Mystique + Sentinels + Psylocke + Magik + Rogue: Savage Land + Laura Kinney: Wolverine + Hellverine + Cable: Love and Chrome + Weapon X-Men",
+    "arc": "FTA||FtA minis and solos"
+   },
+   "place": {
+    "after": "rogue-the-savage-land-2025-1",
+    "source": "John, 29 Dec (his 18 Dec rule: \"Story order should always put them at story time and publication order to put them at cover time or publication time\"), standing for the later stages; the same story as Rogue: The Savage Land #1, which it follows (John, 30 Dec: \"read #1-5 right after Uncanny X-Men #269\")"
+   },
+   "seq": 100
+  },
+  {
+   "issueId": "rogue-the-savage-land-2025-3",
+   "series": "Rogue: The Savage Land",
+   "vol": "2025",
+   "num": "3",
+   "title": "Rogue: The Savage Land #3",
+   "era": "claremont-era",
+   "arc": "heroes-never-come-home-so-alive",
+   "date": {
+    "cover": "2025-05",
+    "onsale": "2025-03-26",
+    "source": "Marvel Database, \"Rogue: The Savage Land Vol 1 3\" (rev 11363494, fetched 2026-12-18): cover May 2025; Marvel Database, \"Rogue: The Savage Land Vol 1 3\" (rev 11363494, fetched 2026-12-18): release date March 26, 2025; Grand Comics Database, \"Rogue: The Savage Land (2025 series) #3\" (https://www.comics.org/issue/2720896/, fetched 2026-12-17): on sale 2025-03-26; on sale 2025-03-26: both sources agree"
+   },
+   "credits": {
+    "writers": [
+     "Tim Seeley"
+    ],
+    "artists": [
+     "Zulema Lavina"
+    ]
+   },
+   "flags": [
+    "SKIP",
+    "FB"
+   ],
+   "legacy": {
+    "key": "FTA||From the Ashes minis and solos (bundle) Dazzler + Mystique + Sentinels + Psylocke + Magik + Rogue: Savage Land + Laura Kinney: Wolverine + Hellverine + Cable: Love and Chrome + Weapon X-Men",
+    "arc": "FTA||FtA minis and solos"
+   },
+   "place": {
+    "after": "rogue-the-savage-land-2025-2",
+    "source": "John, 29 Dec (his 18 Dec rule: \"Story order should always put them at story time and publication order to put them at cover time or publication time\"), standing for the later stages; the same story as Rogue: The Savage Land #2, which it follows (John, 30 Dec: \"read #1-5 right after Uncanny X-Men #269\")"
+   },
+   "seq": 100
+  },
+  {
+   "issueId": "rogue-the-savage-land-2025-4",
+   "series": "Rogue: The Savage Land",
+   "vol": "2025",
+   "num": "4",
+   "title": "Rogue: The Savage Land #4",
+   "era": "claremont-era",
+   "arc": "heroes-never-come-home-so-alive",
+   "date": {
+    "cover": "2025-06",
+    "onsale": "2025-04-30",
+    "source": "Marvel Database, \"Rogue: The Savage Land Vol 1 4\" (rev 11326483, fetched 2026-12-18): cover June 2025; Marvel Database, \"Rogue: The Savage Land Vol 1 4\" (rev 11326483, fetched 2026-12-18): release date April 30, 2025; Grand Comics Database, \"Rogue: The Savage Land (2025 series) #4\" (https://www.comics.org/issue/2730022/, fetched 2026-12-17): on sale 2025-04-30; on sale 2025-04-30: both sources agree"
+   },
+   "credits": {
+    "writers": [
+     "Tim Seeley"
+    ],
+    "artists": [
+     "Von Randal"
+    ]
+   },
+   "flags": [
+    "SKIP",
+    "FB"
+   ],
+   "legacy": {
+    "key": "FTA||From the Ashes minis and solos (bundle) Dazzler + Mystique + Sentinels + Psylocke + Magik + Rogue: Savage Land + Laura Kinney: Wolverine + Hellverine + Cable: Love and Chrome + Weapon X-Men",
+    "arc": "FTA||FtA minis and solos"
+   },
+   "place": {
+    "after": "rogue-the-savage-land-2025-3",
+    "source": "John, 29 Dec (his 18 Dec rule: \"Story order should always put them at story time and publication order to put them at cover time or publication time\"), standing for the later stages; the same story as Rogue: The Savage Land #3, which it follows (John, 30 Dec: \"read #1-5 right after Uncanny X-Men #269\")"
+   },
+   "seq": 100
+  },
+  {
+   "issueId": "rogue-the-savage-land-2025-5",
+   "series": "Rogue: The Savage Land",
+   "vol": "2025",
+   "num": "5",
+   "title": "Rogue: The Savage Land #5",
+   "era": "claremont-era",
+   "arc": "heroes-never-come-home-so-alive",
+   "date": {
+    "cover": "2025-07",
+    "onsale": "2025-05-28",
+    "source": "Marvel Database, \"Rogue: The Savage Land Vol 1 5\" (rev 11326484, fetched 2026-12-18): cover July 2025; Marvel Database, \"Rogue: The Savage Land Vol 1 5\" (rev 11326484, fetched 2026-12-18): release date May 28, 2025; Grand Comics Database, \"Rogue: The Savage Land (2025 series) #5\" (https://www.comics.org/issue/2741305/, fetched 2026-12-17): on sale 2025-05-28; on sale 2025-05-28: both sources agree"
+   },
+   "credits": {
+    "writers": [
+     "Tim Seeley"
+    ],
+    "artists": [
+     "Zulema Lavina"
+    ]
+   },
+   "flags": [
+    "SKIP",
+    "FB"
+   ],
+   "legacy": {
+    "key": "FTA||From the Ashes minis and solos (bundle) Dazzler + Mystique + Sentinels + Psylocke + Magik + Rogue: Savage Land + Laura Kinney: Wolverine + Hellverine + Cable: Love and Chrome + Weapon X-Men",
+    "arc": "FTA||FtA minis and solos"
+   },
+   "place": {
+    "after": "rogue-the-savage-land-2025-4",
+    "source": "John, 29 Dec (his 18 Dec rule: \"Story order should always put them at story time and publication order to put them at cover time or publication time\"), standing for the later stages; the same story as Rogue: The Savage Land #4, which it follows (John, 30 Dec: \"read #1-5 right after Uncanny X-Men #269\")"
+   },
+   "seq": 100
+  },
+  {
+   "issueId": "emma-frost-the-white-queen-2025-1",
+   "series": "Emma Frost: The White Queen",
+   "vol": "2025",
+   "num": "1",
+   "title": "Emma Frost: The White Queen #1",
+   "era": "claremont-era",
+   "arc": "emma-frost-the-white-queen-all-hail-the-queen",
+   "date": {
+    "cover": "2025-08",
+    "onsale": "2025-06-18",
+    "source": "Marvel Database, \"Emma Frost: The White Queen Vol 1 1\" (rev 11313176, fetched 2026-12-30): cover August 2025; Marvel Database, \"Emma Frost: The White Queen Vol 1 1\" (rev 11313176, fetched 2026-12-30): release date June 18, 2025; Grand Comics Database, \"Emma Frost: The White Queen (2025 series) #1\" (https://www.comics.org/issue/2747732/, fetched 2026-12-30): on sale 2025-06-18; on sale 2025-06-18: both sources agree"
+   },
+   "credits": {
+    "writers": [
+     "Amy Chu"
+    ],
+    "artists": [
+     "Andrea Di Vito"
+    ]
+   },
+   "place": {
+    "after": "uncanny-x-men-1981-152",
+    "source": "John, 29 Dec (his 18 Dec rule: \"Story order should always put them at story time and publication order to put them at cover time or publication time\"), standing for the later stages; John, 30 Dec (S11-D3): \"Read Emma Frost: The White Queen (2025) #1-2 right after Uncanny X-Men #152, not #151. The swap starts in #151 and is resolved in #152 ... so #151-152 is one story\"; Marvel Database, \"Uncanny X-Men Vol 1 152\" (rev 11334171, fetched 2026-12-16): \"Storm and Emma frost switched bodies last issue\"; Marvel Database, \"Emma Frost: The White Queen Vol 1 1\" (rev 11313176, fetched 2026-12-30): \"It's also implied that this takes place after Emma Frost and Storm swap bodies in Uncanny X-Men Vol 1 151\", and the X-Men's roster and uniforms \"are consistent with what is seen from X-Men Vol 1 138 until Uncanny X-Men Vol 1 168\""
+   },
+   "flags": [
+    "FB"
+   ],
+   "seq": 100
+  },
+  {
+   "issueId": "wolverine-and-kitty-pryde-2025-1",
+   "series": "Wolverine and Kitty Pryde",
+   "vol": "2025",
+   "num": "1",
+   "title": "Wolverine and Kitty Pryde #1",
+   "era": "claremont-era",
+   "arc": "wolverine-and-kitty-pryde",
+   "date": {
+    "cover": "2025-06",
+    "onsale": "2025-04-30",
+    "source": "Marvel Database, \"Wolverine and Kitty Pryde Vol 1 1\" (rev 11336914, fetched 2026-12-30): cover June 2025; Marvel Database, \"Wolverine and Kitty Pryde Vol 1 1\" (rev 11336914, fetched 2026-12-30): release date April 30, 2025; Grand Comics Database, \"Wolverine and Kitty Pryde (2025 series) #1\" (https://www.comics.org/issue/2729786/, fetched 2026-12-30): on sale 2025-04-30; on sale 2025-04-30: both sources agree"
+   },
+   "credits": {
+    "writers": [
+     "Chris Claremont"
+    ],
+    "artists": [
+     "Damian Couceiro"
+    ]
+   },
+   "place": {
+    "after": "kitty-pryde-and-wolverine-1984-6",
+    "source": "John, 29 Dec (his 18 Dec rule: \"Story order should always put them at story time and publication order to put them at cover time or publication time\"), standing for the later stages; Marvel Database, \"Wolverine and Kitty Pryde Vol 1 1\" (rev 11336914, fetched 2026-12-30): \"Per an editor's note on the credits page, this miniseries happens between Kitty Pryde and Wolverine Vol 1 6 and Uncanny X-Men Vol 1 192\"; its solicit, \"set in the aftermath of Chris Claremont's legendary KITTY PRYDE & WOLVERINE limited series\""
+   },
+   "flags": [
+    "FB"
+   ],
+   "seq": 200
+  },
+  {
    "issueId": "emma-frost-the-white-queen-2025-2",
    "series": "Emma Frost: The White Queen",
    "vol": "2025",
@@ -31421,37 +31686,7 @@
    "flags": [
     "FB"
    ],
-   "seq": 100
-  },
-  {
-   "issueId": "wolverine-deep-cut-2024-2",
-   "series": "Wolverine: Deep Cut",
-   "vol": "2024",
-   "num": "2",
-   "title": "Wolverine: Deep Cut #2",
-   "era": "claremont-era",
-   "arc": "wolverine-deep-cut",
-   "date": {
-    "cover": "2024-10",
-    "onsale": "2024-08-07",
-    "source": "Marvel Database, \"Wolverine: Deep Cut Vol 1 2\" (rev 11336992, fetched 2026-12-30): cover October 2024; Marvel Database, \"Wolverine: Deep Cut Vol 1 2\" (rev 11336992, fetched 2026-12-30): release date August 7, 2024; Grand Comics Database, \"Wolverine: Deep Cut (2024 series) #2\" (https://www.comics.org/issue/2650139/, fetched 2026-12-30): on sale 2024-08-07; on sale 2024-08-07: both sources agree"
-   },
-   "credits": {
-    "writers": [
-     "Chris Claremont"
-    ],
-    "artists": [
-     "Edgar Salazar"
-    ]
-   },
-   "place": {
-    "after": "wolverine-deep-cut-2024-1",
-    "source": "John, 29 Dec (his 18 Dec rule: \"Story order should always put them at story time and publication order to put them at cover time or publication time\"), standing for the later stages; the same story as Wolverine: Deep Cut #1, which it follows"
-   },
-   "flags": [
-    "FB"
-   ],
-   "seq": 100
+   "seq": 200
   },
   {
    "issueId": "wolverine-and-kitty-pryde-2025-3",
@@ -31484,36 +31719,6 @@
    "seq": 200
   },
   {
-   "issueId": "wolverine-deep-cut-2024-3",
-   "series": "Wolverine: Deep Cut",
-   "vol": "2024",
-   "num": "3",
-   "title": "Wolverine: Deep Cut #3",
-   "era": "claremont-era",
-   "arc": "wolverine-deep-cut",
-   "date": {
-    "cover": "2024-11",
-    "onsale": "2024-09-18",
-    "source": "Marvel Database, \"Wolverine: Deep Cut Vol 1 3\" (rev 11336993, fetched 2026-12-30): cover November 2024; Marvel Database, \"Wolverine: Deep Cut Vol 1 3\" (rev 11336993, fetched 2026-12-30): release date September 18, 2024; Grand Comics Database, \"Wolverine: Deep Cut (2024 series) #3\" (https://www.comics.org/issue/2658311/, fetched 2026-12-30): on sale 2024-09-18; on sale 2024-09-18: both sources agree"
-   },
-   "credits": {
-    "writers": [
-     "Chris Claremont"
-    ],
-    "artists": [
-     "Edgar Salazar"
-    ]
-   },
-   "place": {
-    "after": "wolverine-deep-cut-2024-2",
-    "source": "John, 29 Dec (his 18 Dec rule: \"Story order should always put them at story time and publication order to put them at cover time or publication time\"), standing for the later stages; the same story as Wolverine: Deep Cut #2, which it follows"
-   },
-   "flags": [
-    "FB"
-   ],
-   "seq": 100
-  },
-  {
    "issueId": "wolverine-and-kitty-pryde-2025-4",
    "series": "Wolverine and Kitty Pryde",
    "vol": "2025",
@@ -31537,36 +31742,6 @@
    "place": {
     "after": "wolverine-and-kitty-pryde-2025-3",
     "source": "John, 29 Dec (his 18 Dec rule: \"Story order should always put them at story time and publication order to put them at cover time or publication time\"), standing for the later stages; the same story as Wolverine and Kitty Pryde #3, which it follows"
-   },
-   "flags": [
-    "FB"
-   ],
-   "seq": 100
-  },
-  {
-   "issueId": "wolverine-deep-cut-2024-4",
-   "series": "Wolverine: Deep Cut",
-   "vol": "2024",
-   "num": "4",
-   "title": "Wolverine: Deep Cut #4",
-   "era": "claremont-era",
-   "arc": "wolverine-deep-cut",
-   "date": {
-    "cover": "2024-12",
-    "onsale": "2024-10-02",
-    "source": "Marvel Database, \"Wolverine: Deep Cut Vol 1 4\" (rev 11336994, fetched 2026-12-30): cover December 2024; Marvel Database, \"Wolverine: Deep Cut Vol 1 4\" (rev 11336994, fetched 2026-12-30): release date October 2, 2024; Grand Comics Database, \"Wolverine: Deep Cut (2024 series) #4\" (https://www.comics.org/issue/2662237/, fetched 2026-12-30): on sale 2024-10-02; on sale 2024-10-02: both sources agree"
-   },
-   "credits": {
-    "writers": [
-     "Chris Claremont"
-    ],
-    "artists": [
-     "Edgar Salazar"
-    ]
-   },
-   "place": {
-    "after": "wolverine-deep-cut-2024-3",
-    "source": "John, 29 Dec (his 18 Dec rule: \"Story order should always put them at story time and publication order to put them at cover time or publication time\"), standing for the later stages; the same story as Wolverine: Deep Cut #3, which it follows"
    },
    "flags": [
     "FB"

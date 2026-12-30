@@ -949,7 +949,7 @@
     "key": "FTA||From the Ashes minis and solos (bundle) Dazzler + Mystique + Sentinels + Psylocke + Magik + Rogue: Savage Land + Laura Kinney: Wolverine + Hellverine + Cable: Love and Chrome + Weapon X-Men",
     "arc": "FTA||FtA minis and solos"
    },
-   "seq": 1300
+   "seq": 1400
   },
   {
    "issueId": "sentinels-2024-1",
@@ -1069,7 +1069,7 @@
     "key": "FTA||From the Ashes minis and solos (bundle) Dazzler + Mystique + Sentinels + Psylocke + Magik + Rogue: Savage Land + Laura Kinney: Wolverine + Hellverine + Cable: Love and Chrome + Weapon X-Men",
     "arc": "FTA||FtA minis and solos"
    },
-   "seq": 500
+   "seq": 600
   },
   {
    "issueId": "sentinels-2024-5",
@@ -1099,7 +1099,7 @@
     "key": "FTA||From the Ashes minis and solos (bundle) Dazzler + Mystique + Sentinels + Psylocke + Magik + Rogue: Savage Land + Laura Kinney: Wolverine + Hellverine + Cable: Love and Chrome + Weapon X-Men",
     "arc": "FTA||FtA minis and solos"
    },
-   "seq": 2300
+   "seq": 2400
   },
   {
    "issueId": "psylocke-2024-1",
@@ -1219,7 +1219,7 @@
     "key": "FTA||From the Ashes minis and solos (bundle) Dazzler + Mystique + Sentinels + Psylocke + Magik + Rogue: Savage Land + Laura Kinney: Wolverine + Hellverine + Cable: Love and Chrome + Weapon X-Men",
     "arc": "FTA||FtA minis and solos"
    },
-   "seq": 500
+   "seq": 600
   },
   {
    "issueId": "psylocke-2024-5",
@@ -1250,7 +1250,7 @@
     "key": "FTA||From the Ashes minis and solos (bundle) Dazzler + Mystique + Sentinels + Psylocke + Magik + Rogue: Savage Land + Laura Kinney: Wolverine + Hellverine + Cable: Love and Chrome + Weapon X-Men",
     "arc": "FTA||FtA minis and solos"
    },
-   "seq": 1500
+   "seq": 1600
   },
   {
    "issueId": "psylocke-2024-6",
@@ -1281,7 +1281,7 @@
     "key": "FTA||From the Ashes minis and solos (bundle) Dazzler + Mystique + Sentinels + Psylocke + Magik + Rogue: Savage Land + Laura Kinney: Wolverine + Hellverine + Cable: Love and Chrome + Weapon X-Men",
     "arc": "FTA||FtA minis and solos"
    },
-   "seq": 200
+   "seq": 300
   },
   {
    "issueId": "psylocke-2024-7",
@@ -1312,7 +1312,7 @@
     "key": "FTA||From the Ashes minis and solos (bundle) Dazzler + Mystique + Sentinels + Psylocke + Magik + Rogue: Savage Land + Laura Kinney: Wolverine + Hellverine + Cable: Love and Chrome + Weapon X-Men",
     "arc": "FTA||FtA minis and solos"
    },
-   "seq": 300
+   "seq": 400
   },
   {
    "issueId": "psylocke-2024-8",
@@ -1432,7 +1432,7 @@
     "key": "FTA||From the Ashes minis and solos (bundle) Dazzler + Mystique + Sentinels + Psylocke + Magik + Rogue: Savage Land + Laura Kinney: Wolverine + Hellverine + Cable: Love and Chrome + Weapon X-Men",
     "arc": "FTA||FtA minis and solos"
    },
-   "seq": 600
+   "seq": 700
   },
   {
    "issueId": "magik-2025-2",
@@ -1462,7 +1462,7 @@
     "key": "FTA||From the Ashes minis and solos (bundle) Dazzler + Mystique + Sentinels + Psylocke + Magik + Rogue: Savage Land + Laura Kinney: Wolverine + Hellverine + Cable: Love and Chrome + Weapon X-Men",
     "arc": "FTA||FtA minis and solos"
    },
-   "seq": 600
+   "seq": 700
   },
   {
    "issueId": "magik-2025-3",
@@ -1492,7 +1492,7 @@
     "key": "FTA||From the Ashes minis and solos (bundle) Dazzler + Mystique + Sentinels + Psylocke + Magik + Rogue: Savage Land + Laura Kinney: Wolverine + Hellverine + Cable: Love and Chrome + Weapon X-Men",
     "arc": "FTA||FtA minis and solos"
    },
-   "seq": 1600
+   "seq": 1700
   },
   {
    "issueId": "magik-2025-4",
@@ -1522,7 +1522,7 @@
     "key": "FTA||From the Ashes minis and solos (bundle) Dazzler + Mystique + Sentinels + Psylocke + Magik + Rogue: Savage Land + Laura Kinney: Wolverine + Hellverine + Cable: Love and Chrome + Weapon X-Men",
     "arc": "FTA||FtA minis and solos"
    },
-   "seq": 1600
+   "seq": 1700
   },
   {
    "issueId": "magik-2025-5",
@@ -1552,7 +1552,7 @@
     "key": "FTA||From the Ashes minis and solos (bundle) Dazzler + Mystique + Sentinels + Psylocke + Magik + Rogue: Savage Land + Laura Kinney: Wolverine + Hellverine + Cable: Love and Chrome + Weapon X-Men",
     "arc": "FTA||FtA minis and solos"
    },
-   "seq": 1600
+   "seq": 1700
   },
   {
    "issueId": "magik-2025-6",
@@ -1706,156 +1706,6 @@
    "seq": 600
   },
   {
-   "issueId": "rogue-the-savage-land-2025-1",
-   "series": "Rogue: The Savage Land",
-   "vol": "2025",
-   "num": "1",
-   "title": "Rogue: The Savage Land #1",
-   "era": "from-the-ashes",
-   "arc": "heroes-never-come-home-so-alive",
-   "date": {
-    "cover": "2025-03",
-    "onsale": "2025-01-15",
-    "source": "Marvel Database, \"Rogue: The Savage Land Vol 1 1\" (rev 11326480, fetched 2026-12-18): cover March 2025; Marvel Database, \"Rogue: The Savage Land Vol 1 1\" (rev 11326480, fetched 2026-12-18): release date January 15, 2025; Grand Comics Database, \"Rogue: The Savage Land (2025 series) #1\" (https://www.comics.org/issue/2702007/, fetched 2026-12-17): on sale 2025-01-15; on sale 2025-01-15: both sources agree"
-   },
-   "credits": {
-    "writers": [
-     "Tim Seeley"
-    ],
-    "artists": [
-     "Zulema Lavina"
-    ]
-   },
-   "flags": [
-    "SKIP"
-   ],
-   "legacy": {
-    "key": "FTA||From the Ashes minis and solos (bundle) Dazzler + Mystique + Sentinels + Psylocke + Magik + Rogue: Savage Land + Laura Kinney: Wolverine + Hellverine + Cable: Love and Chrome + Weapon X-Men",
-    "arc": "FTA||FtA minis and solos"
-   },
-   "seq": 1000
-  },
-  {
-   "issueId": "rogue-the-savage-land-2025-2",
-   "series": "Rogue: The Savage Land",
-   "vol": "2025",
-   "num": "2",
-   "title": "Rogue: The Savage Land #2",
-   "era": "from-the-ashes",
-   "arc": "heroes-never-come-home-so-alive",
-   "date": {
-    "cover": "2025-04",
-    "onsale": "2025-02-26",
-    "source": "Marvel Database, \"Rogue: The Savage Land Vol 1 2\" (rev 11326481, fetched 2026-12-18): cover April 2025; Marvel Database, \"Rogue: The Savage Land Vol 1 2\" (rev 11326481, fetched 2026-12-18): release date February 26, 2025; Grand Comics Database, \"Rogue: The Savage Land (2025 series) #2\" (https://www.comics.org/issue/2714289/, fetched 2026-12-17): on sale 2025-02-26; on sale 2025-02-26: both sources agree"
-   },
-   "credits": {
-    "writers": [
-     "Tim Seeley"
-    ],
-    "artists": [
-     "Zulema Lavina"
-    ]
-   },
-   "flags": [
-    "SKIP"
-   ],
-   "legacy": {
-    "key": "FTA||From the Ashes minis and solos (bundle) Dazzler + Mystique + Sentinels + Psylocke + Magik + Rogue: Savage Land + Laura Kinney: Wolverine + Hellverine + Cable: Love and Chrome + Weapon X-Men",
-    "arc": "FTA||FtA minis and solos"
-   },
-   "seq": 2400
-  },
-  {
-   "issueId": "rogue-the-savage-land-2025-3",
-   "series": "Rogue: The Savage Land",
-   "vol": "2025",
-   "num": "3",
-   "title": "Rogue: The Savage Land #3",
-   "era": "from-the-ashes",
-   "arc": "heroes-never-come-home-so-alive",
-   "date": {
-    "cover": "2025-05",
-    "onsale": "2025-03-26",
-    "source": "Marvel Database, \"Rogue: The Savage Land Vol 1 3\" (rev 11363494, fetched 2026-12-18): cover May 2025; Marvel Database, \"Rogue: The Savage Land Vol 1 3\" (rev 11363494, fetched 2026-12-18): release date March 26, 2025; Grand Comics Database, \"Rogue: The Savage Land (2025 series) #3\" (https://www.comics.org/issue/2720896/, fetched 2026-12-17): on sale 2025-03-26; on sale 2025-03-26: both sources agree"
-   },
-   "credits": {
-    "writers": [
-     "Tim Seeley"
-    ],
-    "artists": [
-     "Zulema Lavina"
-    ]
-   },
-   "flags": [
-    "SKIP"
-   ],
-   "legacy": {
-    "key": "FTA||From the Ashes minis and solos (bundle) Dazzler + Mystique + Sentinels + Psylocke + Magik + Rogue: Savage Land + Laura Kinney: Wolverine + Hellverine + Cable: Love and Chrome + Weapon X-Men",
-    "arc": "FTA||FtA minis and solos"
-   },
-   "seq": 2200
-  },
-  {
-   "issueId": "rogue-the-savage-land-2025-4",
-   "series": "Rogue: The Savage Land",
-   "vol": "2025",
-   "num": "4",
-   "title": "Rogue: The Savage Land #4",
-   "era": "from-the-ashes",
-   "arc": "heroes-never-come-home-so-alive",
-   "date": {
-    "cover": "2025-06",
-    "onsale": "2025-04-30",
-    "source": "Marvel Database, \"Rogue: The Savage Land Vol 1 4\" (rev 11326483, fetched 2026-12-18): cover June 2025; Marvel Database, \"Rogue: The Savage Land Vol 1 4\" (rev 11326483, fetched 2026-12-18): release date April 30, 2025; Grand Comics Database, \"Rogue: The Savage Land (2025 series) #4\" (https://www.comics.org/issue/2730022/, fetched 2026-12-17): on sale 2025-04-30; on sale 2025-04-30: both sources agree"
-   },
-   "credits": {
-    "writers": [
-     "Tim Seeley"
-    ],
-    "artists": [
-     "Von Randal"
-    ]
-   },
-   "flags": [
-    "SKIP"
-   ],
-   "legacy": {
-    "key": "FTA||From the Ashes minis and solos (bundle) Dazzler + Mystique + Sentinels + Psylocke + Magik + Rogue: Savage Land + Laura Kinney: Wolverine + Hellverine + Cable: Love and Chrome + Weapon X-Men",
-    "arc": "FTA||FtA minis and solos"
-   },
-   "seq": 2200
-  },
-  {
-   "issueId": "rogue-the-savage-land-2025-5",
-   "series": "Rogue: The Savage Land",
-   "vol": "2025",
-   "num": "5",
-   "title": "Rogue: The Savage Land #5",
-   "era": "from-the-ashes",
-   "arc": "heroes-never-come-home-so-alive",
-   "date": {
-    "cover": "2025-07",
-    "onsale": "2025-05-28",
-    "source": "Marvel Database, \"Rogue: The Savage Land Vol 1 5\" (rev 11326484, fetched 2026-12-18): cover July 2025; Marvel Database, \"Rogue: The Savage Land Vol 1 5\" (rev 11326484, fetched 2026-12-18): release date May 28, 2025; Grand Comics Database, \"Rogue: The Savage Land (2025 series) #5\" (https://www.comics.org/issue/2741305/, fetched 2026-12-17): on sale 2025-05-28; on sale 2025-05-28: both sources agree"
-   },
-   "credits": {
-    "writers": [
-     "Tim Seeley"
-    ],
-    "artists": [
-     "Zulema Lavina"
-    ]
-   },
-   "flags": [
-    "SKIP"
-   ],
-   "legacy": {
-    "key": "FTA||From the Ashes minis and solos (bundle) Dazzler + Mystique + Sentinels + Psylocke + Magik + Rogue: Savage Land + Laura Kinney: Wolverine + Hellverine + Cable: Love and Chrome + Weapon X-Men",
-    "arc": "FTA||FtA minis and solos"
-   },
-   "seq": 1700
-  },
-  {
    "issueId": "laura-kinney-wolverine-2025-1",
    "series": "Laura Kinney: Wolverine",
    "vol": "2025",
@@ -1943,7 +1793,7 @@
     "key": "FTA||From the Ashes minis and solos (bundle) Dazzler + Mystique + Sentinels + Psylocke + Magik + Rogue: Savage Land + Laura Kinney: Wolverine + Hellverine + Cable: Love and Chrome + Weapon X-Men",
     "arc": "FTA||FtA minis and solos"
    },
-   "seq": 1400
+   "seq": 1500
   },
   {
    "issueId": "laura-kinney-wolverine-2025-4",
@@ -2003,7 +1853,7 @@
     "key": "FTA||From the Ashes minis and solos (bundle) Dazzler + Mystique + Sentinels + Psylocke + Magik + Rogue: Savage Land + Laura Kinney: Wolverine + Hellverine + Cable: Love and Chrome + Weapon X-Men",
     "arc": "FTA||FtA minis and solos"
    },
-   "seq": 800
+   "seq": 900
   },
   {
    "issueId": "laura-kinney-wolverine-2025-6",
@@ -2033,7 +1883,7 @@
     "key": "FTA||From the Ashes minis and solos (bundle) Dazzler + Mystique + Sentinels + Psylocke + Magik + Rogue: Savage Land + Laura Kinney: Wolverine + Hellverine + Cable: Love and Chrome + Weapon X-Men",
     "arc": "FTA||FtA minis and solos"
    },
-   "seq": 400
+   "seq": 500
   },
   {
    "issueId": "laura-kinney-wolverine-2025-7",
@@ -2363,7 +2213,7 @@
     "key": "FTA||From the Ashes minis and solos (bundle) Dazzler + Mystique + Sentinels + Psylocke + Magik + Rogue: Savage Land + Laura Kinney: Wolverine + Hellverine + Cable: Love and Chrome + Weapon X-Men",
     "arc": "FTA||FtA minis and solos"
    },
-   "seq": 100
+   "seq": 200
   },
   {
    "issueId": "hellverine-2025-4",
@@ -2393,7 +2243,7 @@
     "key": "FTA||From the Ashes minis and solos (bundle) Dazzler + Mystique + Sentinels + Psylocke + Magik + Rogue: Savage Land + Laura Kinney: Wolverine + Hellverine + Cable: Love and Chrome + Weapon X-Men",
     "arc": "FTA||FtA minis and solos"
    },
-   "seq": 700
+   "seq": 800
   },
   {
    "issueId": "hellverine-2025-5",
@@ -2423,7 +2273,7 @@
     "key": "FTA||From the Ashes minis and solos (bundle) Dazzler + Mystique + Sentinels + Psylocke + Magik + Rogue: Savage Land + Laura Kinney: Wolverine + Hellverine + Cable: Love and Chrome + Weapon X-Men",
     "arc": "FTA||FtA minis and solos"
    },
-   "seq": 300
+   "seq": 400
   },
   {
    "issueId": "hellverine-2025-6",
@@ -2453,7 +2303,7 @@
     "key": "FTA||From the Ashes minis and solos (bundle) Dazzler + Mystique + Sentinels + Psylocke + Magik + Rogue: Savage Land + Laura Kinney: Wolverine + Hellverine + Cable: Love and Chrome + Weapon X-Men",
     "arc": "FTA||FtA minis and solos"
    },
-   "seq": 800
+   "seq": 900
   },
   {
    "issueId": "hellverine-2025-7",
@@ -2603,7 +2453,7 @@
     "key": "FTA||From the Ashes minis and solos (bundle) Dazzler + Mystique + Sentinels + Psylocke + Magik + Rogue: Savage Land + Laura Kinney: Wolverine + Hellverine + Cable: Love and Chrome + Weapon X-Men",
     "arc": "FTA||FtA minis and solos"
    },
-   "seq": 100
+   "seq": 200
   },
   {
    "issueId": "cable-love-and-chrome-2025-2",
@@ -2633,7 +2483,7 @@
     "key": "FTA||From the Ashes minis and solos (bundle) Dazzler + Mystique + Sentinels + Psylocke + Magik + Rogue: Savage Land + Laura Kinney: Wolverine + Hellverine + Cable: Love and Chrome + Weapon X-Men",
     "arc": "FTA||FtA minis and solos"
    },
-   "seq": 700
+   "seq": 800
   },
   {
    "issueId": "cable-love-and-chrome-2025-3",
@@ -2663,7 +2513,7 @@
     "key": "FTA||From the Ashes minis and solos (bundle) Dazzler + Mystique + Sentinels + Psylocke + Magik + Rogue: Savage Land + Laura Kinney: Wolverine + Hellverine + Cable: Love and Chrome + Weapon X-Men",
     "arc": "FTA||FtA minis and solos"
    },
-   "seq": 1700
+   "seq": 1800
   },
   {
    "issueId": "cable-love-and-chrome-2025-4",
@@ -2693,7 +2543,7 @@
     "key": "FTA||From the Ashes minis and solos (bundle) Dazzler + Mystique + Sentinels + Psylocke + Magik + Rogue: Savage Land + Laura Kinney: Wolverine + Hellverine + Cable: Love and Chrome + Weapon X-Men",
     "arc": "FTA||FtA minis and solos"
    },
-   "seq": 1200
+   "seq": 1300
   },
   {
    "issueId": "cable-love-and-chrome-2025-5",
@@ -2753,7 +2603,7 @@
     "key": "FTA||From the Ashes minis and solos (bundle) Dazzler + Mystique + Sentinels + Psylocke + Magik + Rogue: Savage Land + Laura Kinney: Wolverine + Hellverine + Cable: Love and Chrome + Weapon X-Men",
     "arc": "FTA||FtA minis and solos"
    },
-   "seq": 1500
+   "seq": 1600
   },
   {
    "issueId": "weapon-x-men-2025-2",
@@ -2843,7 +2693,7 @@
     "key": "FTA||From the Ashes minis and solos (bundle) Dazzler + Mystique + Sentinels + Psylocke + Magik + Rogue: Savage Land + Laura Kinney: Wolverine + Hellverine + Cable: Love and Chrome + Weapon X-Men",
     "arc": "FTA||FtA minis and solos"
    },
-   "seq": 1300
+   "seq": 1400
   },
   {
    "issueId": "weapon-x-men-2025-5",
@@ -3676,7 +3526,7 @@
     "key": "FTA||Uncanny X-Men (2024) #8",
     "arc": "FTA||Raid on Graymalkin"
    },
-   "seq": 700
+   "seq": 800
   },
   {
    "issueId": "storm-2024-3",
@@ -3930,7 +3780,7 @@
     "key": "FTA||Deadpool/Wolverine (bundle) Deadpool/Wolverine (2025) + WWIII",
     "arc": "FTA||Deadpool/Wolverine"
    },
-   "seq": 200
+   "seq": 300
   },
   {
    "issueId": "deadpool-wolverine-2025-2",
@@ -3960,7 +3810,7 @@
     "key": "FTA||Deadpool/Wolverine (bundle) Deadpool/Wolverine (2025) + WWIII",
     "arc": "FTA||Deadpool/Wolverine"
    },
-   "seq": 800
+   "seq": 900
   },
   {
    "issueId": "deadpool-wolverine-2025-3",
@@ -3990,7 +3840,7 @@
     "key": "FTA||Deadpool/Wolverine (bundle) Deadpool/Wolverine (2025) + WWIII",
     "arc": "FTA||Deadpool/Wolverine"
    },
-   "seq": 1800
+   "seq": 1900
   },
   {
    "issueId": "deadpool-wolverine-2025-4",
@@ -4020,7 +3870,7 @@
     "key": "FTA||Deadpool/Wolverine (bundle) Deadpool/Wolverine (2025) + WWIII",
     "arc": "FTA||Deadpool/Wolverine"
    },
-   "seq": 1700
+   "seq": 1800
   },
   {
    "issueId": "deadpool-wolverine-2025-5",
@@ -5149,7 +4999,7 @@
     "key": "FTA||Wolverine (2024) #5",
     "arc": "FTA||Wolverine v8"
    },
-   "seq": 800
+   "seq": 900
   },
   {
    "issueId": "immortal-thor-2023-13",
@@ -5454,7 +5304,7 @@
     "key": "FTA||X-Factor (2024) #6",
     "arc": "FTA||X-Factor v5"
    },
-   "seq": 300
+   "seq": 400
   },
   {
    "issueId": "marvel-super-stories-amazing-adventures-2024-1",
@@ -5651,7 +5501,7 @@
     "key": "FTA||NYX #7",
     "arc": "FTA||NYX v2"
    },
-   "seq": 900
+   "seq": 1000
   },
   {
    "issueId": "scarlet-witch-2024-3",
@@ -5802,7 +5652,7 @@
     "key": "FTA||X-Force (2024) #7",
     "arc": "FTA||X-Force v7"
    },
-   "seq": 400
+   "seq": 500
   },
   {
    "issueId": "scarlet-witch-2024-5",
@@ -6234,7 +6084,7 @@
     "key": "FTA||Phoenix #8",
     "arc": "FTA||Phoenix"
    },
-   "seq": 100
+   "seq": 200
   },
   {
    "issueId": "x-men-from-the-ashes-infinity-comic-2024-21",
@@ -6499,7 +6349,7 @@
     "key": "FTA||X-Men (2024) #11",
     "arc": "FTA||X-Men v7"
    },
-   "seq": 900
+   "seq": 1000
   },
   {
    "issueId": "storm-2024-5",
@@ -6526,7 +6376,7 @@
     "key": "FTA||Storm (2024) #5",
     "arc": "FTA||Storm solo"
    },
-   "seq": 1600
+   "seq": 1700
   },
   {
    "id": "gap-storm-2024-6-gap-note",
@@ -6540,7 +6390,7 @@
    "date": {
     "cover": "2025-04"
    },
-   "seq": 1650
+   "seq": 1750
   },
   {
    "issueId": "exceptional-x-men-2024-6",
@@ -6567,7 +6417,7 @@
     "key": "FTA||Exceptional X-Men #6",
     "arc": "FTA||Exceptional X-Men"
    },
-   "seq": 1700
+   "seq": 1800
   },
   {
    "id": "gap-exceptional-x-men-7-gap-note",
@@ -6581,7 +6431,7 @@
    "date": {
     "cover": "2025-04"
    },
-   "seq": 1750
+   "seq": 1850
   },
   {
    "issueId": "wolverine-2024-6",
@@ -6608,7 +6458,7 @@
     "key": "FTA||Wolverine (2024) #6",
     "arc": "FTA||Wolverine v8"
    },
-   "seq": 200
+   "seq": 300
   },
   {
    "issueId": "x-factor-2024-7",
@@ -6638,7 +6488,7 @@
     "key": "FTA||X-Factor (2024) #7",
     "arc": "FTA||X-Factor v5"
    },
-   "seq": 1800
+   "seq": 1900
   },
   {
    "id": "gap-x-factor-2024-8-gap-note",
@@ -6652,7 +6502,7 @@
    "date": {
     "cover": "2025-04"
    },
-   "seq": 1850
+   "seq": 1950
   },
   {
    "issueId": "nyx-2024-8",
@@ -6680,7 +6530,7 @@
     "key": "FTA||NYX #8",
     "arc": "FTA||NYX v2"
    },
-   "seq": 1900
+   "seq": 2000
   },
   {
    "id": "gap-nyx-9-gap-note",
@@ -6694,7 +6544,7 @@
    "date": {
     "cover": "2025-04"
    },
-   "seq": 1950
+   "seq": 2050
   },
   {
    "issueId": "x-force-2024-8",
@@ -6724,7 +6574,7 @@
     "key": "FTA||X-Force (2024) #8",
     "arc": "FTA||X-Force v7"
    },
-   "seq": 2000
+   "seq": 2100
   },
   {
    "id": "gap-x-force-2024-9-gap-note",
@@ -6738,7 +6588,7 @@
    "date": {
     "cover": "2025-04"
    },
-   "seq": 2050
+   "seq": 2150
   },
   {
    "issueId": "deadpool-2024-9",
@@ -6888,7 +6738,7 @@
     "key": "FTA||Phoenix #9",
     "arc": "FTA||Phoenix"
    },
-   "seq": 800
+   "seq": 900
   },
   {
    "issueId": "astonishing-x-men-infinity-comic-2024-11",
@@ -6961,7 +6811,7 @@
     "key": "FTA||Uncanny X-Men (2024) #10",
     "arc": "FTA||Uncanny X-Men v6"
    },
-   "seq": 2100
+   "seq": 2200
   },
   {
    "issueId": "scarlet-witch-2024-8",
@@ -6998,7 +6848,7 @@
    "date": {
     "cover": "2025-04"
    },
-   "seq": 2150
+   "seq": 2250
   },
   {
    "issueId": "x-men-2024-12",
@@ -7067,7 +6917,7 @@
     "key": "FTA||Uncanny X-Men (2024) #11",
     "arc": "FTA||X-Manhunt"
    },
-   "seq": 200
+   "seq": 300
   },
   {
    "issueId": "nyx-2024-9",
@@ -7095,7 +6945,7 @@
     "key": "FTA||NYX #9",
     "arc": "FTA||X-Manhunt"
    },
-   "seq": 300
+   "seq": 400
   },
   {
    "issueId": "storm-2024-6",
@@ -7122,7 +6972,7 @@
     "key": "FTA||Storm (2024) #6",
     "arc": "FTA||X-Manhunt"
    },
-   "seq": 400
+   "seq": 500
   },
   {
    "issueId": "x-men-2024-13",
@@ -7149,7 +6999,7 @@
     "key": "FTA||X-Men (2024) #13",
     "arc": "FTA||X-Manhunt"
    },
-   "seq": 900
+   "seq": 1000
   },
   {
    "issueId": "x-factor-2024-8",
@@ -7176,7 +7026,7 @@
     "key": "FTA||X-Factor (2024) #8",
     "arc": "FTA||X-Manhunt"
    },
-   "seq": 1000
+   "seq": 1100
   },
   {
    "issueId": "x-force-2024-9",
@@ -7203,7 +7053,7 @@
     "key": "FTA||X-Force (2024) #9",
     "arc": "FTA||X-Manhunt"
    },
-   "seq": 1900
+   "seq": 2000
   },
   {
    "issueId": "exceptional-x-men-2024-7",
@@ -7231,7 +7081,7 @@
     "key": "FTA||Exceptional X-Men #7",
     "arc": "FTA||X-Manhunt"
    },
-   "seq": 2000
+   "seq": 2100
   },
   {
    "issueId": "x-manhunt-omega-2025-1",
@@ -7289,7 +7139,7 @@
     "key": "FTA||Wolverine (2024) #7",
     "arc": "FTA||Wolverine v8"
    },
-   "seq": 500
+   "seq": 600
   },
   {
    "issueId": "deadpool-2024-10",
@@ -7441,7 +7291,7 @@
     "key": "FTA||Phoenix #10",
     "arc": "FTA||Phoenix"
    },
-   "seq": 900
+   "seq": 1000
   },
   {
    "issueId": "astonishing-x-men-infinity-comic-2024-15",
@@ -7514,7 +7364,7 @@
     "key": "FTA||Storm (2024) #7",
     "arc": "FTA||Storm solo"
    },
-   "seq": 1000
+   "seq": 1100
   },
   {
    "issueId": "avengers-2023-23",
@@ -7540,7 +7390,7 @@
    "complete": {
     "source": "John, 21 Dec: every issue from another hero's book added as an extra is Complete only (T-X9); Form 4 Q3: Major guest stories (not cameos) for each of your 31 characters, as the research finds them"
    },
-   "seq": 300
+   "seq": 400
   },
   {
    "issueId": "scarlet-witch-2024-9",
@@ -7563,7 +7413,7 @@
      "Jacopo Camagni"
     ]
    },
-   "seq": 400
+   "seq": 500
   },
   {
    "issueId": "exceptional-x-men-2024-8",
@@ -7590,7 +7440,7 @@
     "key": "FTA||Exceptional X-Men #8",
     "arc": "FTA||Exceptional X-Men"
    },
-   "seq": 1300
+   "seq": 1400
   },
   {
    "issueId": "wolverine-2024-8",
@@ -7619,7 +7469,7 @@
     "key": "FTA||Wolverine (2024) #8",
     "arc": "FTA||Wolverine v8"
    },
-   "seq": 1400
+   "seq": 1500
   },
   {
    "issueId": "x-factor-2024-9",
@@ -7649,7 +7499,7 @@
     "key": "FTA||X-Factor (2024) #9",
     "arc": "FTA||X-Factor v5"
    },
-   "seq": 1500
+   "seq": 1600
   },
   {
    "issueId": "nyx-2024-10",
@@ -7709,7 +7559,7 @@
     "key": "FTA||X-Force (2024) #10",
     "arc": "FTA||X-Force v7"
    },
-   "seq": 1800
+   "seq": 1900
   },
   {
    "issueId": "deadpool-2024-11",
@@ -7736,7 +7586,7 @@
     "key": "FTA||Deadpool (2024) #11",
     "arc": "FTA||Deadpool (2024): Cody Ziglar"
    },
-   "seq": 1000
+   "seq": 1100
   },
   {
    "issueId": "amazing-spider-man-2022-68-deaths",
@@ -7785,7 +7635,7 @@
      "Rob Liefeld"
     ]
    },
-   "seq": 1100
+   "seq": 1200
   },
   {
    "issueId": "astonishing-x-men-infinity-comic-2024-17",
@@ -7834,7 +7684,7 @@
    "complete": {
     "source": "John, 21 Dec: every issue from another hero's book added as an extra is Complete only (T-X9); Form 4 Q3: Major guest stories (not cameos) for each of your 31 characters, as the research finds them"
    },
-   "seq": 2200
+   "seq": 2300
   },
   {
    "issueId": "one-world-under-doom-2025-1",
@@ -7860,7 +7710,7 @@
    "complete": {
     "source": "John, 21 Dec: every issue from another hero's book added as an extra is Complete only (T-X9); Form 4 Q3: Major guest stories (not cameos) for each of your 31 characters, as the research finds them"
    },
-   "seq": 1200
+   "seq": 1300
   },
   {
    "issueId": "phoenix-2024-11",
@@ -7887,7 +7737,7 @@
     "key": "FTA||Phoenix #11",
     "arc": "FTA||Phoenix"
    },
-   "seq": 900
+   "seq": 1000
   },
   {
    "issueId": "astonishing-x-men-infinity-comic-2024-18",
@@ -8007,7 +7857,7 @@
      "Russell Dauterman"
     ]
    },
-   "seq": 600
+   "seq": 700
   },
   {
    "issueId": "x-men-2024-14",
@@ -8034,7 +7884,7 @@
     "key": "FTA||X-Men (2024) #14",
     "arc": "FTA||X-Men v7"
    },
-   "seq": 400
+   "seq": 500
   },
   {
    "issueId": "giant-size-x-men-2025-1",
@@ -8093,7 +7943,7 @@
     "key": "FTA||Storm (2024) #8",
     "arc": "FTA||Storm solo"
    },
-   "seq": 500
+   "seq": 600
   },
   {
    "issueId": "exceptional-x-men-2024-9",
@@ -8120,7 +7970,7 @@
     "key": "FTA||Exceptional X-Men #9",
     "arc": "FTA||Exceptional X-Men"
    },
-   "seq": 1400
+   "seq": 1500
   },
   {
    "issueId": "wolverine-2024-9",
@@ -8147,7 +7997,7 @@
     "key": "FTA||Wolverine (2024) #9",
     "arc": "FTA||Wolverine v8"
    },
-   "seq": 1000
+   "seq": 1100
   },
   {
    "issueId": "x-factor-2024-10",
@@ -8177,7 +8027,7 @@
     "key": "FTA||X-Factor (2024) #10",
     "arc": "FTA||X-Factor v5"
    },
-   "seq": 1100
+   "seq": 1200
   },
   {
    "issueId": "deadpool-2024-12",
@@ -8204,7 +8054,7 @@
     "key": "FTA||Deadpool (2024) #12",
     "arc": "FTA||Deadpool (2024): Cody Ziglar"
    },
-   "seq": 1100
+   "seq": 1200
   },
   {
    "issueId": "amazing-spider-man-2022-69",
@@ -8230,7 +8080,7 @@
    "complete": {
     "source": "John, 21 Dec: every issue from another hero's book added as an extra is Complete only (T-X9); Form 4 Q3: Major guest stories (not cameos) for each of your 31 characters, as the research finds them"
    },
-   "seq": 1200
+   "seq": 1300
   },
   {
    "issueId": "astonishing-x-men-infinity-comic-2024-20",
@@ -8279,7 +8129,7 @@
    "complete": {
     "source": "John, 21 Dec: every issue from another hero's book added as an extra is Complete only (T-X9); Form 4 Q3: Major guest stories (not cameos) for each of your 31 characters, as the research finds them"
    },
-   "seq": 1300
+   "seq": 1400
   },
   {
    "issueId": "phoenix-2024-12",
@@ -8355,7 +8205,7 @@
    "complete": {
     "source": "John, 21 Dec: every issue from another hero's book added as an extra is Complete only (T-X9); Form 4 Q3: Major guest stories (not cameos) for each of your 31 characters, as the research finds them"
    },
-   "seq": 2100
+   "seq": 2200
   },
   {
    "issueId": "sabretooth-the-dead-dont-talk-2025-4",
@@ -8378,7 +8228,7 @@
      "Michael Sta. Maria"
     ]
    },
-   "seq": 1400
+   "seq": 1500
   },
   {
    "issueId": "astonishing-x-men-infinity-comic-2024-22",
@@ -8506,7 +8356,7 @@
     "key": "FTA||Uncanny X-Men (2024) #13",
     "arc": "FTA||Uncanny X-Men v6"
    },
-   "seq": 1100
+   "seq": 1200
   },
   {
    "issueId": "uncanny-x-men-2024-14",
@@ -8533,7 +8383,7 @@
     "key": "FTA||Uncanny X-Men (2024) #14",
     "arc": "FTA||Uncanny X-Men v6"
    },
-   "seq": 1200
+   "seq": 1300
   },
   {
    "issueId": "x-men-2024-15",
@@ -8561,7 +8411,7 @@
     "key": "FTA||X-Men (2024) #15",
     "arc": "FTA||X-Men v7"
    },
-   "seq": 1900
+   "seq": 2000
   },
   {
    "issueId": "giant-size-dark-phoenix-saga-2025-1",
@@ -8700,7 +8550,7 @@
     "key": "FTA||Deadpool (2024) #13",
     "arc": "FTA||Deadpool (2024): Cody Ziglar"
    },
-   "seq": 500
+   "seq": 600
   },
   {
    "issueId": "astonishing-x-men-infinity-comic-2024-24",
@@ -8750,7 +8600,7 @@
    "complete": {
     "source": "John, 21 Dec: every issue from another hero's book added as an extra is Complete only (T-X9); Form 4 Q3: Major guest stories (not cameos) for each of your 31 characters, as the research finds them"
    },
-   "seq": 600
+   "seq": 700
   },
   {
    "issueId": "astonishing-x-men-infinity-comic-2024-25",
@@ -8825,7 +8675,7 @@
    "complete": {
     "source": "John, 21 Dec: every issue from another hero's book added as an extra is Complete only (T-X9); Form 4 Q3: Major guest stories (not cameos) for each of your 31 characters, as the research finds them"
    },
-   "seq": 2000
+   "seq": 2100
   },
   {
    "issueId": "west-coast-avengers-2025-6",
@@ -8851,7 +8701,7 @@
    "complete": {
     "source": "John, 21 Dec: every issue from another hero's book added as an extra is Complete only (T-X9); Form 4 Q3: Major guest stories (not cameos) for each of your 31 characters, as the research finds them"
    },
-   "seq": 700
+   "seq": 800
   },
   {
    "issueId": "phoenix-2024-14",
@@ -8924,7 +8774,7 @@
      "Michael Sta. Maria"
     ]
    },
-   "seq": 2100
+   "seq": 2200
   },
   {
    "issueId": "astonishing-x-men-infinity-comic-2024-27",
@@ -9002,7 +8852,7 @@
      "Chip Zdarsky"
     ]
    },
-   "seq": 200
+   "seq": 300
   },
   {
    "issueId": "uncanny-x-men-2024-16",
@@ -9057,7 +8907,7 @@
     "key": "FTA||X-Men (2024) #16",
     "arc": "FTA||X-Men v7"
    },
-   "seq": 600
+   "seq": 700
   },
   {
    "issueId": "x-men-hellfire-vigil-2025-1",
@@ -9240,7 +9090,7 @@
     "key": "FTA||Deadpool (2024) #14",
     "arc": "FTA||Deadpool (2024): Cody Ziglar"
    },
-   "seq": 700
+   "seq": 800
   },
   {
    "issueId": "astonishing-x-men-infinity-comic-2024-28",
@@ -9286,7 +9136,7 @@
      "Kaare Andrews"
     ]
    },
-   "seq": 1500
+   "seq": 1600
   },
   {
    "issueId": "astonishing-x-men-infinity-comic-2024-29",
