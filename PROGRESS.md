@@ -34,7 +34,22 @@ approved plan and John's answers are Research-Repo `sessions/2026-12-16-x-men-1/
     take a letter after the year) and #37 (the event masters after stage 8) on 29 Dec. T-X14's five files and every
     event file equal this repo's `main` byte for byte (checked 29 Dec).
 
-## Where it stands (29 Dec): stage 10, the Krakoa era, built as v10 with John's issue audit, his answers and T-X15
+## Where it stands (30 Dec, 08:23 UTC): stage 10 live as v10; stage 11, From the Ashes, begins
+
+**Stage 10 is merged and live as v10.** John merged X-Men PR #9 (https://github.com/ASIMKARD/X-men/pull/9) at 08:17 UTC on
+30 Dec, as `531d986`, and template PR #40 (T-X15, `9c4a90d`). Template PR #39 (the stage 10 event masters) had a conflict
+in `PROGRESS.md` once #40 was in; `main` is merged into it, both entries kept (`c74aea8`), and it waits for CI and John.
+- The merge's tree is exactly that of `0cbed0c`, the PR's last commit (CI passed twice on it: harness 2225 and layout
+  753, 0 failed).
+- `version-tag.yml` tagged it `v10` (build `af19a28842e7`). `v1` stays at `663fe46`, John's rollback.
+- Every live file, by hash (Research-Repo `proofs/live-v10.json`): all 312 files GitHub Pages serves match their blob's
+  SHA-256; the two not served are the workflow files.
+- In Chromium the live page opens as v10, build `af19a28842e7`; its worker controls the page, its only cache is
+  `x-men-af19a28842e7`, and no script error is logged (`proofs/live-v10-page.json`).
+- The branch `claude/x-men-code-1` restarted from `main` `531d986` for stage 11. Its first step is John's date fixes of
+  30 Dec and his new rule for on-sale ties.
+
+## Stage 10 (29 Dec): the Krakoa era, built as v10 with John's issue audit, his answers and T-X15; merged as v10
 
 **Stage 10 adds the Krakoa era** (cover months October 2019 to July 2024), worked through on defaults and asked together
 at the end (John, 20 Dec). The research, scripts and reports are Research-Repo `sessions/2026-12-16-x-men-1` ("Stage 10").
