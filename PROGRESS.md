@@ -34,7 +34,7 @@ approved plan and John's answers are Research-Repo `sessions/2026-12-16-x-men-1/
     take a letter after the year) and #37 (the event masters after stage 8) on 29 Dec. T-X14's five files and every
     event file equal this repo's `main` byte for byte (checked 29 Dec).
 
-## Where it stands (31 Dec): stage 12 begins with John's past-set rows and Marvel's 1997 Flashback Month
+## Where it stands (31 Dec): stage 12, the Age of Revelation, built as v12 with John's past-set rows and the 1997 Flashback Month
 
 **First in stage 12 (John, 31 Dec), before its new rows:** each at its story time by a cited place, flagged FB
 (Research-Repo `story-time-31dec.json`; John's 29 Dec ruling).
@@ -61,9 +61,19 @@ approved plan and John's answers are Research-Repo `sessions/2026-12-16-x-men-1/
   now checked against its series' other flashbacks, and every series with a flashback is checked whole in Publication
   order; T-X6's flashback series read out of order still fails. This repo carries the four changed files (`tools/build.py`,
   `tools/verify_gate.py`, `BUILD-NOTES.md`, `test/suites/23-verify-gate.test.js`), the same bytes as #42.
-- **This step:** v12 build `c69f6c141d27`, 9,129 rows; `--check` fresh; harness 2227, 0 failed; the verify gate passes (26
-  warnings). The layout suite and the upgrade proof run on stage 12's final build.
-- **Next:** stage 12's own rows (the Age of Revelation era), from Research-Repo's plan.
+- **The Age of Revelation's own rows** (cover months October 2025 to February 2026): 37 issues added, 20 digital.
+  - Types follow X-Men's likes. X-Men Infinity Comic is SPIN-OFF; Imperial War: Exiles EVENT; the two Deadpool/Batman
+    one-shots MINI. X-Men of Apocalypse is MINI and reads in its publication era, as every later Age of Apocalypse book
+    does. The Age of Revelation Infinity Comic is EVENT (default S12-D5). 36 Essential, 1 Complete only (The End 2099).
+  - Emma Frost: The White Queen #3-5 and Wolverine and Kitty Pryde #5 continue their miniseries at story time.
+  - Repeated events rule 3: 6 books checked, none to add. The order rule: no order 4+ sources agree on. The event files
+    are unchanged.
+  - The plan's 3 ideas (Avengers (2023) #29, #30, #32) wait for John.
+- **The build** (`d0ad5b446199`, v12): 9,166 rows (9,064 checkable), 12 eras, 47 events, 2,061 creators; 138 placed rows.
+- **Gates** on `d0ad5b446199`: `--check` fresh; harness 2227, 0 failed; the verify gate passes (26 warnings); the upgrade proof
+  from v1 in Chromium, 53 checks, 0 failed; the layout suite (on a copy of this tree), 753 assertions, 0 failed, in 47 minutes.
+- **Questions for John** (Research-Repo `stage12-questions.md`): S12-D1 to S12-D5 and T-X16, each with its default.
+- **Merge:** template PR #42 (T-X16) with this repo's stage 12 PR; this repo carries #42's four files.
 
 ## Stage 11 live as v11 (31 Dec, 04:55 UTC)
 

@@ -22934,6 +22934,154 @@
    "year": "2024"
   },
   {
+   "id": "astonishing-x-men-infinity-comic-age-of-revelation",
+   "name": "Astonishing X-Men Infinity Comic",
+   "era": "age-of-revelation",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SPIN-OFF",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2025"
+  },
+  {
+   "id": "dc-marvel-batman-deadpool",
+   "name": "DC/Marvel: Batman/Deadpool",
+   "era": "age-of-revelation",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "MINI",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2026"
+  },
+  {
+   "id": "exceptional-x-men-age-of-revelation",
+   "name": "Exceptional X-Men",
+   "era": "age-of-revelation",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SPIN-OFF",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2025"
+  },
+  {
+   "id": "imperial-war-exiles",
+   "name": "Imperial War: Exiles",
+   "era": "age-of-revelation",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2025",
+   "blurb": "Electron, claiming to be Emperor D'Ken's son, moves to execute Majestrix Xandra and Deathbird, until Xavier and the resurrected Lilandra come to their daughter's rescue."
+  },
+  {
+   "id": "marvel-dc-deadpool-batman",
+   "name": "Marvel/DC: Deadpool/Batman",
+   "era": "age-of-revelation",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "MINI",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2025"
+  },
+  {
+   "id": "spider-man-and-wolverine-the-janus-directory-age-of-revelation",
+   "name": "Spider-Man & Wolverine: The Janus Directory",
+   "era": "age-of-revelation",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "MINI",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2025",
+   "blurb": "Bracelets they can't remove teleport Spider-Man and Wolverine from villain to villain whenever one is about to win, from Doctor Octopus on the Great Wall of China to Dreadshadow in New York."
+  },
+  {
+   "id": "spider-man-and-wolverine-life-and-death-choices",
+   "name": "Spider-Man & Wolverine: Life & Death Choices",
+   "era": "age-of-revelation",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "MINI",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2025",
+   "blurb": "After Dreadshadow, Peter Parker and Wolverine talk over Teresa Parker and life-and-death choices, until Peter's spider-sense leads them to a subway construction site."
+  },
+  {
+   "id": "the-end-2099",
+   "name": "The End 2099",
+   "era": "age-of-revelation",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2026",
+   "blurb": "Dracula, herald of the planet-eater Abyssus, watches it devour Ioda and its people, and the loss of the galaxy's data hub throws worlds across the galaxy into chaos."
+  },
+  {
+   "id": "wolverines-and-deadpools-claws-and-mercs-age-of-revelation",
+   "name": "Wolverines & Deadpools: Claws & Mercs",
+   "era": "age-of-revelation",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "MINI",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2025"
+  },
+  {
+   "id": "x-men-infinity-comic",
+   "name": "X-Men Infinity Comic",
+   "era": "age-of-revelation",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SPIN-OFF",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2026"
+  },
+  {
+   "id": "x-men-of-apocalypse",
+   "name": "X-Men of Apocalypse",
+   "era": "age-of-revelation",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "MINI",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2026"
+  },
+  {
+   "id": "x-men-age-of-revelation-infinity-comic",
+   "name": "X-Men: Age of Revelation Infinity Comic",
+   "era": "age-of-revelation",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2025"
+  },
+  {
    "id": "secret-wars-1984-tie-ins",
    "name": "Secret Wars (1984): the tie-ins",
    "era": "claremont-era",

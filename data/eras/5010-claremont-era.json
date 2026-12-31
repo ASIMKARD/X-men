@@ -31823,6 +31823,126 @@
     "FB"
    ],
    "seq": 100
+  },
+  {
+   "issueId": "emma-frost-the-white-queen-2025-3",
+   "series": "Emma Frost: The White Queen",
+   "vol": "2025",
+   "num": "3",
+   "title": "Emma Frost: The White Queen #3",
+   "era": "claremont-era",
+   "arc": "emma-frost-the-white-queen-all-hail-the-queen",
+   "date": {
+    "cover": "2025-10",
+    "onsale": "2025-08-27",
+    "source": "Marvel Database, \"Emma Frost: The White Queen Vol 1 3\" (rev 11313178, fetched 2026-12-31): cover October 2025; Marvel Database, \"Emma Frost: The White Queen Vol 1 3\" (rev 11313178, fetched 2026-12-31): release date August 27, 2025; Grand Comics Database, \"Emma Frost: The White Queen (2025 series) #3\" (https://www.comics.org/issue/2765895/, fetched 2026-12-31): on sale 2025-08-27; on sale 2025-08-27: both sources agree"
+   },
+   "credits": {
+    "writers": [
+     "Amy Chu"
+    ],
+    "artists": [
+     "Andrea Di Vito"
+    ]
+   },
+   "place": {
+    "after": "emma-frost-the-white-queen-2025-2",
+    "source": "John, 29 Dec (his 18 Dec rule: \"Story order should always put them at story time and publication order to put them at cover time or publication time\"), standing for the later stages; the same story as Emma Frost: The White Queen #2, which it follows (one story in five parts, collected as Emma Frost: The White Queen - All Hail the Queen; #1-2 after Uncanny X-Men #152, John's S11-D3)"
+   },
+   "flags": [
+    "FB"
+   ],
+   "seq": 100
+  },
+  {
+   "issueId": "emma-frost-the-white-queen-2025-4",
+   "series": "Emma Frost: The White Queen",
+   "vol": "2025",
+   "num": "4",
+   "title": "Emma Frost: The White Queen #4",
+   "era": "claremont-era",
+   "arc": "emma-frost-the-white-queen-all-hail-the-queen",
+   "date": {
+    "cover": "2025-11",
+    "onsale": "2025-09-24",
+    "source": "Marvel Database, \"Emma Frost: The White Queen Vol 1 4\" (rev 11313179, fetched 2026-12-31): cover November 2025; Marvel Database, \"Emma Frost: The White Queen Vol 1 4\" (rev 11313179, fetched 2026-12-31): release date September 24, 2025; Grand Comics Database, \"Emma Frost: The White Queen (2025 series) #4\" (https://www.comics.org/issue/2771991/, fetched 2026-12-31): on sale 2025-09-24; on sale 2025-09-24: both sources agree"
+   },
+   "credits": {
+    "writers": [
+     "Amy Chu"
+    ],
+    "artists": [
+     "Andrea Di Vito"
+    ]
+   },
+   "place": {
+    "after": "emma-frost-the-white-queen-2025-3",
+    "source": "John, 29 Dec (his 18 Dec rule: \"Story order should always put them at story time and publication order to put them at cover time or publication time\"), standing for the later stages; the same story as Emma Frost: The White Queen #3, which it follows (one story in five parts, collected as Emma Frost: The White Queen - All Hail the Queen; #1-2 after Uncanny X-Men #152, John's S11-D3)"
+   },
+   "flags": [
+    "FB"
+   ],
+   "seq": 100
+  },
+  {
+   "issueId": "wolverine-and-kitty-pryde-2025-5",
+   "series": "Wolverine and Kitty Pryde",
+   "vol": "2025",
+   "num": "5",
+   "title": "Wolverine and Kitty Pryde #5",
+   "era": "claremont-era",
+   "arc": "wolverine-and-kitty-pryde",
+   "date": {
+    "cover": "2025-10",
+    "onsale": "2025-08-27",
+    "source": "Marvel Database, \"Wolverine and Kitty Pryde Vol 1 5\" (rev 11336918, fetched 2026-12-31): cover October 2025; Marvel Database, \"Wolverine and Kitty Pryde Vol 1 5\" (rev 11336918, fetched 2026-12-31): release date August 27, 2025; Grand Comics Database, \"Wolverine and Kitty Pryde (2025 series) #5\" (https://www.comics.org/issue/2765903/, fetched 2026-12-31): on sale 2025-08-27; on sale 2025-08-27: both sources agree"
+   },
+   "credits": {
+    "writers": [
+     "Chris Claremont"
+    ],
+    "artists": [
+     "Damian Couceiro"
+    ]
+   },
+   "place": {
+    "after": "wolverine-and-kitty-pryde-2025-4",
+    "source": "John, 29 Dec (his 18 Dec rule: \"Story order should always put them at story time and publication order to put them at cover time or publication time\"), standing for the later stages; the same story as Wolverine and Kitty Pryde #4, which it follows; Marvel Database, \"Wolverine and Kitty Pryde Vol 1 1\" (rev 11336914, fetched 2026-12-30): \"Per an editor's note on the credits page, this miniseries happens between Kitty Pryde and Wolverine Vol 1 6 and Uncanny X-Men Vol 1 192\""
+   },
+   "flags": [
+    "FB"
+   ],
+   "seq": 200
+  },
+  {
+   "issueId": "emma-frost-the-white-queen-2025-5",
+   "series": "Emma Frost: The White Queen",
+   "vol": "2025",
+   "num": "5",
+   "title": "Emma Frost: The White Queen #5",
+   "era": "claremont-era",
+   "arc": "emma-frost-the-white-queen-all-hail-the-queen",
+   "date": {
+    "cover": "2025-12",
+    "onsale": "2025-10-29",
+    "source": "Marvel Database, \"Emma Frost: The White Queen Vol 1 5\" (rev 11313180, fetched 2026-12-31): cover December 2025; Marvel Database, \"Emma Frost: The White Queen Vol 1 5\" (rev 11313180, fetched 2026-12-31): release date October 29, 2025; Grand Comics Database, \"Emma Frost: The White Queen (2025 series) #5\" (https://www.comics.org/issue/2780291/, fetched 2026-12-31): on sale 2025-10-29; on sale 2025-10-29: both sources agree"
+   },
+   "credits": {
+    "writers": [
+     "Amy Chu"
+    ],
+    "artists": [
+     "Andrea Di Vito"
+    ]
+   },
+   "place": {
+    "after": "emma-frost-the-white-queen-2025-4",
+    "source": "John, 29 Dec (his 18 Dec rule: \"Story order should always put them at story time and publication order to put them at cover time or publication time\"), standing for the later stages; the same story as Emma Frost: The White Queen #4, which it follows (one story in five parts, collected as Emma Frost: The White Queen - All Hail the Queen; #1-2 after Uncanny X-Men #152, John's S11-D3)"
+   },
+   "flags": [
+    "FB"
+   ],
+   "seq": 100
   }
  ]
 }
