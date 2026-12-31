@@ -1040,6 +1040,35 @@
    "seq": 1000
   },
   {
+   "issueId": "x-man-1995-minus-1",
+   "series": "X-Man",
+   "vol": "1995",
+   "num": "-1",
+   "title": "X-Man #-1",
+   "era": "alt",
+   "arc": "age-of-apocalypse",
+   "date": {
+    "cover": "1997-07",
+    "onsale": "1997-05-21",
+    "source": "Marvel Database, \"X-Man Vol 1 -1\" (rev 10684623, fetched 2026-12-26): cover July 1997; Marvel Database, \"X-Man Vol 1 -1\" (rev 10684623, fetched 2026-12-26): release date May 21, 1997; on sale 1997-05-21: one source (Marvel Database)"
+   },
+   "credits": {
+    "writers": [
+     "Terry Kavanagh"
+    ],
+    "artists": [
+     "Roger Cruz"
+    ]
+   },
+   "flags": [
+    "SPECIAL_NUMBERING",
+    "FB",
+    "ALT"
+   ],
+   "type": "SOLO",
+   "seq": 1300
+  },
+  {
    "issueId": "exiles-2001-1",
    "series": "Exiles",
    "vol": "2001",

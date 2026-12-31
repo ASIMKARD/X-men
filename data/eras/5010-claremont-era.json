@@ -24310,7 +24310,7 @@
    "num": "81",
    "title": "New Mutants #81",
    "era": "claremont-era",
-   "arc": "new-mutants-74-85",
+   "arc": "new-mutants-81",
    "date": {
     "cover": "1989-11",
     "onsale": "1989-07-11",
@@ -24325,6 +24325,13 @@
      "Louis Williams"
     ]
    },
+   "place": {
+    "after": "new-mutants-1983-44",
+    "source": "John, 29 Dec (PLAN.md): stories set in the past read at their story time, by a cited place in the target's era, flagged FB; John, 31 Dec: \"First in stage 12, before its new rows\": \"New Mutants #81 (between New Mutants #44 and #45)\"; Marvel Database, \"New Mutants Vol 1 81\" (rev 11324036, fetched 2026-12-23): \"The majority of this issue is told as a flashback and takes place between New Mutants Vol 1 44 & New Mutants Vol 1 45\"; its own arc, as the run now reads apart (story-time-29dec.json, Q26)"
+   },
+   "flags": [
+    "FB"
+   ],
    "seq": 700
   },
   {
@@ -30636,6 +30643,75 @@
     ]
    },
    "seq": 600
+  },
+  {
+   "issueId": "cable-1993-minus-1",
+   "series": "Cable",
+   "vol": "1993",
+   "num": "-1",
+   "title": "Cable #-1",
+   "era": "claremont-era",
+   "arc": "cable-1",
+   "date": {
+    "cover": "1997-07",
+    "onsale": "1997-05-07",
+    "source": "Marvel Database, \"Cable Vol 1 -1\" (rev 11308028, fetched 2026-12-16): cover July 1997; Marvel Database, \"Cable Vol 1 -1\" (rev 11308028, fetched 2026-12-16): release date May 7, 1997; Grand Comics Database, \"Cable (1993 series) #-1\" (https://www.comics.org/issue/60538/, fetched 2026-12-16): on sale 1997-05-07; on sale 1997-05-07: both sources agree"
+   },
+   "credits": {
+    "writers": [
+     "James Robinson"
+    ],
+    "artists": [
+     "José Ladrönn"
+    ]
+   },
+   "flags": [
+    "SKIP",
+    "SPECIAL_NUMBERING",
+    "FB"
+   ],
+   "note": "Flashback Month",
+   "legacy": {
+    "key": "N90||Cable #-1",
+    "arc": "N90||Cable solo"
+   },
+   "place": {
+    "before": "new-mutants-1983-86",
+    "source": "John, 31 Dec: \"Marvel's July 1997 Flashback Month: every #-1 issue is set years before its series began ... Find each one's story time with a cited source and place it there\"; Crushing Krisis, https://crushingkrisis.com/crushing-comics-guide-collecting-marvel-comic-books/x-men-reading-order-guide/x-men-reading-order-guide-era-05/ (fetched 2026-12-26), \"The Origin of Cable\": \"If you would like to read Cable's chronological character history prior to his first appearance in NM #86-87, the main sequence of his future history is listed below\", naming \"Cable (1993) #-1\" (between Wolverine/Cable: Guts and Glory and Cable: Blood & Metal); Marvel Database, \"Cable Vol 1 -1\" (rev 11308028, fetched 2026-12-16) has no note; its own arc, as the run now reads apart (Q26) (default S12-D3: one source)"
+   },
+   "seq": 900
+  },
+  {
+   "issueId": "mystic-arcana-magik-2007-1",
+   "series": "Mystic Arcana [Magik]",
+   "vol": "2007",
+   "num": "1",
+   "title": "Mystic Arcana: Magik #1",
+   "era": "claremont-era",
+   "arc": "mystic-arcana-magik",
+   "date": {
+    "cover": "2007-08",
+    "onsale": "2007-06-13",
+    "source": "Marvel Database, \"Mystic Arcana: Magik Vol 1 1\" (rev 11323508, fetched 2026-12-27): cover August 2007; Marvel Database, \"Mystic Arcana: Magik Vol 1 1\" (rev 11323508, fetched 2026-12-27): release date June 13, 2007; on sale 2007-06-13: one source (Marvel Database)"
+   },
+   "credits": {
+    "writers": [
+     "Louise Simonson",
+     "David Sexton"
+    ],
+    "artists": [
+     "Steve Scott",
+     "Eric Nguyen"
+    ]
+   },
+   "place": {
+    "after": "new-mutants-1983-34",
+    "source": "John, 29 Dec (PLAN.md): stories set in the past read at their story time, by a cited place in the target's era, flagged FB; John, 31 Dec: \"First in stage 12, before its new rows\": \"Mystic Arcana: Magik #1 (during New Mutants #32; apply S10-D3 and the two-part rule)\"; Marvel Database, \"Mystic Arcana: Magik Vol 1 1\" (rev 11323508, fetched 2026-12-27): \"'Time Trial' takes place during the events of New Mutants Vol 1 32\"; S10-D3: \"during\" reads right after the issue; S11-D3 (John, 30 Dec): a story set during a story told in parts reads after its last part. New Mutants #32-34 are one story: Marvel Database, \"New Mutants Vol 1 32\" (rev 11323980, fetched 2026-12-16) (Karma overwhelms the team in Madripoor), Marvel Database, \"New Mutants Vol 1 33\" (rev 11323981, fetched 2026-12-16): \"Karma takes pleasure in making her new slaves, the New Mutants\", Marvel Database, \"New Mutants Vol 1 34\" (rev 11323982, fetched 2026-12-16): Farouk \"flees to the astral plane leaving the mutants victorious\""
+   },
+   "flags": [
+    "FB"
+   ],
+   "seq": 100
   },
   {
    "issueId": "gambit-2022-1",

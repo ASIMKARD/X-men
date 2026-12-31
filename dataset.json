@@ -4316,6 +4316,30 @@
    "blurb": "A new hub called Graymatter Lane brings the scattered mutant line back under one roof for the current moment."
   },
   {
+   "id": "cable-1",
+   "name": "Cable #-1",
+   "era": "claremont-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SOLO",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "1997"
+  },
+  {
+   "id": "wolverine-1",
+   "name": "Wolverine #-1",
+   "era": "foundations",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SOLO",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "1997"
+  },
+  {
    "id": "x-men-the-magneto-war",
    "name": "X-Men: The Magneto War",
    "era": "the-90s",
@@ -6859,6 +6883,18 @@
    "year": "1989"
   },
   {
+   "id": "new-mutants-81",
+   "name": "New Mutants #81",
+   "era": "claremont-era",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SPIN-OFF",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "1989"
+  },
+  {
    "id": "new-warriors-annual",
    "name": "New Warriors Annual",
    "era": "claremont-era",
@@ -7601,7 +7637,7 @@
   {
    "id": "alpha-flight-in-the-beginning",
    "name": "Alpha Flight: In the Beginning",
-   "era": "the-90s",
+   "era": "foundations",
    "strands": [
     "X-Men"
    ],
@@ -8093,7 +8129,7 @@
   {
    "id": "excalibur-1",
    "name": "Excalibur #-1",
-   "era": "the-90s",
+   "era": "foundations",
    "strands": [
     "X-Men"
    ],
@@ -8409,7 +8445,7 @@
   {
    "id": "generation-x-1",
    "name": "Generation X #-1",
-   "era": "the-90s",
+   "era": "foundations",
    "strands": [
     "X-Men"
    ],
@@ -9786,7 +9822,7 @@
   {
    "id": "uncanny-x-men-1",
    "name": "Uncanny X-Men #-1",
-   "era": "the-90s",
+   "era": "foundations",
    "strands": [
     "X-Men"
    ],
@@ -10249,7 +10285,7 @@
   {
    "id": "x-factor-1",
    "name": "X-Factor #-1",
-   "era": "the-90s",
+   "era": "foundations",
    "strands": [
     "X-Men"
    ],
@@ -10365,7 +10401,7 @@
   {
    "id": "x-force-1",
    "name": "X-Force #-1",
-   "era": "the-90s",
+   "era": "foundations",
    "strands": [
     "X-Men"
    ],
@@ -10644,7 +10680,7 @@
   {
    "id": "x-men-1",
    "name": "X-Men #-1",
-   "era": "the-90s",
+   "era": "foundations",
    "strands": [
     "X-Men"
    ],
@@ -11887,7 +11923,7 @@
   {
    "id": "mystic-arcana-magik",
    "name": "Mystic Arcana: Magik",
-   "era": "morrison-and-the-2000s",
+   "era": "claremont-era",
    "strands": [
     "X-Men"
    ],

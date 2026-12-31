@@ -34,7 +34,44 @@ approved plan and John's answers are Research-Repo `sessions/2026-12-16-x-men-1/
     take a letter after the year) and #37 (the event masters after stage 8) on 29 Dec. T-X14's five files and every
     event file equal this repo's `main` byte for byte (checked 29 Dec).
 
-## Where it stands (30 Dec): stage 11, From the Ashes, built as v11 with John's date fixes, new on-sale rule, answers and Rogue fix
+## Where it stands (31 Dec): stage 12 begins with John's past-set rows and Marvel's 1997 Flashback Month
+
+**First in stage 12 (John, 31 Dec), before its new rows:** each at its story time by a cited place, flagged FB
+(Research-Repo `story-time-31dec.json`; John's 29 Dec ruling).
+- **From the past-set scan:**
+  - New Mutants #81 reads after #44 (its note: "between New Mutants Vol 1 44 & New Mutants Vol 1 45").
+  - Mystic Arcana: Magik #1 reads after New Mutants #34: "during" #32 (S10-D3), and #32-34 are one story (S11-D3).
+  - Deadpool (2012) Annual #1 reads before Deadpool (2012) #1, its second part (default S12-D4).
+  - Alpha Flight: In the Beginning #-1 reads before X-Men #1, after Wolverine #-1 (below).
+  - John's other 9 stay at their dates.
+- **The Flashback Month #-1 issues, by Marvel Database's appearance lists and notes and Crushing Krisis:**
+  - **Before X-Men #1**, after Wolverine: The Origin: X-Men (1991) #-1, Uncanny X-Men #-1 (mostly set in the past:
+    only its opening panel follows #345; default S12-D1), Wolverine #-1 ("a few years before the Age of Heroes"; default
+    S12-D2) and Alpha Flight: In the Beginning #-1.
+  - **Within the Silver and Bronze Ages:** Generation X #-1 before X-Men #28 (Banshee's previous appearance), X-Factor
+    #-1 before X-Men #54 (Alex Summers's), and Excalibur #-1 and X-Force #-1 before Giant-Size X-Men #1 (Nightcrawler's
+    and Thunderbird's).
+  - **Cable #-1** before New Mutants #86 (Crushing Krisis, one source; default S12-D3).
+  - **X-Man #-1**, an Age of Apocalypse prequel, reads in the ALT era, in its Age of Apocalypse arc, after X-Men
+    Chronicles #2.
+  - **Deadpool #-1 stays at its date:** no source ties it to an issue X-Men has.
+  - New Mutants #81, Wolverine #-1 and Cable #-1 take their own arcs, as their runs now read apart (Q26).
+- **T-X16, template PR #42 (opened for John's OK, under his 20 Dec rule):** New Mutants #81 before #45 broke the build's
+  number check ("numbering goes backwards: New Mutants #45 shown after New Mutants #81"). In Story order a flashback is
+  now checked against its series' other flashbacks, and every series with a flashback is checked whole in Publication
+  order; T-X6's flashback series read out of order still fails. This repo carries the four changed files (`tools/build.py`,
+  `tools/verify_gate.py`, `BUILD-NOTES.md`, `test/suites/23-verify-gate.test.js`), the same bytes as #42.
+- **This step:** v12 build `c69f6c141d27`, 9,129 rows; `--check` fresh; harness 2227, 0 failed; the verify gate passes (26
+  warnings). The layout suite and the upgrade proof run on stage 12's final build.
+- **Next:** stage 12's own rows (the Age of Revelation era), from Research-Repo's plan.
+
+## Stage 11 live as v11 (31 Dec, 04:55 UTC)
+
+X-Men #10 merged (`69fa5bd`, 31 Dec 04:28 UTC). Every live file by hash: 312 of 312 served files match (the two not
+served are `.github/workflows/`, as in v10); the page opens as v11, build `709249da1a76`; the tag `v11` is `69fa5bd`
+(the version-tag workflow), and `v1` is still `663fe46` (Research-Repo `proofs/live-v11.json`, `proofs/live-v11-page.json`).
+
+## Stage 11 (30 Dec): stage 11, From the Ashes, built as v11 with John's date fixes, new on-sale rule, answers and Rogue fix
 
 **Stage 11 adds From the Ashes** (cover months August 2024 to September 2025), worked through on defaults and asked
 together at the end (John, 20 Dec). The research, scripts and reports are Research-Repo `sessions/2026-12-16-x-men-1`

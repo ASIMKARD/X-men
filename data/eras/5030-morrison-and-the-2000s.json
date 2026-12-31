@@ -27811,7 +27811,7 @@
     "key": "MOR||New X-Men (2004) #39",
     "arc": "MOR||New X-Men: Childhood's End"
    },
-   "seq": 300
+   "seq": 400
   },
   {
    "issueId": "cable-and-deadpool-2004-41",
@@ -27838,7 +27838,7 @@
     "key": "MOR||Cable and Deadpool #41",
     "arc": "MOR||Cable and Deadpool"
    },
-   "seq": 400
+   "seq": 500
   },
   {
    "issueId": "wolverine-2003-54",
@@ -28776,7 +28776,7 @@
    "complete": {
     "source": "John, 21 Dec: every issue from another hero's book added as an extra is Complete only (T-X9); Form 4 Q3: Major guest stories (not cameos) for each of your 31 characters, as the research finds them"
    },
-   "seq": 100
+   "seq": 200
   },
   {
    "issueId": "black-panther-2005-27",
@@ -29089,29 +29089,30 @@
    "seq": 1200
   },
   {
-   "issueId": "mystic-arcana-magik-2007-1",
-   "series": "Mystic Arcana [Magik]",
-   "vol": "2007",
-   "num": "1",
-   "title": "Mystic Arcana: Magik #1",
+   "issueId": "new-avengers-2005-31",
+   "series": "New Avengers",
+   "vol": "2005",
+   "num": "31",
+   "title": "New Avengers (2005) #31",
    "era": "morrison-and-the-2000s",
-   "arc": "mystic-arcana-magik",
+   "arc": "revolution",
    "date": {
     "cover": "2007-08",
     "onsale": "2007-06-13",
-    "source": "Marvel Database, \"Mystic Arcana: Magik Vol 1 1\" (rev 11323508, fetched 2026-12-27): cover August 2007; Marvel Database, \"Mystic Arcana: Magik Vol 1 1\" (rev 11323508, fetched 2026-12-27): release date June 13, 2007; on sale 2007-06-13: one source (Marvel Database)"
+    "source": "Marvel Database, \"New Avengers Vol 1 31\" (rev 11323690, fetched 2026-12-27): cover August 2007; Marvel Database, \"New Avengers Vol 1 31\" (rev 11323690, fetched 2026-12-27): release date June 13, 2007; Grand Comics Database, \"New Avengers (2005 series) #31\" (https://www.comics.org/issue/359098/, fetched 2026-12-27): on sale 2007-06-13; on sale 2007-06-13: both sources agree"
    },
    "credits": {
     "writers": [
-     "Louise Simonson",
-     "David Sexton"
+     "Brian Michael Bendis"
     ],
     "artists": [
-     "Steve Scott",
-     "Eric Nguyen"
+     "Leinil Yu"
     ]
    },
-   "seq": 500
+   "complete": {
+    "source": "John, 21 Dec: every issue from another hero's book added as an extra is Complete only (T-X9); Form 3 Q5: Wolverine's Avengers years (New Avengers, 2005-13)"
+   },
+   "seq": 600
   },
   {
    "issueId": "new-excalibur-2006-20",
@@ -29216,17 +29217,17 @@
    "seq": 1400
   },
   {
-   "issueId": "new-avengers-2005-31",
+   "issueId": "new-avengers-2005-32",
    "series": "New Avengers",
    "vol": "2005",
-   "num": "31",
-   "title": "New Avengers (2005) #31",
+   "num": "32",
+   "title": "New Avengers (2005) #32",
    "era": "morrison-and-the-2000s",
-   "arc": "revolution",
+   "arc": "the-trust",
    "date": {
-    "cover": "2007-08",
-    "onsale": "2007-06-13",
-    "source": "Marvel Database, \"New Avengers Vol 1 31\" (rev 11323690, fetched 2026-12-27): cover August 2007; Marvel Database, \"New Avengers Vol 1 31\" (rev 11323690, fetched 2026-12-27): release date June 13, 2007; Grand Comics Database, \"New Avengers (2005 series) #31\" (https://www.comics.org/issue/359098/, fetched 2026-12-27): on sale 2007-06-13; on sale 2007-06-13: both sources agree"
+    "cover": "2007-09",
+    "onsale": "2007-07-11",
+    "source": "Marvel Database, \"New Avengers Vol 1 32\" (rev 11323691, fetched 2026-12-27): cover September 2007; Marvel Database, \"New Avengers Vol 1 32\" (rev 11323691, fetched 2026-12-27): release date July 11, 2007; Grand Comics Database, \"New Avengers (2005 series) #32\" (https://www.comics.org/issue/369709/, fetched 2026-12-27): on sale 2007-07-11; on sale 2007-07-11: both sources agree"
    },
    "credits": {
     "writers": [
@@ -29239,7 +29240,7 @@
    "complete": {
     "source": "John, 21 Dec: every issue from another hero's book added as an extra is Complete only (T-X9); Form 3 Q5: Wolverine's Avengers years (New Avengers, 2005-13)"
    },
-   "seq": 600
+   "seq": 400
   },
   {
    "issueId": "uncanny-x-men-1981-487",
@@ -29262,7 +29263,7 @@
      "Salvador Larroca"
     ]
    },
-   "seq": 200
+   "seq": 300
   },
   {
    "issueId": "wisdom-2007-6",
@@ -29309,78 +29310,6 @@
     ]
    },
    "seq": 1400
-  },
-  {
-   "issueId": "new-avengers-2005-32",
-   "series": "New Avengers",
-   "vol": "2005",
-   "num": "32",
-   "title": "New Avengers (2005) #32",
-   "era": "morrison-and-the-2000s",
-   "arc": "the-trust",
-   "date": {
-    "cover": "2007-09",
-    "onsale": "2007-07-11",
-    "source": "Marvel Database, \"New Avengers Vol 1 32\" (rev 11323691, fetched 2026-12-27): cover September 2007; Marvel Database, \"New Avengers Vol 1 32\" (rev 11323691, fetched 2026-12-27): release date July 11, 2007; Grand Comics Database, \"New Avengers (2005 series) #32\" (https://www.comics.org/issue/369709/, fetched 2026-12-27): on sale 2007-07-11; on sale 2007-07-11: both sources agree"
-   },
-   "credits": {
-    "writers": [
-     "Brian Michael Bendis"
-    ],
-    "artists": [
-     "Leinil Yu"
-    ]
-   },
-   "complete": {
-    "source": "John, 21 Dec: every issue from another hero's book added as an extra is Complete only (T-X9); Form 3 Q5: Wolverine's Avengers years (New Avengers, 2005-13)"
-   },
-   "seq": 400
-  },
-  {
-   "issueId": "world-war-hulk-x-men-2007-1",
-   "series": "World War Hulk: X-Men",
-   "vol": "2007",
-   "num": "1",
-   "title": "World War Hulk: X-Men #1",
-   "era": "morrison-and-the-2000s",
-   "arc": "world-war-hulk-x-men",
-   "date": {
-    "cover": "2007-08",
-    "onsale": "2007-06-27",
-    "source": "Marvel Database, \"World War Hulk: X-Men Vol 1 1\" (rev 11337260, fetched 2026-12-27): cover August 2007; Marvel Database, \"World War Hulk: X-Men Vol 1 1\" (rev 11337260, fetched 2026-12-27): release date June 27, 2007; Grand Comics Database, \"World War Hulk: X-Men (2007 series) #1\" (https://www.comics.org/issue/362341/, fetched 2026-12-27): on sale 2007-06-27; on sale 2007-06-27: both sources agree"
-   },
-   "credits": {
-    "writers": [
-     "Christos N. Gage"
-    ],
-    "artists": [
-     "Andrea Di Vito"
-    ]
-   },
-   "seq": 1300
-  },
-  {
-   "issueId": "x-men-1991-199",
-   "series": "X-Men",
-   "vol": "1991",
-   "num": "199",
-   "title": "X-Men (1991) #199",
-   "era": "morrison-and-the-2000s",
-   "arc": "red-data",
-   "date": {
-    "cover": "2007-07",
-    "onsale": "2007-05-23",
-    "source": "Marvel Database, \"X-Men Vol 2 199\" (rev 11338686, fetched 2026-12-27): cover July 2007; Marvel Database, \"X-Men Vol 2 199\" (rev 11338686, fetched 2026-12-27): release date May 23, 2007; on sale 2007-05-23: one source (Marvel Database)"
-   },
-   "credits": {
-    "writers": [
-     "Mike Carey"
-    ],
-    "artists": [
-     "Chris Bachalo"
-    ]
-   },
-   "seq": 900
   },
   {
    "issueId": "new-avengers-2005-33",
@@ -29430,6 +29359,52 @@
     ]
    },
    "seq": 500
+  },
+  {
+   "issueId": "world-war-hulk-x-men-2007-1",
+   "series": "World War Hulk: X-Men",
+   "vol": "2007",
+   "num": "1",
+   "title": "World War Hulk: X-Men #1",
+   "era": "morrison-and-the-2000s",
+   "arc": "world-war-hulk-x-men",
+   "date": {
+    "cover": "2007-08",
+    "onsale": "2007-06-27",
+    "source": "Marvel Database, \"World War Hulk: X-Men Vol 1 1\" (rev 11337260, fetched 2026-12-27): cover August 2007; Marvel Database, \"World War Hulk: X-Men Vol 1 1\" (rev 11337260, fetched 2026-12-27): release date June 27, 2007; Grand Comics Database, \"World War Hulk: X-Men (2007 series) #1\" (https://www.comics.org/issue/362341/, fetched 2026-12-27): on sale 2007-06-27; on sale 2007-06-27: both sources agree"
+   },
+   "credits": {
+    "writers": [
+     "Christos N. Gage"
+    ],
+    "artists": [
+     "Andrea Di Vito"
+    ]
+   },
+   "seq": 1300
+  },
+  {
+   "issueId": "x-men-1991-199",
+   "series": "X-Men",
+   "vol": "1991",
+   "num": "199",
+   "title": "X-Men (1991) #199",
+   "era": "morrison-and-the-2000s",
+   "arc": "red-data",
+   "date": {
+    "cover": "2007-07",
+    "onsale": "2007-05-23",
+    "source": "Marvel Database, \"X-Men Vol 2 199\" (rev 11338686, fetched 2026-12-27): cover July 2007; Marvel Database, \"X-Men Vol 2 199\" (rev 11338686, fetched 2026-12-27): release date May 23, 2007; on sale 2007-05-23: one source (Marvel Database)"
+   },
+   "credits": {
+    "writers": [
+     "Mike Carey"
+    ],
+    "artists": [
+     "Chris Bachalo"
+    ]
+   },
+   "seq": 900
   },
   {
    "issueId": "new-excalibur-2006-22",
@@ -29504,6 +29479,29 @@
    "seq": 800
   },
   {
+   "issueId": "world-war-hulk-x-men-2007-2",
+   "series": "World War Hulk: X-Men",
+   "vol": "2007",
+   "num": "2",
+   "title": "World War Hulk: X-Men #2",
+   "era": "morrison-and-the-2000s",
+   "arc": "world-war-hulk-x-men",
+   "date": {
+    "cover": "2007-09",
+    "onsale": "2007-07-18",
+    "source": "Marvel Database, \"World War Hulk: X-Men Vol 1 2\" (rev 11337261, fetched 2026-12-27): cover September 2007; Marvel Database, \"World War Hulk: X-Men Vol 1 2\" (rev 11337261, fetched 2026-12-27): release date July 25, 2007; Grand Comics Database, \"World War Hulk: X-Men (2007 series) #2\" (https://www.comics.org/issue/362342/, fetched 2026-12-27): on sale 2007-07-18; on sale 2007-07-18: the sources disagree; both fall 0-4 months before the cover month, and Marvel.com, the check John named, refuses this session's requests (403), so GCD's, as before (default S11-D1)"
+   },
+   "credits": {
+    "writers": [
+     "Christos N. Gage"
+    ],
+    "artists": [
+     "Andrea Di Vito"
+    ]
+   },
+   "seq": 900
+  },
+  {
    "issueId": "new-x-men-2004-42",
    "series": "New X-Men",
    "vol": "2004",
@@ -29533,29 +29531,6 @@
    },
    "note": "Endangered Species, part 13 of 17: a back-up.",
    "seq": 700
-  },
-  {
-   "issueId": "world-war-hulk-x-men-2007-2",
-   "series": "World War Hulk: X-Men",
-   "vol": "2007",
-   "num": "2",
-   "title": "World War Hulk: X-Men #2",
-   "era": "morrison-and-the-2000s",
-   "arc": "world-war-hulk-x-men",
-   "date": {
-    "cover": "2007-09",
-    "onsale": "2007-07-18",
-    "source": "Marvel Database, \"World War Hulk: X-Men Vol 1 2\" (rev 11337261, fetched 2026-12-27): cover September 2007; Marvel Database, \"World War Hulk: X-Men Vol 1 2\" (rev 11337261, fetched 2026-12-27): release date July 25, 2007; Grand Comics Database, \"World War Hulk: X-Men (2007 series) #2\" (https://www.comics.org/issue/362342/, fetched 2026-12-27): on sale 2007-07-18; on sale 2007-07-18: the sources disagree; both fall 0-4 months before the cover month, and Marvel.com, the check John named, refuses this session's requests (403), so GCD's, as before (default S11-D1)"
-   },
-   "credits": {
-    "writers": [
-     "Christos N. Gage"
-    ],
-    "artists": [
-     "Andrea Di Vito"
-    ]
-   },
-   "seq": 900
   },
   {
    "issueId": "cable-and-deadpool-2004-44",

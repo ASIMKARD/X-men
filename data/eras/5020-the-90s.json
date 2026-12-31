@@ -23782,38 +23782,6 @@
    "seq": 1100
   },
   {
-   "issueId": "cable-1993-minus-1",
-   "series": "Cable",
-   "vol": "1993",
-   "num": "-1",
-   "title": "Cable #-1",
-   "era": "the-90s",
-   "arc": "cable-solo",
-   "date": {
-    "cover": "1997-07",
-    "onsale": "1997-05-07",
-    "source": "Marvel Database, \"Cable Vol 1 -1\" (rev 11308028, fetched 2026-12-16): cover July 1997; Marvel Database, \"Cable Vol 1 -1\" (rev 11308028, fetched 2026-12-16): release date May 7, 1997; Grand Comics Database, \"Cable (1993 series) #-1\" (https://www.comics.org/issue/60538/, fetched 2026-12-16): on sale 1997-05-07; on sale 1997-05-07: both sources agree"
-   },
-   "credits": {
-    "writers": [
-     "James Robinson"
-    ],
-    "artists": [
-     "José Ladrönn"
-    ]
-   },
-   "flags": [
-    "SKIP",
-    "SPECIAL_NUMBERING"
-   ],
-   "note": "Flashback Month",
-   "legacy": {
-    "key": "N90||Cable #-1",
-    "arc": "N90||Cable solo"
-   },
-   "seq": 100
-  },
-  {
    "issueId": "deadpool-1997-minus-1",
    "series": "Deadpool",
    "vol": "1997",
@@ -23843,38 +23811,6 @@
     "SPECIAL_NUMBERING"
    ],
    "seq": 1100
-  },
-  {
-   "issueId": "wolverine-1988-minus-1",
-   "series": "Wolverine",
-   "vol": "1988",
-   "num": "-1",
-   "title": "Wolverine #-1",
-   "era": "the-90s",
-   "arc": "wolverine-patch-and-beyond-the-90s",
-   "date": {
-    "cover": "1997-07",
-    "onsale": "1997-05-29",
-    "source": "Marvel Database, \"Wolverine Vol 2 -1\" (rev 11336458, fetched 2026-12-16): cover July 1997; Marvel Database, \"Wolverine Vol 2 -1\" (rev 11336458, fetched 2026-12-16): release date May 21, 1997; Grand Comics Database, \"Wolverine (1988 series) #-1\" (https://www.comics.org/issue/68751/, fetched 2026-12-17): on sale 1997-05-29; on sale 1997-05-29: the sources disagree; both fall 0-4 months before the cover month, and Marvel.com, the check John named, refuses this session's requests (403), so GCD's, as before (default S11-D1)"
-   },
-   "credits": {
-    "writers": [
-     "Larry Hama"
-    ],
-    "artists": [
-     "Cary Nord"
-    ]
-   },
-   "flags": [
-    "SKIP",
-    "SPECIAL_NUMBERING"
-   ],
-   "note": "Flashback Month",
-   "legacy": {
-    "key": "N90||Wolverine #-1",
-    "arc": "N90||Wolverine: Patch and beyond"
-   },
-   "seq": 1200
   },
   {
    "issueId": "x-force-1991-67",
@@ -25090,32 +25026,6 @@
    "seq": 100
   },
   {
-   "issueId": "alpha-flight-in-the-beginning-1997-minus-1",
-   "series": "Alpha Flight: In the Beginning",
-   "vol": "1997",
-   "num": "-1",
-   "title": "Alpha Flight: In the Beginning #-1",
-   "era": "the-90s",
-   "arc": "alpha-flight-in-the-beginning",
-   "date": {
-    "cover": "1997-07",
-    "onsale": "1997-05-14",
-    "source": "Marvel Database, \"Alpha Flight: In the Beginning Vol 1 -1\" (rev 10525821, fetched 2026-12-26): cover July 1997; Marvel Database, \"Alpha Flight: In the Beginning Vol 1 -1\" (rev 10525821, fetched 2026-12-26): release date May 14, 1997; on sale 1997-05-14: one source (Marvel Database)"
-   },
-   "credits": {
-    "writers": [
-     "Steve Seagle"
-    ],
-    "artists": [
-     "Anthony Winn"
-    ]
-   },
-   "flags": [
-    "SPECIAL_NUMBERING"
-   ],
-   "seq": 300
-  },
-  {
    "issueId": "beast-1997-2",
    "series": "Beast",
    "vol": "1997",
@@ -25252,60 +25162,7 @@
      "Cedric Nocon"
     ]
    },
-   "seq": 1300
-  },
-  {
-   "issueId": "excalibur-1988-minus-1",
-   "series": "Excalibur",
-   "vol": "1988",
-   "num": "-1",
-   "title": "Excalibur #-1",
-   "era": "the-90s",
-   "arc": "excalibur-1",
-   "date": {
-    "cover": "1997-07",
-    "onsale": "1997-05-21",
-    "source": "Marvel Database, \"Excalibur Vol 1 -1\" (rev 11313336, fetched 2026-12-26): cover July 1997; Marvel Database, \"Excalibur Vol 1 -1\" (rev 11313336, fetched 2026-12-26): release date May 21, 1997; Grand Comics Database, \"Excalibur (1988 series) #-1\" (https://www.comics.org/issue/85459/, fetched 2026-12-26): on sale 1997-05-21; on sale 1997-05-21: both sources agree"
-   },
-   "credits": {
-    "writers": [
-     "Ben Raab"
-    ],
-    "artists": [
-     "Rob Haynes",
-     "Casey Jones"
-    ]
-   },
-   "flags": [
-    "SPECIAL_NUMBERING"
-   ],
-   "seq": 600
-  },
-  {
-   "issueId": "generation-x-1994-minus-1",
-   "series": "Generation X",
-   "vol": "1994",
-   "num": "-1",
-   "title": "Generation X #-1",
-   "era": "the-90s",
-   "arc": "generation-x-1",
-   "date": {
-    "cover": "1997-07",
-    "onsale": "1997-05-14",
-    "source": "Marvel Database, \"Generation X Vol 1 -1\" (rev 11315262, fetched 2026-12-26): cover July 1997; Marvel Database, \"Generation X Vol 1 -1\" (rev 11315262, fetched 2026-12-26): release date May 14, 1997; on sale 1997-05-14: one source (Marvel Database)"
-   },
-   "credits": {
-    "writers": [
-     "James Robinson"
-    ],
-    "artists": [
-     "Chris Bachalo"
-    ]
-   },
-   "flags": [
-    "SPECIAL_NUMBERING"
-   ],
-   "seq": 400
+   "seq": 1200
   },
   {
    "issueId": "incredible-hulk-1968-454",
@@ -25429,33 +25286,7 @@
    "complete": {
     "source": "John, 21 Dec: every issue from another hero's book added as an extra is Complete only (T-X9); Form 4 Q3: Major guest stories (not cameos) for each of your 31 characters, as the research finds them"
    },
-   "seq": 700
-  },
-  {
-   "issueId": "uncanny-x-men-1981-minus-1",
-   "series": "Uncanny X-Men",
-   "vol": "1981",
-   "num": "-1",
-   "title": "Uncanny X-Men #-1",
-   "era": "the-90s",
-   "arc": "uncanny-x-men-1",
-   "date": {
-    "cover": "1997-07",
-    "onsale": "1997-05-07",
-    "source": "Marvel Database, \"Uncanny X-Men Vol 1 -1\" (rev 11334160, fetched 2026-12-26): cover July 1997; Marvel Database, \"Uncanny X-Men Vol 1 -1\" (rev 11334160, fetched 2026-12-26): release date May 7, 1997; Grand Comics Database, \"The Uncanny X-Men (1981 series) #-1\" (https://www.comics.org/issue/60543/, fetched 2026-12-26): on sale 1997-05-07; on sale 1997-05-07: both sources agree"
-   },
-   "credits": {
-    "writers": [
-     "Scott Lobdell"
-    ],
-    "artists": [
-     "Bryan Hitch"
-    ]
-   },
-   "flags": [
-    "SPECIAL_NUMBERING"
-   ],
-   "seq": 200
+   "seq": 1000
   },
   {
    "issueId": "daydreamers-1997-2",
@@ -25603,17 +25434,17 @@
    "seq": 700
   },
   {
-   "issueId": "x-factor-1986-minus-1",
+   "issueId": "x-factor-1986-136",
    "series": "X-Factor",
    "vol": "1986",
-   "num": "-1",
-   "title": "X-Factor #-1",
+   "num": "136",
+   "title": "X-Factor #136",
    "era": "the-90s",
-   "arc": "x-factor-1",
+   "arc": "x-factor-114-142",
    "date": {
-    "cover": "1997-07",
-    "onsale": "1997-05-14",
-    "source": "Marvel Database, \"X-Factor Vol 1 -1\" (rev 11370451, fetched 2026-12-26): cover July 1997; Marvel Database, \"X-Factor Vol 1 -1\" (rev 11370451, fetched 2026-12-26): release date May 14, 1997; Grand Comics Database, \"X-Factor (1986 series) #-1\" (https://www.comics.org/issue/103011/, fetched 2026-12-26): on sale 1997-05-14; on sale 1997-05-14: both sources agree"
+    "cover": "1997-08",
+    "onsale": "1997-06-11",
+    "source": "Marvel Database, \"X-Factor Vol 1 136\" (rev 11371969, fetched 2026-12-26): cover August 1997; Marvel Database, \"X-Factor Vol 1 136\" (rev 11371969, fetched 2026-12-26): release date June 11, 1997; Grand Comics Database, \"X-Factor (1986 series) #136\" (https://www.comics.org/issue/84754/, fetched 2026-12-26): on sale 1997-06-11; on sale 1997-06-11: both sources agree"
    },
    "credits": {
     "writers": [
@@ -25623,10 +25454,7 @@
      "Jeff Matsuda"
     ]
    },
-   "flags": [
-    "SPECIAL_NUMBERING"
-   ],
-   "seq": 500
+   "seq": 200
   },
   {
    "issueId": "x-men-unlimited-1993-15",
@@ -25748,55 +25576,6 @@
    "seq": 800
   },
   {
-   "issueId": "x-factor-1986-136",
-   "series": "X-Factor",
-   "vol": "1986",
-   "num": "136",
-   "title": "X-Factor #136",
-   "era": "the-90s",
-   "arc": "x-factor-114-142",
-   "date": {
-    "cover": "1997-08",
-    "onsale": "1997-06-11",
-    "source": "Marvel Database, \"X-Factor Vol 1 136\" (rev 11371969, fetched 2026-12-26): cover August 1997; Marvel Database, \"X-Factor Vol 1 136\" (rev 11371969, fetched 2026-12-26): release date June 11, 1997; Grand Comics Database, \"X-Factor (1986 series) #136\" (https://www.comics.org/issue/84754/, fetched 2026-12-26): on sale 1997-06-11; on sale 1997-06-11: both sources agree"
-   },
-   "credits": {
-    "writers": [
-     "Howard Mackie"
-    ],
-    "artists": [
-     "Jeff Matsuda"
-    ]
-   },
-   "seq": 200
-  },
-  {
-   "issueId": "x-force-1991-minus-1",
-   "series": "X-Force",
-   "vol": "1991",
-   "num": "-1",
-   "title": "X-Force #-1",
-   "era": "the-90s",
-   "arc": "x-force-1",
-   "date": {
-    "cover": "1997-07",
-    "onsale": "1997-05-21",
-    "source": "Marvel Database, \"X-Force Vol 1 -1\" (rev 11337660, fetched 2026-12-26): cover July 1997; Marvel Database, \"X-Force Vol 1 -1\" (rev 11337660, fetched 2026-12-26): release date May 21, 1997; on sale 1997-05-21: one source (Marvel Database)"
-   },
-   "credits": {
-    "writers": [
-     "John Francis Moore"
-    ],
-    "artists": [
-     "Adam Pollina"
-    ]
-   },
-   "flags": [
-    "SPECIAL_NUMBERING"
-   ],
-   "seq": 800
-  },
-  {
    "issueId": "maverick-1997-2",
    "series": "Maverick",
    "vol": "1997",
@@ -25864,32 +25643,6 @@
     ]
    },
    "seq": 200
-  },
-  {
-   "issueId": "x-man-1995-minus-1",
-   "series": "X-Man",
-   "vol": "1995",
-   "num": "-1",
-   "title": "X-Man #-1",
-   "era": "the-90s",
-   "arc": "x-man",
-   "date": {
-    "cover": "1997-07",
-    "onsale": "1997-05-21",
-    "source": "Marvel Database, \"X-Man Vol 1 -1\" (rev 10684623, fetched 2026-12-26): cover July 1997; Marvel Database, \"X-Man Vol 1 -1\" (rev 10684623, fetched 2026-12-26): release date May 21, 1997; on sale 1997-05-21: one source (Marvel Database)"
-   },
-   "credits": {
-    "writers": [
-     "Terry Kavanagh"
-    ],
-    "artists": [
-     "Roger Cruz"
-    ]
-   },
-   "flags": [
-    "SPECIAL_NUMBERING"
-   ],
-   "seq": 900
   },
   {
    "issueId": "uncanny-x-men-1981-348",
@@ -25964,32 +25717,6 @@
     "arc": "N90||Deadpool: Joe Kelly run"
    },
    "seq": 1500
-  },
-  {
-   "issueId": "x-men-1991-minus-1",
-   "series": "X-Men",
-   "vol": "1991",
-   "num": "-1",
-   "title": "X-Men (1991) #-1",
-   "era": "the-90s",
-   "arc": "x-men-1",
-   "date": {
-    "cover": "1997-07",
-    "onsale": "1997-05-21",
-    "source": "Marvel Database, \"X-Men Vol 2 -1\" (rev 11338619, fetched 2026-12-26): cover July 1997; Marvel Database, \"X-Men Vol 2 -1\" (rev 11338619, fetched 2026-12-26): release date May 21, 1997; Grand Comics Database, \"X-Men (1991 series) #-1\" (https://www.comics.org/issue/125295/, fetched 2026-12-26): on sale 1997-05-21; on sale 1997-05-21: both sources agree"
-   },
-   "credits": {
-    "writers": [
-     "Scott Lobdell"
-    ],
-    "artists": [
-     "Carlos Pacheco"
-    ]
-   },
-   "flags": [
-    "SPECIAL_NUMBERING"
-   ],
-   "seq": 1000
   },
   {
    "issueId": "x-men-unlimited-1993-16",
