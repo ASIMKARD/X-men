@@ -72,7 +72,8 @@ approved plan and John's answers are Research-Repo `sessions/2026-12-16-x-men-1/
 - **The build** (`d0ad5b446199`, v12): 9,166 rows (9,064 checkable), 12 eras, 47 events, 2,061 creators; 138 placed rows.
 - **Gates** on `d0ad5b446199`: `--check` fresh; harness 2227, 0 failed; the verify gate passes (26 warnings); the upgrade proof
   from v1 in Chromium, 53 checks, 0 failed; the layout suite (on a copy of this tree), 753 assertions, 0 failed, in 47 minutes.
-- **Questions for John** (Research-Repo `stage12-questions.md`): S12-D1 to S12-D5 and T-X16, each with its default.
+- **John's answers (31 Dec)** (Research-Repo `stage12-questions.md`): every default kept (S12-D1 to S12-D5), and T-X16
+  approved: template PR #42 merges with this repo's stage 12 PR (#11).
 - **Merge:** template PR #42 (T-X16) with this repo's stage 12 PR; this repo carries #42's four files.
 
 ## Stage 11 live as v11 (31 Dec, 04:55 UTC)
