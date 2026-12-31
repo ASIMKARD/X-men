@@ -178,7 +178,7 @@ a running log of what it did, and a word-for-word archive of the session.
   Publication order sorts a cover month by `date.onsale`, else a cited `date.order`, blanks last,
   and ignores `place` and `seq`. `BUILD-NOTES.md`, "Two orders".
   A series whose issues are set at different times, each read at its story time (an anthology), flags its rows
-  `ANTHOLOGY`: its numbers are checked in Publication order, not Story order (T-X15, template PR #40; John, 29 Dec).
+  `ANTHOLOGY`: its numbers are checked in Publication order, not Story order (T-X15, template PR #40, merged 30 Dec; John, 29 Dec).
   `BUILD-NOTES.md`, "The verify gate".
 - **Events state their era** in `dataset.json` (`events: [{id, era}]`). A chapter the
   tracker doesn't have reads right after the event's chapter before it, in that chapter's era

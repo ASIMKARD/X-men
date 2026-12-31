@@ -34,7 +34,54 @@ approved plan and John's answers are Research-Repo `sessions/2026-12-16-x-men-1/
     take a letter after the year) and #37 (the event masters after stage 8) on 29 Dec. T-X14's five files and every
     event file equal this repo's `main` byte for byte (checked 29 Dec).
 
-## Where it stands (29 Dec): stage 10, the Krakoa era, built as v10 with John's issue audit, his answers and T-X15
+## Where it stands (30 Dec): stage 11, From the Ashes, built as v11 with John's date fixes, new on-sale rule, answers and Rogue fix
+
+**Stage 11 adds From the Ashes** (cover months August 2024 to September 2025), worked through on defaults and asked
+together at the end (John, 20 Dec). The research, scripts and reports are Research-Repo `sessions/2026-12-16-x-men-1`
+("Stage 11 begins" and "Stage 11").
+- **John's dates first (30 Dec):** 18 on-sale dates now Marvel Database's (Deadpool & the Mercs for Money (2016A) #1-5,
+  Monsters Unleashed (2017B) #1-5, Marvel's Voices: Legacy #1, Wolverine Annual (2019) #1, and six older rows) and three
+  cover months GCD's (Wolverine: The Origin #5 and #6, Captain America Annual (1971) #4).
+- **John's new on-sale rule:** where Marvel Database and GCD disagree, the date that falls 0-4 months before the cover
+  month. It decides 22 of 556 disagreements; the 534 where both fit or neither does should go to Marvel.com, which
+  refuses this session (403), so they keep GCD's date, as the old tie rule took it (default S11-D1). Every one of them
+  names its reason in its citation.
+- **The build** (`709249da1a76`, v11): 9,129 rows (9,027 checkable), 12 eras, 47 events, 2,056 creators.
+  - 152 rows added: the plan's 151 and Marvel Swimsuit Special: Friends, Foes & Rivals (2025) by Repeated events rule 3.
+  - 11 rows read at their story time, flagged FB: Wolverine and Kitty Pryde (after Kitty Pryde and Wolverine #6),
+    Wolverine: Deep Cut (after Uncanny X-Men #246), Wolverine: Madripoor Knights #5 (after #4) and Emma Frost: The White
+    Queen (after Uncanny X-Men #152, John's S11-D3 answer).
+  - No row removed and no title changed. 11 live rows' "Enid Balam" reads "Enid Balám" (the accent rule, S7-D6).
+- **The order rule:** 6 orders 4+ sources agree on, all X-Men's already.
+- **Event files:** 17, by citation text and `seq`, one accent; master copy template PR #41 (S4-D15). Template PR #39
+  is merged (`a1f2c37`): every event file matched this repo's `main` before this stage.
+- **Gates** on `709249da1a76`: `--check` fresh; harness 2225, 0 failed; the verify gate passes (26 warnings); the upgrade
+  proof from v1 in Chromium, 53 checks, 0 failed; the layout suite (on a copy of this tree), 753 assertions, 0 failed, in 52 minutes.
+- **John's answers (30 Dec)** (Research-Repo `stage11-questions.md`): S11-D1 "A" (the ties keep GCD until Marvel.com);
+  S11-D2 "A" (Hellfire Vigil under the Hellfire Gala tag); S11-D3 changed: the White Queen reads after Uncanny X-Men #152,
+  "so #151-152 is one story" (built first after #151). Template #41 is merged.
+- **John's fix before the merge (30 Dec):** Rogue: The Savage Land (2025) #1-5, here since v1, now reads right after Uncanny
+  X-Men #269, the issue its Marvel Database note says it "takes place during" (his 18 Dec rule and S10-D3). Its five rows
+  sit in the Claremont era, flagged FB, and its arc moves with them; no id changes. The same check on every live row found
+  13 more set in the past by their notes; none is moved, and they're listed for John (Research-Repo
+  `past-set-scan-30dec.md`).
+
+## Stage 10 live as v10 (30 Dec, 08:23 UTC)
+
+**Stage 10 is merged and live as v10.** John merged X-Men PR #9 (https://github.com/ASIMKARD/X-men/pull/9) at 08:17 UTC on
+30 Dec, as `531d986`, and template PR #40 (T-X15, `9c4a90d`). Template PR #39 (the stage 10 event masters) had a conflict
+in `PROGRESS.md` once #40 was in; `main` is merged into it, both entries kept (`c74aea8`), and it waits for CI and John.
+- The merge's tree is exactly that of `0cbed0c`, the PR's last commit (CI passed twice on it: harness 2225 and layout
+  753, 0 failed).
+- `version-tag.yml` tagged it `v10` (build `af19a28842e7`). `v1` stays at `663fe46`, John's rollback.
+- Every live file, by hash (Research-Repo `proofs/live-v10.json`): all 312 files GitHub Pages serves match their blob's
+  SHA-256; the two not served are the workflow files.
+- In Chromium the live page opens as v10, build `af19a28842e7`; its worker controls the page, its only cache is
+  `x-men-af19a28842e7`, and no script error is logged (`proofs/live-v10-page.json`).
+- The branch `claude/x-men-code-1` restarted from `main` `531d986` for stage 11. Its first step is John's date fixes of
+  30 Dec and his new rule for on-sale ties.
+
+## Stage 10 (29 Dec): the Krakoa era, built as v10 with John's issue audit, his answers and T-X15; merged as v10
 
 **Stage 10 adds the Krakoa era** (cover months October 2019 to July 2024), worked through on defaults and asked together
 at the end (John, 20 Dec). The research, scripts and reports are Research-Repo `sessions/2026-12-16-x-men-1` ("Stage 10").

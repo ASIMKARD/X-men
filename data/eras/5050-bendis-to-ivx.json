@@ -10043,7 +10043,7 @@
    "date": {
     "cover": "2014-02",
     "onsale": "2013-12-24",
-    "source": "Marvel Database, \"Origin II Vol 1 1\" (rev 11324927, fetched 2026-12-28): cover February 2014; Marvel Database, \"Origin II Vol 1 1\" (rev 11324927, fetched 2026-12-28): release date December 25, 2013; Grand Comics Database, \"Origin II (2014 series) #1\" (https://www.comics.org/issue/1171402/, fetched 2026-12-28): on sale 2013-12-24; on sale 2013-12-24: the sources disagree; a tie goes to GCD"
+    "source": "Marvel Database, \"Origin II Vol 1 1\" (rev 11324927, fetched 2026-12-28): cover February 2014; Marvel Database, \"Origin II Vol 1 1\" (rev 11324927, fetched 2026-12-28): release date December 25, 2013; Grand Comics Database, \"Origin II (2014 series) #1\" (https://www.comics.org/issue/1171402/, fetched 2026-12-28): on sale 2013-12-24; on sale 2013-12-24: the sources disagree; both fall 0-4 months before the cover month, and Marvel.com, the check John named, refuses this session's requests (403), so GCD's, as before (default S11-D1)"
    },
    "credits": {
     "writers": [
@@ -18454,7 +18454,7 @@
    "date": {
     "cover": "2015-06",
     "onsale": "2015-04-01",
-    "source": "Marvel Database, \"Storm Vol 3 10\" (rev 11330589, fetched 2026-12-28): cover June 2015; Marvel Database, \"Storm Vol 3 10\" (rev 11330589, fetched 2026-12-28): release date April 8, 2015; Grand Comics Database, \"Storm (2014 series) #10\" (https://www.comics.org/issue/1338571/, fetched 2026-12-28): on sale 2015-04-01; on sale 2015-04-01: the sources disagree; a tie goes to GCD"
+    "source": "Marvel Database, \"Storm Vol 3 10\" (rev 11330589, fetched 2026-12-28): cover June 2015; Marvel Database, \"Storm Vol 3 10\" (rev 11330589, fetched 2026-12-28): release date April 8, 2015; Grand Comics Database, \"Storm (2014 series) #10\" (https://www.comics.org/issue/1338571/, fetched 2026-12-28): on sale 2015-04-01; on sale 2015-04-01: the sources disagree; both fall 0-4 months before the cover month, and Marvel.com, the check John named, refuses this session's requests (403), so GCD's, as before (default S11-D1)"
    },
    "credits": {
     "writers": [
@@ -20345,7 +20345,7 @@
     "key": "BEN||All-New Wolverine #5",
     "arc": "BEN||All-New Wolverine"
    },
-   "seq": 400
+   "seq": 500
   },
   {
    "issueId": "all-new-wolverine-2016-6",
@@ -20403,6 +20403,29 @@
    "seq": 1300
   },
   {
+   "issueId": "deadpool-and-the-mercs-for-money-2016a-1",
+   "series": "Deadpool & the Mercs for Money",
+   "vol": "2016a",
+   "num": "1",
+   "title": "Deadpool & the Mercs for Money (2016A) #1",
+   "era": "bendis-to-ivx",
+   "arc": "deadpool-and-the-mercs-for-money",
+   "date": {
+    "cover": "2016-04",
+    "onsale": "2016-02-03",
+    "source": "Marvel Database, \"Deadpool & the Mercs for Money Vol 1 1\" (rev 11311483, fetched 2026-12-28): cover April 2016; Marvel Database, \"Deadpool & the Mercs for Money Vol 1 1\" (rev 11311483, fetched 2026-12-28): release date February 3, 2016; Grand Comics Database, \"Deadpool & the Mercs for Money (2016 series) #1\" (https://www.comics.org/issue/1611690/, fetched 2026-12-28): on sale 2016-07-27; on sale 2016-02-03: the sources disagree; Marvel Database's date falls 0-4 months before the cover month and the other's doesn't (John, 30 Dec: \"take the one that falls 0-4 months before the cover month\")"
+   },
+   "credits": {
+    "writers": [
+     "Cullen Bunn"
+    ],
+    "artists": [
+     "Salvador Espin"
+    ]
+   },
+   "seq": 200
+  },
+  {
    "issueId": "scarlet-witch-2016-3",
    "series": "Scarlet Witch",
    "vol": "2016",
@@ -20423,32 +20446,6 @@
      "Steve Dillon",
      "Chris Visions"
     ]
-   },
-   "seq": 200
-  },
-  {
-   "issueId": "uncanny-avengers-2015b-5",
-   "series": "Uncanny Avengers",
-   "vol": "2015b",
-   "num": "5",
-   "title": "Uncanny Avengers (2015B) #5",
-   "era": "bendis-to-ivx",
-   "arc": "uncanny-avengers-bendis-to-ivx",
-   "date": {
-    "cover": "2016-04",
-    "onsale": "2016-02-03",
-    "source": "Marvel Database, \"Uncanny Avengers Vol 3 5\" (rev 11334024, fetched 2026-12-28): cover April 2016; Marvel Database, \"Uncanny Avengers Vol 3 5\" (rev 11334024, fetched 2026-12-28): release date February 3, 2016; Grand Comics Database, \"Uncanny Avengers (2015 series) #5\" (https://www.comics.org/issue/1531604/, fetched 2026-12-28): on sale 2016-02-03; on sale 2016-02-03: both sources agree"
-   },
-   "credits": {
-    "writers": [
-     "Gerry Duggan"
-    ],
-    "artists": [
-     "Carlos Pacheco"
-    ]
-   },
-   "complete": {
-    "source": "John, 21 Dec: every issue from another hero's book added as an extra is Complete only (by the same rule, S3-D1) (T-X9); Form 4 Q1: Uncanny Avengers (2012, 2015, 2023: Rogue, Havok, Wolverine, Deadpool)"
    },
    "seq": 300
   },
@@ -20489,7 +20486,33 @@
     "key": "BEN||Deadpool (2015) #7",
     "arc": "BEN||Deadpool (2015): World's Greatest"
    },
-   "seq": 500
+   "seq": 600
+  },
+  {
+   "issueId": "uncanny-avengers-2015b-5",
+   "series": "Uncanny Avengers",
+   "vol": "2015b",
+   "num": "5",
+   "title": "Uncanny Avengers (2015B) #5",
+   "era": "bendis-to-ivx",
+   "arc": "uncanny-avengers-bendis-to-ivx",
+   "date": {
+    "cover": "2016-04",
+    "onsale": "2016-02-03",
+    "source": "Marvel Database, \"Uncanny Avengers Vol 3 5\" (rev 11334024, fetched 2026-12-28): cover April 2016; Marvel Database, \"Uncanny Avengers Vol 3 5\" (rev 11334024, fetched 2026-12-28): release date February 3, 2016; Grand Comics Database, \"Uncanny Avengers (2015 series) #5\" (https://www.comics.org/issue/1531604/, fetched 2026-12-28): on sale 2016-02-03; on sale 2016-02-03: both sources agree"
+   },
+   "credits": {
+    "writers": [
+     "Gerry Duggan"
+    ],
+    "artists": [
+     "Carlos Pacheco"
+    ]
+   },
+   "complete": {
+    "source": "John, 21 Dec: every issue from another hero's book added as an extra is Complete only (by the same rule, S3-D1) (T-X9); Form 4 Q1: Uncanny Avengers (2012, 2015, 2023: Rogue, Havok, Wolverine, Deadpool)"
+   },
+   "seq": 400
   },
   {
    "issueId": "all-new-x-men-2016-4",
@@ -20512,7 +20535,7 @@
      "Mark Bagley"
     ]
    },
-   "seq": 600
+   "seq": 700
   },
   {
    "issueId": "guardians-of-the-galaxy-2015-5",
@@ -20538,7 +20561,7 @@
    "complete": {
     "source": "John, 21 Dec: every issue from another hero's book added as an extra is Complete only (T-X9); Form 4 Q1: Kitty Pryde in Guardians of the Galaxy and Legendary Star-Lord (2014-17)"
    },
-   "seq": 700
+   "seq": 800
   },
   {
    "issueId": "uncanny-x-men-2016-5",
@@ -20568,7 +20591,7 @@
     "key": "BEN||Uncanny X-Men (2016) #5",
     "arc": "BEN||Uncanny v4"
    },
-   "seq": 1100
+   "seq": 1200
   },
   {
    "issueId": "spider-man-deadpool-2016-2",
@@ -20591,7 +20614,7 @@
      "Ed McGuinness"
     ]
    },
-   "seq": 800
+   "seq": 900
   },
   {
    "issueId": "all-new-wolverine-2016-7",
@@ -20618,7 +20641,7 @@
     "key": "BEN||All-New Wolverine #7",
     "arc": "BEN||All-New Wolverine"
    },
-   "seq": 1100
+   "seq": 1200
   },
   {
    "issueId": "extraordinary-x-men-2016-7",
@@ -20645,7 +20668,7 @@
     "key": "BEN||Extraordinary X-Men #7",
     "arc": "BEN||Extraordinary X-Men"
    },
-   "seq": 900
+   "seq": 1000
   },
   {
    "issueId": "all-new-x-men-2016-5",
@@ -20666,29 +20689,6 @@
     ],
     "artists": [
      "Mark Bagley"
-    ]
-   },
-   "seq": 1000
-  },
-  {
-   "issueId": "deadpool-and-the-mercs-for-money-2016a-1",
-   "series": "Deadpool & the Mercs for Money",
-   "vol": "2016a",
-   "num": "1",
-   "title": "Deadpool & the Mercs for Money (2016A) #1",
-   "era": "bendis-to-ivx",
-   "arc": "deadpool-and-the-mercs-for-money",
-   "date": {
-    "cover": "2016-04",
-    "onsale": "2016-07-27",
-    "source": "Marvel Database, \"Deadpool & the Mercs for Money Vol 1 1\" (rev 11311483, fetched 2026-12-28): cover April 2016; Marvel Database, \"Deadpool & the Mercs for Money Vol 1 1\" (rev 11311483, fetched 2026-12-28): release date February 3, 2016; Grand Comics Database, \"Deadpool & the Mercs for Money (2016 series) #1\" (https://www.comics.org/issue/1611690/, fetched 2026-12-28): on sale 2016-07-27; on sale 2016-07-27: the sources disagree; a tie goes to GCD"
-   },
-   "credits": {
-    "writers": [
-     "Cullen Bunn"
-    ],
-    "artists": [
-     "Salvador Espin"
     ]
    },
    "seq": 1100
@@ -21008,28 +21008,27 @@
      "Mark Bagley"
     ]
    },
-   "seq": 1200
+   "seq": 1300
   },
   {
-   "issueId": "scarlet-witch-2016-4",
-   "series": "Scarlet Witch",
-   "vol": "2016",
-   "num": "4",
-   "title": "Scarlet Witch (2016) #4",
+   "issueId": "deadpool-and-the-mercs-for-money-2016a-2",
+   "series": "Deadpool & the Mercs for Money",
+   "vol": "2016a",
+   "num": "2",
+   "title": "Deadpool & the Mercs for Money (2016A) #2",
    "era": "bendis-to-ivx",
-   "arc": "scarlet-witch-witches-road",
+   "arc": "deadpool-and-the-mercs-for-money",
    "date": {
     "cover": "2016-05",
     "onsale": "2016-03-16",
-    "source": "Marvel Database, \"Scarlet Witch Vol 2 4\" (rev 11326860, fetched 2026-12-28): cover May 2016; Marvel Database, \"Scarlet Witch Vol 2 4\" (rev 11326860, fetched 2026-12-28): release date March 16, 2016; Grand Comics Database, \"Scarlet Witch (2016 series) #4\" (https://www.comics.org/issue/1546579/, fetched 2026-12-28): on sale 2016-03-16; on sale 2016-03-16: both sources agree"
+    "source": "Marvel Database, \"Deadpool & the Mercs for Money Vol 1 2\" (rev 11311484, fetched 2026-12-28): cover May 2016; Marvel Database, \"Deadpool & the Mercs for Money Vol 1 2\" (rev 11311484, fetched 2026-12-28): release date March 16, 2016; Grand Comics Database, \"Deadpool & the Mercs for Money (2016 series) #2\" (https://www.comics.org/issue/1620560/, fetched 2026-12-28): on sale 2016-08-10; on sale 2016-03-16: the sources disagree; Marvel Database's date falls 0-4 months before the cover month and the other's doesn't (John, 30 Dec: \"take the one that falls 0-4 months before the cover month\")"
    },
    "credits": {
     "writers": [
-     "James Robinson"
+     "Cullen Bunn"
     ],
     "artists": [
-     "Chris Visions",
-     "Steve Dillon"
+     "Salvador Espin"
     ]
    },
    "seq": 1000
@@ -21085,29 +21084,6 @@
    "seq": 700
   },
   {
-   "issueId": "deadpool-and-the-mercs-for-money-2016a-2",
-   "series": "Deadpool & the Mercs for Money",
-   "vol": "2016a",
-   "num": "2",
-   "title": "Deadpool & the Mercs for Money (2016A) #2",
-   "era": "bendis-to-ivx",
-   "arc": "deadpool-and-the-mercs-for-money",
-   "date": {
-    "cover": "2016-05",
-    "onsale": "2016-08-10",
-    "source": "Marvel Database, \"Deadpool & the Mercs for Money Vol 1 2\" (rev 11311484, fetched 2026-12-28): cover May 2016; Marvel Database, \"Deadpool & the Mercs for Money Vol 1 2\" (rev 11311484, fetched 2026-12-28): release date March 16, 2016; Grand Comics Database, \"Deadpool & the Mercs for Money (2016 series) #2\" (https://www.comics.org/issue/1620560/, fetched 2026-12-28): on sale 2016-08-10; on sale 2016-08-10: the sources disagree; a tie goes to GCD"
-   },
-   "credits": {
-    "writers": [
-     "Cullen Bunn"
-    ],
-    "artists": [
-     "Salvador Espin"
-    ]
-   },
-   "seq": 1400
-  },
-  {
    "issueId": "free-comic-book-day-2016-civil-war-ii-2016-1",
    "series": "Free Comic Book Day 2016 (Civil War II)",
    "vol": "2016",
@@ -21133,7 +21109,31 @@
    "complete": {
     "source": "John, 21 Dec: every issue from another hero's book added as an extra is Complete only (default S5-D2: a tagged Marvel-wide special is such a book) (T-X9); John, 26 Dec (Repeated events, rule 3): a tagged book X-Men lacks, with an X-Men member in a new story (repeated-events.json): Free Comic Book Day"
    },
-   "seq": 1300
+   "seq": 1400
+  },
+  {
+   "issueId": "scarlet-witch-2016-4",
+   "series": "Scarlet Witch",
+   "vol": "2016",
+   "num": "4",
+   "title": "Scarlet Witch (2016) #4",
+   "era": "bendis-to-ivx",
+   "arc": "scarlet-witch-witches-road",
+   "date": {
+    "cover": "2016-05",
+    "onsale": "2016-03-16",
+    "source": "Marvel Database, \"Scarlet Witch Vol 2 4\" (rev 11326860, fetched 2026-12-28): cover May 2016; Marvel Database, \"Scarlet Witch Vol 2 4\" (rev 11326860, fetched 2026-12-28): release date March 16, 2016; Grand Comics Database, \"Scarlet Witch (2016 series) #4\" (https://www.comics.org/issue/1546579/, fetched 2026-12-28): on sale 2016-03-16; on sale 2016-03-16: both sources agree"
+   },
+   "credits": {
+    "writers": [
+     "James Robinson"
+    ],
+    "artists": [
+     "Chris Visions",
+     "Steve Dillon"
+    ]
+   },
+   "seq": 1100
   },
   {
    "issueId": "all-new-all-different-avengers-2016-8",
@@ -21263,7 +21263,30 @@
    "complete": {
     "source": "John, 21 Dec: every issue from another hero's book added as an extra is Complete only (T-X9); Form 4 Q3: Major guest stories (not cameos) for each of your 31 characters, as the research finds them"
    },
-   "seq": 1200
+   "seq": 1300
+  },
+  {
+   "issueId": "deadpool-and-the-mercs-for-money-2016a-3",
+   "series": "Deadpool & the Mercs for Money",
+   "vol": "2016a",
+   "num": "3",
+   "title": "Deadpool & the Mercs for Money (2016A) #3",
+   "era": "bendis-to-ivx",
+   "arc": "deadpool-and-the-mercs-for-money",
+   "date": {
+    "cover": "2016-06",
+    "onsale": "2016-04-20",
+    "source": "Marvel Database, \"Deadpool & the Mercs for Money Vol 1 3\" (rev 11311485, fetched 2026-12-28): cover June 2016; Marvel Database, \"Deadpool & the Mercs for Money Vol 1 3\" (rev 11311485, fetched 2026-12-28): release date April 20, 2016; Grand Comics Database, \"Deadpool & the Mercs for Money (2016 series) #3\" (https://www.comics.org/issue/1620568/, fetched 2026-12-28): on sale 2016-09-07; on sale 2016-04-20: the sources disagree; Marvel Database's date falls 0-4 months before the cover month and the other's doesn't (John, 30 Dec: \"take the one that falls 0-4 months before the cover month\")"
+   },
+   "credits": {
+    "writers": [
+     "Cullen Bunn"
+    ],
+    "artists": [
+     "Salvador Espin"
+    ]
+   },
+   "seq": 900
   },
   {
    "issueId": "guardians-of-infinity-2016-5",
@@ -21290,52 +21313,6 @@
    },
    "complete": {
     "source": "John, 21 Dec: every issue from another hero's book added as an extra is Complete only (T-X9); Form 4 Q3: Major guest stories (not cameos) for each of your 31 characters, as the research finds them"
-   },
-   "seq": 900
-  },
-  {
-   "issueId": "deadpool-and-the-mercs-for-money-2016a-3",
-   "series": "Deadpool & the Mercs for Money",
-   "vol": "2016a",
-   "num": "3",
-   "title": "Deadpool & the Mercs for Money (2016A) #3",
-   "era": "bendis-to-ivx",
-   "arc": "deadpool-and-the-mercs-for-money",
-   "date": {
-    "cover": "2016-06",
-    "onsale": "2016-09-07",
-    "source": "Marvel Database, \"Deadpool & the Mercs for Money Vol 1 3\" (rev 11311485, fetched 2026-12-28): cover June 2016; Marvel Database, \"Deadpool & the Mercs for Money Vol 1 3\" (rev 11311485, fetched 2026-12-28): release date April 20, 2016; Grand Comics Database, \"Deadpool & the Mercs for Money (2016 series) #3\" (https://www.comics.org/issue/1620568/, fetched 2026-12-28): on sale 2016-09-07; on sale 2016-09-07: the sources disagree; a tie goes to GCD"
-   },
-   "credits": {
-    "writers": [
-     "Cullen Bunn"
-    ],
-    "artists": [
-     "Salvador Espin"
-    ]
-   },
-   "seq": 1400
-  },
-  {
-   "issueId": "spider-man-deadpool-2016-4",
-   "series": "Spider-Man / Deadpool",
-   "vol": "2016",
-   "num": "4",
-   "title": "Spider-Man/Deadpool #4",
-   "era": "bendis-to-ivx",
-   "arc": "isnt-it-bromantic",
-   "date": {
-    "cover": "2016-06",
-    "onsale": "2016-04-20",
-    "source": "Marvel Database, \"Spider-Man/Deadpool Vol 1 4\" (rev 11329076, fetched 2026-12-28): cover June 2016; Marvel Database, \"Spider-Man/Deadpool Vol 1 4\" (rev 11329076, fetched 2026-12-28): release date April 20, 2016; Grand Comics Database, \"Spider-Man / Deadpool (2016 series) #4\" (https://www.comics.org/issue/1559139/, fetched 2026-12-28): on sale 2016-04-20; on sale 2016-04-20: both sources agree"
-   },
-   "credits": {
-    "writers": [
-     "Joe Kelly"
-    ],
-    "artists": [
-     "Ed McGuinness"
-    ]
    },
    "seq": 1000
   },
@@ -21367,7 +21344,7 @@
     "key": "BEN||Uncanny X-Men (2016) #8",
     "arc": "BEN||Uncanny v4"
    },
-   "seq": 400
+   "seq": 500
   },
   {
    "issueId": "scarlet-witch-2016-6",
@@ -21393,6 +21370,29 @@
    "seq": 200
   },
   {
+   "issueId": "spider-man-deadpool-2016-4",
+   "series": "Spider-Man / Deadpool",
+   "vol": "2016",
+   "num": "4",
+   "title": "Spider-Man/Deadpool #4",
+   "era": "bendis-to-ivx",
+   "arc": "isnt-it-bromantic",
+   "date": {
+    "cover": "2016-06",
+    "onsale": "2016-04-20",
+    "source": "Marvel Database, \"Spider-Man/Deadpool Vol 1 4\" (rev 11329076, fetched 2026-12-28): cover June 2016; Marvel Database, \"Spider-Man/Deadpool Vol 1 4\" (rev 11329076, fetched 2026-12-28): release date April 20, 2016; Grand Comics Database, \"Spider-Man / Deadpool (2016 series) #4\" (https://www.comics.org/issue/1559139/, fetched 2026-12-28): on sale 2016-04-20; on sale 2016-04-20: both sources agree"
+   },
+   "credits": {
+    "writers": [
+     "Joe Kelly"
+    ],
+    "artists": [
+     "Ed McGuinness"
+    ]
+   },
+   "seq": 1100
+  },
+  {
    "issueId": "star-lord-2016-6",
    "series": "Star-Lord",
    "vol": "2016",
@@ -21416,7 +21416,7 @@
    "complete": {
     "source": "John, 21 Dec: every issue from another hero's book added as an extra is Complete only (T-X9); Form 4 Q3: Major guest stories (not cameos) for each of your 31 characters, as the research finds them"
    },
-   "seq": 1300
+   "seq": 1400
   },
   {
    "issueId": "all-new-wolverine-2016-9",
@@ -21470,7 +21470,7 @@
     "key": "BEN||Extraordinary X-Men #10",
     "arc": "BEN||Extraordinary X-Men"
    },
-   "seq": 1100
+   "seq": 1200
   },
   {
    "issueId": "deadpool-2016-11",
@@ -21523,24 +21523,24 @@
    "seq": 400
   },
   {
-   "issueId": "deadpool-last-days-of-magic-2016-1",
-   "series": "Deadpool: Last Days of Magic",
-   "vol": "2016",
-   "num": "1",
-   "title": "Deadpool: Last Days of Magic #1",
+   "issueId": "deadpool-and-the-mercs-for-money-2016a-4",
+   "series": "Deadpool & the Mercs for Money",
+   "vol": "2016a",
+   "num": "4",
+   "title": "Deadpool & the Mercs for Money (2016A) #4",
    "era": "bendis-to-ivx",
-   "arc": "deadpool-last-days-of-magic",
+   "arc": "deadpool-and-the-mercs-for-money",
    "date": {
     "cover": "2016-07",
     "onsale": "2016-05-18",
-    "source": "Marvel Database, \"Deadpool: Last Days of Magic Vol 1 1\" (rev 11311973, fetched 2026-12-28): cover July 2016; Marvel Database, \"Deadpool: Last Days of Magic Vol 1 1\" (rev 11311973, fetched 2026-12-28): release date May 18, 2016; Grand Comics Database, \"Deadpool: Last Days of Magic (2016 series) #1\" (https://www.comics.org/issue/1572460/, fetched 2026-12-28): on sale 2016-05-18; on sale 2016-05-18: both sources agree"
+    "source": "Marvel Database, \"Deadpool & the Mercs for Money Vol 1 4\" (rev 11311486, fetched 2026-12-28): cover July 2016; Marvel Database, \"Deadpool & the Mercs for Money Vol 1 4\" (rev 11311486, fetched 2026-12-28): release date May 18, 2016; Grand Comics Database, \"Deadpool & the Mercs for Money (2016 series) #4\" (https://www.comics.org/issue/1635268/, fetched 2026-12-28): on sale 2016-10-05; on sale 2016-05-18: the sources disagree; Marvel Database's date falls 0-4 months before the cover month and the other's doesn't (John, 30 Dec: \"take the one that falls 0-4 months before the cover month\")"
    },
    "credits": {
     "writers": [
-     "Gerry Duggan"
+     "Cullen Bunn"
     ],
     "artists": [
-     "Scott Koblish"
+     "Salvador Espin"
     ]
    },
    "seq": 800
@@ -21604,6 +21604,29 @@
    "seq": 1500
   },
   {
+   "issueId": "deadpool-last-days-of-magic-2016-1",
+   "series": "Deadpool: Last Days of Magic",
+   "vol": "2016",
+   "num": "1",
+   "title": "Deadpool: Last Days of Magic #1",
+   "era": "bendis-to-ivx",
+   "arc": "deadpool-last-days-of-magic",
+   "date": {
+    "cover": "2016-07",
+    "onsale": "2016-05-18",
+    "source": "Marvel Database, \"Deadpool: Last Days of Magic Vol 1 1\" (rev 11311973, fetched 2026-12-28): cover July 2016; Marvel Database, \"Deadpool: Last Days of Magic Vol 1 1\" (rev 11311973, fetched 2026-12-28): release date May 18, 2016; Grand Comics Database, \"Deadpool: Last Days of Magic (2016 series) #1\" (https://www.comics.org/issue/1572460/, fetched 2026-12-28): on sale 2016-05-18; on sale 2016-05-18: both sources agree"
+   },
+   "credits": {
+    "writers": [
+     "Gerry Duggan"
+    ],
+    "artists": [
+     "Scott Koblish"
+    ]
+   },
+   "seq": 900
+  },
+  {
    "issueId": "guardians-of-the-galaxy-2015-8",
    "series": "Guardians of the Galaxy",
    "vol": "2015",
@@ -21653,7 +21676,7 @@
    "complete": {
     "source": "John, 21 Dec: every issue from another hero's book added as an extra is Complete only (T-X9); Form 4 Q3: Major guest stories (not cameos) for each of your 31 characters, as the research finds them"
    },
-   "seq": 900
+   "seq": 1000
   },
   {
    "issueId": "uncanny-avengers-2015b-9",
@@ -21679,7 +21702,7 @@
    "complete": {
     "source": "John, 21 Dec: every issue from another hero's book added as an extra is Complete only (by the same rule, S3-D1) (T-X9); Form 4 Q1: Uncanny Avengers (2012, 2015, 2023: Rogue, Havok, Wolverine, Deadpool)"
    },
-   "seq": 1000
+   "seq": 1100
   },
   {
    "issueId": "uncanny-x-men-2016-9",
@@ -21709,7 +21732,7 @@
     "key": "BEN||Uncanny X-Men (2016) #9",
     "arc": "BEN||Uncanny v4"
    },
-   "seq": 1000
+   "seq": 1100
   },
   {
    "issueId": "all-new-wolverine-2016-10",
@@ -21793,7 +21816,7 @@
     "key": "BEN||Extraordinary X-Men #11",
     "arc": "BEN||Extraordinary X-Men"
    },
-   "seq": 1100
+   "seq": 1200
   },
   {
    "issueId": "deadpool-2016-12",
@@ -21820,30 +21843,7 @@
     "key": "BEN||Deadpool (2015) #12",
     "arc": "BEN||Deadpool (2015): World's Greatest"
    },
-   "seq": 1200
-  },
-  {
-   "issueId": "deadpool-and-the-mercs-for-money-2016a-4",
-   "series": "Deadpool & the Mercs for Money",
-   "vol": "2016a",
-   "num": "4",
-   "title": "Deadpool & the Mercs for Money (2016A) #4",
-   "era": "bendis-to-ivx",
-   "arc": "deadpool-and-the-mercs-for-money",
-   "date": {
-    "cover": "2016-07",
-    "onsale": "2016-10-05",
-    "source": "Marvel Database, \"Deadpool & the Mercs for Money Vol 1 4\" (rev 11311486, fetched 2026-12-28): cover July 2016; Marvel Database, \"Deadpool & the Mercs for Money Vol 1 4\" (rev 11311486, fetched 2026-12-28): release date May 18, 2016; Grand Comics Database, \"Deadpool & the Mercs for Money (2016 series) #4\" (https://www.comics.org/issue/1635268/, fetched 2026-12-28): on sale 2016-10-05; on sale 2016-10-05: the sources disagree; a tie goes to GCD"
-   },
-   "credits": {
-    "writers": [
-     "Cullen Bunn"
-    ],
-    "artists": [
-     "Salvador Espin"
-    ]
-   },
-   "seq": 1400
+   "seq": 1300
   },
   {
    "issueId": "spider-man-deadpool-2016-5",
@@ -21866,7 +21866,7 @@
      "Ed McGuinness"
     ]
    },
-   "seq": 1300
+   "seq": 1400
   },
   {
    "issueId": "all-new-wolverine-2016-11",
@@ -22008,6 +22008,29 @@
    "seq": 300
   },
   {
+   "issueId": "deadpool-and-the-mercs-for-money-2016a-5",
+   "series": "Deadpool & the Mercs for Money",
+   "vol": "2016a",
+   "num": "5",
+   "title": "Deadpool & the Mercs for Money (2016A) #5",
+   "era": "bendis-to-ivx",
+   "arc": "deadpool-and-the-mercs-for-money",
+   "date": {
+    "cover": "2016-08",
+    "onsale": "2016-06-08",
+    "source": "Marvel Database, \"Deadpool & the Mercs for Money Vol 1 5\" (rev 11311487, fetched 2026-12-28): cover August 2016; Marvel Database, \"Deadpool & the Mercs for Money Vol 1 5\" (rev 11311487, fetched 2026-12-28): release date June 8, 2016; Grand Comics Database, \"Deadpool & the Mercs for Money (2016 series) #5\" (https://www.comics.org/issue/1643063/, fetched 2026-12-28): on sale 2016-11-02; on sale 2016-06-08: the sources disagree; Marvel Database's date falls 0-4 months before the cover month and the other's doesn't (John, 30 Dec: \"take the one that falls 0-4 months before the cover month\")"
+   },
+   "credits": {
+    "writers": [
+     "Cullen Bunn"
+    ],
+    "artists": [
+     "Salvador Espin"
+    ]
+   },
+   "seq": 400
+  },
+  {
    "issueId": "extraordinary-x-men-2016-13",
    "series": "Extraordinary X-Men",
    "vol": "2016",
@@ -22059,7 +22082,7 @@
     "key": "BEN||Deadpool (2015) #14",
     "arc": "BEN||Deadpool (2015): World's Greatest"
    },
-   "seq": 500
+   "seq": 600
   },
   {
    "issueId": "civil-war-ii-x-men-2016-1",
@@ -22082,7 +22105,7 @@
      "Andrea Broccardo"
     ]
    },
-   "seq": 600
+   "seq": 700
   },
   {
    "issueId": "civil-war-ii-x-men-2016-2",
@@ -22108,29 +22131,6 @@
    "seq": 100
   },
   {
-   "issueId": "deadpool-and-the-mercs-for-money-2016a-5",
-   "series": "Deadpool & the Mercs for Money",
-   "vol": "2016a",
-   "num": "5",
-   "title": "Deadpool & the Mercs for Money (2016A) #5",
-   "era": "bendis-to-ivx",
-   "arc": "deadpool-and-the-mercs-for-money",
-   "date": {
-    "cover": "2016-08",
-    "onsale": "2016-11-02",
-    "source": "Marvel Database, \"Deadpool & the Mercs for Money Vol 1 5\" (rev 11311487, fetched 2026-12-28): cover August 2016; Marvel Database, \"Deadpool & the Mercs for Money Vol 1 5\" (rev 11311487, fetched 2026-12-28): release date June 8, 2016; Grand Comics Database, \"Deadpool & the Mercs for Money (2016 series) #5\" (https://www.comics.org/issue/1643063/, fetched 2026-12-28): on sale 2016-11-02; on sale 2016-11-02: the sources disagree; a tie goes to GCD"
-   },
-   "credits": {
-    "writers": [
-     "Cullen Bunn"
-    ],
-    "artists": [
-     "Salvador Espin"
-    ]
-   },
-   "seq": 1400
-  },
-  {
    "issueId": "deadpool-v-gambit-2016-1",
    "series": "Deadpool v Gambit",
    "vol": "2016",
@@ -22152,7 +22152,7 @@
      "Danilo Beyruth"
     ]
    },
-   "seq": 700
+   "seq": 800
   },
   {
    "issueId": "all-new-wolverine-2016-12",
@@ -22226,7 +22226,7 @@
      "Annie Wu"
     ]
    },
-   "seq": 800
+   "seq": 900
   },
   {
    "issueId": "deadpool-too-soon-infinite-comic-2016-1",
@@ -22273,7 +22273,7 @@
      "Reilly Brown"
     ]
    },
-   "seq": 1200
+   "seq": 1300
   },
   {
    "issueId": "uncanny-avengers-2015b-10",
@@ -22299,7 +22299,7 @@
    "complete": {
     "source": "John, 21 Dec: every issue from another hero's book added as an extra is Complete only (by the same rule, S3-D1) (T-X9); Form 4 Q1: Uncanny Avengers (2012, 2015, 2023: Rogue, Havok, Wolverine, Deadpool)"
    },
-   "seq": 900
+   "seq": 1000
   },
   {
    "issueId": "scarlet-witch-2016-8",
@@ -22349,7 +22349,7 @@
    "complete": {
     "source": "John, 21 Dec: every issue from another hero's book added as an extra is Complete only (T-X9); Form 4 Q3: Major guest stories (not cameos) for each of your 31 characters, as the research finds them"
    },
-   "seq": 1300
+   "seq": 1400
   },
   {
    "issueId": "uncanny-x-men-2016-12",
@@ -22532,7 +22532,7 @@
    "date": {
     "cover": "2016-09",
     "onsale": "2016-07-27",
-    "source": "Marvel Database, \"Deadpool & the Mercs for Money Vol 2 1\" (rev 11311488, fetched 2026-12-28): cover September 2016; Marvel Database, \"Deadpool & the Mercs for Money Vol 2 1\" (rev 11311488, fetched 2026-12-28): release date July 20, 2016; Grand Comics Database, \"Deadpool & the Mercs for Money (2016 series) #1\" (https://www.comics.org/issue/1611690/, fetched 2026-12-28): on sale 2016-07-27; on sale 2016-07-27: the sources disagree; a tie goes to GCD"
+    "source": "Marvel Database, \"Deadpool & the Mercs for Money Vol 2 1\" (rev 11311488, fetched 2026-12-28): cover September 2016; Marvel Database, \"Deadpool & the Mercs for Money Vol 2 1\" (rev 11311488, fetched 2026-12-28): release date July 20, 2016; Grand Comics Database, \"Deadpool & the Mercs for Money (2016 series) #1\" (https://www.comics.org/issue/1611690/, fetched 2026-12-28): on sale 2016-07-27; on sale 2016-07-27: the sources disagree; both fall 0-4 months before the cover month, and Marvel.com, the check John named, refuses this session's requests (403), so GCD's, as before (default S11-D1)"
    },
    "credits": {
     "writers": [

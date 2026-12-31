@@ -195,7 +195,7 @@
     "key": "RSX||All-New Wolverine #19",
     "arc": "RSX||All-New Wolverine"
    },
-   "seq": 200
+   "seq": 100
   },
   {
    "issueId": "deadpool-2016-23",
@@ -309,7 +309,7 @@
     "key": "RSX||X-Men Blue #1",
     "arc": "RSX||X-Men Blue"
    },
-   "seq": 600
+   "seq": 500
   },
   {
    "issueId": "x-men-gold-2017-1",
@@ -339,7 +339,7 @@
     "key": "RSX||X-Men Gold #1",
     "arc": "RSX||X-Men Gold"
    },
-   "seq": 300
+   "seq": 200
   },
   {
    "issueId": "cable-2017-2",
@@ -453,7 +453,7 @@
     "key": "RSX||All-New Wolverine #20",
     "arc": "RSX||All-New Wolverine"
    },
-   "seq": 600
+   "seq": 500
   },
   {
    "issueId": "deadpool-2016-26",
@@ -538,32 +538,6 @@
    "seq": 1000
   },
   {
-   "issueId": "monsters-unleashed-2017b-1",
-   "series": "Monsters Unleashed",
-   "vol": "2017b",
-   "num": "1",
-   "title": "Monsters Unleashed (2017B) #1",
-   "era": "resurrxion",
-   "arc": "monsters-unleashed-resurrxion",
-   "date": {
-    "cover": "2017-06",
-    "onsale": "2017-01-18",
-    "source": "Marvel Database, \"Monsters Unleashed Vol 3 1\" (rev 11322843, fetched 2026-12-29): cover June 2017; Marvel Database, \"Monsters Unleashed Vol 3 1\" (rev 11322843, fetched 2026-12-29): release date April 19, 2017; Grand Comics Database, \"Monsters Unleashed (2017 series) #1\" (https://www.comics.org/issue/1667279/, fetched 2026-12-28): on sale 2017-01-18; on sale 2017-01-18: the sources disagree; a tie goes to GCD"
-   },
-   "credits": {
-    "writers": [
-     "Cullen Bunn"
-    ],
-    "artists": [
-     "David Baldeón"
-    ]
-   },
-   "complete": {
-    "source": "John, 21 Dec: every issue from another hero's book added as an extra is Complete only (T-X9); Form 4 Q3: Major guest stories (not cameos) for each of your 31 characters, as the research finds them"
-   },
-   "seq": 100
-  },
-  {
    "issueId": "spider-man-deadpool-2016-16",
    "series": "Spider-Man / Deadpool",
    "vol": "2016",
@@ -583,6 +557,32 @@
     "artists": [
      "Scott Koblish"
     ]
+   },
+   "seq": 300
+  },
+  {
+   "issueId": "uncanny-avengers-2015b-22",
+   "series": "Uncanny Avengers",
+   "vol": "2015b",
+   "num": "22",
+   "title": "Uncanny Avengers (2015B) #22",
+   "era": "resurrxion",
+   "arc": "uncanny-avengers-22-27",
+   "date": {
+    "cover": "2017-06",
+    "onsale": "2017-04-05",
+    "source": "Marvel Database, \"Uncanny Avengers Vol 3 22\" (rev 11334013, fetched 2026-12-29): cover June 2017; Marvel Database, \"Uncanny Avengers Vol 3 22\" (rev 11334013, fetched 2026-12-29): release date April 5, 2017; Grand Comics Database, \"Uncanny Avengers (2015 series) #22\" (https://www.comics.org/issue/1688673/, fetched 2026-12-29): on sale 2017-04-05; on sale 2017-04-05: both sources agree"
+   },
+   "credits": {
+    "writers": [
+     "Gerry Duggan"
+    ],
+    "artists": [
+     "Pepe Larraz"
+    ]
+   },
+   "complete": {
+    "source": "John, 21 Dec: every issue from another hero's book added as an extra is Complete only (by the same rule, S3-D1) (T-X9); Form 4 Q1: Uncanny Avengers (2012, 2015, 2023: Rogue, Havok, Wolverine, Deadpool)"
    },
    "seq": 400
   },
@@ -614,7 +614,7 @@
     "key": "RSX||ResurrXion satellite books (bundle) Generation X (2017) + Weapon X (2017) + Iceman + Jean Grey",
     "arc": "RSX||Satellite books"
    },
-   "seq": 1200
+   "seq": 1100
   },
   {
    "issueId": "generation-x-2017-2",
@@ -674,7 +674,7 @@
     "key": "RSX||ResurrXion satellite books (bundle) Generation X (2017) + Weapon X (2017) + Iceman + Jean Grey",
     "arc": "RSX||Satellite books"
    },
-   "seq": 500
+   "seq": 400
   },
   {
    "issueId": "generation-x-2017-4",
@@ -705,7 +705,7 @@
     "key": "RSX||ResurrXion satellite books (bundle) Generation X (2017) + Weapon X (2017) + Iceman + Jean Grey",
     "arc": "RSX||Satellite books"
    },
-   "seq": 500
+   "seq": 400
   },
   {
    "issueId": "generation-x-2017-5",
@@ -735,7 +735,7 @@
     "key": "RSX||ResurrXion satellite books (bundle) Generation X (2017) + Weapon X (2017) + Iceman + Jean Grey",
     "arc": "RSX||Satellite books"
    },
-   "seq": 800
+   "seq": 700
   },
   {
    "issueId": "generation-x-2017-6",
@@ -975,7 +975,7 @@
     "key": "RSX||ResurrXion satellite books (bundle) Generation X (2017) + Weapon X (2017) + Iceman + Jean Grey",
     "arc": "RSX||Satellite books"
    },
-   "seq": 700
+   "seq": 600
   },
   {
    "issueId": "weapon-x-2017-2",
@@ -1037,7 +1037,7 @@
     "key": "RSX||ResurrXion satellite books (bundle) Generation X (2017) + Weapon X (2017) + Iceman + Jean Grey",
     "arc": "RSX||Satellite books"
    },
-   "seq": 700
+   "seq": 600
   },
   {
    "issueId": "weapon-x-2017-4",
@@ -1067,7 +1067,7 @@
     "key": "RSX||ResurrXion satellite books (bundle) Generation X (2017) + Weapon X (2017) + Iceman + Jean Grey",
     "arc": "RSX||Satellite books"
    },
-   "seq": 600
+   "seq": 500
   },
   {
    "issueId": "weapon-x-2017-5",
@@ -1097,7 +1097,7 @@
     "key": "RSX||ResurrXion satellite books (bundle) Generation X (2017) + Weapon X (2017) + Iceman + Jean Grey",
     "arc": "RSX||Satellite books"
    },
-   "seq": 600
+   "seq": 500
   },
   {
    "issueId": "weapon-x-2017-6",
@@ -1816,7 +1816,7 @@
     "key": "RSX||ResurrXion satellite books (bundle) Generation X (2017) + Weapon X (2017) + Iceman + Jean Grey",
     "arc": "RSX||Satellite books"
    },
-   "seq": 200
+   "seq": 100
   },
   {
    "issueId": "iceman-2017-2",
@@ -1847,7 +1847,7 @@
     "key": "RSX||ResurrXion satellite books (bundle) Generation X (2017) + Weapon X (2017) + Iceman + Jean Grey",
     "arc": "RSX||Satellite books"
    },
-   "seq": 1300
+   "seq": 1200
   },
   {
    "issueId": "iceman-2017-3",
@@ -2300,7 +2300,7 @@
     "key": "RSX||ResurrXion satellite books (bundle) Generation X (2017) + Weapon X (2017) + Iceman + Jean Grey",
     "arc": "RSX||Satellite books"
    },
-   "seq": 200
+   "seq": 100
   },
   {
    "issueId": "jean-grey-2017-2",
@@ -2390,7 +2390,7 @@
     "key": "RSX||ResurrXion satellite books (bundle) Generation X (2017) + Weapon X (2017) + Iceman + Jean Grey",
     "arc": "RSX||Satellite books"
    },
-   "seq": 700
+   "seq": 600
   },
   {
    "issueId": "jean-grey-2017-5",
@@ -2420,7 +2420,7 @@
     "key": "RSX||ResurrXion satellite books (bundle) Generation X (2017) + Weapon X (2017) + Iceman + Jean Grey",
     "arc": "RSX||Satellite books"
    },
-   "seq": 500
+   "seq": 400
   },
   {
    "issueId": "jean-grey-2017-6",
@@ -2606,32 +2606,6 @@
    "seq": 2000
   },
   {
-   "issueId": "uncanny-avengers-2015b-22",
-   "series": "Uncanny Avengers",
-   "vol": "2015b",
-   "num": "22",
-   "title": "Uncanny Avengers (2015B) #22",
-   "era": "resurrxion",
-   "arc": "uncanny-avengers-22-27",
-   "date": {
-    "cover": "2017-06",
-    "onsale": "2017-04-05",
-    "source": "Marvel Database, \"Uncanny Avengers Vol 3 22\" (rev 11334013, fetched 2026-12-29): cover June 2017; Marvel Database, \"Uncanny Avengers Vol 3 22\" (rev 11334013, fetched 2026-12-29): release date April 5, 2017; Grand Comics Database, \"Uncanny Avengers (2015 series) #22\" (https://www.comics.org/issue/1688673/, fetched 2026-12-29): on sale 2017-04-05; on sale 2017-04-05: both sources agree"
-   },
-   "credits": {
-    "writers": [
-     "Gerry Duggan"
-    ],
-    "artists": [
-     "Pepe Larraz"
-    ]
-   },
-   "complete": {
-    "source": "John, 21 Dec: every issue from another hero's book added as an extra is Complete only (by the same rule, S3-D1) (T-X9); Form 4 Q1: Uncanny Avengers (2012, 2015, 2023: Rogue, Havok, Wolverine, Deadpool)"
-   },
-   "seq": 500
-  },
-  {
    "issueId": "deadpool-and-the-mercs-for-money-2016b-10",
    "series": "Deadpool & the Mercs for Money",
    "vol": "2016b",
@@ -2652,7 +2626,7 @@
      "Iban Coello"
     ]
    },
-   "seq": 800
+   "seq": 700
   },
   {
    "issueId": "deadpool-vs-the-punisher-2017-1",
@@ -2675,7 +2649,7 @@
      "Pere Pérez"
     ]
    },
-   "seq": 900
+   "seq": 800
   },
   {
    "issueId": "cable-2017-3",
@@ -2737,7 +2711,7 @@
    "complete": {
     "source": "John, 21 Dec: every issue from another hero's book added as an extra is Complete only (T-X9); Form 4 Q1: Kitty Pryde in Guardians of the Galaxy and Legendary Star-Lord (2014-17)"
    },
-   "seq": 1000
+   "seq": 900
   },
   {
    "issueId": "mosaic-2016-7",
@@ -2763,7 +2737,7 @@
    "complete": {
     "source": "John, 21 Dec: every issue from another hero's book added as an extra is Complete only (T-X9); Form 4 Q3: Major guest stories (not cameos) for each of your 31 characters, as the research finds them"
    },
-   "seq": 1100
+   "seq": 1000
   },
   {
    "issueId": "x-men-blue-2017-3",
@@ -2794,7 +2768,7 @@
     "key": "RSX||X-Men Blue #3",
     "arc": "RSX||X-Men Blue"
    },
-   "seq": 800
+   "seq": 700
   },
   {
    "issueId": "x-men-gold-2017-3",
@@ -2824,7 +2798,7 @@
     "key": "RSX||X-Men Gold #3",
     "arc": "RSX||X-Men Gold"
    },
-   "seq": 300
+   "seq": 200
   },
   {
    "issueId": "x-men-blue-2017-4",
@@ -2884,7 +2858,7 @@
     "key": "RSX||X-Men Gold #4",
     "arc": "RSX||X-Men Gold"
    },
-   "seq": 1300
+   "seq": 1200
   },
   {
    "issueId": "all-new-wolverine-2016-21",
@@ -2911,7 +2885,7 @@
     "key": "RSX||All-New Wolverine #21",
     "arc": "RSX||All-New Wolverine"
    },
-   "seq": 700
+   "seq": 600
   },
   {
    "issueId": "deadpool-2016-29",
@@ -2938,7 +2912,7 @@
     "key": "RSX||Deadpool (2015) #29",
     "arc": "RSX||Deadpool (2015): World's Greatest"
    },
-   "seq": 1200
+   "seq": 1100
   },
   {
    "issueId": "deadpool-vs-the-punisher-2017-2",
@@ -2964,17 +2938,17 @@
    "seq": 1600
   },
   {
-   "issueId": "monsters-unleashed-2017b-2",
+   "issueId": "monsters-unleashed-2017b-1",
    "series": "Monsters Unleashed",
    "vol": "2017b",
-   "num": "2",
-   "title": "Monsters Unleashed (2017B) #2",
+   "num": "1",
+   "title": "Monsters Unleashed (2017B) #1",
    "era": "resurrxion",
    "arc": "monsters-unleashed-resurrxion",
    "date": {
-    "cover": "2017-07",
-    "onsale": "2017-02-01",
-    "source": "Marvel Database, \"Monsters Unleashed Vol 3 2\" (rev 11322847, fetched 2026-12-29): cover July 2017; Marvel Database, \"Monsters Unleashed Vol 3 2\" (rev 11322847, fetched 2026-12-29): release date May 17, 2017; Grand Comics Database, \"Monsters Unleashed (2017 series) #2\" (https://www.comics.org/issue/1671866/, fetched 2026-12-29): on sale 2017-02-01; on sale 2017-02-01: the sources disagree; a tie goes to GCD"
+    "cover": "2017-06",
+    "onsale": "2017-04-19",
+    "source": "Marvel Database, \"Monsters Unleashed Vol 3 1\" (rev 11322843, fetched 2026-12-29): cover June 2017; Marvel Database, \"Monsters Unleashed Vol 3 1\" (rev 11322843, fetched 2026-12-29): release date April 19, 2017; Grand Comics Database, \"Monsters Unleashed (2017 series) #1\" (https://www.comics.org/issue/1667279/, fetched 2026-12-28): on sale 2017-01-18; on sale 2017-04-19: the sources disagree; Marvel Database's date falls 0-4 months before the cover month and the other's doesn't (John, 30 Dec: \"take the one that falls 0-4 months before the cover month\")"
    },
    "credits": {
     "writers": [
@@ -2987,7 +2961,33 @@
    "complete": {
     "source": "John, 21 Dec: every issue from another hero's book added as an extra is Complete only (T-X9); Form 4 Q3: Major guest stories (not cameos) for each of your 31 characters, as the research finds them"
    },
-   "seq": 100
+   "seq": 1200
+  },
+  {
+   "issueId": "secret-empire-2017-1",
+   "series": "Secret Empire",
+   "vol": "2017",
+   "num": "1",
+   "title": "Secret Empire #1",
+   "era": "resurrxion",
+   "arc": "secret-empire",
+   "date": {
+    "cover": "2017-07",
+    "onsale": "2017-05-03",
+    "source": "Marvel Database, \"Secret Empire Vol 1 1\" (rev 11326994, fetched 2026-12-29): cover July 2017; Marvel Database, \"Secret Empire Vol 1 1\" (rev 11326994, fetched 2026-12-29): release date May 3, 2017; Grand Comics Database, \"Secret Empire (2017 series) #1\" (https://www.comics.org/issue/1696237/, fetched 2026-12-29): on sale 2017-05-03; on sale 2017-05-03: both sources agree"
+   },
+   "credits": {
+    "writers": [
+     "Nick Spencer"
+    ],
+    "artists": [
+     "Steve McNiven"
+    ]
+   },
+   "complete": {
+    "source": "John, 21 Dec: every issue from another hero's book added as an extra is Complete only (T-X9); Form 4 Q3: Major guest stories (not cameos) for each of your 31 characters, as the research finds them"
+   },
+   "seq": 300
   },
   {
    "issueId": "deadpool-2016-30",
@@ -3014,31 +3014,28 @@
     "key": "RSX||Deadpool (2015) #30",
     "arc": "RSX||Deadpool (2015): World's Greatest"
    },
-   "seq": 900
+   "seq": 800
   },
   {
-   "issueId": "secret-empire-2017-1",
-   "series": "Secret Empire",
-   "vol": "2017",
-   "num": "1",
-   "title": "Secret Empire #1",
+   "issueId": "spider-man-deadpool-2016-17",
+   "series": "Spider-Man / Deadpool",
+   "vol": "2016",
+   "num": "17",
+   "title": "Spider-Man/Deadpool #17",
    "era": "resurrxion",
-   "arc": "secret-empire",
+   "arc": "itsy-bitsy-resurrxion",
    "date": {
     "cover": "2017-07",
     "onsale": "2017-05-03",
-    "source": "Marvel Database, \"Secret Empire Vol 1 1\" (rev 11326994, fetched 2026-12-29): cover July 2017; Marvel Database, \"Secret Empire Vol 1 1\" (rev 11326994, fetched 2026-12-29): release date May 3, 2017; Grand Comics Database, \"Secret Empire (2017 series) #1\" (https://www.comics.org/issue/1696237/, fetched 2026-12-29): on sale 2017-05-03; on sale 2017-05-03: both sources agree"
+    "source": "Marvel Database, \"Spider-Man/Deadpool Vol 1 17\" (rev 11329050, fetched 2026-12-29): cover July 2017; Marvel Database, \"Spider-Man/Deadpool Vol 1 17\" (rev 11329050, fetched 2026-12-29): release date May 3, 2017; Grand Comics Database, \"Spider-Man / Deadpool (2016 series) #17\" (https://www.comics.org/issue/1696242/, fetched 2026-12-29): on sale 2017-05-03; on sale 2017-05-03: both sources agree"
    },
    "credits": {
     "writers": [
-     "Nick Spencer"
+     "Joe Kelly"
     ],
     "artists": [
-     "Steve McNiven"
+     "Ed McGuinness"
     ]
-   },
-   "complete": {
-    "source": "John, 21 Dec: every issue from another hero's book added as an extra is Complete only (T-X9); Form 4 Q3: Major guest stories (not cameos) for each of your 31 characters, as the research finds them"
    },
    "seq": 400
   },
@@ -3068,30 +3065,7 @@
    "complete": {
     "source": "John, 21 Dec: every issue from another hero's book added as an extra is Complete only (T-X9); Form 4 Q3: Major guest stories (not cameos) for each of your 31 characters, as the research finds them"
    },
-   "seq": 1000
-  },
-  {
-   "issueId": "spider-man-deadpool-2016-17",
-   "series": "Spider-Man / Deadpool",
-   "vol": "2016",
-   "num": "17",
-   "title": "Spider-Man/Deadpool #17",
-   "era": "resurrxion",
-   "arc": "itsy-bitsy-resurrxion",
-   "date": {
-    "cover": "2017-07",
-    "onsale": "2017-05-03",
-    "source": "Marvel Database, \"Spider-Man/Deadpool Vol 1 17\" (rev 11329050, fetched 2026-12-29): cover July 2017; Marvel Database, \"Spider-Man/Deadpool Vol 1 17\" (rev 11329050, fetched 2026-12-29): release date May 3, 2017; Grand Comics Database, \"Spider-Man / Deadpool (2016 series) #17\" (https://www.comics.org/issue/1696242/, fetched 2026-12-29): on sale 2017-05-03; on sale 2017-05-03: both sources agree"
-   },
-   "credits": {
-    "writers": [
-     "Joe Kelly"
-    ],
-    "artists": [
-     "Ed McGuinness"
-    ]
-   },
-   "seq": 500
+   "seq": 900
   },
   {
    "issueId": "deadpool-vs-the-punisher-2017-3",
@@ -3114,7 +3088,33 @@
      "Pere Pérez"
     ]
    },
-   "seq": 1400
+   "seq": 1300
+  },
+  {
+   "issueId": "uncanny-avengers-2015b-23",
+   "series": "Uncanny Avengers",
+   "vol": "2015b",
+   "num": "23",
+   "title": "Uncanny Avengers (2015B) #23",
+   "era": "resurrxion",
+   "arc": "uncanny-avengers-22-27",
+   "date": {
+    "cover": "2017-07",
+    "onsale": "2017-05-10",
+    "source": "Marvel Database, \"Uncanny Avengers Vol 3 23\" (rev 11334014, fetched 2026-12-29): cover July 2017; Marvel Database, \"Uncanny Avengers Vol 3 23\" (rev 11334014, fetched 2026-12-29): release date May 10, 2017; Grand Comics Database, \"Uncanny Avengers (2015 series) #23\" (https://www.comics.org/issue/1697967/, fetched 2026-12-29): on sale 2017-05-10; on sale 2017-05-10: both sources agree"
+   },
+   "credits": {
+    "writers": [
+     "Gerry Duggan"
+    ],
+    "artists": [
+     "Pepe Larraz"
+    ]
+   },
+   "complete": {
+    "source": "John, 21 Dec: every issue from another hero's book added as an extra is Complete only (by the same rule, S3-D1) (T-X9); Form 4 Q1: Uncanny Avengers (2012, 2015, 2023: Rogue, Havok, Wolverine, Deadpool)"
+   },
+   "seq": 1000
   },
   {
    "issueId": "deadpool-2016-31",
@@ -3144,32 +3144,6 @@
    "seq": 2000
   },
   {
-   "issueId": "uncanny-avengers-2015b-23",
-   "series": "Uncanny Avengers",
-   "vol": "2015b",
-   "num": "23",
-   "title": "Uncanny Avengers (2015B) #23",
-   "era": "resurrxion",
-   "arc": "uncanny-avengers-22-27",
-   "date": {
-    "cover": "2017-07",
-    "onsale": "2017-05-10",
-    "source": "Marvel Database, \"Uncanny Avengers Vol 3 23\" (rev 11334014, fetched 2026-12-29): cover July 2017; Marvel Database, \"Uncanny Avengers Vol 3 23\" (rev 11334014, fetched 2026-12-29): release date May 10, 2017; Grand Comics Database, \"Uncanny Avengers (2015 series) #23\" (https://www.comics.org/issue/1697967/, fetched 2026-12-29): on sale 2017-05-10; on sale 2017-05-10: both sources agree"
-   },
-   "credits": {
-    "writers": [
-     "Gerry Duggan"
-    ],
-    "artists": [
-     "Pepe Larraz"
-    ]
-   },
-   "complete": {
-    "source": "John, 21 Dec: every issue from another hero's book added as an extra is Complete only (by the same rule, S3-D1) (T-X9); Form 4 Q1: Uncanny Avengers (2012, 2015, 2023: Rogue, Havok, Wolverine, Deadpool)"
-   },
-   "seq": 1100
-  },
-  {
    "issueId": "deadpool-bad-blood-2017-1",
    "series": "Deadpool: Bad Blood",
    "vol": "2017",
@@ -3191,7 +3165,7 @@
      "Rob Liefeld"
     ]
    },
-   "seq": 1500
+   "seq": 1400
   },
   {
    "issueId": "deadpool-vs-the-punisher-2017-4",
@@ -3217,17 +3191,17 @@
    "seq": 2100
   },
   {
-   "issueId": "monsters-unleashed-2017b-3",
+   "issueId": "monsters-unleashed-2017b-2",
    "series": "Monsters Unleashed",
    "vol": "2017b",
-   "num": "3",
-   "title": "Monsters Unleashed (2017B) #3",
+   "num": "2",
+   "title": "Monsters Unleashed (2017B) #2",
    "era": "resurrxion",
    "arc": "monsters-unleashed-resurrxion",
    "date": {
-    "cover": "2017-08",
-    "onsale": "2017-02-15",
-    "source": "Marvel Database, \"Monsters Unleashed Vol 3 3\" (rev 11322848, fetched 2026-12-29): cover August 2017; Marvel Database, \"Monsters Unleashed Vol 3 3\" (rev 11322848, fetched 2026-12-29): release date June 21, 2017; Grand Comics Database, \"Monsters Unleashed (2017 series) #3\" (https://www.comics.org/issue/1675040/, fetched 2026-12-28): on sale 2017-02-15; on sale 2017-02-15: the sources disagree; a tie goes to GCD"
+    "cover": "2017-07",
+    "onsale": "2017-05-17",
+    "source": "Marvel Database, \"Monsters Unleashed Vol 3 2\" (rev 11322847, fetched 2026-12-29): cover July 2017; Marvel Database, \"Monsters Unleashed Vol 3 2\" (rev 11322847, fetched 2026-12-29): release date May 17, 2017; Grand Comics Database, \"Monsters Unleashed (2017 series) #2\" (https://www.comics.org/issue/1671866/, fetched 2026-12-29): on sale 2017-02-01; on sale 2017-05-17: the sources disagree; Marvel Database's date falls 0-4 months before the cover month and the other's doesn't (John, 30 Dec: \"take the one that falls 0-4 months before the cover month\")"
    },
    "credits": {
     "writers": [
@@ -3240,7 +3214,7 @@
    "complete": {
     "source": "John, 21 Dec: every issue from another hero's book added as an extra is Complete only (T-X9); Form 4 Q3: Major guest stories (not cameos) for each of your 31 characters, as the research finds them"
    },
-   "seq": 100
+   "seq": 1500
   },
   {
    "issueId": "cable-2017-4",
@@ -3298,7 +3272,7 @@
     "key": "RSX||X-Men Blue #5",
     "arc": "RSX||X-Men Blue"
    },
-   "seq": 800
+   "seq": 700
   },
   {
    "issueId": "x-men-gold-2017-5",
@@ -3328,7 +3302,7 @@
     "key": "RSX||X-Men Gold #5",
     "arc": "RSX||X-Men Gold"
    },
-   "seq": 300
+   "seq": 200
   },
   {
    "issueId": "spider-man-deadpool-2016-18",
@@ -3351,7 +3325,7 @@
      "Ed McGuinness"
     ]
    },
-   "seq": 400
+   "seq": 300
   },
   {
    "issueId": "x-men-blue-2017-6",
@@ -3412,7 +3386,7 @@
     "key": "RSX||X-Men Gold #6",
     "arc": "RSX||X-Men Gold"
    },
-   "seq": 1400
+   "seq": 1300
   },
   {
    "issueId": "all-new-wolverine-2016-22",
@@ -3439,7 +3413,7 @@
     "key": "RSX||All-New Wolverine #22",
     "arc": "RSX||All-New Wolverine"
    },
-   "seq": 200
+   "seq": 100
   },
   {
    "issueId": "all-new-wolverine-2016-23",
@@ -3466,7 +3440,7 @@
     "key": "RSX||All-New Wolverine #23",
     "arc": "RSX||All-New Wolverine"
    },
-   "seq": 600
+   "seq": 500
   },
   {
    "issueId": "deadpool-2016-32",
@@ -3493,7 +3467,7 @@
     "key": "RSX||Deadpool (2015) #32",
     "arc": "RSX||Deadpool (2015): World's Greatest"
    },
-   "seq": 900
+   "seq": 800
   },
   {
    "issueId": "deadpool-vs-the-punisher-2017-5",
@@ -3519,6 +3493,32 @@
    "seq": 1900
   },
   {
+   "issueId": "monsters-unleashed-2017b-3",
+   "series": "Monsters Unleashed",
+   "vol": "2017b",
+   "num": "3",
+   "title": "Monsters Unleashed (2017B) #3",
+   "era": "resurrxion",
+   "arc": "monsters-unleashed-resurrxion",
+   "date": {
+    "cover": "2017-08",
+    "onsale": "2017-06-21",
+    "source": "Marvel Database, \"Monsters Unleashed Vol 3 3\" (rev 11322848, fetched 2026-12-29): cover August 2017; Marvel Database, \"Monsters Unleashed Vol 3 3\" (rev 11322848, fetched 2026-12-29): release date June 21, 2017; Grand Comics Database, \"Monsters Unleashed (2017 series) #3\" (https://www.comics.org/issue/1675040/, fetched 2026-12-28): on sale 2017-02-15; on sale 2017-06-21: the sources disagree; Marvel Database's date falls 0-4 months before the cover month and the other's doesn't (John, 30 Dec: \"take the one that falls 0-4 months before the cover month\")"
+   },
+   "credits": {
+    "writers": [
+     "Cullen Bunn"
+    ],
+    "artists": [
+     "David Baldeón"
+    ]
+   },
+   "complete": {
+    "source": "John, 21 Dec: every issue from another hero's book added as an extra is Complete only (T-X9); Form 4 Q3: Major guest stories (not cameos) for each of your 31 characters, as the research finds them"
+   },
+   "seq": 1400
+  },
+  {
    "issueId": "secret-empire-united-2017-1",
    "series": "Secret Empire: United",
    "vol": "2017",
@@ -3542,34 +3542,7 @@
    "complete": {
     "source": "John, 21 Dec: every issue from another hero's book added as an extra is Complete only (T-X9); Form 4 Q3: Major guest stories (not cameos) for each of your 31 characters, as the research finds them"
    },
-   "seq": 1000
-  },
-  {
-   "issueId": "monsters-unleashed-2017b-4",
-   "series": "Monsters Unleashed",
-   "vol": "2017b",
-   "num": "4",
-   "title": "Monsters Unleashed (2017B) #4",
-   "era": "resurrxion",
-   "arc": "monsters-unleashed-resurrxion",
-   "date": {
-    "cover": "2017-09",
-    "onsale": "2017-03-01",
-    "source": "Marvel Database, \"Monsters Unleashed Vol 3 4\" (rev 11322849, fetched 2026-12-29): cover September 2017; Marvel Database, \"Monsters Unleashed Vol 3 4\" (rev 11322849, fetched 2026-12-29): release date July 19, 2017; Grand Comics Database, \"Monsters Unleashed (2017 series) #4\" (https://www.comics.org/issue/1677333/, fetched 2026-12-28): on sale 2017-03-01; on sale 2017-03-01: the sources disagree; a tie goes to GCD"
-   },
-   "credits": {
-    "writers": [
-     "Cullen Bunn"
-    ],
-    "artists": [
-     "David Baldeón",
-     "Ramon Bachs"
-    ]
-   },
-   "complete": {
-    "source": "John, 21 Dec: every issue from another hero's book added as an extra is Complete only (T-X9); Form 4 Q3: Major guest stories (not cameos) for each of your 31 characters, as the research finds them"
-   },
-   "seq": 100
+   "seq": 900
   },
   {
    "issueId": "secret-warriors-2017-3",
@@ -3595,7 +3568,7 @@
    "complete": {
     "source": "John, 21 Dec: every issue from another hero's book added as an extra is Complete only (T-X9); Form 4 Q3: Major guest stories (not cameos) for each of your 31 characters, as the research finds them"
    },
-   "seq": 1100
+   "seq": 1000
   },
   {
    "issueId": "deadpool-2016-33",
@@ -3623,7 +3596,7 @@
     "key": "RSX||Deadpool (2015) #33",
     "arc": "RSX||Deadpool (2015): World's Greatest"
    },
-   "seq": 800
+   "seq": 700
   },
   {
    "issueId": "uncanny-avengers-2015b-24",
@@ -3649,7 +3622,7 @@
    "complete": {
     "source": "John, 21 Dec: every issue from another hero's book added as an extra is Complete only (by the same rule, S3-D1) (T-X9); Form 4 Q1: Uncanny Avengers (2012, 2015, 2023: Rogue, Havok, Wolverine, Deadpool)"
    },
-   "seq": 1200
+   "seq": 1100
   },
   {
    "issueId": "weapons-of-mutant-destruction-alpha-2017-1",
@@ -3730,7 +3703,7 @@
     "key": "RSX||Astonishing X-Men (2017) #1",
     "arc": "RSX||Astonishing: Soule"
    },
-   "seq": 1200
+   "seq": 1100
   },
   {
    "issueId": "cable-2017-5",
@@ -3787,7 +3760,7 @@
     "key": "RSX||X-Men Blue #7",
     "arc": "RSX||X-Men Blue"
    },
-   "seq": 900
+   "seq": 800
   },
   {
    "issueId": "x-men-gold-2017-7",
@@ -3817,7 +3790,7 @@
     "key": "RSX||X-Men Gold #7",
     "arc": "RSX||X-Men Gold"
    },
-   "seq": 300
+   "seq": 200
   },
   {
    "issueId": "secret-warriors-2017-4",
@@ -3843,7 +3816,7 @@
    "complete": {
     "source": "John, 21 Dec: every issue from another hero's book added as an extra is Complete only (T-X9); Form 4 Q3: Major guest stories (not cameos) for each of your 31 characters, as the research finds them"
    },
-   "seq": 1000
+   "seq": 900
   },
   {
    "issueId": "spider-man-deadpool-2016-19",
@@ -3866,7 +3839,7 @@
      "Will Robson"
     ]
    },
-   "seq": 400
+   "seq": 300
   },
   {
    "issueId": "uncanny-avengers-2015b-25",
@@ -3894,7 +3867,7 @@
    "complete": {
     "source": "John, 21 Dec: every issue from another hero's book added as an extra is Complete only (by the same rule, S3-D1) (T-X9); Form 4 Q1: Uncanny Avengers (2012, 2015, 2023: Rogue, Havok, Wolverine, Deadpool)"
    },
-   "seq": 1100
+   "seq": 1000
   },
   {
    "issueId": "x-men-blue-2017-8",
@@ -3955,33 +3928,34 @@
     "key": "RSX||X-Men Gold #8",
     "arc": "RSX||X-Men Gold"
    },
-   "seq": 1300
+   "seq": 1200
   },
   {
-   "issueId": "monsters-unleashed-2017b-5",
+   "issueId": "monsters-unleashed-2017b-4",
    "series": "Monsters Unleashed",
    "vol": "2017b",
-   "num": "5",
-   "title": "Monsters Unleashed (2017B) #5",
+   "num": "4",
+   "title": "Monsters Unleashed (2017B) #4",
    "era": "resurrxion",
    "arc": "monsters-unleashed-resurrxion",
    "date": {
-    "cover": "2017-10",
-    "onsale": "2017-03-15",
-    "source": "Marvel Database, \"Monsters Unleashed Vol 3 5\" (rev 11322850, fetched 2026-12-29): cover October 2017; Marvel Database, \"Monsters Unleashed Vol 3 5\" (rev 11322850, fetched 2026-12-29): release date August 16, 2017; Grand Comics Database, \"Monsters Unleashed (2017 series) #5\" (https://www.comics.org/issue/1680400/, fetched 2026-12-29): on sale 2017-03-15; on sale 2017-03-15: the sources disagree; a tie goes to GCD"
+    "cover": "2017-09",
+    "onsale": "2017-07-19",
+    "source": "Marvel Database, \"Monsters Unleashed Vol 3 4\" (rev 11322849, fetched 2026-12-29): cover September 2017; Marvel Database, \"Monsters Unleashed Vol 3 4\" (rev 11322849, fetched 2026-12-29): release date July 19, 2017; Grand Comics Database, \"Monsters Unleashed (2017 series) #4\" (https://www.comics.org/issue/1677333/, fetched 2026-12-28): on sale 2017-03-01; on sale 2017-07-19: the sources disagree; Marvel Database's date falls 0-4 months before the cover month and the other's doesn't (John, 30 Dec: \"take the one that falls 0-4 months before the cover month\")"
    },
    "credits": {
     "writers": [
      "Cullen Bunn"
     ],
     "artists": [
+     "David Baldeón",
      "Ramon Bachs"
     ]
    },
    "complete": {
     "source": "John, 21 Dec: every issue from another hero's book added as an extra is Complete only (T-X9); Form 4 Q3: Major guest stories (not cameos) for each of your 31 characters, as the research finds them"
    },
-   "seq": 100
+   "seq": 1300
   },
   {
    "issueId": "secret-empire-brave-new-world-2017-4",
@@ -4119,7 +4093,7 @@
     "key": "RSX||Astonishing X-Men (2017) #2",
     "arc": "RSX||Astonishing: Soule"
    },
-   "seq": 900
+   "seq": 800
   },
   {
    "issueId": "x-men-blue-2017-9",
@@ -4150,7 +4124,7 @@
     "key": "RSX||X-Men Blue #9",
     "arc": "RSX||X-Men Blue"
    },
-   "seq": 1000
+   "seq": 900
   },
   {
    "issueId": "x-men-gold-2017-9",
@@ -4180,7 +4154,7 @@
     "key": "RSX||X-Men Gold #9",
     "arc": "RSX||X-Men Gold"
    },
-   "seq": 200
+   "seq": 100
   },
   {
    "issueId": "avengers-2017-10",
@@ -4206,7 +4180,7 @@
    "complete": {
     "source": "John, 21 Dec: every issue from another hero's book added as an extra is Complete only (T-X9); Form 4 Q3: Major guest stories (not cameos) for each of your 31 characters, as the research finds them"
    },
-   "seq": 300
+   "seq": 200
   },
   {
    "issueId": "generations-phoenix-and-jean-grey-2017-1",
@@ -4229,7 +4203,7 @@
      "R.B. Silva"
     ]
    },
-   "seq": 700
+   "seq": 600
   },
   {
    "issueId": "spider-man-deadpool-2016-20",
@@ -4252,7 +4226,7 @@
      "Will Robson"
     ]
    },
-   "seq": 400
+   "seq": 300
   },
   {
    "issueId": "x-men-blue-2017-10",
@@ -4304,6 +4278,32 @@
     "artists": [
      "Ramón Rosanas"
     ]
+   },
+   "seq": 1000
+  },
+  {
+   "issueId": "monsters-unleashed-2017b-5",
+   "series": "Monsters Unleashed",
+   "vol": "2017b",
+   "num": "5",
+   "title": "Monsters Unleashed (2017B) #5",
+   "era": "resurrxion",
+   "arc": "monsters-unleashed-resurrxion",
+   "date": {
+    "cover": "2017-10",
+    "onsale": "2017-08-16",
+    "source": "Marvel Database, \"Monsters Unleashed Vol 3 5\" (rev 11322850, fetched 2026-12-29): cover October 2017; Marvel Database, \"Monsters Unleashed Vol 3 5\" (rev 11322850, fetched 2026-12-29): release date August 16, 2017; Grand Comics Database, \"Monsters Unleashed (2017 series) #5\" (https://www.comics.org/issue/1680400/, fetched 2026-12-29): on sale 2017-03-15; on sale 2017-08-16: the sources disagree; Marvel Database's date falls 0-4 months before the cover month and the other's doesn't (John, 30 Dec: \"take the one that falls 0-4 months before the cover month\")"
+   },
+   "credits": {
+    "writers": [
+     "Cullen Bunn"
+    ],
+    "artists": [
+     "Ramon Bachs"
+    ]
+   },
+   "complete": {
+    "source": "John, 21 Dec: every issue from another hero's book added as an extra is Complete only (T-X9); Form 4 Q3: Major guest stories (not cameos) for each of your 31 characters, as the research finds them"
    },
    "seq": 1100
   },
