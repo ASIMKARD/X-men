@@ -23082,6 +23082,526 @@
    "year": "2025"
   },
   {
+   "id": "avengers-shadows-of-tomorrow",
+   "name": "Avengers",
+   "era": "shadows-of-tomorrow",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2026",
+   "blurb": "On New York's mayoral election day, Wolverine asks Gambit to use the Eye of Agamotto to help him track his prey."
+  },
+  {
+   "id": "avengers-armageddon-1-3",
+   "name": "Avengers: Armageddon #1–3",
+   "era": "shadows-of-tomorrow",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2026",
+   "blurb": "After Doctor Doom's fall, Thunderbolt Ross seizes Latveria, renames it New America and invades Symkaria, meaning to force democracy on the world with a weapon Doom left behind."
+  },
+  {
+   "id": "avengers-armageddon-5",
+   "name": "Avengers: Armageddon #5",
+   "era": "shadows-of-tomorrow",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2026"
+  },
+  {
+   "id": "bishop",
+   "name": "Bishop",
+   "era": "shadows-of-tomorrow",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SOLO",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2026"
+  },
+  {
+   "id": "captain-britain-50th-anniversary-special",
+   "name": "Captain Britain 50th Anniversary Special",
+   "era": "shadows-of-tomorrow",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2026"
+  },
+  {
+   "id": "catpool-mousepool-infinity-comic",
+   "name": "Catpool/Mousepool Infinity Comic",
+   "era": "shadows-of-tomorrow",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2026"
+  },
+  {
+   "id": "comics-giveaway-day-2026-armageddon-x-men",
+   "name": "Comics Giveaway Day 2026: Armageddon/X-Men",
+   "era": "shadows-of-tomorrow",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "MINI",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2026"
+  },
+  {
+   "id": "dnx",
+   "name": "DNX",
+   "era": "shadows-of-tomorrow",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "MINI",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2026"
+  },
+  {
+   "id": "deadpool-april-pools-day",
+   "name": "Deadpool: April Pool's Day",
+   "era": "shadows-of-tomorrow",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SOLO",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2026"
+  },
+  {
+   "id": "doomquest",
+   "name": "Doomquest",
+   "era": "shadows-of-tomorrow",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2026",
+   "blurb": "Doctor Doom is displeased when his Doombot Hanák reports that, for all his rule, Latveria lacks the standing in the world he believes it deserves."
+  },
+  {
+   "id": "fugitive-x-force",
+   "name": "Fugitive X-Force",
+   "era": "shadows-of-tomorrow",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SPIN-OFF",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2027"
+  },
+  {
+   "id": "gambit-gone",
+   "name": "Gambit Gone",
+   "era": "shadows-of-tomorrow",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SOLO",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2026"
+  },
+  {
+   "id": "gambit-wanted",
+   "name": "Gambit: Wanted",
+   "era": "shadows-of-tomorrow",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SOLO",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2026"
+  },
+  {
+   "id": "infernal-hulk",
+   "name": "Infernal Hulk",
+   "era": "shadows-of-tomorrow",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2026"
+  },
+  {
+   "id": "infernal-hulk-vs-avengers",
+   "name": "Infernal Hulk vs. Avengers",
+   "era": "shadows-of-tomorrow",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2027"
+  },
+  {
+   "id": "infernal-hulk-vs-wolverine",
+   "name": "Infernal Hulk vs. Wolverine",
+   "era": "shadows-of-tomorrow",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "MINI",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2026"
+  },
+  {
+   "id": "jean-grey-shadows-of-tomorrow",
+   "name": "Jean Grey",
+   "era": "shadows-of-tomorrow",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SOLO",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2027"
+  },
+  {
+   "id": "jubilee-deadly-reunion",
+   "name": "Jubilee: Deadly Reunion",
+   "era": "shadows-of-tomorrow",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SOLO",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2026"
+  },
+  {
+   "id": "logan-black-white-and-blood",
+   "name": "Logan: Black, White & Blood",
+   "era": "shadows-of-tomorrow",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SOLO",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2026"
+  },
+  {
+   "id": "marvel-swimsuit-special-brand-new-beach-day",
+   "name": "Marvel Swimsuit Special: Brand New Beach Day",
+   "era": "shadows-of-tomorrow",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2026"
+  },
+  {
+   "id": "moonstar-edge-of-doubt",
+   "name": "Moonstar: Edge of Doubt",
+   "era": "shadows-of-tomorrow",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SOLO",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2026"
+  },
+  {
+   "id": "psylocke-ninja-rise-from-the-fall",
+   "name": "Psylocke: Ninja – Rise from the Fall",
+   "era": "shadows-of-tomorrow",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SOLO",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2026"
+  },
+  {
+   "id": "punisher-showdowns-wolverine",
+   "name": "Punisher Showdowns: Wolverine",
+   "era": "shadows-of-tomorrow",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "MINI",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2027"
+  },
+  {
+   "id": "punisher",
+   "name": "Punisher",
+   "era": "shadows-of-tomorrow",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2026"
+  },
+  {
+   "id": "queen-in-black-defenders-of-light-and-dark",
+   "name": "Queen in Black: Defenders of Light and Dark",
+   "era": "shadows-of-tomorrow",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2026",
+   "blurb": "At Avengers Mansion, Cable questions the heroes Iron Man has picked for their mission, picks Iron Man says Beta Ray Bill vetted."
+  },
+  {
+   "id": "rogue-shadows-of-the-past",
+   "name": "Rogue: Shadows of the Past",
+   "era": "shadows-of-tomorrow",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SOLO",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2026"
+  },
+  {
+   "id": "spider-man-and-wolverine-life-and-death-choices-shadows-of-tomorrow",
+   "name": "Spider-Man & Wolverine: Life & Death Choices",
+   "era": "shadows-of-tomorrow",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "MINI",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2026"
+  },
+  {
+   "id": "storm-earths-mightiest-mutant-deaths-machinations",
+   "name": "Storm: Earth's Mightiest Mutant – Death's Machinations",
+   "era": "shadows-of-tomorrow",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SOLO",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2026"
+  },
+  {
+   "id": "the-end-2099-shadows-of-tomorrow",
+   "name": "The End 2099",
+   "era": "shadows-of-tomorrow",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2026"
+  },
+  {
+   "id": "tomb-of-apocalypse",
+   "name": "Tomb of Apocalypse",
+   "era": "shadows-of-tomorrow",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "MINI",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2026"
+  },
+  {
+   "id": "uncanny-x-men-by-gail-simone-whos-been-sleeping-in-my-bed",
+   "name": "Uncanny X-Men by Gail Simone: Who's Been Sleeping in My Bed?",
+   "era": "shadows-of-tomorrow",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "MAIN",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2026"
+  },
+  {
+   "id": "uncanny-x-men-33-40",
+   "name": "Uncanny X-Men #33–40",
+   "era": "shadows-of-tomorrow",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "MAIN",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2026"
+  },
+  {
+   "id": "wolverine-by-saladin-ahmed-snapt",
+   "name": "Wolverine by Saladin Ahmed: Snapt!",
+   "era": "shadows-of-tomorrow",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SOLO",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2026"
+  },
+  {
+   "id": "wolverine-29-30",
+   "name": "Wolverine #29–30",
+   "era": "shadows-of-tomorrow",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SOLO",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2027"
+  },
+  {
+   "id": "wolverine-origin-iii-the-dark-age",
+   "name": "Wolverine: Origin III - The Dark Age",
+   "era": "shadows-of-tomorrow",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SOLO",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2027"
+  },
+  {
+   "id": "wolverine-paradise",
+   "name": "Wolverine: Paradise",
+   "era": "shadows-of-tomorrow",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SOLO",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2026"
+  },
+  {
+   "id": "wolverine-weapons-of-armageddon",
+   "name": "Wolverine: Weapons of Armageddon",
+   "era": "shadows-of-tomorrow",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SOLO",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2026"
+  },
+  {
+   "id": "x-men-infinity-comic-shadows-of-tomorrow",
+   "name": "X-Men Infinity Comic",
+   "era": "shadows-of-tomorrow",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SPIN-OFF",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2026"
+  },
+  {
+   "id": "x-men",
+   "name": "X-Men",
+   "era": "shadows-of-tomorrow",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "MAIN",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2026"
+  },
+  {
+   "id": "x-men-of-apocalypse-shadows-of-tomorrow",
+   "name": "X-Men of Apocalypse",
+   "era": "shadows-of-tomorrow",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "MINI",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2026"
+  },
+  {
+   "id": "x-men-incursions",
+   "name": "X-Men: Incursions",
+   "era": "shadows-of-tomorrow",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "MINI",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2027"
+  },
+  {
+   "id": "x-men-outback",
+   "name": "X-Men: Outback",
+   "era": "shadows-of-tomorrow",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "MINI",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2026"
+  },
+  {
+   "id": "x-orcists",
+   "name": "X-Orcists",
+   "era": "shadows-of-tomorrow",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "MINI",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2027"
+  },
+  {
    "id": "secret-wars-1984-tie-ins",
    "name": "Secret Wars (1984): the tie-ins",
    "era": "claremont-era",

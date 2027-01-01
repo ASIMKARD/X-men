@@ -34,7 +34,7 @@ approved plan and John's answers are Research-Repo `sessions/2026-12-16-x-men-1/
     take a letter after the year) and #37 (the event masters after stage 8) on 29 Dec. T-X14's five files and every
     event file equal this repo's `main` byte for byte (checked 29 Dec).
 
-## Where it stands (1 Jan 2027): stage 13, Shadows of Tomorrow, begins
+## Where it stands (1 Jan 2027): stage 13, Shadows of Tomorrow, built as v13
 
 Stage 13 adds Shadows of Tomorrow, the last era (cover months from March 2026), on defaults asked together at the end
 (John, 20 Dec). The research is Research-Repo `sessions/2026-12-16-x-men-1` ("Stage 13").
@@ -45,7 +45,13 @@ Stage 13 adds Shadows of Tomorrow, the last era (cover months from March 2026), 
   own book SPIN-OFF); the seven carried runs keep their types.
 - **Story time:** Captain Britain 50th Anniversary Special #1's first story is set in 1976, but it has two more, so it
   reads at its date (John, 31 Dec: an issue with one earlier story stays).
-- **Next:** GCD's dates, the build, the order rule, blurbs, reports and gates.
+- **The build** (`c9b37fae62ff`, v13): 9,326 rows (9,224 checkable), 12 eras, 47 events, 2,074 creators. 160 added, none
+  removed, 48 moved by `seq` alone; 43 arcs added, 4 with a blurb. The order rule finds nothing 4+ sources agree on (no
+  site has a guide to the era yet); the event files are unchanged; rule 3 adds the swimsuit special.
+- **Gates** on `c9b37fae62ff`: `--check` fresh; harness 2227, 0 failed; the verify gate passes (28 warnings: two more, the
+  new Avengers guest issues too few to interleave, T-X10); the upgrade proof from v1 in Chromium, 53 checks, 0 failed;
+  the layout suite (on a copy of this tree), 753 assertions, 0 failed, in 41 minutes.
+- **Questions for John** (Research-Repo `stage13-questions.md`): S13-D1, with its default. The plan's 2 ideas wait for him.
 
 ## Stage 12 live as v12 (1 Jan 2027, 06:50 UTC)
 

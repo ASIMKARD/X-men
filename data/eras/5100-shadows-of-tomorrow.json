@@ -89,6 +89,61 @@
    "seq": 200
   },
   {
+   "issueId": "avengers-2023-34",
+   "series": "Avengers",
+   "vol": "2023",
+   "num": "34",
+   "title": "Avengers (2023) #34",
+   "era": "shadows-of-tomorrow",
+   "arc": "avengers-shadows-of-tomorrow",
+   "date": {
+    "cover": "2026-03",
+    "onsale": "2026-01-14",
+    "source": "Marvel Database, \"Avengers Vol 9 34\" (rev 11306810, fetched 2027-01-01): cover March 2026; Marvel Database, \"Avengers Vol 9 34\" (rev 11306810, fetched 2027-01-01): release date January 14, 2026; Grand Comics Database, \"Avengers (2023 series) #34 (800)\" (https://www.comics.org/issue/2805481/, fetched 2027-01-01): on sale 2026-01-14; on sale 2026-01-14: both sources agree"
+   },
+   "credits": {
+    "writers": [
+     "Jed MacKay",
+     "Brian Michael Bendis"
+    ],
+    "artists": [
+     "Farid Karami",
+     "Mark Bagley"
+    ]
+   },
+   "complete": {
+    "source": "John, 21 Dec: every issue from another hero's book added as an extra is Complete only (T-X9); Form 4 Q3: Major guest stories (not cameos) for each of your 31 characters, as the research finds them"
+   },
+   "seq": 400
+  },
+  {
+   "issueId": "logan-black-white-and-blood-2026-1",
+   "series": "Logan: Black, White & Blood",
+   "vol": "2026",
+   "num": "1",
+   "title": "Logan: Black, White & Blood #1",
+   "era": "shadows-of-tomorrow",
+   "arc": "logan-black-white-and-blood",
+   "date": {
+    "cover": "2026-03",
+    "onsale": "2026-01-14",
+    "source": "Marvel Database, \"Logan: Black, White & Blood Vol 1 1\" (rev 11319851, fetched 2027-01-01): cover March 2026; Marvel Database, \"Logan: Black, White & Blood Vol 1 1\" (rev 11319851, fetched 2027-01-01): release date January 14, 2026; Grand Comics Database, \"Logan: Black, White & Blood (2026 series) #1\" (https://www.comics.org/issue/2805107/, fetched 2027-01-01): on sale 2026-01-14; on sale 2026-01-14: both sources agree"
+   },
+   "credits": {
+    "writers": [
+     "Tom Waltz",
+     "Saladin Ahmed",
+     "Larry Hama"
+    ],
+    "artists": [
+     "Alex Lins",
+     "Adam Kubert",
+     "Dave Wachter"
+    ]
+   },
+   "seq": 500
+  },
+  {
    "issueId": "cyclops-2026-1",
    "series": "Cyclops",
    "vol": "2026",
@@ -114,7 +169,7 @@
     "key": "SOT||Cyclops (2026) #1",
     "arc": "SOT||Cyclops solo"
    },
-   "seq": 400
+   "seq": 600
   },
   {
    "issueId": "magik-and-colossus-2026-1",
@@ -169,7 +224,7 @@
     "key": "SOT||Wade Wilson: Deadpool #1",
     "arc": "SOT||Wade Wilson: Deadpool"
    },
-   "seq": 500
+   "seq": 700
   },
   {
    "issueId": "generation-x-23-2026-1",
@@ -197,7 +252,7 @@
     "key": "SOT||Generation X-23 #1",
     "arc": "SOT||Generation X-23"
    },
-   "seq": 600
+   "seq": 800
   },
   {
    "issueId": "inglorious-x-force-2026-1",
@@ -225,7 +280,7 @@
     "key": "SOT||Inglorious X-Force #1",
     "arc": "SOT||Inglorious X-Force"
    },
-   "seq": 400
+   "seq": 600
   },
   {
    "issueId": "wolverine-2024-15",
@@ -279,7 +334,7 @@
     "key": "SOT||Wolverine (2024) #16",
     "arc": "SOT||Wolverine v8 continues"
    },
-   "seq": 700
+   "seq": 900
   },
   {
    "issueId": "uncanny-x-men-2024-23",
@@ -333,7 +388,7 @@
     "key": "SOT||Uncanny X-Men (2024) #24",
     "arc": "SOT||Uncanny X-Men v6 continues"
    },
-   "seq": 800
+   "seq": 1000
   },
   {
    "issueId": "x-men-2024-24",
@@ -360,7 +415,80 @@
     "key": "SOT||X-Men (2024) #24",
     "arc": "SOT||X-Men v7 continues"
    },
-   "seq": 500
+   "seq": 700
+  },
+  {
+   "issueId": "logan-black-white-and-blood-2026-2",
+   "series": "Logan: Black, White & Blood",
+   "vol": "2026",
+   "num": "2",
+   "title": "Logan: Black, White & Blood #2",
+   "era": "shadows-of-tomorrow",
+   "arc": "logan-black-white-and-blood",
+   "date": {
+    "cover": "2026-04",
+    "onsale": "2026-02-04",
+    "source": "Marvel Database, \"Logan: Black, White & Blood Vol 1 2\" (rev 11319852, fetched 2027-01-01): cover April 2026; Marvel Database, \"Logan: Black, White & Blood Vol 1 2\" (rev 11319852, fetched 2027-01-01): release date February 4, 2026; Grand Comics Database, \"Logan: Black, White & Blood (2026 series) #2\" (https://www.comics.org/issue/2811272/, fetched 2027-01-01): on sale 2026-02-04; on sale 2026-02-04: both sources agree"
+   },
+   "credits": {
+    "writers": [
+     "Benjamin Percy",
+     "Mirka Andolfo",
+     "Frank Tieri"
+    ],
+    "artists": [
+     "Robert Gill",
+     "Mirka Andolfo",
+     "Raffaele Ienco"
+    ]
+   },
+   "seq": 400
+  },
+  {
+   "issueId": "psylocke-ninja-2026-1",
+   "series": "Psylocke: Ninja",
+   "vol": "2026",
+   "num": "1",
+   "title": "Psylocke: Ninja #1",
+   "era": "shadows-of-tomorrow",
+   "arc": "psylocke-ninja-rise-from-the-fall",
+   "date": {
+    "cover": "2026-03",
+    "onsale": "2026-01-21",
+    "source": "Marvel Database, \"Psylocke: Ninja Vol 1 1\" (rev 11325715, fetched 2027-01-01): cover March 2026; Marvel Database, \"Psylocke: Ninja Vol 1 1\" (rev 11325715, fetched 2027-01-01): release date January 21, 2026; Grand Comics Database, \"Psylocke: Ninja (2026 series) #1\" (https://www.comics.org/issue/2808203/, fetched 2027-01-01): on sale 2026-01-21; on sale 2026-01-21: both sources agree"
+   },
+   "credits": {
+    "writers": [
+     "Tim Seeley"
+    ],
+    "artists": [
+     "Nico Leon"
+    ]
+   },
+   "seq": 800
+  },
+  {
+   "issueId": "rogue-2026-1",
+   "series": "Rogue",
+   "vol": "2026",
+   "num": "1",
+   "title": "Rogue (2026) #1",
+   "era": "shadows-of-tomorrow",
+   "arc": "rogue-shadows-of-the-past",
+   "date": {
+    "cover": "2026-03",
+    "onsale": "2026-01-21",
+    "source": "Marvel Database, \"Rogue Vol 4 1\" (rev 11326475, fetched 2027-01-01): cover March 2026; Marvel Database, \"Rogue Vol 4 1\" (rev 11326475, fetched 2027-01-01): release date January 21, 2026; Grand Comics Database, \"Rogue (2026 series) #1\" (https://www.comics.org/issue/2808126/, fetched 2027-01-01): on sale 2026-01-21; on sale 2026-01-21: both sources agree"
+   },
+   "credits": {
+    "writers": [
+     "Erica Schultz"
+    ],
+    "artists": [
+     "Luigi Zagaria"
+    ]
+   },
+   "seq": 900
   },
   {
    "issueId": "x-men-2024-25",
@@ -388,7 +516,102 @@
     "key": "SOT||X-Men (2024) #25",
     "arc": "SOT||X-Men v7 continues"
    },
-   "seq": 900
+   "seq": 1100
+  },
+  {
+   "issueId": "spider-man-and-wolverine-2025-9",
+   "series": "Spider-Man & Wolverine",
+   "vol": "2025",
+   "num": "9",
+   "title": "Spider-Man & Wolverine #9",
+   "era": "shadows-of-tomorrow",
+   "arc": "spider-man-and-wolverine-life-and-death-choices-shadows-of-tomorrow",
+   "date": {
+    "cover": "2026-03",
+    "onsale": "2026-01-21",
+    "source": "Marvel Database, \"Spider-Man & Wolverine Vol 1 9\" (rev 11328564, fetched 2027-01-01): cover March 2026; Marvel Database, \"Spider-Man & Wolverine Vol 1 9\" (rev 11328564, fetched 2027-01-01): release date January 21, 2026; Grand Comics Database, \"Spider-Man & Wolverine (2025 series) #9\" (https://www.comics.org/issue/2807800/, fetched 2027-01-01): on sale 2026-01-21; on sale 2026-01-21: both sources agree"
+   },
+   "credits": {
+    "writers": [
+     "Marc Guggenheim"
+    ],
+    "artists": [
+     "Gerardo Sandoval"
+    ]
+   },
+   "seq": 1000
+  },
+  {
+   "issueId": "storm-earths-mightiest-mutant-2026-1",
+   "series": "Storm: Earth's Mightiest Mutant",
+   "vol": "2026",
+   "num": "1",
+   "title": "Storm: Earth's Mightiest Mutant #1",
+   "era": "shadows-of-tomorrow",
+   "arc": "storm-earths-mightiest-mutant-deaths-machinations",
+   "date": {
+    "cover": "2026-04",
+    "onsale": "2026-02-04",
+    "source": "Marvel Database, \"Storm: Earth's Mightiest Mutant Vol 1 1\" (rev 11330616, fetched 2027-01-01): cover April 2026; Marvel Database, \"Storm: Earth's Mightiest Mutant Vol 1 1\" (rev 11330616, fetched 2027-01-01): release date February 4, 2026; Grand Comics Database, \"Storm: Earth's Mightiest Mutant (2026 series) #1\" (https://www.comics.org/issue/2811456/, fetched 2027-01-01): on sale 2026-02-04; on sale 2026-02-04: both sources agree"
+   },
+   "credits": {
+    "writers": [
+     "Murewa Ayodele"
+    ],
+    "artists": [
+     "Federica Mancin"
+    ]
+   },
+   "seq": 500
+  },
+  {
+   "issueId": "end-2099-2026-2",
+   "series": "End 2099",
+   "vol": "2026",
+   "num": "2",
+   "title": "The End 2099 #2",
+   "era": "shadows-of-tomorrow",
+   "arc": "the-end-2099-shadows-of-tomorrow",
+   "date": {
+    "cover": "2026-03",
+    "onsale": "2026-01-28",
+    "source": "Marvel Database, \"The End 2099 Vol 1 2\" (rev 11331600, fetched 2027-01-01): cover March 2026; Marvel Database, \"The End 2099 Vol 1 2\" (rev 11331600, fetched 2027-01-01): release date January 28, 2026; Grand Comics Database, \"The End 2099 (2026 series) #2\" (https://www.comics.org/issue/2809631/, fetched 2027-01-01): on sale 2026-01-28; on sale 2026-01-28: both sources agree"
+   },
+   "credits": {
+    "writers": [
+     "Steve Orlando"
+    ],
+    "artists": [
+     "Ibraim Roberson"
+    ]
+   },
+   "complete": {
+    "source": "John, 21 Dec: every issue from another hero's book added as an extra is Complete only (T-X9); Form 4 Q3: Major guest stories (not cameos) for each of your 31 characters, as the research finds them"
+   },
+   "seq": 1200
+  },
+  {
+   "issueId": "x-men-of-apocalypse-2026-2",
+   "series": "X-Men of Apocalypse",
+   "vol": "2026",
+   "num": "2",
+   "title": "X-Men of Apocalypse #2",
+   "era": "shadows-of-tomorrow",
+   "arc": "x-men-of-apocalypse-shadows-of-tomorrow",
+   "date": {
+    "cover": "2026-03",
+    "onsale": "2026-01-21",
+    "source": "Marvel Database, \"X-Men of Apocalypse Vol 1 2\" (rev 11338956, fetched 2027-01-01): cover March 2026; Marvel Database, \"X-Men of Apocalypse Vol 1 2\" (rev 11338956, fetched 2027-01-01): release date January 21, 2026; Grand Comics Database, \"X-Men of Apocalypse (2026 series) #2\" (https://www.comics.org/issue/2807912/, fetched 2027-01-01): on sale 2026-01-21; on sale 2026-01-21: both sources agree"
+   },
+   "credits": {
+    "writers": [
+     "Jeph Loeb"
+    ],
+    "artists": [
+     "Simone Di Meo"
+    ]
+   },
+   "seq": 1100
   },
   {
    "issueId": "cyclops-2026-2",
@@ -415,7 +638,76 @@
     "key": "SOT||Cyclops (2026) #2",
     "arc": "SOT||Cyclops solo"
    },
-   "seq": 600
+   "seq": 1000
+  },
+  {
+   "issueId": "wolverine-weapons-of-armageddon-2026-1",
+   "series": "Wolverine: Weapons of Armageddon",
+   "vol": "2026",
+   "num": "1",
+   "title": "Wolverine: Weapons of Armageddon #1",
+   "era": "shadows-of-tomorrow",
+   "arc": "wolverine-weapons-of-armageddon",
+   "date": {
+    "cover": "2026-04",
+    "onsale": "2026-02-18",
+    "source": "Marvel Database, \"Wolverine: Weapons of Armageddon Vol 1 1\" (rev 11337175, fetched 2027-01-01): cover April 2026; Marvel Database, \"Wolverine: Weapons of Armageddon Vol 1 1\" (rev 11337175, fetched 2027-01-01): release date February 18, 2026; Grand Comics Database, \"Wolverine: Weapons of Armageddon (2026 series) #1\" (https://www.comics.org/issue/2815656/, fetched 2027-01-01): on sale 2026-02-18; on sale 2026-02-18: both sources agree"
+   },
+   "credits": {
+    "writers": [
+     "Chip Zdarsky"
+    ],
+    "artists": [
+     "Luca Maresca"
+    ]
+   },
+   "seq": 1200
+  },
+  {
+   "issueId": "x-men-infinity-comic-2026-8",
+   "series": "X-Men Infinity Comic",
+   "vol": "2026",
+   "num": "8",
+   "title": "X-Men Infinity Comic #8",
+   "era": "shadows-of-tomorrow",
+   "arc": "x-men-infinity-comic-shadows-of-tomorrow",
+   "date": {
+    "cover": "2026-03",
+    "onsale": "2026-03-02",
+    "source": "Marvel Database, \"X-Men Infinity Comic Vol 1 8\" (rev 11338251, fetched 2027-01-01): cover March 2026; Marvel Database, \"X-Men Infinity Comic Vol 1 8\" (rev 11338251, fetched 2027-01-01): release date March 2, 2026; on sale 2026-03-02: one source (Marvel Database)"
+   },
+   "credits": {
+    "writers": [
+     "Steve Orlando"
+    ],
+    "artists": [
+     "Alan Robinson"
+    ]
+   },
+   "seq": 1300
+  },
+  {
+   "issueId": "x-men-infinity-comic-2026-9",
+   "series": "X-Men Infinity Comic",
+   "vol": "2026",
+   "num": "9",
+   "title": "X-Men Infinity Comic #9",
+   "era": "shadows-of-tomorrow",
+   "arc": "x-men-infinity-comic-shadows-of-tomorrow",
+   "date": {
+    "cover": "2026-03",
+    "onsale": "2026-03-09",
+    "source": "Marvel Database, \"X-Men Infinity Comic Vol 1 9\" (rev 11338252, fetched 2027-01-01): cover March 2026; Marvel Database, \"X-Men Infinity Comic Vol 1 9\" (rev 11338252, fetched 2027-01-01): release date March 9, 2026; on sale 2026-03-09: one source (Marvel Database)"
+   },
+   "credits": {
+    "writers": [
+     "Steve Orlando"
+    ],
+    "artists": [
+     "Alan Robinson"
+    ]
+   },
+   "seq": 1400
   },
   {
    "issueId": "magik-and-colossus-2026-2",
@@ -442,7 +734,53 @@
     "key": "SOT||Magik and Colossus #2",
     "arc": "SOT||Magik and Colossus"
    },
-   "seq": 400
+   "seq": 500
+  },
+  {
+   "issueId": "x-men-infinity-comic-2026-10",
+   "series": "X-Men Infinity Comic",
+   "vol": "2026",
+   "num": "10",
+   "title": "X-Men Infinity Comic #10",
+   "era": "shadows-of-tomorrow",
+   "arc": "x-men-infinity-comic-shadows-of-tomorrow",
+   "date": {
+    "cover": "2026-03",
+    "onsale": "2026-03-16",
+    "source": "Marvel Database, \"X-Men Infinity Comic Vol 1 10\" (rev 11338234, fetched 2027-01-01): cover March 2026; Marvel Database, \"X-Men Infinity Comic Vol 1 10\" (rev 11338234, fetched 2027-01-01): release date March 16, 2026; on sale 2026-03-16: one source (Marvel Database)"
+   },
+   "credits": {
+    "writers": [
+     "Steve Orlando"
+    ],
+    "artists": [
+     "Alan Robinson"
+    ]
+   },
+   "seq": 1500
+  },
+  {
+   "issueId": "x-men-infinity-comic-2026-11",
+   "series": "X-Men Infinity Comic",
+   "vol": "2026",
+   "num": "11",
+   "title": "X-Men Infinity Comic #11",
+   "era": "shadows-of-tomorrow",
+   "arc": "x-men-infinity-comic-shadows-of-tomorrow",
+   "date": {
+    "cover": "2026-03",
+    "onsale": "2026-03-30",
+    "source": "Marvel Database, \"X-Men Infinity Comic Vol 1 11\" (rev 11338235, fetched 2027-01-01): cover March 2026; Marvel Database, \"X-Men Infinity Comic Vol 1 11\" (rev 11338235, fetched 2027-01-01): release date March 30, 2026; on sale 2026-03-30: one source (Marvel Database)"
+   },
+   "credits": {
+    "writers": [
+     "Steve Orlando"
+    ],
+    "artists": [
+     "Minkyu Jung"
+    ]
+   },
+   "seq": 1600
   },
   {
    "issueId": "wade-wilson-deadpool-2026-2",
@@ -469,7 +807,7 @@
     "key": "SOT||Wade Wilson: Deadpool #2",
     "arc": "SOT||Wade Wilson: Deadpool"
    },
-   "seq": 700
+   "seq": 1100
   },
   {
    "issueId": "x-men-2024-annual-1",
@@ -528,7 +866,7 @@
     "key": "SOT||X-Men United #1",
     "arc": "SOT||X-Men United"
    },
-   "seq": 500
+   "seq": 600
   },
   {
    "issueId": "generation-x-23-2026-2",
@@ -555,7 +893,7 @@
     "key": "SOT||Generation X-23 #2",
     "arc": "SOT||Generation X-23"
    },
-   "seq": 900
+   "seq": 1400
   },
   {
    "issueId": "inglorious-x-force-2026-2",
@@ -582,7 +920,53 @@
     "key": "SOT||Inglorious X-Force #2",
     "arc": "SOT||Inglorious X-Force"
    },
-   "seq": 1000
+   "seq": 1300
+  },
+  {
+   "issueId": "psylocke-ninja-2026-2",
+   "series": "Psylocke: Ninja",
+   "vol": "2026",
+   "num": "2",
+   "title": "Psylocke: Ninja #2",
+   "era": "shadows-of-tomorrow",
+   "arc": "psylocke-ninja-rise-from-the-fall",
+   "date": {
+    "cover": "2026-04",
+    "onsale": "2026-02-25",
+    "source": "Marvel Database, \"Psylocke: Ninja Vol 1 2\" (rev 11325716, fetched 2027-01-01): cover April 2026; Marvel Database, \"Psylocke: Ninja Vol 1 2\" (rev 11325716, fetched 2027-01-01): release date February 25, 2026; Grand Comics Database, \"Psylocke: Ninja (2026 series) #2\" (https://www.comics.org/issue/2817895/, fetched 2027-01-01): on sale 2026-02-25; on sale 2026-02-25: both sources agree"
+   },
+   "credits": {
+    "writers": [
+     "Tim Seeley"
+    ],
+    "artists": [
+     "Nico Leon"
+    ]
+   },
+   "seq": 1400
+  },
+  {
+   "issueId": "rogue-2026-2",
+   "series": "Rogue",
+   "vol": "2026",
+   "num": "2",
+   "title": "Rogue (2026) #2",
+   "era": "shadows-of-tomorrow",
+   "arc": "rogue-shadows-of-the-past",
+   "date": {
+    "cover": "2026-04",
+    "onsale": "2026-02-25",
+    "source": "Marvel Database, \"Rogue Vol 4 2\" (rev 11326476, fetched 2027-01-01): cover April 2026; Marvel Database, \"Rogue Vol 4 2\" (rev 11326476, fetched 2027-01-01): release date February 25, 2026; Grand Comics Database, \"Rogue (2026 series) #2\" (https://www.comics.org/issue/2817426/, fetched 2027-01-01): on sale 2026-02-25; on sale 2026-02-25: both sources agree"
+   },
+   "credits": {
+    "writers": [
+     "Erica Schultz"
+    ],
+    "artists": [
+     "Luigi Zagaria"
+    ]
+   },
+   "seq": 1500
   },
   {
    "issueId": "wolverine-2024-17",
@@ -612,6 +996,55 @@
    "seq": 200
   },
   {
+   "issueId": "spider-man-and-wolverine-2025-10",
+   "series": "Spider-Man & Wolverine",
+   "vol": "2025",
+   "num": "10",
+   "title": "Spider-Man & Wolverine #10",
+   "era": "shadows-of-tomorrow",
+   "arc": "spider-man-and-wolverine-life-and-death-choices-shadows-of-tomorrow",
+   "date": {
+    "cover": "2026-04",
+    "onsale": "2026-02-25",
+    "source": "Marvel Database, \"Spider-Man & Wolverine Vol 1 10\" (rev 11328556, fetched 2027-01-01): cover April 2026; Marvel Database, \"Spider-Man & Wolverine Vol 1 10\" (rev 11328556, fetched 2027-01-01): release date February 25, 2026; Grand Comics Database, \"Spider-Man & Wolverine (2025 series) #10\" (https://www.comics.org/issue/2817428/, fetched 2027-01-01): on sale 2026-02-25; on sale 2026-02-25: both sources agree"
+   },
+   "credits": {
+    "writers": [
+     "Marc Guggenheim"
+    ],
+    "artists": [
+     "Gerardo Sandoval"
+    ]
+   },
+   "seq": 1600
+  },
+  {
+   "issueId": "end-2099-2026-3",
+   "series": "End 2099",
+   "vol": "2026",
+   "num": "3",
+   "title": "The End 2099 #3",
+   "era": "shadows-of-tomorrow",
+   "arc": "the-end-2099-shadows-of-tomorrow",
+   "date": {
+    "cover": "2026-04",
+    "onsale": "2026-02-25",
+    "source": "Marvel Database, \"The End 2099 Vol 1 3\" (rev 11331601, fetched 2027-01-01): cover April 2026; Marvel Database, \"The End 2099 Vol 1 3\" (rev 11331601, fetched 2027-01-01): release date February 25, 2026; Grand Comics Database, \"The End 2099 (2026 series) #3\" (https://www.comics.org/issue/2817429/, fetched 2027-01-01): on sale 2026-02-25; on sale 2026-02-25: both sources agree"
+   },
+   "credits": {
+    "writers": [
+     "Steve Orlando"
+    ],
+    "artists": [
+     "Ibraim Roberson"
+    ]
+   },
+   "complete": {
+    "source": "John, 21 Dec: every issue from another hero's book added as an extra is Complete only (T-X9); Form 4 Q3: Major guest stories (not cameos) for each of your 31 characters, as the research finds them"
+   },
+   "seq": 1700
+  },
+  {
    "issueId": "wolverine-2024-18",
    "series": "Wolverine",
    "vol": "2024",
@@ -636,7 +1069,53 @@
     "key": "SOT||Wolverine (2024) #18",
     "arc": "SOT||Wolverine v8 continues"
    },
-   "seq": 200
+   "seq": 400
+  },
+  {
+   "issueId": "x-men-infinity-comic-2026-12",
+   "series": "X-Men Infinity Comic",
+   "vol": "2026",
+   "num": "12",
+   "title": "X-Men Infinity Comic #12",
+   "era": "shadows-of-tomorrow",
+   "arc": "x-men-infinity-comic-shadows-of-tomorrow",
+   "date": {
+    "cover": "2026-04",
+    "onsale": "2026-04-06",
+    "source": "Marvel Database, \"X-Men Infinity Comic Vol 1 12\" (rev 11338236, fetched 2027-01-01): cover April 2026; Marvel Database, \"X-Men Infinity Comic Vol 1 12\" (rev 11338236, fetched 2027-01-01): release date April 6, 2026; on sale 2026-04-06: one source (Marvel Database)"
+   },
+   "credits": {
+    "writers": [
+     "Steve Orlando"
+    ],
+    "artists": [
+     "Minkyu Jung"
+    ]
+   },
+   "seq": 1800
+  },
+  {
+   "issueId": "x-men-infinity-comic-2026-13",
+   "series": "X-Men Infinity Comic",
+   "vol": "2026",
+   "num": "13",
+   "title": "X-Men Infinity Comic #13",
+   "era": "shadows-of-tomorrow",
+   "arc": "x-men-infinity-comic-shadows-of-tomorrow",
+   "date": {
+    "cover": "2026-04",
+    "onsale": "2026-04-13",
+    "source": "Marvel Database, \"X-Men Infinity Comic Vol 1 13\" (rev 11338237, fetched 2027-01-01): cover April 2026; Marvel Database, \"X-Men Infinity Comic Vol 1 13\" (rev 11338237, fetched 2027-01-01): release date April 13, 2026; on sale 2026-04-13: one source (Marvel Database)"
+   },
+   "credits": {
+    "writers": [
+     "Steve Orlando"
+    ],
+    "artists": [
+     "Minkyu Jung"
+    ]
+   },
+   "seq": 1900
   },
   {
    "issueId": "uncanny-x-men-2024-25",
@@ -666,7 +1145,53 @@
     "key": "SOT||Uncanny X-Men (2024) #25",
     "arc": "SOT||Uncanny X-Men v6 continues"
    },
-   "seq": 1000
+   "seq": 1500
+  },
+  {
+   "issueId": "x-men-infinity-comic-2026-14",
+   "series": "X-Men Infinity Comic",
+   "vol": "2026",
+   "num": "14",
+   "title": "X-Men Infinity Comic #14",
+   "era": "shadows-of-tomorrow",
+   "arc": "x-men-infinity-comic-shadows-of-tomorrow",
+   "date": {
+    "cover": "2026-04",
+    "onsale": "2026-04-20",
+    "source": "Marvel Database, \"X-Men Infinity Comic Vol 1 14\" (rev 11338238, fetched 2027-01-01): cover April 2026; Marvel Database, \"X-Men Infinity Comic Vol 1 14\" (rev 11338238, fetched 2027-01-01): release date April 20, 2026; on sale 2026-04-20: one source (Marvel Database)"
+   },
+   "credits": {
+    "writers": [
+     "Steve Orlando"
+    ],
+    "artists": [
+     "Phillip Sevy"
+    ]
+   },
+   "seq": 2000
+  },
+  {
+   "issueId": "x-men-infinity-comic-2026-15",
+   "series": "X-Men Infinity Comic",
+   "vol": "2026",
+   "num": "15",
+   "title": "X-Men Infinity Comic #15",
+   "era": "shadows-of-tomorrow",
+   "arc": "x-men-infinity-comic-shadows-of-tomorrow",
+   "date": {
+    "cover": "2026-04",
+    "onsale": "2026-04-27",
+    "source": "Marvel Database, \"X-Men Infinity Comic Vol 1 15\" (rev 11338239, fetched 2027-01-01): cover April 2026; Marvel Database, \"X-Men Infinity Comic Vol 1 15\" (rev 11338239, fetched 2027-01-01): release date April 27, 2026; on sale 2026-04-27: one source (Marvel Database)"
+   },
+   "credits": {
+    "writers": [
+     "Steve Orlando"
+    ],
+    "artists": [
+     "Phillip Sevy"
+    ]
+   },
+   "seq": 2100
   },
   {
    "issueId": "uncanny-x-men-2024-26",
@@ -693,7 +1218,7 @@
     "key": "SOT||Uncanny X-Men (2024) #26",
     "arc": "SOT||Uncanny X-Men v6 continues"
    },
-   "seq": 300
+   "seq": 500
   },
   {
    "issueId": "x-men-2024-26",
@@ -723,6 +1248,80 @@
    "seq": 300
   },
   {
+   "issueId": "logan-black-white-and-blood-2026-3",
+   "series": "Logan: Black, White & Blood",
+   "vol": "2026",
+   "num": "3",
+   "title": "Logan: Black, White & Blood #3",
+   "era": "shadows-of-tomorrow",
+   "arc": "logan-black-white-and-blood",
+   "date": {
+    "cover": "2026-05",
+    "onsale": "2026-03-11",
+    "source": "Marvel Database, \"Logan: Black, White & Blood Vol 1 3\" (rev 11319853, fetched 2027-01-01): cover May 2026; Marvel Database, \"Logan: Black, White & Blood Vol 1 3\" (rev 11319853, fetched 2027-01-01): release date March 11, 2026; Grand Comics Database, \"Logan: Black, White & Blood (2026 series) #3\" (https://www.comics.org/issue/2821076/, fetched 2027-01-01): on sale 2026-03-11; on sale 2026-03-11: both sources agree"
+   },
+   "credits": {
+    "writers": [
+     "Karla Pacheco",
+     "Marc Bernardin",
+     "Phil Noto"
+    ],
+    "artists": [
+     "Pere Pérez",
+     "Jan Bazaldua",
+     "Daniel Picciotto",
+     "Phil Noto"
+    ]
+   },
+   "seq": 700
+  },
+  {
+   "issueId": "moonstar-2026-1",
+   "series": "Moonstar",
+   "vol": "2026",
+   "num": "1",
+   "title": "Moonstar #1",
+   "era": "shadows-of-tomorrow",
+   "arc": "moonstar-edge-of-doubt",
+   "date": {
+    "cover": "2026-05",
+    "onsale": "2026-03-04",
+    "source": "Marvel Database, \"Moonstar Vol 1 1\" (rev 11323123, fetched 2027-01-01): cover May 2026; Marvel Database, \"Moonstar Vol 1 1\" (rev 11323123, fetched 2027-01-01): release date March 4, 2026; Grand Comics Database, \"Moonstar (2026 series) #1\" (https://www.comics.org/issue/2819895/, fetched 2027-01-01): on sale 2026-03-04; on sale 2026-03-04: both sources agree"
+   },
+   "credits": {
+    "writers": [
+     "Ashley Allen"
+    ],
+    "artists": [
+     "Edoardo Audino"
+    ]
+   },
+   "seq": 400
+  },
+  {
+   "issueId": "storm-earths-mightiest-mutant-2026-2",
+   "series": "Storm: Earth's Mightiest Mutant",
+   "vol": "2026",
+   "num": "2",
+   "title": "Storm: Earth's Mightiest Mutant #2",
+   "era": "shadows-of-tomorrow",
+   "arc": "storm-earths-mightiest-mutant-deaths-machinations",
+   "date": {
+    "cover": "2026-05",
+    "onsale": "2026-03-11",
+    "source": "Marvel Database, \"Storm: Earth's Mightiest Mutant Vol 1 2\" (rev 11330617, fetched 2027-01-01): cover May 2026; Marvel Database, \"Storm: Earth's Mightiest Mutant Vol 1 2\" (rev 11330617, fetched 2027-01-01): release date March 11, 2026; Grand Comics Database, \"Storm: Earth's Mightiest Mutant (2026 series) #2\" (https://www.comics.org/issue/2821078/, fetched 2027-01-01): on sale 2026-03-11; on sale 2026-03-11: both sources agree"
+   },
+   "credits": {
+    "writers": [
+     "Murewa Ayodele"
+    ],
+    "artists": [
+     "Federica Mancin"
+    ]
+   },
+   "seq": 800
+  },
+  {
    "issueId": "x-men-2024-27",
    "series": "X-Men",
    "vol": "2024",
@@ -747,7 +1346,57 @@
     "key": "SOT||X-Men (2024) #27",
     "arc": "SOT||X-Men v7 continues"
    },
-   "seq": 800
+   "seq": 1200
+  },
+  {
+   "issueId": "end-2099-2026-4",
+   "series": "End 2099",
+   "vol": "2026",
+   "num": "4",
+   "title": "The End 2099 #4",
+   "era": "shadows-of-tomorrow",
+   "arc": "the-end-2099-shadows-of-tomorrow",
+   "date": {
+    "cover": "2026-05",
+    "onsale": "2026-03-11",
+    "source": "Marvel Database, \"The End 2099 Vol 1 4\" (rev 11331602, fetched 2027-01-01): cover May 2026; Marvel Database, \"The End 2099 Vol 1 4\" (rev 11331602, fetched 2027-01-01): release date March 11, 2026; Grand Comics Database, \"The End 2099 (2026 series) #4\" (https://www.comics.org/issue/2821079/, fetched 2027-01-01): on sale 2026-03-11; on sale 2026-03-11: both sources agree"
+   },
+   "credits": {
+    "writers": [
+     "Steve Orlando"
+    ],
+    "artists": [
+     "Gabriel Guzman",
+     "Ibraim Roberson"
+    ]
+   },
+   "complete": {
+    "source": "John, 21 Dec: every issue from another hero's book added as an extra is Complete only (T-X9); Form 4 Q3: Major guest stories (not cameos) for each of your 31 characters, as the research finds them"
+   },
+   "seq": 900
+  },
+  {
+   "issueId": "x-men-of-apocalypse-2026-3",
+   "series": "X-Men of Apocalypse",
+   "vol": "2026",
+   "num": "3",
+   "title": "X-Men of Apocalypse #3",
+   "era": "shadows-of-tomorrow",
+   "arc": "x-men-of-apocalypse-shadows-of-tomorrow",
+   "date": {
+    "cover": "2026-05",
+    "onsale": "2026-03-18",
+    "source": "Marvel Database, \"X-Men of Apocalypse Vol 1 3\" (rev 11338957, fetched 2027-01-01): cover May 2026; Marvel Database, \"X-Men of Apocalypse Vol 1 3\" (rev 11338957, fetched 2027-01-01): release date March 18, 2026; Grand Comics Database, \"X-Men of Apocalypse (2026 series) #3\" (https://www.comics.org/issue/2822507/, fetched 2027-01-01): on sale 2026-03-18; on sale 2026-03-18: both sources agree"
+   },
+   "credits": {
+    "writers": [
+     "Jeph Loeb"
+    ],
+    "artists": [
+     "Simone Di Meo"
+    ]
+   },
+   "seq": 1300
   },
   {
    "issueId": "cyclops-2026-3",
@@ -774,7 +1423,7 @@
     "key": "SOT||Cyclops (2026) #3",
     "arc": "SOT||Cyclops solo"
    },
-   "seq": 800
+   "seq": 1400
   },
   {
    "issueId": "magik-and-colossus-2026-3",
@@ -801,7 +1450,7 @@
     "key": "SOT||Magik and Colossus #3",
     "arc": "SOT||Magik and Colossus"
    },
-   "seq": 500
+   "seq": 1000
   },
   {
    "issueId": "uncanny-x-men-2024-annual-1",
@@ -831,7 +1480,7 @@
     "arc": "SOT||Uncanny X-Men v6 continues"
    },
    "mo": "O",
-   "seq": 400
+   "seq": 600
   },
   {
    "issueId": "wade-wilson-deadpool-2026-3",
@@ -858,7 +1507,7 @@
     "key": "SOT||Wade Wilson: Deadpool #3",
     "arc": "SOT||Wade Wilson: Deadpool"
    },
-   "seq": 900
+   "seq": 1500
   },
   {
    "issueId": "x-men-united-2026-2",
@@ -885,7 +1534,7 @@
     "key": "SOT||X-Men United #2",
     "arc": "SOT||X-Men United"
    },
-   "seq": 600
+   "seq": 1100
   },
   {
    "issueId": "generation-x-23-2026-3",
@@ -913,7 +1562,7 @@
     "key": "SOT||Generation X-23 #3",
     "arc": "SOT||Generation X-23"
    },
-   "seq": 1100
+   "seq": 1800
   },
   {
    "issueId": "inglorious-x-force-2026-3",
@@ -940,7 +1589,53 @@
     "key": "SOT||Inglorious X-Force #3",
     "arc": "SOT||Inglorious X-Force"
    },
-   "seq": 1100
+   "seq": 1600
+  },
+  {
+   "issueId": "psylocke-ninja-2026-3",
+   "series": "Psylocke: Ninja",
+   "vol": "2026",
+   "num": "3",
+   "title": "Psylocke: Ninja #3",
+   "era": "shadows-of-tomorrow",
+   "arc": "psylocke-ninja-rise-from-the-fall",
+   "date": {
+    "cover": "2026-05",
+    "onsale": "2026-03-25",
+    "source": "Marvel Database, \"Psylocke: Ninja Vol 1 3\" (rev 11325717, fetched 2027-01-01): cover May 2026; Marvel Database, \"Psylocke: Ninja Vol 1 3\" (rev 11325717, fetched 2027-01-01): release date March 25, 2026; Grand Comics Database, \"Psylocke: Ninja (2026 series) #3\" (https://www.comics.org/issue/2823752/, fetched 2027-01-01): on sale 2026-03-25; on sale 2026-03-25: both sources agree"
+   },
+   "credits": {
+    "writers": [
+     "Tim Seeley"
+    ],
+    "artists": [
+     "Nico Leon"
+    ]
+   },
+   "seq": 1700
+  },
+  {
+   "issueId": "rogue-2026-3",
+   "series": "Rogue",
+   "vol": "2026",
+   "num": "3",
+   "title": "Rogue (2026) #3",
+   "era": "shadows-of-tomorrow",
+   "arc": "rogue-shadows-of-the-past",
+   "date": {
+    "cover": "2026-05",
+    "onsale": "2026-03-25",
+    "source": "Marvel Database, \"Rogue Vol 4 3\" (rev 11326477, fetched 2027-01-01): cover May 2026; Marvel Database, \"Rogue Vol 4 3\" (rev 11326477, fetched 2027-01-01): release date March 25, 2026; Grand Comics Database, \"Rogue (2026 series) #3\" (https://www.comics.org/issue/2823754/, fetched 2027-01-01): on sale 2026-03-25; on sale 2026-03-25: both sources agree"
+   },
+   "credits": {
+    "writers": [
+     "Erica Schultz"
+    ],
+    "artists": [
+     "Luigi Zagaria"
+    ]
+   },
+   "seq": 1800
   },
   {
    "issueId": "inglorious-x-force-2026-4",
@@ -967,7 +1662,53 @@
     "key": "SOT||Inglorious X-Force #4",
     "arc": "SOT||Inglorious X-Force"
    },
-   "seq": 700
+   "seq": 1200
+  },
+  {
+   "issueId": "wolverine-weapons-of-armageddon-2026-2",
+   "series": "Wolverine: Weapons of Armageddon",
+   "vol": "2026",
+   "num": "2",
+   "title": "Wolverine: Weapons of Armageddon #2",
+   "era": "shadows-of-tomorrow",
+   "arc": "wolverine-weapons-of-armageddon",
+   "date": {
+    "cover": "2026-05",
+    "onsale": "2026-03-25",
+    "source": "Marvel Database, \"Wolverine: Weapons of Armageddon Vol 1 2\" (rev 11360160, fetched 2027-01-01): cover May 2026; Marvel Database, \"Wolverine: Weapons of Armageddon Vol 1 2\" (rev 11360160, fetched 2027-01-01): release date March 25, 2026; Grand Comics Database, \"Wolverine: Weapons of Armageddon (2026 series) #2\" (https://www.comics.org/issue/2823756/, fetched 2027-01-01): on sale 2026-03-25; on sale 2026-03-25: both sources agree"
+   },
+   "credits": {
+    "writers": [
+     "Chip Zdarsky"
+    ],
+    "artists": [
+     "Luca Maresca"
+    ]
+   },
+   "seq": 1900
+  },
+  {
+   "issueId": "x-men-infinity-comic-2026-16",
+   "series": "X-Men Infinity Comic",
+   "vol": "2026",
+   "num": "16",
+   "title": "X-Men Infinity Comic #16",
+   "era": "shadows-of-tomorrow",
+   "arc": "x-men-infinity-comic-shadows-of-tomorrow",
+   "date": {
+    "cover": "2026-05",
+    "onsale": "2026-05-11",
+    "source": "Marvel Database, \"X-Men Infinity Comic Vol 1 16\" (rev 11338240, fetched 2027-01-01): cover May 2026; Marvel Database, \"X-Men Infinity Comic Vol 1 16\" (rev 11338240, fetched 2027-01-01): release date May 11, 2026; on sale 2026-05-11: one source (Marvel Database)"
+   },
+   "credits": {
+    "writers": [
+     "Steve Orlando"
+    ],
+    "artists": [
+     "Phillip Sevy"
+    ]
+   },
+   "seq": 2000
   },
   {
    "issueId": "wolverine-2024-19",
@@ -994,7 +1735,53 @@
     "key": "SOT||Wolverine (2024) #19",
     "arc": "SOT||Wolverine v8 continues"
    },
-   "seq": 1000
+   "seq": 1600
+  },
+  {
+   "issueId": "x-men-infinity-comic-2026-17",
+   "series": "X-Men Infinity Comic",
+   "vol": "2026",
+   "num": "17",
+   "title": "X-Men Infinity Comic #17",
+   "era": "shadows-of-tomorrow",
+   "arc": "x-men-infinity-comic-shadows-of-tomorrow",
+   "date": {
+    "cover": "2026-05",
+    "onsale": "2026-05-18",
+    "source": "Marvel Database, \"X-Men Infinity Comic Vol 1 17\" (rev 11338241, fetched 2027-01-01): cover May 2026; Marvel Database, \"X-Men Infinity Comic Vol 1 17\" (rev 11338241, fetched 2027-01-01): release date May 18, 2026; on sale 2026-05-18: one source (Marvel Database)"
+   },
+   "credits": {
+    "writers": [
+     "Steve Orlando"
+    ],
+    "artists": [
+     "Phillip Sevy"
+    ]
+   },
+   "seq": 2100
+  },
+  {
+   "issueId": "x-men-infinity-comic-2026-18",
+   "series": "X-Men Infinity Comic",
+   "vol": "2026",
+   "num": "18",
+   "title": "X-Men Infinity Comic #18",
+   "era": "shadows-of-tomorrow",
+   "arc": "x-men-infinity-comic-shadows-of-tomorrow",
+   "date": {
+    "cover": "2026-05",
+    "onsale": "2026-05-25",
+    "source": "Marvel Database, \"X-Men Infinity Comic Vol 1 18\" (rev 11338242, fetched 2027-01-01): cover May 2026; Marvel Database, \"X-Men Infinity Comic Vol 1 18\" (rev 11338242, fetched 2027-01-01): release date May 25, 2026; on sale 2026-05-25: one source (Marvel Database)"
+   },
+   "credits": {
+    "writers": [
+     "Steve Orlando"
+    ],
+    "artists": [
+     "Minkyu Jung"
+    ]
+   },
+   "seq": 2200
   },
   {
    "issueId": "uncanny-x-men-2024-27",
@@ -1021,7 +1808,7 @@
     "key": "SOT||Uncanny X-Men (2024) #27",
     "arc": "SOT||Uncanny X-Men v6 continues"
    },
-   "seq": 1200
+   "seq": 1900
   },
   {
    "issueId": "x-men-2024-28",
@@ -1051,6 +1838,86 @@
    "seq": 100
   },
   {
+   "issueId": "comics-giveaway-day-2026-armageddon-x-men-2026-1",
+   "series": "Comics Giveaway Day 2026: Armageddon/X-Men",
+   "vol": "2026",
+   "num": "1",
+   "title": "Comics Giveaway Day 2026: Armageddon/X-Men #1",
+   "era": "shadows-of-tomorrow",
+   "arc": "comics-giveaway-day-2026-armageddon-x-men",
+   "date": {
+    "cover": "2026-07",
+    "onsale": "2026-05-02",
+    "source": "Marvel Database, \"Comics Giveaway Day 2026: Armageddon/X-Men Vol 1 1\" (rev 11310018, fetched 2027-01-01): cover July 2026; Marvel Database, \"Comics Giveaway Day 2026: Armageddon/X-Men Vol 1 1\" (rev 11310018, fetched 2027-01-01): release date May 2, 2026; Grand Comics Database, \"Armageddon / X-Men CGD 2026 (2026 series) #1\" (https://www.comics.org/issue/2827769/, fetched 2027-01-01): on sale 2026-05-02; on sale 2026-05-02: both sources agree"
+   },
+   "credits": {
+    "writers": [
+     "Chip Zdarsky",
+     "Jed MacKay",
+     "Ryan North"
+    ],
+    "artists": [
+     "Delio Diaz",
+     "Frank Alpizar",
+     "Federico Vicentini",
+     "Francesco Mobili"
+    ]
+   },
+   "seq": 100
+  },
+  {
+   "issueId": "deadpool-april-pools-day-2026-1",
+   "series": "Deadpool: April Pool's Day",
+   "vol": "2026",
+   "num": "1",
+   "title": "Deadpool: April Pool's Day #1",
+   "era": "shadows-of-tomorrow",
+   "arc": "deadpool-april-pools-day",
+   "date": {
+    "cover": "2026-06",
+    "onsale": "2026-04-01",
+    "source": "Marvel Database, \"Deadpool: April Pool's Day Vol 1 1\" (rev 11311933, fetched 2027-01-01): cover June 2026; Marvel Database, \"Deadpool: April Pool's Day Vol 1 1\" (rev 11311933, fetched 2027-01-01): release date April 1, 2026; Grand Comics Database, \"Deadpool: April Pool's Day (2026 series) #1\" (https://www.comics.org/issue/2819808/, fetched 2027-01-01): on sale 2026-04-01; on sale 2026-04-01: both sources agree"
+   },
+   "credits": {
+    "writers": [
+     "Gail Simone"
+    ],
+    "artists": [
+     "C.F. Villa",
+     "Robert Gill",
+     "Ig Guara"
+    ]
+   },
+   "seq": 200
+  },
+  {
+   "issueId": "logan-black-white-and-blood-2026-4",
+   "series": "Logan: Black, White & Blood",
+   "vol": "2026",
+   "num": "4",
+   "title": "Logan: Black, White & Blood #4",
+   "era": "shadows-of-tomorrow",
+   "arc": "logan-black-white-and-blood",
+   "date": {
+    "cover": "2026-06",
+    "onsale": "2026-04-01",
+    "source": "Marvel Database, \"Logan: Black, White & Blood Vol 1 4\" (rev 11319854, fetched 2027-01-01): cover June 2026; Marvel Database, \"Logan: Black, White & Blood Vol 1 4\" (rev 11319854, fetched 2027-01-01): release date April 1, 2026; Grand Comics Database, \"Logan: Black, White & Blood (2026 series) #4\" (https://www.comics.org/issue/2824833/, fetched 2027-01-01): on sale 2026-04-01; on sale 2026-04-01: both sources agree"
+   },
+   "credits": {
+    "writers": [
+     "Ethan Sacks",
+     "Giuseppe Camuncoli",
+     "Phillip Kennedy Johnson"
+    ],
+    "artists": [
+     "Garry Brown",
+     "Giuseppe Camuncoli",
+     "Piotr Kowalski"
+    ]
+   },
+   "seq": 300
+  },
+  {
    "issueId": "x-men-2024-29",
    "series": "X-Men",
    "vol": "2024",
@@ -1075,7 +1942,53 @@
     "key": "SOT||X-Men (2024) #29",
     "arc": "SOT||X-Men v7 continues"
    },
-   "seq": 100
+   "seq": 200
+  },
+  {
+   "issueId": "moonstar-2026-2",
+   "series": "Moonstar",
+   "vol": "2026",
+   "num": "2",
+   "title": "Moonstar #2",
+   "era": "shadows-of-tomorrow",
+   "arc": "moonstar-edge-of-doubt",
+   "date": {
+    "cover": "2026-06",
+    "onsale": "2026-04-08",
+    "source": "Marvel Database, \"Moonstar Vol 1 2\" (rev 11323124, fetched 2027-01-01): cover June 2026; Marvel Database, \"Moonstar Vol 1 2\" (rev 11323124, fetched 2027-01-01): release date April 8, 2026; Grand Comics Database, \"Moonstar (2026 series) #2\" (https://www.comics.org/issue/2826004/, fetched 2027-01-01): on sale 2026-04-08; on sale 2026-04-08: both sources agree"
+   },
+   "credits": {
+    "writers": [
+     "Ashley Allen"
+    ],
+    "artists": [
+     "Edoardo Audino"
+    ]
+   },
+   "seq": 700
+  },
+  {
+   "issueId": "psylocke-ninja-2026-4",
+   "series": "Psylocke: Ninja",
+   "vol": "2026",
+   "num": "4",
+   "title": "Psylocke: Ninja #4",
+   "era": "shadows-of-tomorrow",
+   "arc": "psylocke-ninja-rise-from-the-fall",
+   "date": {
+    "cover": "2026-06",
+    "onsale": "2026-04-08",
+    "source": "Marvel Database, \"Psylocke: Ninja Vol 1 4\" (rev 11325718, fetched 2027-01-01): cover June 2026; Marvel Database, \"Psylocke: Ninja Vol 1 4\" (rev 11325718, fetched 2027-01-01): release date April 8, 2026; Grand Comics Database, \"Psylocke: Ninja (2026 series) #4\" (https://www.comics.org/issue/2826005/, fetched 2027-01-01): on sale 2026-04-08; on sale 2026-04-08: both sources agree"
+   },
+   "credits": {
+    "writers": [
+     "Tim Seeley"
+    ],
+    "artists": [
+     "Nico Leon"
+    ]
+   },
+   "seq": 800
   },
   {
    "issueId": "cyclops-2026-4",
@@ -1102,7 +2015,105 @@
     "key": "SOT||Cyclops (2026) #4",
     "arc": "SOT||Cyclops solo"
    },
-   "seq": 200
+   "seq": 300
+  },
+  {
+   "issueId": "rogue-2026-4",
+   "series": "Rogue",
+   "vol": "2026",
+   "num": "4",
+   "title": "Rogue (2026) #4",
+   "era": "shadows-of-tomorrow",
+   "arc": "rogue-shadows-of-the-past",
+   "date": {
+    "cover": "2026-06",
+    "onsale": "2026-04-22",
+    "source": "Marvel Database, \"Rogue Vol 4 4\" (rev 11326478, fetched 2027-01-01): cover June 2026; Marvel Database, \"Rogue Vol 4 4\" (rev 11326478, fetched 2027-01-01): release date April 22, 2026; Grand Comics Database, \"Rogue (2026 series) #4\" (https://www.comics.org/issue/2829196/, fetched 2027-01-01): on sale 2026-04-22; on sale 2026-04-22: both sources agree"
+   },
+   "credits": {
+    "writers": [
+     "Erica Schultz"
+    ],
+    "artists": [
+     "Jim Towe"
+    ]
+   },
+   "seq": 1700
+  },
+  {
+   "issueId": "storm-earths-mightiest-mutant-2026-3",
+   "series": "Storm: Earth's Mightiest Mutant",
+   "vol": "2026",
+   "num": "3",
+   "title": "Storm: Earth's Mightiest Mutant #3",
+   "era": "shadows-of-tomorrow",
+   "arc": "storm-earths-mightiest-mutant-deaths-machinations",
+   "date": {
+    "cover": "2026-06",
+    "onsale": "2026-04-15",
+    "source": "Marvel Database, \"Storm: Earth's Mightiest Mutant Vol 1 3\" (rev 11330618, fetched 2027-01-01): cover June 2026; Marvel Database, \"Storm: Earth's Mightiest Mutant Vol 1 3\" (rev 11330618, fetched 2027-01-01): release date April 15, 2026; Grand Comics Database, \"Storm: Earth's Mightiest Mutant (2026 series) #3\" (https://www.comics.org/issue/2827199/, fetched 2027-01-01): on sale 2026-04-15; on sale 2026-04-15: both sources agree"
+   },
+   "credits": {
+    "writers": [
+     "Murewa Ayodele"
+    ],
+    "artists": [
+     "Federica Mancin"
+    ]
+   },
+   "seq": 1300
+  },
+  {
+   "issueId": "end-2099-2026-5",
+   "series": "End 2099",
+   "vol": "2026",
+   "num": "5",
+   "title": "The End 2099 #5",
+   "era": "shadows-of-tomorrow",
+   "arc": "the-end-2099-shadows-of-tomorrow",
+   "date": {
+    "cover": "2026-06",
+    "onsale": "2026-04-08",
+    "source": "Marvel Database, \"The End 2099 Vol 1 5\" (rev 11331603, fetched 2027-01-01): cover June 2026; Marvel Database, \"The End 2099 Vol 1 5\" (rev 11331603, fetched 2027-01-01): release date April 8, 2026; Grand Comics Database, \"The End 2099 (2026 series) #5\" (https://www.comics.org/issue/2826007/, fetched 2027-01-01): on sale 2026-04-08; on sale 2026-04-08: both sources agree"
+   },
+   "credits": {
+    "writers": [
+     "Steve Orlando"
+    ],
+    "artists": [
+     "Gabriel Guzman",
+     "Stefano Nesi",
+     "Daniel Picciotto",
+     "Ibraim Roberson"
+    ]
+   },
+   "complete": {
+    "source": "John, 21 Dec: every issue from another hero's book added as an extra is Complete only (T-X9); Form 4 Q3: Major guest stories (not cameos) for each of your 31 characters, as the research finds them"
+   },
+   "seq": 900
+  },
+  {
+   "issueId": "wolverine-weapons-of-armageddon-2026-3",
+   "series": "Wolverine: Weapons of Armageddon",
+   "vol": "2026",
+   "num": "3",
+   "title": "Wolverine: Weapons of Armageddon #3",
+   "era": "shadows-of-tomorrow",
+   "arc": "wolverine-weapons-of-armageddon",
+   "date": {
+    "cover": "2026-06",
+    "onsale": "2026-04-29",
+    "source": "Marvel Database, \"Wolverine: Weapons of Armageddon Vol 1 3\" (rev 11337177, fetched 2027-01-01): cover June 2026; Marvel Database, \"Wolverine: Weapons of Armageddon Vol 1 3\" (rev 11337177, fetched 2027-01-01): release date April 29, 2026; Grand Comics Database, \"Wolverine: Weapons of Armageddon (2026 series) #3\" (https://www.comics.org/issue/2830326/, fetched 2027-01-01): on sale 2026-04-29; on sale 2026-04-29: both sources agree"
+   },
+   "credits": {
+    "writers": [
+     "Chip Zdarsky"
+    ],
+    "artists": [
+     "Luca Maresca"
+    ]
+   },
+   "seq": 2000
   },
   {
    "issueId": "magik-and-colossus-2026-4",
@@ -1129,7 +2140,53 @@
     "key": "SOT||Magik and Colossus #4",
     "arc": "SOT||Magik and Colossus"
    },
-   "seq": 400
+   "seq": 700
+  },
+  {
+   "issueId": "x-men-infinity-comic-2026-19",
+   "series": "X-Men Infinity Comic",
+   "vol": "2026",
+   "num": "19",
+   "title": "X-Men Infinity Comic #19",
+   "era": "shadows-of-tomorrow",
+   "arc": "x-men-infinity-comic-shadows-of-tomorrow",
+   "date": {
+    "cover": "2026-06",
+    "onsale": "2026-06-01",
+    "source": "Marvel Database, \"X-Men Infinity Comic Vol 1 19\" (rev 11338243, fetched 2027-01-01): cover June 2026; Marvel Database, \"X-Men Infinity Comic Vol 1 19\" (rev 11338243, fetched 2027-01-01): release date June 1, 2026; on sale 2026-06-01: one source (Marvel Database)"
+   },
+   "credits": {
+    "writers": [
+     "Steve Orlando"
+    ],
+    "artists": [
+     "Minkyu Jung"
+    ]
+   },
+   "seq": 2100
+  },
+  {
+   "issueId": "x-men-infinity-comic-2026-20",
+   "series": "X-Men Infinity Comic",
+   "vol": "2026",
+   "num": "20",
+   "title": "X-Men Infinity Comic #20",
+   "era": "shadows-of-tomorrow",
+   "arc": "x-men-infinity-comic-shadows-of-tomorrow",
+   "date": {
+    "cover": "2026-06",
+    "onsale": "2026-06-08",
+    "source": "Marvel Database, \"X-Men Infinity Comic Vol 1 20\" (rev 11338245, fetched 2027-01-01): cover June 2026; Marvel Database, \"X-Men Infinity Comic Vol 1 20\" (rev 11338245, fetched 2027-01-01): release date June 8, 2026; on sale 2026-06-08: one source (Marvel Database)"
+   },
+   "credits": {
+    "writers": [
+     "Steve Orlando"
+    ],
+    "artists": [
+     "Minkyu Jung"
+    ]
+   },
+   "seq": 2200
   },
   {
    "issueId": "wade-wilson-deadpool-2026-4",
@@ -1156,7 +2213,53 @@
     "key": "SOT||Wade Wilson: Deadpool #4",
     "arc": "SOT||Wade Wilson: Deadpool"
    },
-   "seq": 300
+   "seq": 400
+  },
+  {
+   "issueId": "jubilee-deadly-reunion-2026-1",
+   "series": "Jubilee: Deadly Reunion",
+   "vol": "2026",
+   "num": "1",
+   "title": "Jubilee: Deadly Reunion #1",
+   "era": "shadows-of-tomorrow",
+   "arc": "jubilee-deadly-reunion",
+   "date": {
+    "cover": "2026-07",
+    "onsale": "2026-05-06",
+    "source": "Marvel Database, \"Jubilee: Deadly Reunion Vol 1 1\" (rev 11319447, fetched 2027-01-01): cover July 2026; Marvel Database, \"Jubilee: Deadly Reunion Vol 1 1\" (rev 11319447, fetched 2027-01-01): release date May 6, 2026; Grand Comics Database, \"Jubilee: Deadly Reunion (2026 series) #1\" (https://www.comics.org/issue/2825864/, fetched 2027-01-01): on sale 2026-05-06; on sale 2026-05-06: both sources agree"
+   },
+   "credits": {
+    "writers": [
+     "Gene Luen Yang"
+    ],
+    "artists": [
+     "Michael YG"
+    ]
+   },
+   "seq": 500
+  },
+  {
+   "issueId": "storm-earths-mightiest-mutant-2026-4",
+   "series": "Storm: Earth's Mightiest Mutant",
+   "vol": "2026",
+   "num": "4",
+   "title": "Storm: Earth's Mightiest Mutant #4",
+   "era": "shadows-of-tomorrow",
+   "arc": "storm-earths-mightiest-mutant-deaths-machinations",
+   "date": {
+    "cover": "2026-07",
+    "onsale": "2026-05-06",
+    "source": "Marvel Database, \"Storm: Earth's Mightiest Mutant Vol 1 4\" (rev 11330619, fetched 2027-01-01): cover July 2026; Marvel Database, \"Storm: Earth's Mightiest Mutant Vol 1 4\" (rev 11330619, fetched 2027-01-01): release date May 6, 2026; Grand Comics Database, \"Storm: Earth's Mightiest Mutant (2026 series) #4\" (https://www.comics.org/issue/2831832/, fetched 2027-01-01): on sale 2026-05-06; on sale 2026-05-06: both sources agree"
+   },
+   "credits": {
+    "writers": [
+     "Murewa Ayodele"
+    ],
+    "artists": [
+     "Federica Mancin"
+    ]
+   },
+   "seq": 600
   },
   {
    "issueId": "x-men-united-2026-3",
@@ -1183,7 +2286,7 @@
     "key": "SOT||X-Men United #3",
     "arc": "SOT||X-Men United"
    },
-   "seq": 700
+   "seq": 1000
   },
   {
    "issueId": "generation-x-23-2026-4",
@@ -1210,7 +2313,7 @@
     "key": "SOT||Generation X-23 #4",
     "arc": "SOT||Generation X-23"
    },
-   "seq": 900
+   "seq": 1500
   },
   {
    "issueId": "inglorious-x-force-2026-5",
@@ -1238,7 +2341,7 @@
     "key": "SOT||Inglorious X-Force #5",
     "arc": "SOT||Inglorious X-Force"
    },
-   "seq": 800
+   "seq": 1100
   },
   {
    "issueId": "wolverine-2024-20",
@@ -1265,7 +2368,7 @@
     "key": "SOT||Wolverine (2024) #20",
     "arc": "SOT||Wolverine v8 continues"
    },
-   "seq": 500
+   "seq": 800
   },
   {
    "issueId": "wolverine-2024-21",
@@ -1292,7 +2395,7 @@
     "key": "SOT||Wolverine (2024) #21",
     "arc": "SOT||Wolverine v8 continues"
    },
-   "seq": 400
+   "seq": 600
   },
   {
    "issueId": "uncanny-x-men-2024-28",
@@ -1319,7 +2422,53 @@
     "key": "SOT||Uncanny X-Men (2024) #28",
     "arc": "SOT||Uncanny X-Men v6 continues"
    },
-   "seq": 600
+   "seq": 900
+  },
+  {
+   "issueId": "moonstar-2026-3",
+   "series": "Moonstar",
+   "vol": "2026",
+   "num": "3",
+   "title": "Moonstar #3",
+   "era": "shadows-of-tomorrow",
+   "arc": "moonstar-edge-of-doubt",
+   "date": {
+    "cover": "2026-07",
+    "onsale": "2026-05-20",
+    "source": "Marvel Database, \"Moonstar Vol 1 3\" (rev 11323125, fetched 2027-01-01): cover July 2026; Marvel Database, \"Moonstar Vol 1 3\" (rev 11323125, fetched 2027-01-01): release date May 20, 2026; Grand Comics Database, \"Moonstar (2026 series) #3\" (https://www.comics.org/issue/2835428/, fetched 2027-01-01): on sale 2026-05-20; on sale 2026-05-20: both sources agree"
+   },
+   "credits": {
+    "writers": [
+     "Ashley Allen"
+    ],
+    "artists": [
+     "Edoardo Audino"
+    ]
+   },
+   "seq": 1200
+  },
+  {
+   "issueId": "rogue-2026-5",
+   "series": "Rogue",
+   "vol": "2026",
+   "num": "5",
+   "title": "Rogue (2026) #5",
+   "era": "shadows-of-tomorrow",
+   "arc": "rogue-shadows-of-the-past",
+   "date": {
+    "cover": "2026-07",
+    "onsale": "2026-05-20",
+    "source": "Marvel Database, \"Rogue Vol 4 5\" (rev 11326479, fetched 2027-01-01): cover July 2026; Marvel Database, \"Rogue Vol 4 5\" (rev 11326479, fetched 2027-01-01): release date May 20, 2026; Grand Comics Database, \"Rogue (2026 series) #5\" (https://www.comics.org/issue/2835430/, fetched 2027-01-01): on sale 2026-05-20; on sale 2026-05-20: both sources agree"
+   },
+   "credits": {
+    "writers": [
+     "Erica Schultz"
+    ],
+    "artists": [
+     "Luigi Zagaria"
+    ]
+   },
+   "seq": 1300
   },
   {
    "issueId": "uncanny-x-men-2024-29",
@@ -1349,6 +2498,29 @@
    "seq": 100
   },
   {
+   "issueId": "wolverine-weapons-of-armageddon-2026-4",
+   "series": "Wolverine: Weapons of Armageddon",
+   "vol": "2026",
+   "num": "4",
+   "title": "Wolverine: Weapons of Armageddon #4",
+   "era": "shadows-of-tomorrow",
+   "arc": "wolverine-weapons-of-armageddon",
+   "date": {
+    "cover": "2026-07",
+    "onsale": "2026-05-20",
+    "source": "Marvel Database, \"Wolverine: Weapons of Armageddon Vol 1 4\" (rev 11337178, fetched 2027-01-01): cover July 2026; Marvel Database, \"Wolverine: Weapons of Armageddon Vol 1 4\" (rev 11337178, fetched 2027-01-01): release date May 20, 2026; Grand Comics Database, \"Wolverine: Weapons of Armageddon (2026 series) #4\" (https://www.comics.org/issue/2835432/, fetched 2027-01-01): on sale 2026-05-20; on sale 2026-05-20: both sources agree"
+   },
+   "credits": {
+    "writers": [
+     "Chip Zdarsky"
+    ],
+    "artists": [
+     "Luca Maresca"
+    ]
+   },
+   "seq": 1400
+  },
+  {
    "issueId": "x-men-2024-30",
    "series": "X-Men",
    "vol": "2024",
@@ -1373,7 +2545,59 @@
     "key": "SOT||X-Men (2024) #30",
     "arc": "SOT||X-Men v7 continues"
    },
-   "seq": 1000
+   "seq": 1600
+  },
+  {
+   "issueId": "doomquest-2026-1",
+   "series": "Doomquest",
+   "vol": "2026",
+   "num": "1",
+   "title": "Doomquest #1",
+   "era": "shadows-of-tomorrow",
+   "arc": "doomquest",
+   "date": {
+    "cover": "2026-07",
+    "onsale": "2026-05-27",
+    "source": "Marvel Database, \"Doomquest Vol 1 1\" (rev 11312926, fetched 2027-01-01): cover July 2026; Marvel Database, \"Doomquest Vol 1 1\" (rev 11312926, fetched 2027-01-01): release date May 27, 2026; Grand Comics Database, \"Doomquest (2026 series) #1\" (https://www.comics.org/issue/2837016/, fetched 2027-01-01): on sale 2026-05-27; on sale 2026-05-27: both sources agree"
+   },
+   "credits": {
+    "writers": [
+     "Ryan North"
+    ],
+    "artists": [
+     "Francesco Mobili"
+    ]
+   },
+   "complete": {
+    "source": "John, 21 Dec: every issue from another hero's book added as an extra is Complete only (T-X9); Form 4 Q3: Major guest stories (not cameos) for each of your 31 characters, as the research finds them"
+   },
+   "seq": 1700
+  },
+  {
+   "issueId": "infernal-hulk-2026-7",
+   "series": "Infernal Hulk",
+   "vol": "2026",
+   "num": "7",
+   "title": "Infernal Hulk #7",
+   "era": "shadows-of-tomorrow",
+   "arc": "infernal-hulk",
+   "date": {
+    "cover": "2026-07",
+    "onsale": "2026-05-27",
+    "source": "Marvel Database, \"Infernal Hulk Vol 1 7\" (rev 11358247, fetched 2027-01-01): cover July 2026; Marvel Database, \"Infernal Hulk Vol 1 7\" (rev 11358247, fetched 2027-01-01): release date May 27, 2026; Grand Comics Database, \"Infernal Hulk (2026 series) #7\" (https://www.comics.org/issue/2837012/, fetched 2027-01-01): on sale 2026-05-27; on sale 2026-05-27: both sources agree"
+   },
+   "credits": {
+    "writers": [
+     "Phillip Kennedy Johnson"
+    ],
+    "artists": [
+     "Adam Gorham"
+    ]
+   },
+   "complete": {
+    "source": "John, 21 Dec: every issue from another hero's book added as an extra is Complete only (T-X9); Form 4 Q3: Major guest stories (not cameos) for each of your 31 characters, as the research finds them"
+   },
+   "seq": 1800
   },
   {
    "issueId": "x-men-2024-31",
@@ -1400,7 +2624,30 @@
     "key": "SOT||X-Men (2024) #31",
     "arc": "SOT||X-Men v7 continues"
    },
-   "seq": 500
+   "seq": 700
+  },
+  {
+   "issueId": "psylocke-ninja-2026-5",
+   "series": "Psylocke: Ninja",
+   "vol": "2026",
+   "num": "5",
+   "title": "Psylocke: Ninja #5",
+   "era": "shadows-of-tomorrow",
+   "arc": "psylocke-ninja-rise-from-the-fall",
+   "date": {
+    "cover": "2026-07",
+    "onsale": "2026-05-27",
+    "source": "Marvel Database, \"Psylocke: Ninja Vol 1 5\" (rev 11325719, fetched 2027-01-01): cover July 2026; Marvel Database, \"Psylocke: Ninja Vol 1 5\" (rev 11325719, fetched 2027-01-01): release date May 27, 2026; Grand Comics Database, \"Psylocke: Ninja (2026 series) #5\" (https://www.comics.org/issue/2837017/, fetched 2027-01-01): on sale 2026-05-27; on sale 2026-05-27: both sources agree"
+   },
+   "credits": {
+    "writers": [
+     "Tim Seeley"
+    ],
+    "artists": [
+     "Nico Leon"
+    ]
+   },
+   "seq": 1900
   },
   {
    "issueId": "cyclops-2026-5",
@@ -1454,7 +2701,7 @@
     "key": "SOT||Magik and Colossus #5",
     "arc": "SOT||Magik and Colossus"
    },
-   "seq": 600
+   "seq": 1000
   },
   {
    "issueId": "wade-wilson-deadpool-2026-5",
@@ -1485,6 +2732,102 @@
    "seq": 300
   },
   {
+   "issueId": "avengers-armageddon-2026-1",
+   "series": "Avengers: Armageddon",
+   "vol": "2026",
+   "num": "1",
+   "title": "Avengers: Armageddon #1",
+   "era": "shadows-of-tomorrow",
+   "arc": "avengers-armageddon-1-3",
+   "date": {
+    "cover": "2026-08",
+    "onsale": "2026-06-10",
+    "source": "Marvel Database, \"Avengers: Armageddon Vol 1 1\" (rev 11306967, fetched 2027-01-01): cover August 2026; Marvel Database, \"Avengers: Armageddon Vol 1 1\" (rev 11306967, fetched 2027-01-01): release date June 10, 2026; Grand Comics Database, \"Avengers: Armageddon (2026 series) #1 (803)\" (https://www.comics.org/issue/2839942/, fetched 2027-01-01): on sale 2026-06-10; on sale 2026-06-10: both sources agree"
+   },
+   "credits": {
+    "writers": [
+     "Chip Zdarsky"
+    ],
+    "artists": [
+     "Delio Diaz",
+     "Frank Alpizar"
+    ]
+   },
+   "complete": {
+    "source": "John, 21 Dec: every issue from another hero's book added as an extra is Complete only (T-X9); Form 4 Q3: Major guest stories (not cameos) for each of your 31 characters, as the research finds them"
+   },
+   "seq": 800
+  },
+  {
+   "issueId": "storm-earths-mightiest-mutant-2026-5",
+   "series": "Storm: Earth's Mightiest Mutant",
+   "vol": "2026",
+   "num": "5",
+   "title": "Storm: Earth's Mightiest Mutant #5",
+   "era": "shadows-of-tomorrow",
+   "arc": "storm-earths-mightiest-mutant-deaths-machinations",
+   "date": {
+    "cover": "2026-08",
+    "onsale": "2026-06-03",
+    "source": "Marvel Database, \"Storm: Earth's Mightiest Mutant Vol 1 5\" (rev 11330620, fetched 2027-01-01): cover August 2026; Marvel Database, \"Storm: Earth's Mightiest Mutant Vol 1 5\" (rev 11330620, fetched 2027-01-01): release date June 3, 2026; Grand Comics Database, \"Storm: Earth's Mightiest Mutant (2026 series) #5\" (https://www.comics.org/issue/2838665/, fetched 2027-01-01): on sale 2026-06-03; on sale 2026-06-03: both sources agree"
+   },
+   "credits": {
+    "writers": [
+     "Murewa Ayodele"
+    ],
+    "artists": [
+     "Federica Mancin"
+    ]
+   },
+   "seq": 400
+  },
+  {
+   "issueId": "bishop-2026-1",
+   "series": "Bishop",
+   "vol": "2026",
+   "num": "1",
+   "title": "Bishop (2026) #1",
+   "era": "shadows-of-tomorrow",
+   "arc": "bishop",
+   "date": {
+    "cover": "2026-08",
+    "onsale": "2026-06-10",
+    "source": "Marvel Database, \"Bishop Vol 2 1\" (rev 11307298, fetched 2027-01-01): cover August 2026; Marvel Database, \"Bishop Vol 2 1\" (rev 11307298, fetched 2027-01-01): release date June 10, 2026; Grand Comics Database, \"Bishop (2026 series) #1\" (https://www.comics.org/issue/2839686/, fetched 2027-01-01): on sale 2026-06-10; on sale 2026-06-10: both sources agree"
+   },
+   "credits": {
+    "writers": [
+     "Saladin Ahmed"
+    ],
+    "artists": [
+     "Mario Santoro"
+    ]
+   },
+   "seq": 900
+  },
+  {
+   "issueId": "x-men-of-apocalypse-2026-4",
+   "series": "X-Men of Apocalypse",
+   "vol": "2026",
+   "num": "4",
+   "title": "X-Men of Apocalypse #4",
+   "era": "shadows-of-tomorrow",
+   "arc": "x-men-of-apocalypse-shadows-of-tomorrow",
+   "date": {
+    "cover": "2026-08",
+    "onsale": "2026-06-03",
+    "source": "Marvel Database, \"X-Men of Apocalypse Vol 1 4\" (rev 11338958, fetched 2027-01-01): cover August 2026; Marvel Database, \"X-Men of Apocalypse Vol 1 4\" (rev 11338958, fetched 2027-01-01): release date June 3, 2026; Grand Comics Database, \"X-Men of Apocalypse (2026 series) #4\" (https://www.comics.org/issue/2838667/, fetched 2027-01-01): on sale 2026-06-03; on sale 2026-06-03: both sources agree"
+   },
+   "credits": {
+    "writers": [
+     "Jeph Loeb"
+    ],
+    "artists": [
+     "Simone Di Meo"
+    ]
+   },
+   "seq": 500
+  },
+  {
    "issueId": "x-men-united-2026-4",
    "series": "X-Men United",
    "vol": "2026",
@@ -1509,7 +2852,7 @@
     "key": "SOT||X-Men United #4",
     "arc": "SOT||X-Men United"
    },
-   "seq": 700
+   "seq": 1100
   },
   {
    "issueId": "generation-x-23-2026-5",
@@ -1536,7 +2879,7 @@
     "key": "SOT||Generation X-23 #5",
     "arc": "SOT||Generation X-23"
    },
-   "seq": 1000
+   "seq": 1400
   },
   {
    "issueId": "inglorious-x-force-2026-6",
@@ -1563,7 +2906,7 @@
     "key": "SOT||Inglorious X-Force #6",
     "arc": "SOT||Inglorious X-Force"
    },
-   "seq": 800
+   "seq": 1200
   },
   {
    "issueId": "wolverine-2024-22",
@@ -1590,7 +2933,7 @@
     "key": "SOT||Wolverine (2024) #22",
     "arc": "SOT||Wolverine v8 continues"
    },
-   "seq": 1100
+   "seq": 1500
   },
   {
    "issueId": "uncanny-x-men-2024-30",
@@ -1617,7 +2960,7 @@
     "key": "SOT||Uncanny X-Men (2024) #30",
     "arc": "SOT||Uncanny X-Men v6 continues"
    },
-   "seq": 900
+   "seq": 1300
   },
   {
    "issueId": "x-men-2024-32",
@@ -1643,6 +2986,774 @@
    "legacy": {
     "key": "SOT||X-Men (2024) #32",
     "arc": "SOT||X-Men v7 continues"
+   },
+   "seq": 1600
+  },
+  {
+   "issueId": "avengers-2027-1",
+   "series": "Avengers",
+   "vol": "2027",
+   "num": "1",
+   "title": "Avengers (2027) #1",
+   "era": "shadows-of-tomorrow",
+   "arc": "avengers-shadows-of-tomorrow",
+   "date": {
+    "cover": "2027-01",
+    "onsale": "2026-11-04",
+    "source": "Marvel Database, \"Avengers Vol 10 1\" (rev 11363920, fetched 2027-01-01): cover January 2027; Marvel Database, \"Avengers Vol 10 1\" (rev 11363920, fetched 2027-01-01): release date November 4, 2026; Grand Comics Database, \"Avengers (2027 series) #1 (808)\" (https://www.comics.org/issue/2879593/, fetched 2027-01-01): on sale 2026-11-04; on sale 2026-11-04: both sources agree"
+   },
+   "credits": {
+    "writers": [
+     "Chip Zdarsky"
+    ],
+    "artists": [
+     "Marco Checchetto"
+    ]
+   },
+   "complete": {
+    "source": "John, 21 Dec: every issue from another hero's book added as an extra is Complete only (T-X9); Form 4 Q3: Major guest stories (not cameos) for each of your 31 characters, as the research finds them"
+   },
+   "seq": 100
+  },
+  {
+   "issueId": "avengers-armageddon-2026-2",
+   "series": "Avengers: Armageddon",
+   "vol": "2026",
+   "num": "2",
+   "title": "Avengers: Armageddon #2",
+   "era": "shadows-of-tomorrow",
+   "arc": "avengers-armageddon-1-3",
+   "date": {
+    "cover": "2026-09",
+    "onsale": "2026-07-15",
+    "source": "Marvel Database, \"Avengers: Armageddon Vol 1 2\" (rev 11306968, fetched 2027-01-01): cover September 2026; Marvel Database, \"Avengers: Armageddon Vol 1 2\" (rev 11306968, fetched 2027-01-01): release date July 15, 2026; Grand Comics Database, \"Avengers: Armageddon (2026 series) #2 (804)\" (https://www.comics.org/issue/2850495/, fetched 2027-01-01): on sale 2026-07-15; on sale 2026-07-15: both sources agree"
+   },
+   "credits": {
+    "writers": [
+     "Chip Zdarsky"
+    ],
+    "artists": [
+     "Delio Diaz",
+     "Frank Alpizar"
+    ]
+   },
+   "complete": {
+    "source": "John, 21 Dec: every issue from another hero's book added as an extra is Complete only (T-X9); Form 4 Q3: Major guest stories (not cameos) for each of your 31 characters, as the research finds them"
+   },
+   "seq": 600
+  },
+  {
+   "issueId": "marvel-swimsuit-special-brand-new-beach-day-2026-1",
+   "series": "Marvel Swimsuit Special: Brand New Beach Day",
+   "vol": "2026",
+   "num": "1",
+   "title": "Marvel Swimsuit Special: Brand New Beach Day #1",
+   "era": "shadows-of-tomorrow",
+   "arc": "marvel-swimsuit-special-brand-new-beach-day",
+   "date": {
+    "cover": "2026-09",
+    "onsale": "2026-07-01",
+    "source": "Marvel Database, \"Marvel Swimsuit Special: Brand New Beach Day Vol 1 1\" (rev 11321622, fetched 2027-01-01): cover September 2026; Marvel Database, \"Marvel Swimsuit Special: Brand New Beach Day Vol 1 1\" (rev 11321622, fetched 2027-01-01): release date July 1, 2026; Grand Comics Database, \"Marvel Swimsuit Special: Brand New Beach Day (2026 series) #1\" (https://www.comics.org/issue/2842148/, fetched 2027-01-01): on sale 2026-07-01; on sale 2026-07-01: both sources agree"
+   },
+   "credits": {
+    "writers": [
+     "Daniel Kibblesmith",
+     "Rainbow Rowell",
+     "Anthony Oliveira",
+     "Dan Schkade",
+     "Cody Ziglar"
+    ],
+    "artists": [
+     "Alessandro Miracolo",
+     "Phil Noto",
+     "Pablo Collar",
+     "Dan Schkade",
+     "David Baldeón"
+    ]
+   },
+   "complete": {
+    "source": "John, 21 Dec: every issue from another hero's book added as an extra is Complete only (default S5-D2: a tagged Marvel-wide special is such a book) (T-X9); John, 26 Dec (Repeated events, rule 3): a tagged book X-Men lacks, with an X-Men member in a new story (repeated-events.json): Swimsuit Specials"
+   },
+   "seq": 100
+  },
+  {
+   "issueId": "moonstar-2026-4",
+   "series": "Moonstar",
+   "vol": "2026",
+   "num": "4",
+   "title": "Moonstar #4",
+   "era": "shadows-of-tomorrow",
+   "arc": "moonstar-edge-of-doubt",
+   "date": {
+    "cover": "2026-08",
+    "onsale": "2026-06-24",
+    "source": "Marvel Database, \"Moonstar Vol 1 4\" (rev 11323126, fetched 2027-01-01): cover August 2026; Marvel Database, \"Moonstar Vol 1 4\" (rev 11323126, fetched 2027-01-01): release date June 24, 2026; Grand Comics Database, \"Moonstar (2026 series) #4\" (https://www.comics.org/issue/2845375/, fetched 2027-01-01): on sale 2026-06-24; on sale 2026-06-24: both sources agree"
+   },
+   "credits": {
+    "writers": [
+     "Ashley Allen"
+    ],
+    "artists": [
+     "Edoardo Audino"
+    ]
+   },
+   "seq": 1700
+  },
+  {
+   "issueId": "avengers-2027-2",
+   "series": "Avengers",
+   "vol": "2027",
+   "num": "2",
+   "title": "Avengers (2027) #2",
+   "era": "shadows-of-tomorrow",
+   "arc": "avengers-shadows-of-tomorrow",
+   "date": {
+    "cover": "2027-02",
+    "onsale": "2026-12-16",
+    "source": "Marvel Database, \"Avengers Vol 10 2\" (rev 11369091, fetched 2027-01-01): cover February 2027; Marvel Database, \"Avengers Vol 10 2\" (rev 11369091, fetched 2027-01-01): release date December 16, 2026; Grand Comics Database, \"Avengers (2027 series) #2 (809)\" (https://www.comics.org/issue/2892790/, fetched 2027-01-01): on sale 2026-12-16; on sale 2026-12-16: both sources agree"
+   },
+   "credits": {
+    "writers": [
+     "Chip Zdarsky"
+    ],
+    "artists": [
+     "Marco Checchetto"
+    ]
+   },
+   "complete": {
+    "source": "John, 21 Dec: every issue from another hero's book added as an extra is Complete only (T-X9); Form 4 Q3: Major guest stories (not cameos) for each of your 31 characters, as the research finds them"
+   },
+   "seq": 800
+  },
+  {
+   "issueId": "avengers-armageddon-2026-3",
+   "series": "Avengers: Armageddon",
+   "vol": "2026",
+   "num": "3",
+   "title": "Avengers: Armageddon #3",
+   "era": "shadows-of-tomorrow",
+   "arc": "avengers-armageddon-1-3",
+   "date": {
+    "cover": "2026-10",
+    "onsale": "2026-08-19",
+    "source": "Marvel Database, \"Avengers: Armageddon Vol 1 3\" (rev 11204848, fetched 2027-01-01): cover October 2026; Marvel Database, \"Avengers: Armageddon Vol 1 3\" (rev 11204848, fetched 2027-01-01): release date August 19, 2026; Grand Comics Database, \"Avengers: Armageddon (2026 series) #3 (805)\" (https://www.comics.org/issue/2860616/, fetched 2027-01-01): on sale 2026-08-19; on sale 2026-08-19: both sources agree"
+   },
+   "credits": {
+    "writers": [
+     "Chip Zdarsky"
+    ],
+    "artists": [
+     "Ario Anindito"
+    ]
+   },
+   "complete": {
+    "source": "John, 21 Dec: every issue from another hero's book added as an extra is Complete only (T-X9); Form 4 Q3: Major guest stories (not cameos) for each of your 31 characters, as the research finds them"
+   },
+   "seq": 700
+  },
+  {
+   "issueId": "bishop-2026-2",
+   "series": "Bishop",
+   "vol": "2026",
+   "num": "2",
+   "title": "Bishop (2026) #2",
+   "era": "shadows-of-tomorrow",
+   "arc": "bishop",
+   "date": {
+    "cover": "2026-09",
+    "onsale": "2026-07-29",
+    "source": "Marvel Database, \"Bishop Vol 2 2\" (rev 11307299, fetched 2027-01-01): cover September 2026; Marvel Database, \"Bishop Vol 2 2\" (rev 11307299, fetched 2027-01-01): release date July 29, 2026; Grand Comics Database, \"Bishop (2026 series) #2\" (https://www.comics.org/issue/2854494/, fetched 2027-01-01): on sale 2026-07-29; on sale 2026-07-29: both sources agree"
+   },
+   "credits": {
+    "writers": [
+     "Saladin Ahmed"
+    ],
+    "artists": [
+     "Mario Santoro",
+     "Reese Hannigan"
+    ]
+   },
+   "seq": 1400
+  },
+  {
+   "issueId": "gambit-wanted-2026-1",
+   "series": "Gambit: Wanted",
+   "vol": "2026",
+   "num": "1",
+   "title": "Gambit: Wanted #1",
+   "era": "shadows-of-tomorrow",
+   "arc": "gambit-wanted",
+   "date": {
+    "cover": "2026-09",
+    "onsale": "2026-07-22",
+    "source": "Marvel Database, \"Gambit: Wanted Vol 1 1\" (rev 11315206, fetched 2027-01-01): cover September 2026; Marvel Database, \"Gambit: Wanted Vol 1 1\" (rev 11315206, fetched 2027-01-01): release date July 22, 2026; Grand Comics Database, \"Gambit: Wanted (2026 series) #1\" (https://www.comics.org/issue/2853012/, fetched 2027-01-01): on sale 2026-07-22; on sale 2026-07-22: both sources agree"
+   },
+   "credits": {
+    "writers": [
+     "Chris Claremont"
+    ],
+    "artists": [
+     "Robert Gill"
+    ]
+   },
+   "seq": 900
+  },
+  {
+   "issueId": "inglorious-x-force-2026-7",
+   "series": "Inglorious X-Force",
+   "vol": "2026",
+   "num": "7",
+   "title": "Inglorious X-Force #7",
+   "era": "shadows-of-tomorrow",
+   "arc": "inglorious-x-force",
+   "date": {
+    "cover": "2026-09",
+    "onsale": "2026-07-15",
+    "source": "Marvel Database, \"Inglorious X-Force Vol 1 7\" (rev 11318009, fetched 2027-01-01): cover September 2026; Marvel Database, \"Inglorious X-Force Vol 1 7\" (rev 11318009, fetched 2027-01-01): release date July 15, 2026; Grand Comics Database, \"Inglorious X-Force (2026 series) #7\" (https://www.comics.org/issue/2850486/, fetched 2027-01-01): on sale 2026-07-15; on sale 2026-07-15: both sources agree"
+   },
+   "credits": {
+    "writers": [
+     "Tim Seeley"
+    ],
+    "artists": [
+     "Michael Sta. Maria"
+    ]
+   },
+   "seq": 700
+  },
+  {
+   "issueId": "uncanny-x-men-2024-31",
+   "series": "Uncanny X-Men",
+   "vol": "2024",
+   "num": "31",
+   "title": "Uncanny X-Men (2024) #31",
+   "era": "shadows-of-tomorrow",
+   "arc": "uncanny-x-men-by-gail-simone-whos-been-sleeping-in-my-bed",
+   "date": {
+    "cover": "2026-09",
+    "onsale": "2026-07-08",
+    "source": "Marvel Database, \"Uncanny X-Men Vol 6 31\" (rev 11366888, fetched 2027-01-01): cover September 2026; Marvel Database, \"Uncanny X-Men Vol 6 31\" (rev 11366888, fetched 2027-01-01): release date July 8, 2026; Grand Comics Database, \"Uncanny X-Men (2024 series) #31 (731)\" (https://www.comics.org/issue/2848886/, fetched 2027-01-01): on sale 2026-07-08; on sale 2026-07-08: both sources agree"
+   },
+   "credits": {
+    "writers": [
+     "Gail Simone",
+     "Marieke Nijkamp"
+    ],
+    "artists": [
+     "Jim Towe",
+     "David Baldeón",
+     "Andrea Di Vito"
+    ]
+   },
+   "seq": 400
+  },
+  {
+   "issueId": "wade-wilson-deadpool-2026-6",
+   "series": "Wade Wilson: Deadpool",
+   "vol": "2026",
+   "num": "6",
+   "title": "Wade Wilson: Deadpool #6",
+   "era": "shadows-of-tomorrow",
+   "arc": "wade-wilson-deadpool",
+   "date": {
+    "cover": "2026-09",
+    "onsale": "2026-07-01",
+    "source": "Marvel Database, \"Wade Wilson: Deadpool Vol 1 6\" (rev 11335348, fetched 2027-01-01): cover September 2026; Marvel Database, \"Wade Wilson: Deadpool Vol 1 6\" (rev 11335348, fetched 2027-01-01): release date July 1, 2026; Grand Comics Database, \"Wade Wilson: Deadpool (2026 series) #6 (356)\" (https://www.comics.org/issue/2847352/, fetched 2027-01-01): on sale 2026-07-01; on sale 2026-07-01: both sources agree"
+   },
+   "credits": {
+    "writers": [
+     "Benjamin Percy"
+    ],
+    "artists": [
+     "Alex Lins"
+    ]
+   },
+   "seq": 200
+  },
+  {
+   "issueId": "x-men-outback-2026-1",
+   "series": "X-Men: Outback",
+   "vol": "2026",
+   "num": "1",
+   "title": "X-Men: Outback #1",
+   "era": "shadows-of-tomorrow",
+   "arc": "x-men-outback",
+   "date": {
+    "cover": "2026-08",
+    "onsale": "2026-06-24",
+    "source": "Marvel Database, \"X-Men: Outback Vol 1 1\" (rev 11339360, fetched 2027-01-01): cover August 2026; Marvel Database, \"X-Men: Outback Vol 1 1\" (rev 11339360, fetched 2027-01-01): release date June 24, 2026; Grand Comics Database, \"X-Men: Outback (2026 series) #1\" (https://www.comics.org/issue/2845416/, fetched 2027-01-01): on sale 2026-06-24; on sale 2026-06-24: both sources agree"
+   },
+   "credits": {
+    "writers": [
+     "Steve Orlando"
+    ],
+    "artists": [
+     "Stephen Segovia"
+    ]
+   },
+   "seq": 1800
+  },
+  {
+   "issueId": "avengers-armageddon-2026-5",
+   "series": "Avengers: Armageddon",
+   "vol": "2026",
+   "num": "5",
+   "title": "Avengers: Armageddon #5",
+   "era": "shadows-of-tomorrow",
+   "arc": "avengers-armageddon-5",
+   "date": {
+    "cover": "2026-12",
+    "onsale": "2026-10-21",
+    "source": "Marvel Database, \"Avengers: Armageddon Vol 1 5\" (rev 11341107, fetched 2027-01-01): cover December 2026; Marvel Database, \"Avengers: Armageddon Vol 1 5\" (rev 11341107, fetched 2027-01-01): release date October 21, 2026; Grand Comics Database, \"Avengers: Armageddon (2026 series) #5 (807)\" (https://www.comics.org/issue/2874401/, fetched 2027-01-01): on sale 2026-10-21; on sale 2026-10-21: both sources agree"
+   },
+   "credits": {
+    "writers": [
+     "Chip Zdarsky"
+    ],
+    "artists": [
+     "Delio Diaz",
+     "Frank Alpizar",
+     "Ario Anindito"
+    ]
+   },
+   "complete": {
+    "source": "John, 21 Dec: every issue from another hero's book added as an extra is Complete only (T-X9); Form 4 Q3: Major guest stories (not cameos) for each of your 31 characters, as the research finds them"
+   },
+   "seq": 700
+  },
+  {
+   "issueId": "bishop-2026-3",
+   "series": "Bishop",
+   "vol": "2026",
+   "num": "3",
+   "title": "Bishop (2026) #3",
+   "era": "shadows-of-tomorrow",
+   "arc": "bishop",
+   "date": {
+    "cover": "2026-10",
+    "onsale": "2026-08-19",
+    "source": "Marvel Database, \"Bishop Vol 2 3\" (rev 11339947, fetched 2027-01-01): cover October 2026; Marvel Database, \"Bishop Vol 2 3\" (rev 11339947, fetched 2027-01-01): release date August 19, 2026; Grand Comics Database, \"Bishop (2026 series) #3\" (https://www.comics.org/issue/2860585/, fetched 2027-01-01): on sale 2026-08-19; on sale 2026-08-19: both sources agree"
+   },
+   "credits": {
+    "writers": [
+     "Saladin Ahmed"
+    ],
+    "artists": [
+     "Mario Santoro",
+     "Reese Hannigan"
+    ]
+   },
+   "seq": 800
+  },
+  {
+   "issueId": "generation-x-23-2026-6",
+   "series": "Generation X-23",
+   "vol": "2026",
+   "num": "6",
+   "title": "Generation X-23 #6",
+   "era": "shadows-of-tomorrow",
+   "arc": "generation-x-23",
+   "date": {
+    "cover": "2026-09",
+    "onsale": "2026-07-29",
+    "source": "Marvel Database, \"Generation X-23 Vol 1 6\" (rev 11315357, fetched 2027-01-01): cover September 2026; Marvel Database, \"Generation X-23 Vol 1 6\" (rev 11315357, fetched 2027-01-01): release date July 29, 2026; Grand Comics Database, \"Generation X-23 (2026 series) #6\" (https://www.comics.org/issue/2854523/, fetched 2027-01-01): on sale 2026-07-29; on sale 2026-07-29: both sources agree"
+   },
+   "credits": {
+    "writers": [
+     "Jody Houser"
+    ],
+    "artists": [
+     "Emilio Laiso"
+    ]
+   },
+   "seq": 1500
+  },
+  {
+   "issueId": "moonstar-2026-5",
+   "series": "Moonstar",
+   "vol": "2026",
+   "num": "5",
+   "title": "Moonstar #5",
+   "era": "shadows-of-tomorrow",
+   "arc": "moonstar-edge-of-doubt",
+   "date": {
+    "cover": "2026-09",
+    "onsale": "2026-07-22",
+    "source": "Marvel Database, \"Moonstar Vol 1 5\" (rev 11323127, fetched 2027-01-01): cover September 2026; Marvel Database, \"Moonstar Vol 1 5\" (rev 11323127, fetched 2027-01-01): release date July 22, 2026; Grand Comics Database, \"Moonstar (2026 series) #5\" (https://www.comics.org/issue/2853010/, fetched 2027-01-01): on sale 2026-07-22; on sale 2026-07-22: both sources agree"
+   },
+   "credits": {
+    "writers": [
+     "Ashley Allen"
+    ],
+    "artists": [
+     "Edoardo Audino"
+    ]
+   },
+   "seq": 1000
+  },
+  {
+   "issueId": "wolverine-2024-23",
+   "series": "Wolverine",
+   "vol": "2024",
+   "num": "23",
+   "title": "Wolverine (2024) #23",
+   "era": "shadows-of-tomorrow",
+   "arc": "wolverine-by-saladin-ahmed-snapt",
+   "date": {
+    "cover": "2026-09",
+    "onsale": "2026-07-08",
+    "source": "Marvel Database, \"Wolverine Vol 8 23\" (rev 11336884, fetched 2027-01-01): cover September 2026; Marvel Database, \"Wolverine Vol 8 23\" (rev 11336884, fetched 2027-01-01): release date July 8, 2026; Grand Comics Database, \"Wolverine (2024 series) #23 (415)\" (https://www.comics.org/issue/2848900/, fetched 2027-01-01): on sale 2026-07-08; on sale 2026-07-08: both sources agree"
+   },
+   "credits": {
+    "writers": [
+     "Saladin Ahmed"
+    ],
+    "artists": [
+     "Julius Ohta"
+    ]
+   },
+   "seq": 500
+  },
+  {
+   "issueId": "x-men-united-2026-5",
+   "series": "X-Men United",
+   "vol": "2026",
+   "num": "5",
+   "title": "X-Men United #5",
+   "era": "shadows-of-tomorrow",
+   "arc": "x-men-united",
+   "date": {
+    "cover": "2026-09",
+    "onsale": "2026-07-01",
+    "source": "Marvel Database, \"X-Men United Vol 1 5\" (rev 11357510, fetched 2027-01-01): cover September 2026; Marvel Database, \"X-Men United Vol 1 5\" (rev 11357510, fetched 2027-01-01): release date July 1, 2026; Grand Comics Database, \"X-Men United (2026 series) #5\" (https://www.comics.org/issue/2847351/, fetched 2027-01-01): on sale 2026-07-01; on sale 2026-07-01: both sources agree"
+   },
+   "credits": {
+    "writers": [
+     "Eve L. Ewing"
+    ],
+    "artists": [
+     "Eduardo Pansica"
+    ]
+   },
+   "seq": 300
+  },
+  {
+   "issueId": "bishop-2026-4",
+   "series": "Bishop",
+   "vol": "2026",
+   "num": "4",
+   "title": "Bishop (2026) #4",
+   "era": "shadows-of-tomorrow",
+   "arc": "bishop",
+   "date": {
+    "cover": "2026-11",
+    "onsale": "2026-09-23",
+    "source": "Marvel Database, \"Bishop Vol 2 4\" (rev 11339948, fetched 2027-01-01): cover November 2026; Marvel Database, \"Bishop Vol 2 4\" (rev 11339948, fetched 2027-01-01): release date September 23, 2026; Grand Comics Database, \"Bishop (2026 series) #4\" (https://www.comics.org/issue/2868645/, fetched 2027-01-01): on sale 2026-09-23; on sale 2026-09-23: both sources agree"
+   },
+   "credits": {
+    "writers": [
+     "Saladin Ahmed"
+    ],
+    "artists": [
+     "Mario Santoro",
+     "Reese Hannigan",
+     "Federica Mancin"
+    ]
+   },
+   "seq": 1000
+  },
+  {
+   "issueId": "catpool-mousepool-infinity-comic-2026-3",
+   "series": "Catpool/Mousepool Infinity Comic",
+   "vol": "2026",
+   "num": "3",
+   "title": "Catpool/Mousepool Infinity Comic #3",
+   "era": "shadows-of-tomorrow",
+   "arc": "catpool-mousepool-infinity-comic",
+   "date": {
+    "cover": "2026-10",
+    "onsale": "2026-10-09",
+    "source": "Marvel Database, \"Catpool/Mousepool Infinity Comic Vol 1 3\" (rev 11309693, fetched 2027-01-01): cover October 2026; Marvel Database, \"Catpool/Mousepool Infinity Comic Vol 1 3\" (rev 11309693, fetched 2027-01-01): release date October 9, 2026; on sale 2026-10-09: one source (Marvel Database)"
+   },
+   "credits": {
+    "writers": [
+     "Mackenzie Cadenhead"
+    ],
+    "artists": [
+     "Ig Guara"
+    ]
+   },
+   "complete": {
+    "source": "John, 21 Dec: every issue from another hero's book added as an extra is Complete only (T-X9); Form 4 Q3: Major guest stories (not cameos) for each of your 31 characters, as the research finds them"
+   },
+   "seq": 1700
+  },
+  {
+   "issueId": "gambit-wanted-2026-2",
+   "series": "Gambit: Wanted",
+   "vol": "2026",
+   "num": "2",
+   "title": "Gambit: Wanted #2",
+   "era": "shadows-of-tomorrow",
+   "arc": "gambit-wanted",
+   "date": {
+    "cover": "2026-10",
+    "onsale": "2026-08-26",
+    "source": "Marvel Database, \"Gambit: Wanted Vol 1 2\" (rev 11339849, fetched 2027-01-01): cover October 2026; Marvel Database, \"Gambit: Wanted Vol 1 2\" (rev 11339849, fetched 2027-01-01): release date August 26, 2026; Grand Comics Database, \"Gambit: Wanted (2026 series) #2\" (https://www.comics.org/issue/2862080/, fetched 2027-01-01): on sale 2026-08-26; on sale 2026-08-26: both sources agree"
+   },
+   "credits": {
+    "writers": [
+     "Chris Claremont"
+    ],
+    "artists": [
+     "Robert Gill"
+    ]
+   },
+   "seq": 1200
+  },
+  {
+   "issueId": "generation-x-23-2026-7",
+   "series": "Generation X-23",
+   "vol": "2026",
+   "num": "7",
+   "title": "Generation X-23 #7",
+   "era": "shadows-of-tomorrow",
+   "arc": "generation-x-23",
+   "date": {
+    "cover": "2026-10",
+    "onsale": "2026-08-12",
+    "source": "Marvel Database, \"Generation X-23 Vol 1 7\" (rev 11315358, fetched 2027-01-01): cover October 2026; Marvel Database, \"Generation X-23 Vol 1 7\" (rev 11315358, fetched 2027-01-01): release date August 12, 2026; Grand Comics Database, \"Generation X-23 (2026 series) #7\" (https://www.comics.org/issue/2859199/, fetched 2027-01-01): on sale 2026-08-12; on sale 2026-08-12: both sources agree"
+   },
+   "credits": {
+    "writers": [
+     "Jody Houser"
+    ],
+    "artists": [
+     "Marco Renna"
+    ]
+   },
+   "seq": 300
+  },
+  {
+   "issueId": "queen-in-black-defenders-of-light-and-dark-2026-1",
+   "series": "Queen in Black: Defenders of Light and Dark",
+   "vol": "2026",
+   "num": "1",
+   "title": "Queen in Black: Defenders of Light and Dark #1",
+   "era": "shadows-of-tomorrow",
+   "arc": "queen-in-black-defenders-of-light-and-dark",
+   "date": {
+    "cover": "2026-09",
+    "onsale": "2026-07-29",
+    "source": "Marvel Database, \"Queen in Black: Defenders of Light and Dark Vol 1 1\" (rev 11326176, fetched 2027-01-01): cover September 2026; Marvel Database, \"Queen in Black: Defenders of Light and Dark Vol 1 1\" (rev 11326176, fetched 2027-01-01): release date July 29, 2026; Grand Comics Database, \"Queen in Black: Defenders of Light and Dark (2026 series) #1\" (https://www.comics.org/issue/2854499/, fetched 2027-01-01): on sale 2026-07-29; on sale 2026-07-29: both sources agree"
+   },
+   "credits": {
+    "writers": [
+     "Al Ewing",
+     "Tom Waltz"
+    ],
+    "artists": [
+     "Zé Carlos"
+    ]
+   },
+   "complete": {
+    "source": "John, 21 Dec: every issue from another hero's book added as an extra is Complete only (T-X9); Form 4 Q3: Major guest stories (not cameos) for each of your 31 characters, as the research finds them"
+   },
+   "seq": 1600
+  },
+  {
+   "issueId": "uncanny-x-men-2024-32",
+   "series": "Uncanny X-Men",
+   "vol": "2024",
+   "num": "32",
+   "title": "Uncanny X-Men (2024) #32",
+   "era": "shadows-of-tomorrow",
+   "arc": "uncanny-x-men-by-gail-simone-whos-been-sleeping-in-my-bed",
+   "date": {
+    "cover": "2026-09",
+    "onsale": "2026-07-22",
+    "source": "Marvel Database, \"Uncanny X-Men Vol 6 32\" (rev 11334712, fetched 2027-01-01): cover September 2026; Marvel Database, \"Uncanny X-Men Vol 6 32\" (rev 11334712, fetched 2027-01-01): release date July 22, 2026; Grand Comics Database, \"Uncanny X-Men (2024 series) #32 (732)\" (https://www.comics.org/issue/2852968/, fetched 2027-01-01): on sale 2026-07-22; on sale 2026-07-22: both sources agree"
+   },
+   "credits": {
+    "writers": [
+     "Gail Simone"
+    ],
+    "artists": [
+     "Rogê Antônio",
+     "Jim Towe",
+     "Federica Mancin"
+    ]
+   },
+   "seq": 1100
+  },
+  {
+   "issueId": "x-men-2024-33",
+   "series": "X-Men",
+   "vol": "2024",
+   "num": "33",
+   "title": "X-Men (2024) #33",
+   "era": "shadows-of-tomorrow",
+   "arc": "x-men",
+   "date": {
+    "cover": "2026-09",
+    "onsale": "2026-07-15",
+    "source": "Marvel Database, \"X-Men Vol 7 33\" (rev 11354069, fetched 2027-01-01): cover September 2026; Marvel Database, \"X-Men Vol 7 33\" (rev 11354069, fetched 2027-01-01): release date July 15, 2026; Grand Comics Database, \"X-Men (2024 series) #33 (333)\" (https://www.comics.org/issue/2850493/, fetched 2027-01-01): on sale 2026-07-15; on sale 2026-07-15: both sources agree"
+   },
+   "credits": {
+    "writers": [
+     "Jed MacKay"
+    ],
+    "artists": [
+     "Tony S. Daniel"
+    ]
+   },
+   "seq": 800
+  },
+  {
+   "issueId": "bishop-2026-5",
+   "series": "Bishop",
+   "vol": "2026",
+   "num": "5",
+   "title": "Bishop (2026) #5",
+   "era": "shadows-of-tomorrow",
+   "arc": "bishop",
+   "date": {
+    "cover": "2026-12",
+    "onsale": "2026-10-28",
+    "source": "Marvel Database, \"Bishop Vol 2 5\" (rev 11339949, fetched 2027-01-01): cover December 2026; Marvel Database, \"Bishop Vol 2 5\" (rev 11339949, fetched 2027-01-01): release date October 28, 2026; Grand Comics Database, \"Bishop (2026 series) #5\" (https://www.comics.org/issue/2875612/, fetched 2027-01-01): on sale 2026-10-28; on sale 2026-10-28: both sources agree"
+   },
+   "credits": {
+    "writers": [
+     "Saladin Ahmed"
+    ],
+    "artists": [
+     "Mario Santoro",
+     "Reese Hannigan"
+    ]
+   },
+   "seq": 1200
+  },
+  {
+   "issueId": "captain-britain-50th-anniversary-special-2026-1",
+   "series": "Captain Britain 50th Anniversary Special",
+   "vol": "2026",
+   "num": "1",
+   "title": "Captain Britain 50th Anniversary Special #1",
+   "era": "shadows-of-tomorrow",
+   "arc": "captain-britain-50th-anniversary-special",
+   "date": {
+    "cover": "2026-12",
+    "onsale": "2026-10-14",
+    "source": "Marvel Database, \"Captain Britain 50th Anniversary Special Vol 1 1\" (rev 11340031, fetched 2027-01-01): cover December 2026; Marvel Database, \"Captain Britain 50th Anniversary Special Vol 1 1\" (rev 11340031, fetched 2027-01-01): release date October 14, 2026; Grand Comics Database, \"Captain Britain 50th Anniversary Special (2026 series) #1\" (https://www.comics.org/issue/2867619/, fetched 2027-01-01): on sale 2026-10-14; on sale 2026-10-14: both sources agree"
+   },
+   "credits": {
+    "writers": [
+     "Chris Claremont",
+     "Alan Davis",
+     "Dan Abnett"
+    ],
+    "artists": [
+     "Paul Davidson",
+     "Alan Davis",
+     "Kelsey Ramsay"
+    ]
+   },
+   "complete": {
+    "source": "John, 21 Dec: every issue from another hero's book added as an extra is Complete only (T-X9); Form 4 Q3: Major guest stories (not cameos) for each of your 31 characters, as the research finds them"
+   },
+   "seq": 100
+  },
+  {
+   "issueId": "dnx-2026-1",
+   "series": "DNX",
+   "vol": "2026",
+   "num": "1",
+   "title": "DNX #1",
+   "era": "shadows-of-tomorrow",
+   "arc": "dnx",
+   "date": {
+    "cover": "2026-11",
+    "onsale": "2026-09-16",
+    "source": "Marvel Database, \"DNX Vol 1 1\" (rev 11339839, fetched 2027-01-01): cover November 2026; Marvel Database, \"DNX Vol 1 1\" (rev 11339839, fetched 2027-01-01): release date September 16, 2026; Grand Comics Database, \"DNX (2026 series) #1\" (https://www.comics.org/issue/2867181/, fetched 2027-01-01): on sale 2026-09-16; on sale 2026-09-16: both sources agree"
+   },
+   "credits": {
+    "writers": [
+     "Jed MacKay"
+    ],
+    "artists": [
+     "Federico Vicentini"
+    ]
+   },
+   "seq": 500
+  },
+  {
+   "issueId": "inglorious-x-force-2026-8",
+   "series": "Inglorious X-Force",
+   "vol": "2026",
+   "num": "8",
+   "title": "Inglorious X-Force #8",
+   "era": "shadows-of-tomorrow",
+   "arc": "inglorious-x-force",
+   "date": {
+    "cover": "2026-10",
+    "onsale": "2026-08-19",
+    "source": "Marvel Database, \"Inglorious X-Force Vol 1 8\" (rev 11339961, fetched 2027-01-01): cover October 2026; Marvel Database, \"Inglorious X-Force Vol 1 8\" (rev 11339961, fetched 2027-01-01): release date August 19, 2026; Grand Comics Database, \"Inglorious X-Force (2026 series) #8\" (https://www.comics.org/issue/2860591/, fetched 2027-01-01): on sale 2026-08-19; on sale 2026-08-19: both sources agree"
+   },
+   "credits": {
+    "writers": [
+     "Tim Seeley"
+    ],
+    "artists": [
+     "Luca Maresca"
+    ]
+   },
+   "seq": 900
+  },
+  {
+   "issueId": "uncanny-x-men-2024-33",
+   "series": "Uncanny X-Men",
+   "vol": "2024",
+   "num": "33",
+   "title": "Uncanny X-Men (2024) #33",
+   "era": "shadows-of-tomorrow",
+   "arc": "uncanny-x-men-33-40",
+   "date": {
+    "cover": "2026-10",
+    "onsale": "2026-08-05",
+    "source": "Marvel Database, \"Uncanny X-Men Vol 6 33\" (rev 11334713, fetched 2027-01-01): cover October 2026; Marvel Database, \"Uncanny X-Men Vol 6 33\" (rev 11334713, fetched 2027-01-01): release date August 5, 2026; Grand Comics Database, \"Uncanny X-Men (2024 series) #33 (733)\" (https://www.comics.org/issue/2856839/, fetched 2027-01-01): on sale 2026-08-05; on sale 2026-08-05: both sources agree"
+   },
+   "credits": {
+    "writers": [
+     "Gail Simone"
+    ],
+    "artists": [
+     "Luciano Vecchio"
+    ]
+   },
+   "seq": 100
+  },
+  {
+   "issueId": "wolverine-2024-24",
+   "series": "Wolverine",
+   "vol": "2024",
+   "num": "24",
+   "title": "Wolverine (2024) #24",
+   "era": "shadows-of-tomorrow",
+   "arc": "wolverine-by-saladin-ahmed-snapt",
+   "date": {
+    "cover": "2026-09",
+    "onsale": "2026-07-22",
+    "source": "Marvel Database, \"Wolverine Vol 8 24\" (rev 11363465, fetched 2027-01-01): cover September 2026; Marvel Database, \"Wolverine Vol 8 24\" (rev 11363465, fetched 2027-01-01): release date July 22, 2026; Grand Comics Database, \"Wolverine (2024 series) #24 (416)\" (https://www.comics.org/issue/2853013/, fetched 2027-01-01): on sale 2026-07-22; on sale 2026-07-22: both sources agree"
+   },
+   "credits": {
+    "writers": [
+     "Saladin Ahmed",
+     "Marieke Nijkamp"
+    ],
+    "artists": [
+     "Martin Coccolo",
+     "Andrea Di Vito"
+    ]
    },
    "seq": 1200
   },
@@ -1676,7 +3787,1711 @@
    },
    "era": "shadows-of-tomorrow",
    "arc": "hellfire-murder-2026",
+   "seq": 1300
+  },
+  {
+   "issueId": "dnx-2026-2",
+   "series": "DNX",
+   "vol": "2026",
+   "num": "2",
+   "title": "DNX #2",
+   "era": "shadows-of-tomorrow",
+   "arc": "dnx",
+   "date": {
+    "cover": "2026-11",
+    "onsale": "2026-09-30",
+    "source": "Marvel Database, \"DNX Vol 1 2\" (rev 11339840, fetched 2027-01-01): cover November 2026; Marvel Database, \"DNX Vol 1 2\" (rev 11339840, fetched 2027-01-01): release date September 30, 2026; Grand Comics Database, \"DNX (2026 series) #2\" (https://www.comics.org/issue/2869962/, fetched 2027-01-01): on sale 2026-09-30; on sale 2026-09-30: both sources agree"
+   },
+   "credits": {
+    "writers": [
+     "Jed MacKay"
+    ],
+    "artists": [
+     "Federico Vicentini"
+    ]
+   },
+   "seq": 1500
+  },
+  {
+   "issueId": "gambit-gone-2026-1",
+   "series": "Gambit Gone",
+   "vol": "2026",
+   "num": "1",
+   "title": "Gambit Gone #1",
+   "era": "shadows-of-tomorrow",
+   "arc": "gambit-gone",
+   "date": {
+    "cover": "2026-11",
+    "onsale": "2026-09-23",
+    "source": "Marvel Database, \"Gambit Gone Vol 1 1\" (rev 11275308, fetched 2027-01-01): cover November 2026; Marvel Database, \"Gambit Gone Vol 1 1\" (rev 11275308, fetched 2027-01-01): release date September 23, 2026; Grand Comics Database, \"Gambit Gone (2026 series) #1\" (https://www.comics.org/issue/2868648/, fetched 2027-01-01): on sale 2026-09-23; on sale 2026-09-23: both sources agree"
+   },
+   "credits": {
+    "writers": [
+     "Steve Orlando"
+    ],
+    "artists": [
+     "Edoardo Audino"
+    ]
+   },
+   "seq": 1100
+  },
+  {
+   "issueId": "inglorious-x-force-2026-9",
+   "series": "Inglorious X-Force",
+   "vol": "2026",
+   "num": "9",
+   "title": "Inglorious X-Force #9",
+   "era": "shadows-of-tomorrow",
+   "arc": "inglorious-x-force",
+   "date": {
+    "cover": "2026-11",
+    "onsale": "2026-09-09",
+    "source": "Marvel Database, \"Inglorious X-Force Vol 1 9\" (rev 11339962, fetched 2027-01-01): cover November 2026; Marvel Database, \"Inglorious X-Force Vol 1 9\" (rev 11339962, fetched 2027-01-01): release date September 9, 2026; Grand Comics Database, \"Inglorious X-Force (2026 series) #9\" (https://www.comics.org/issue/2865971/, fetched 2027-01-01): on sale 2026-09-09; on sale 2026-09-09: both sources agree"
+   },
+   "credits": {
+    "writers": [
+     "Tim Seeley"
+    ],
+    "artists": [
+     "Michael Sta. Maria"
+    ]
+   },
+   "seq": 200
+  },
+  {
+   "issueId": "queen-in-black-defenders-of-light-and-dark-2026-2",
+   "series": "Queen in Black: Defenders of Light and Dark",
+   "vol": "2026",
+   "num": "2",
+   "title": "Queen in Black: Defenders of Light and Dark #2",
+   "era": "shadows-of-tomorrow",
+   "arc": "queen-in-black-defenders-of-light-and-dark",
+   "date": {
+    "cover": "2026-10",
+    "onsale": "2026-08-19",
+    "source": "Marvel Database, \"Queen in Black: Defenders of Light and Dark Vol 1 2\" (rev 11221378, fetched 2027-01-01): cover October 2026; Marvel Database, \"Queen in Black: Defenders of Light and Dark Vol 1 2\" (rev 11221378, fetched 2027-01-01): release date August 19, 2026; Grand Comics Database, \"Queen in Black: Defenders of Light and Dark (2026 series) #2\" (https://www.comics.org/issue/2860590/, fetched 2027-01-01): on sale 2026-08-19; on sale 2026-08-19: both sources agree"
+   },
+   "credits": {
+    "writers": [
+     "Al Ewing",
+     "Tom Waltz"
+    ],
+    "artists": [
+     "Zé Carlos"
+    ]
+   },
+   "complete": {
+    "source": "John, 21 Dec: every issue from another hero's book added as an extra is Complete only (T-X9); Form 4 Q3: Major guest stories (not cameos) for each of your 31 characters, as the research finds them"
+   },
+   "seq": 1000
+  },
+  {
+   "issueId": "wade-wilson-deadpool-2026-7",
+   "series": "Wade Wilson: Deadpool",
+   "vol": "2026",
+   "num": "7",
+   "title": "Wade Wilson: Deadpool #7",
+   "era": "shadows-of-tomorrow",
+   "arc": "wade-wilson-deadpool",
+   "date": {
+    "cover": "2026-10",
+    "onsale": "2026-08-05",
+    "source": "Marvel Database, \"Wade Wilson: Deadpool Vol 1 7\" (rev 11335349, fetched 2027-01-01): cover October 2026; Marvel Database, \"Wade Wilson: Deadpool Vol 1 7\" (rev 11335349, fetched 2027-01-01): release date August 5, 2026; Grand Comics Database, \"Wade Wilson: Deadpool (2026 series) #7 (357)\" (https://www.comics.org/issue/2857242/, fetched 2027-01-01): on sale 2026-08-05; on sale 2026-08-05: both sources agree"
+   },
+   "credits": {
+    "writers": [
+     "Benjamin Percy"
+    ],
+    "artists": [
+     "Alex Lins"
+    ]
+   },
+   "seq": 200
+  },
+  {
+   "issueId": "x-men-2024-34",
+   "series": "X-Men",
+   "vol": "2024",
+   "num": "34",
+   "title": "X-Men (2024) #34",
+   "era": "shadows-of-tomorrow",
+   "arc": "x-men",
+   "date": {
+    "cover": "2026-09",
+    "onsale": "2026-07-29",
+    "source": "Marvel Database, \"X-Men Vol 7 34\" (rev 11338938, fetched 2027-01-01): cover September 2026; Marvel Database, \"X-Men Vol 7 34\" (rev 11338938, fetched 2027-01-01): release date July 29, 2026; Grand Comics Database, \"X-Men (2024 series) #34 (334)\" (https://www.comics.org/issue/2854500/, fetched 2027-01-01): on sale 2026-07-29; on sale 2026-07-29: both sources agree"
+   },
+   "credits": {
+    "writers": [
+     "Jed MacKay"
+    ],
+    "artists": [
+     "Greg Land"
+    ]
+   },
+   "seq": 1700
+  },
+  {
+   "issueId": "dnx-2026-3",
+   "series": "DNX",
+   "vol": "2026",
+   "num": "3",
+   "title": "DNX #3",
+   "era": "shadows-of-tomorrow",
+   "arc": "dnx",
+   "date": {
+    "cover": "2026-12",
+    "onsale": "2026-10-14",
+    "source": "Marvel Database, \"DNX Vol 1 3\" (rev 11339841, fetched 2027-01-01): cover December 2026; Marvel Database, \"DNX Vol 1 3\" (rev 11339841, fetched 2027-01-01): release date October 14, 2026; Grand Comics Database, \"DNX (2026 series) #3\" (https://www.comics.org/issue/2872255/, fetched 2027-01-01): on sale 2026-10-14; on sale 2026-10-14: both sources agree"
+   },
+   "credits": {
+    "writers": [
+     "Jed MacKay"
+    ],
+    "artists": [
+     "Federico Vicentini"
+    ]
+   },
+   "seq": 200
+  },
+  {
+   "issueId": "gambit-wanted-2026-3",
+   "series": "Gambit: Wanted",
+   "vol": "2026",
+   "num": "3",
+   "title": "Gambit: Wanted #3",
+   "era": "shadows-of-tomorrow",
+   "arc": "gambit-wanted",
+   "date": {
+    "cover": "2026-11",
+    "onsale": "2026-09-30",
+    "source": "Marvel Database, \"Gambit: Wanted Vol 1 3\" (rev 11339850, fetched 2027-01-01): cover November 2026; Marvel Database, \"Gambit: Wanted Vol 1 3\" (rev 11339850, fetched 2027-01-01): release date September 30, 2026; Grand Comics Database, \"Gambit: Wanted (2026 series) #3\" (https://www.comics.org/issue/2869963/, fetched 2027-01-01): on sale 2026-09-30; on sale 2026-09-30: both sources agree"
+   },
+   "credits": {
+    "writers": [
+     "Chris Claremont"
+    ],
+    "artists": [
+     "Robert Gill"
+    ]
+   },
+   "seq": 1600
+  },
+  {
+   "issueId": "generation-x-23-2026-8",
+   "series": "Generation X-23",
+   "vol": "2026",
+   "num": "8",
+   "title": "Generation X-23 #8",
+   "era": "shadows-of-tomorrow",
+   "arc": "generation-x-23",
+   "date": {
+    "cover": "2026-11",
+    "onsale": "2026-09-23",
+    "source": "Marvel Database, \"Generation X-23 Vol 1 8\" (rev 11339899, fetched 2027-01-01): cover November 2026; Marvel Database, \"Generation X-23 Vol 1 8\" (rev 11339899, fetched 2027-01-01): release date September 23, 2026; Grand Comics Database, \"Generation X-23 (2026 series) #8\" (https://www.comics.org/issue/2868638/, fetched 2027-01-01): on sale 2026-09-23; on sale 2026-09-23: both sources agree"
+   },
+   "credits": {
+    "writers": [
+     "Jody Houser"
+    ],
+    "artists": [
+     "Emilio Laiso"
+    ]
+   },
+   "seq": 1200
+  },
+  {
+   "issueId": "punisher-2026-8",
+   "series": "Punisher",
+   "vol": "2026",
+   "num": "8",
+   "title": "Punisher (2026) #8",
+   "era": "shadows-of-tomorrow",
+   "arc": "punisher",
+   "date": {
+    "cover": "2026-11",
+    "onsale": "2026-09-09",
+    "source": "Marvel Database, \"Punisher Vol 15 8\" (rev 11363434, fetched 2027-01-01): cover November 2026; Marvel Database, \"Punisher Vol 15 8\" (rev 11363434, fetched 2027-01-01): release date September 9, 2026; Grand Comics Database, \"Punisher (2026 series) #8 (287)\" (https://www.comics.org/issue/2865966/, fetched 2027-01-01): on sale 2026-09-09; on sale 2026-09-09: both sources agree"
+   },
+   "credits": {
+    "writers": [
+     "Benjamin Percy"
+    ],
+    "artists": [
+     "José Luis Soares"
+    ]
+   },
+   "complete": {
+    "source": "John, 21 Dec: every issue from another hero's book added as an extra is Complete only (T-X9); Form 4 Q3: Major guest stories (not cameos) for each of your 31 characters, as the research finds them"
+   },
+   "seq": 300
+  },
+  {
+   "issueId": "tomb-of-apocalypse-2026-1",
+   "series": "Tomb of Apocalypse",
+   "vol": "2026",
+   "num": "1",
+   "title": "Tomb of Apocalypse #1",
+   "era": "shadows-of-tomorrow",
+   "arc": "tomb-of-apocalypse",
+   "date": {
+    "cover": "2026-10",
+    "onsale": "2026-08-26",
+    "source": "Marvel Database, \"Tomb of Apocalypse Vol 1 1\" (rev 11339869, fetched 2027-01-01): cover October 2026; Marvel Database, \"Tomb of Apocalypse Vol 1 1\" (rev 11339869, fetched 2027-01-01): release date August 26, 2026; Grand Comics Database, \"Tomb of Apocalypse (2026 series) #1\" (https://www.comics.org/issue/2862091/, fetched 2027-01-01): on sale 2026-08-26; on sale 2026-08-26: both sources agree"
+   },
+   "credits": {
+    "writers": [
+     "Ashley Allen"
+    ],
+    "artists": [
+     "Domenico Carbone"
+    ]
+   },
+   "seq": 1300
+  },
+  {
+   "issueId": "uncanny-x-men-2024-34",
+   "series": "Uncanny X-Men",
+   "vol": "2024",
+   "num": "34",
+   "title": "Uncanny X-Men (2024) #34",
+   "era": "shadows-of-tomorrow",
+   "arc": "uncanny-x-men-33-40",
+   "date": {
+    "cover": "2026-10",
+    "onsale": "2026-08-19",
+    "source": "Marvel Database, \"Uncanny X-Men Vol 6 34\" (rev 11363680, fetched 2027-01-01): cover October 2026; Marvel Database, \"Uncanny X-Men Vol 6 34\" (rev 11363680, fetched 2027-01-01): release date August 19, 2026; Grand Comics Database, \"Uncanny X-Men (2024 series) #34 (734)\" (https://www.comics.org/issue/2860583/, fetched 2027-01-01): on sale 2026-08-19; on sale 2026-08-19: both sources agree"
+   },
+   "credits": {
+    "writers": [
+     "Gail Simone"
+    ],
+    "artists": [
+     "Luciano Vecchio"
+    ]
+   },
+   "seq": 1100
+  },
+  {
+   "issueId": "wolverine-2024-25",
+   "series": "Wolverine",
+   "vol": "2024",
+   "num": "25",
+   "title": "Wolverine (2024) #25",
+   "era": "shadows-of-tomorrow",
+   "arc": "wolverine-by-saladin-ahmed-snapt",
+   "date": {
+    "cover": "2026-10",
+    "onsale": "2026-08-12",
+    "source": "Marvel Database, \"Wolverine Vol 8 25\" (rev 11336886, fetched 2027-01-01): cover October 2026; Marvel Database, \"Wolverine Vol 8 25\" (rev 11336886, fetched 2027-01-01): release date August 12, 2026; Grand Comics Database, \"Wolverine (2024 series) #25 (417)\" (https://www.comics.org/issue/2859452/, fetched 2027-01-01): on sale 2026-08-12; on sale 2026-08-12: both sources agree"
+   },
+   "credits": {
+    "writers": [
+     "Saladin Ahmed"
+    ],
+    "artists": [
+     "Martin Coccolo"
+    ]
+   },
+   "seq": 400
+  },
+  {
+   "issueId": "x-men-outback-2026-2",
+   "series": "X-Men: Outback",
+   "vol": "2026",
+   "num": "2",
+   "title": "X-Men: Outback #2",
+   "era": "shadows-of-tomorrow",
+   "arc": "x-men-outback",
+   "date": {
+    "cover": "2026-09",
+    "onsale": "2026-07-29",
+    "source": "Marvel Database, \"X-Men: Outback Vol 1 2\" (rev 11339361, fetched 2027-01-01): cover September 2026; Marvel Database, \"X-Men: Outback Vol 1 2\" (rev 11339361, fetched 2027-01-01): release date July 29, 2026; Grand Comics Database, \"X-Men: Outback (2026 series) #2\" (https://www.comics.org/issue/2854495/, fetched 2027-01-01): on sale 2026-07-29; on sale 2026-07-29: both sources agree"
+   },
+   "credits": {
+    "writers": [
+     "Steve Orlando"
+    ],
+    "artists": [
+     "Stephen Segovia"
+    ]
+   },
+   "seq": 1800
+  },
+  {
+   "issueId": "dnx-2026-4",
+   "series": "DNX",
+   "vol": "2026",
+   "num": "4",
+   "title": "DNX #4",
+   "era": "shadows-of-tomorrow",
+   "arc": "dnx",
+   "date": {
+    "cover": "2027-01",
+    "onsale": "2026-11-04",
+    "source": "Marvel Database, \"DNX Vol 1 4\" (rev 11339842, fetched 2027-01-01): cover January 2027; Marvel Database, \"DNX Vol 1 4\" (rev 11339842, fetched 2027-01-01): release date November 4, 2026; Grand Comics Database, \"DNX (2026 series) #4\" (https://www.comics.org/issue/2879592/, fetched 2027-01-01): on sale 2026-11-04; on sale 2026-11-04: both sources agree"
+   },
+   "credits": {
+    "writers": [
+     "Jed MacKay"
+    ],
+    "artists": [
+     "Federico Vicentini"
+    ]
+   },
+   "seq": 200
+  },
+  {
+   "issueId": "gambit-gone-2026-2",
+   "series": "Gambit Gone",
+   "vol": "2026",
+   "num": "2",
+   "title": "Gambit Gone #2",
+   "era": "shadows-of-tomorrow",
+   "arc": "gambit-gone",
+   "date": {
+    "cover": "2026-12",
+    "onsale": "2026-10-28",
+    "source": "Marvel Database, \"Gambit Gone Vol 1 2\" (rev 11357684, fetched 2027-01-01): cover December 2026; Marvel Database, \"Gambit Gone Vol 1 2\" (rev 11357684, fetched 2027-01-01): release date October 28, 2026; Grand Comics Database, \"Gambit Gone (2026 series) #2\" (https://www.comics.org/issue/2875736/, fetched 2027-01-01): on sale 2026-10-28; on sale 2026-10-28: both sources agree"
+   },
+   "credits": {
+    "writers": [
+     "Steve Orlando"
+    ],
+    "artists": [
+     "Edoardo Audino",
+     "Gerardo Sandoval"
+    ]
+   },
+   "seq": 1300
+  },
+  {
+   "issueId": "generation-x-23-2026-9",
+   "series": "Generation X-23",
+   "vol": "2026",
+   "num": "9",
+   "title": "Generation X-23 #9",
+   "era": "shadows-of-tomorrow",
+   "arc": "generation-x-23",
+   "date": {
+    "cover": "2026-12",
+    "onsale": "2026-10-14",
+    "source": "Marvel Database, \"Generation X-23 Vol 1 9\" (rev 11339900, fetched 2027-01-01): cover December 2026; Marvel Database, \"Generation X-23 Vol 1 9\" (rev 11339900, fetched 2027-01-01): release date October 14, 2026; Grand Comics Database, \"Generation X-23 (2026 series) #9\" (https://www.comics.org/issue/2872346/, fetched 2027-01-01): on sale 2026-10-14; on sale 2026-10-14: both sources agree"
+   },
+   "credits": {
+    "writers": [
+     "Jody Houser"
+    ],
+    "artists": [
+     "Marco Renna"
+    ]
+   },
+   "seq": 300
+  },
+  {
+   "issueId": "infernal-hulk-vs-wolverine-2026-1",
+   "series": "Infernal Hulk vs. Wolverine",
+   "vol": "2026",
+   "num": "1",
+   "title": "Infernal Hulk vs. Wolverine #1",
+   "era": "shadows-of-tomorrow",
+   "arc": "infernal-hulk-vs-wolverine",
+   "date": {
+    "cover": "2026-11",
+    "onsale": "2026-09-23",
+    "source": "Marvel Database, \"Infernal Hulk vs. Wolverine Vol 1 1\" (rev 11356988, fetched 2027-01-01): cover November 2026; Marvel Database, \"Infernal Hulk vs. Wolverine Vol 1 1\" (rev 11356988, fetched 2027-01-01): release date September 23, 2026; Grand Comics Database, \"Infernal Hulk vs. Wolverine (2026 series) #1\" (https://www.comics.org/issue/2861968/, fetched 2027-01-01): on sale 2026-09-23; on sale 2026-09-23: both sources agree"
+   },
+   "credits": {
+    "writers": [
+     "Phillip Kennedy Johnson"
+    ],
+    "artists": [
+     "Jonas Scharf"
+    ]
+   },
+   "seq": 1300
+  },
+  {
+   "issueId": "queen-in-black-defenders-of-light-and-dark-2026-3",
+   "series": "Queen in Black: Defenders of Light and Dark",
+   "vol": "2026",
+   "num": "3",
+   "title": "Queen in Black: Defenders of Light and Dark #3",
+   "era": "shadows-of-tomorrow",
+   "arc": "queen-in-black-defenders-of-light-and-dark",
+   "date": {
+    "cover": "2026-11",
+    "onsale": "2026-09-16",
+    "source": "Marvel Database, \"Queen in Black: Defenders of Light and Dark Vol 1 3\" (rev 11194322, fetched 2027-01-01): cover November 2026; Marvel Database, \"Queen in Black: Defenders of Light and Dark Vol 1 3\" (rev 11194322, fetched 2027-01-01): release date September 16, 2026; Grand Comics Database, \"Queen in Black: Defenders of Light and Dark (2026 series) #3\" (https://www.comics.org/issue/2867177/, fetched 2027-01-01): on sale 2026-09-16; on sale 2026-09-16: both sources agree"
+   },
+   "credits": {
+    "writers": [
+     "Tom Waltz"
+    ],
+    "artists": [
+     "Zé Carlos"
+    ]
+   },
+   "complete": {
+    "source": "John, 21 Dec: every issue from another hero's book added as an extra is Complete only (T-X9); Form 4 Q3: Major guest stories (not cameos) for each of your 31 characters, as the research finds them"
+   },
+   "seq": 600
+  },
+  {
+   "issueId": "wade-wilson-deadpool-2026-8",
+   "series": "Wade Wilson: Deadpool",
+   "vol": "2026",
+   "num": "8",
+   "title": "Wade Wilson: Deadpool #8",
+   "era": "shadows-of-tomorrow",
+   "arc": "wade-wilson-deadpool",
+   "date": {
+    "cover": "2026-11",
+    "onsale": "2026-09-02",
+    "source": "Marvel Database, \"Wade Wilson: Deadpool Vol 1 8\" (rev 11363459, fetched 2027-01-01): cover November 2026; Marvel Database, \"Wade Wilson: Deadpool Vol 1 8\" (rev 11363459, fetched 2027-01-01): release date September 2, 2026; Grand Comics Database, \"Wade Wilson: Deadpool (2026 series) #8 (358)\" (https://www.comics.org/issue/2863797/, fetched 2027-01-01): on sale 2026-09-02; on sale 2026-09-02: both sources agree"
+   },
+   "credits": {
+    "writers": [
+     "Benjamin Percy"
+    ],
+    "artists": [
+     "Geoff Shaw"
+    ]
+   },
    "seq": 100
+  },
+  {
+   "issueId": "wolverine-2024-26",
+   "series": "Wolverine",
+   "vol": "2024",
+   "num": "26",
+   "title": "Wolverine (2024) #26",
+   "era": "shadows-of-tomorrow",
+   "arc": "wolverine-by-saladin-ahmed-snapt",
+   "date": {
+    "cover": "2026-10",
+    "onsale": "2026-08-26",
+    "source": "Marvel Database, \"Wolverine Vol 8 26\" (rev 11339939, fetched 2027-01-01): cover October 2026; Marvel Database, \"Wolverine Vol 8 26\" (rev 11339939, fetched 2027-01-01): release date August 26, 2026; Grand Comics Database, \"Wolverine (2024 series) #26 (418)\" (https://www.comics.org/issue/2862093/, fetched 2027-01-01): on sale 2026-08-26; on sale 2026-08-26: both sources agree"
+   },
+   "credits": {
+    "writers": [
+     "Saladin Ahmed"
+    ],
+    "artists": [
+     "Julius Ohta"
+    ]
+   },
+   "seq": 1400
+  },
+  {
+   "issueId": "x-men-united-2026-6",
+   "series": "X-Men United",
+   "vol": "2026",
+   "num": "6",
+   "title": "X-Men United #6",
+   "era": "shadows-of-tomorrow",
+   "arc": "x-men-united",
+   "date": {
+    "cover": "2026-10",
+    "onsale": "2026-08-12",
+    "source": "Marvel Database, \"X-Men United Vol 1 6\" (rev 11357511, fetched 2027-01-01): cover October 2026; Marvel Database, \"X-Men United Vol 1 6\" (rev 11357511, fetched 2027-01-01): release date August 12, 2026; Grand Comics Database, \"X-Men United (2026 series) #6\" (https://www.comics.org/issue/2859204/, fetched 2027-01-01): on sale 2026-08-12; on sale 2026-08-12: both sources agree"
+   },
+   "credits": {
+    "writers": [
+     "Eve L. Ewing",
+     "Evan Narcisse"
+    ],
+    "artists": [
+     "Tiago Palma",
+     "Eduardo Pansica"
+    ]
+   },
+   "seq": 500
+  },
+  {
+   "issueId": "dnx-2026-5",
+   "series": "DNX",
+   "vol": "2026",
+   "num": "5",
+   "title": "DNX #5",
+   "era": "shadows-of-tomorrow",
+   "arc": "dnx",
+   "date": {
+    "cover": "2027-01",
+    "onsale": "2026-11-18",
+    "source": "Marvel Database, \"DNX Vol 1 5\" (rev 11339843, fetched 2027-01-01): cover January 2027; Marvel Database, \"DNX Vol 1 5\" (rev 11339843, fetched 2027-01-01): release date November 18, 2026; Grand Comics Database, \"DNX (2026 series) #5\" (https://www.comics.org/issue/2884355/, fetched 2027-01-01): on sale 2026-11-18; on sale 2026-11-18: both sources agree"
+   },
+   "credits": {
+    "writers": [
+     "Jed MacKay"
+    ],
+    "artists": [
+     "Federico Vicentini"
+    ]
+   },
+   "seq": 1000
+  },
+  {
+   "issueId": "generation-x-23-2026-10",
+   "series": "Generation X-23",
+   "vol": "2026",
+   "num": "10",
+   "title": "Generation X-23 #10",
+   "era": "shadows-of-tomorrow",
+   "arc": "generation-x-23",
+   "date": {
+    "cover": "2027-01",
+    "onsale": "2026-11-11",
+    "source": "Marvel Database, \"Generation X-23 Vol 1 10\" (rev 11339898, fetched 2027-01-01): cover January 2027; Marvel Database, \"Generation X-23 Vol 1 10\" (rev 11339898, fetched 2027-01-01): release date November 11, 2026; Grand Comics Database, \"Generation X-23 (2026 series) #10\" (https://www.comics.org/issue/2882094/, fetched 2027-01-01): on sale 2026-11-11; on sale 2026-11-11: both sources agree"
+   },
+   "credits": {
+    "writers": [
+     "Jody Houser"
+    ],
+    "artists": [
+     "Marco Renna"
+    ]
+   },
+   "seq": 600
+  },
+  {
+   "issueId": "inglorious-x-force-2026-10",
+   "series": "Inglorious X-Force",
+   "vol": "2026",
+   "num": "10",
+   "title": "Inglorious X-Force #10",
+   "era": "shadows-of-tomorrow",
+   "arc": "inglorious-x-force",
+   "date": {
+    "cover": "2026-12",
+    "onsale": "2026-10-21",
+    "source": "Marvel Database, \"Inglorious X-Force Vol 1 10\" (rev 11339960, fetched 2027-01-01): cover December 2026; Marvel Database, \"Inglorious X-Force Vol 1 10\" (rev 11339960, fetched 2027-01-01): release date October 21, 2026; Grand Comics Database, \"Inglorious X-Force (2026 series) #10\" (https://www.comics.org/issue/2874347/, fetched 2027-01-01): on sale 2026-10-21; on sale 2026-10-21: both sources agree"
+   },
+   "credits": {
+    "writers": [
+     "Tim Seeley"
+    ],
+    "artists": [
+     "Michael Sta. Maria"
+    ]
+   },
+   "seq": 800
+  },
+  {
+   "issueId": "tomb-of-apocalypse-2026-2",
+   "series": "Tomb of Apocalypse",
+   "vol": "2026",
+   "num": "2",
+   "title": "Tomb of Apocalypse #2",
+   "era": "shadows-of-tomorrow",
+   "arc": "tomb-of-apocalypse",
+   "date": {
+    "cover": "2026-11",
+    "onsale": "2026-09-30",
+    "source": "Marvel Database, \"Tomb of Apocalypse Vol 1 2\" (rev 11339870, fetched 2027-01-01): cover November 2026; Marvel Database, \"Tomb of Apocalypse Vol 1 2\" (rev 11339870, fetched 2027-01-01): release date September 30, 2026; Grand Comics Database, \"Tomb of Apocalypse (2026 series) #2\" (https://www.comics.org/issue/2869958/, fetched 2027-01-01): on sale 2026-09-30; on sale 2026-09-30: both sources agree"
+   },
+   "credits": {
+    "writers": [
+     "Ashley Allen"
+    ],
+    "artists": [
+     "Domenico Carbone"
+    ]
+   },
+   "seq": 1700
+  },
+  {
+   "issueId": "uncanny-x-men-2024-35",
+   "series": "Uncanny X-Men",
+   "vol": "2024",
+   "num": "35",
+   "title": "Uncanny X-Men (2024) #35",
+   "era": "shadows-of-tomorrow",
+   "arc": "uncanny-x-men-33-40",
+   "date": {
+    "cover": "2026-11",
+    "onsale": "2026-09-16",
+    "source": "Marvel Database, \"Uncanny X-Men Vol 6 35\" (rev 11339935, fetched 2027-01-01): cover November 2026; Marvel Database, \"Uncanny X-Men Vol 6 35\" (rev 11339935, fetched 2027-01-01): release date September 16, 2026; Grand Comics Database, \"Uncanny X-Men (2024 series) #35 (735)\" (https://www.comics.org/issue/2867184/, fetched 2027-01-01): on sale 2026-09-16; on sale 2026-09-16: both sources agree"
+   },
+   "credits": {
+    "writers": [
+     "Gail Simone"
+    ],
+    "artists": [
+     "Luciano Vecchio"
+    ]
+   },
+   "seq": 700
+  },
+  {
+   "issueId": "wolverine-2024-27",
+   "series": "Wolverine",
+   "vol": "2024",
+   "num": "27",
+   "title": "Wolverine (2024) #27",
+   "era": "shadows-of-tomorrow",
+   "arc": "wolverine-by-saladin-ahmed-snapt",
+   "date": {
+    "cover": "2026-11",
+    "onsale": "2026-09-09",
+    "source": "Marvel Database, \"Wolverine Vol 8 27\" (rev 11348814, fetched 2027-01-01): cover November 2026; Marvel Database, \"Wolverine Vol 8 27\" (rev 11348814, fetched 2027-01-01): release date September 9, 2026; Grand Comics Database, \"Wolverine (2024 series) #27 (419)\" (https://www.comics.org/issue/2865967/, fetched 2027-01-01): on sale 2026-09-09; on sale 2026-09-09: both sources agree"
+   },
+   "credits": {
+    "writers": [
+     "Saladin Ahmed"
+    ],
+    "artists": [
+     "Julius Ohta"
+    ]
+   },
+   "seq": 400
+  },
+  {
+   "issueId": "x-men-2024-35",
+   "series": "X-Men",
+   "vol": "2024",
+   "num": "35",
+   "title": "X-Men (2024) #35",
+   "era": "shadows-of-tomorrow",
+   "arc": "x-men",
+   "date": {
+    "cover": "2026-10",
+    "onsale": "2026-08-12",
+    "source": "Marvel Database, \"X-Men Vol 7 35\" (rev 11338939, fetched 2027-01-01): cover October 2026; Marvel Database, \"X-Men Vol 7 35\" (rev 11338939, fetched 2027-01-01): release date August 12, 2026; Grand Comics Database, \"X-Men (2024 series) #35 (335)\" (https://www.comics.org/issue/2859200/, fetched 2027-01-01): on sale 2026-08-12; on sale 2026-08-12: both sources agree"
+   },
+   "credits": {
+    "writers": [
+     "Jed MacKay"
+    ],
+    "artists": [
+     "Tony S. Daniel"
+    ]
+   },
+   "seq": 600
+  },
+  {
+   "issueId": "fugitive-x-force-2027-1",
+   "series": "Fugitive X-Force",
+   "vol": "2027",
+   "num": "1",
+   "title": "Fugitive X-Force #1",
+   "era": "shadows-of-tomorrow",
+   "arc": "fugitive-x-force",
+   "date": {
+    "cover": "2027-02",
+    "onsale": "2026-12-09",
+    "source": "Marvel Database, \"Fugitive X-Force Vol 1 1\" (rev 11365005, fetched 2027-01-01): cover February 2027; Marvel Database, \"Fugitive X-Force Vol 1 1\" (rev 11365005, fetched 2027-01-01): release date December 9, 2026; Grand Comics Database, \"Fugitive X-Force (2027 series) #1\" (https://www.comics.org/issue/2890775/, fetched 2027-01-01): on sale 2026-12-09; on sale 2026-12-09: both sources agree"
+   },
+   "credits": {
+    "writers": [
+     "Tim Seeley"
+    ],
+    "artists": [
+     "Áthila Fabbio"
+    ]
+   },
+   "seq": 400
+  },
+  {
+   "issueId": "gambit-gone-2026-3",
+   "series": "Gambit Gone",
+   "vol": "2026",
+   "num": "3",
+   "title": "Gambit Gone #3",
+   "era": "shadows-of-tomorrow",
+   "arc": "gambit-gone",
+   "date": {
+    "cover": "2027-01",
+    "onsale": "2026-11-25",
+    "source": "Marvel Database, \"Gambit Gone Vol 1 3\" (rev 11357683, fetched 2027-01-01): cover January 2027; Marvel Database, \"Gambit Gone Vol 1 3\" (rev 11357683, fetched 2027-01-01): release date November 25, 2026; Grand Comics Database, \"Gambit Gone (2026 series) #3\" (https://www.comics.org/issue/2886941/, fetched 2027-01-01): on sale 2026-11-25; on sale 2026-11-25: both sources agree"
+   },
+   "credits": {
+    "writers": [
+     "Steve Orlando"
+    ],
+    "artists": [
+     "Edoardo Audino",
+     "Gerardo Sandoval"
+    ]
+   },
+   "seq": 1500
+  },
+  {
+   "issueId": "gambit-wanted-2026-4",
+   "series": "Gambit: Wanted",
+   "vol": "2026",
+   "num": "4",
+   "title": "Gambit: Wanted #4",
+   "era": "shadows-of-tomorrow",
+   "arc": "gambit-wanted",
+   "date": {
+    "cover": "2027-01",
+    "onsale": "2026-11-18",
+    "source": "Marvel Database, \"Gambit: Wanted Vol 1 4\" (rev 11339851, fetched 2027-01-01): cover January 2027; Marvel Database, \"Gambit: Wanted Vol 1 4\" (rev 11339851, fetched 2027-01-01): release date November 18, 2026; Grand Comics Database, \"Gambit: Wanted (2026 series) #4\" (https://www.comics.org/issue/2884453/, fetched 2027-01-01): on sale 2026-11-18; on sale 2026-11-18: both sources agree"
+   },
+   "credits": {
+    "writers": [
+     "Chris Claremont"
+    ],
+    "artists": [
+     "Robert Gill"
+    ]
+   },
+   "seq": 1100
+  },
+  {
+   "issueId": "punisher-showdowns-wolverine-2027-1",
+   "series": "Punisher Showdowns: Wolverine",
+   "vol": "2027",
+   "num": "1",
+   "title": "Punisher Showdowns: Wolverine #1",
+   "era": "shadows-of-tomorrow",
+   "arc": "punisher-showdowns-wolverine",
+   "date": {
+    "cover": "2027-01",
+    "onsale": "2026-11-04",
+    "source": "Marvel Database, \"Punisher Showdowns: Wolverine Vol 1 1\" (rev 11377116, fetched 2027-01-01): cover January 2027; Marvel Database, \"Punisher Showdowns: Wolverine Vol 1 1\" (rev 11377116, fetched 2027-01-01): release date November 4, 2026; Grand Comics Database, \"Punisher Showdowns: Wolverine (2027 series) #1\" (https://www.comics.org/issue/2870914/, fetched 2027-01-01): on sale 2026-11-04; on sale 2026-11-04: both sources agree"
+   },
+   "credits": {
+    "writers": [
+     "Tom Waltz"
+    ],
+    "artists": [
+     "Bruno Büll"
+    ]
+   },
+   "seq": 300
+  },
+  {
+   "issueId": "punisher-2026-9",
+   "series": "Punisher",
+   "vol": "2026",
+   "num": "9",
+   "title": "Punisher (2026) #9",
+   "era": "shadows-of-tomorrow",
+   "arc": "punisher",
+   "date": {
+    "cover": "2026-12",
+    "onsale": "2026-10-28",
+    "source": "Marvel Database, \"Punisher Vol 15 9\" (rev 11363436, fetched 2027-01-01): cover December 2026; Marvel Database, \"Punisher Vol 15 9\" (rev 11363436, fetched 2027-01-01): release date October 28, 2026; Grand Comics Database, \"Punisher (2026 series) #9 (288)\" (https://www.comics.org/issue/2875734/, fetched 2027-01-01): on sale 2026-10-28; on sale 2026-10-28: both sources agree"
+   },
+   "credits": {
+    "writers": [
+     "Benjamin Percy"
+    ],
+    "artists": [
+     "José Luis Soares"
+    ]
+   },
+   "complete": {
+    "source": "John, 21 Dec: every issue from another hero's book added as an extra is Complete only (T-X9); Form 4 Q3: Major guest stories (not cameos) for each of your 31 characters, as the research finds them"
+   },
+   "seq": 1400
+  },
+  {
+   "issueId": "uncanny-x-men-2024-36",
+   "series": "Uncanny X-Men",
+   "vol": "2024",
+   "num": "36",
+   "title": "Uncanny X-Men (2024) #36",
+   "era": "shadows-of-tomorrow",
+   "arc": "uncanny-x-men-33-40",
+   "date": {
+    "cover": "2026-11",
+    "onsale": "2026-09-30",
+    "source": "Marvel Database, \"Uncanny X-Men Vol 6 36\" (rev 11339936, fetched 2027-01-01): cover November 2026; Marvel Database, \"Uncanny X-Men Vol 6 36\" (rev 11339936, fetched 2027-01-01): release date September 30, 2026; Grand Comics Database, \"Uncanny X-Men (2024 series) #36 (736)\" (https://www.comics.org/issue/2869939/, fetched 2027-01-01): on sale 2026-09-30; on sale 2026-09-30: both sources agree"
+   },
+   "credits": {
+    "writers": [
+     "Gail Simone"
+    ],
+    "artists": [
+     "Luciano Vecchio"
+    ]
+   },
+   "seq": 1800
+  },
+  {
+   "issueId": "wolverine-2024-28",
+   "series": "Wolverine",
+   "vol": "2024",
+   "num": "28",
+   "title": "Wolverine (2024) #28",
+   "era": "shadows-of-tomorrow",
+   "arc": "wolverine-by-saladin-ahmed-snapt",
+   "date": {
+    "cover": "2026-11",
+    "onsale": "2026-09-23",
+    "source": "Marvel Database, \"Wolverine Vol 8 28\" (rev 11339941, fetched 2027-01-01): cover November 2026; Marvel Database, \"Wolverine Vol 8 28\" (rev 11339941, fetched 2027-01-01): release date September 23, 2026; Grand Comics Database, \"Wolverine (2024 series) #28 (420)\" (https://www.comics.org/issue/2868600/, fetched 2027-01-01): on sale 2026-09-23; on sale 2026-09-23: both sources agree"
+   },
+   "credits": {
+    "writers": [
+     "Saladin Ahmed"
+    ],
+    "artists": [
+     "Martin Coccolo"
+    ]
+   },
+   "seq": 1400
+  },
+  {
+   "issueId": "x-men-2024-36",
+   "series": "X-Men",
+   "vol": "2024",
+   "num": "36",
+   "title": "X-Men (2024) #36",
+   "era": "shadows-of-tomorrow",
+   "arc": "x-men",
+   "date": {
+    "cover": "2026-10",
+    "onsale": "2026-08-26",
+    "source": "Marvel Database, \"X-Men Vol 7 36\" (rev 11339904, fetched 2027-01-01): cover October 2026; Marvel Database, \"X-Men Vol 7 36\" (rev 11339904, fetched 2027-01-01): release date August 26, 2026; Grand Comics Database, \"X-Men (2024 series) #36 (336)\" (https://www.comics.org/issue/2862075/, fetched 2027-01-01): on sale 2026-08-26; on sale 2026-08-26: both sources agree"
+   },
+   "credits": {
+    "writers": [
+     "Jed MacKay"
+    ],
+    "artists": [
+     "Netho Diaz"
+    ]
+   },
+   "seq": 1500
+  },
+  {
+   "issueId": "gambit-gone-2026-4",
+   "series": "Gambit Gone",
+   "vol": "2026",
+   "num": "4",
+   "title": "Gambit Gone #4",
+   "era": "shadows-of-tomorrow",
+   "arc": "gambit-gone",
+   "date": {
+    "cover": "2027-02",
+    "onsale": "2026-12-09",
+    "source": "Marvel Database, \"Gambit Gone Vol 1 4\" (rev 11357686, fetched 2027-01-01): cover February 2027; Marvel Database, \"Gambit Gone Vol 1 4\" (rev 11357686, fetched 2027-01-01): release date December 9, 2026; Grand Comics Database, \"Gambit Gone (2026 series) #4\" (https://www.comics.org/issue/2890774/, fetched 2027-01-01): on sale 2026-12-09; on sale 2026-12-09: both sources agree"
+   },
+   "credits": {
+    "writers": [
+     "Steve Orlando"
+    ],
+    "artists": [
+     "Edoardo Audino",
+     "Gerardo Sandoval"
+    ]
+   },
+   "seq": 500
+  },
+  {
+   "issueId": "infernal-hulk-vs-avengers-2027-1",
+   "series": "Infernal Hulk vs. Avengers",
+   "vol": "2027",
+   "num": "1",
+   "title": "Infernal Hulk vs. Avengers #1",
+   "era": "shadows-of-tomorrow",
+   "arc": "infernal-hulk-vs-avengers",
+   "date": {
+    "cover": "2027-02",
+    "onsale": "2026-12-02",
+    "source": "Marvel Database, \"Infernal Hulk vs. Avengers Vol 1 1\" (rev 11369317, fetched 2027-01-01): cover February 2027; Marvel Database, \"Infernal Hulk vs. Avengers Vol 1 1\" (rev 11369317, fetched 2027-01-01): release date December 2, 2026; Grand Comics Database, \"Infernal Hulk vs. Avengers (2027 series) #1\" (https://www.comics.org/issue/2879278/, fetched 2027-01-01): on sale 2026-12-02; on sale 2026-12-02: both sources agree"
+   },
+   "credits": {
+    "writers": [
+     "Phillip Kennedy Johnson"
+    ],
+    "artists": [
+     "Carlos Magno"
+    ]
+   },
+   "complete": {
+    "source": "John, 21 Dec: every issue from another hero's book added as an extra is Complete only (T-X9); Form 4 Q3: Major guest stories (not cameos) for each of your 31 characters, as the research finds them"
+   },
+   "seq": 100
+  },
+  {
+   "issueId": "jean-grey-2027-1",
+   "series": "Jean Grey",
+   "vol": "2027",
+   "num": "1",
+   "title": "Jean Grey (2027) #1",
+   "era": "shadows-of-tomorrow",
+   "arc": "jean-grey-shadows-of-tomorrow",
+   "date": {
+    "cover": "2027-01",
+    "onsale": "2026-11-25",
+    "source": "Marvel Database, \"Jean Grey Vol 3 1\" (rev 11354934, fetched 2027-01-01): cover January 2027; Marvel Database, \"Jean Grey Vol 3 1\" (rev 11354934, fetched 2027-01-01): release date November 25, 2026; Grand Comics Database, \"Jean Grey (2027 series) #1\" (https://www.comics.org/issue/2887002/, fetched 2027-01-01): on sale 2026-11-25; on sale 2026-11-25: both sources agree"
+   },
+   "credits": {
+    "writers": [
+     "Jed MacKay"
+    ],
+    "artists": [
+     "Rogê Antônio"
+    ]
+   },
+   "seq": 1600
+  },
+  {
+   "issueId": "tomb-of-apocalypse-2026-3",
+   "series": "Tomb of Apocalypse",
+   "vol": "2026",
+   "num": "3",
+   "title": "Tomb of Apocalypse #3",
+   "era": "shadows-of-tomorrow",
+   "arc": "tomb-of-apocalypse",
+   "date": {
+    "cover": "2026-12",
+    "onsale": "2026-10-28",
+    "source": "Marvel Database, \"Tomb of Apocalypse Vol 1 3\" (rev 11339871, fetched 2027-01-01): cover December 2026; Marvel Database, \"Tomb of Apocalypse Vol 1 3\" (rev 11339871, fetched 2027-01-01): release date October 28, 2026; Grand Comics Database, \"Tomb of Apocalypse (2026 series) #3\" (https://www.comics.org/issue/2875733/, fetched 2027-01-01): on sale 2026-10-28; on sale 2026-10-28: both sources agree"
+   },
+   "credits": {
+    "writers": [
+     "Ashley Allen"
+    ],
+    "artists": [
+     "Domenico Carbone"
+    ]
+   },
+   "seq": 1500
+  },
+  {
+   "issueId": "uncanny-x-men-2024-37",
+   "series": "Uncanny X-Men",
+   "vol": "2024",
+   "num": "37",
+   "title": "Uncanny X-Men (2024) #37",
+   "era": "shadows-of-tomorrow",
+   "arc": "uncanny-x-men-33-40",
+   "date": {
+    "cover": "2026-12",
+    "onsale": "2026-10-21",
+    "source": "Marvel Database, \"Uncanny X-Men Vol 6 37\" (rev 11339937, fetched 2027-01-01): cover December 2026; Marvel Database, \"Uncanny X-Men Vol 6 37\" (rev 11339937, fetched 2027-01-01): release date October 21, 2026; Grand Comics Database, \"Uncanny X-Men (2024 series) #37 (737)\" (https://www.comics.org/issue/2874377/, fetched 2027-01-01): on sale 2026-10-21; on sale 2026-10-21: both sources agree"
+   },
+   "credits": {
+    "writers": [
+     "Gail Simone"
+    ],
+    "artists": [
+     "Juan Frigeri"
+    ]
+   },
+   "seq": 900
+  },
+  {
+   "issueId": "wade-wilson-deadpool-2026-9",
+   "series": "Wade Wilson: Deadpool",
+   "vol": "2026",
+   "num": "9",
+   "title": "Wade Wilson: Deadpool #9",
+   "era": "shadows-of-tomorrow",
+   "arc": "wade-wilson-deadpool",
+   "date": {
+    "cover": "2026-12",
+    "onsale": "2026-10-14",
+    "source": "Marvel Database, \"Wade Wilson: Deadpool Vol 1 9\" (rev 11363461, fetched 2027-01-01): cover December 2026; Marvel Database, \"Wade Wilson: Deadpool Vol 1 9\" (rev 11363461, fetched 2027-01-01): release date October 14, 2026; Grand Comics Database, \"Wade Wilson: Deadpool (2026 series) #9 (359)\" (https://www.comics.org/issue/2872252/, fetched 2027-01-01): on sale 2026-10-14; on sale 2026-10-14: both sources agree"
+   },
+   "credits": {
+    "writers": [
+     "Benjamin Percy"
+    ],
+    "artists": [
+     "Geoff Shaw"
+    ]
+   },
+   "seq": 400
+  },
+  {
+   "issueId": "x-men-united-2026-7",
+   "series": "X-Men United",
+   "vol": "2026",
+   "num": "7",
+   "title": "X-Men United #7",
+   "era": "shadows-of-tomorrow",
+   "arc": "x-men-united",
+   "date": {
+    "cover": "2026-11",
+    "onsale": "2026-09-30",
+    "source": "Marvel Database, \"X-Men United Vol 1 7\" (rev 11374544, fetched 2027-01-01): cover November 2026; Marvel Database, \"X-Men United Vol 1 7\" (rev 11374544, fetched 2027-01-01): release date September 30, 2026; Grand Comics Database, \"X-Men United (2026 series) #7\" (https://www.comics.org/issue/2869941/, fetched 2027-01-01): on sale 2026-09-30; on sale 2026-09-30: both sources agree"
+   },
+   "credits": {
+    "writers": [
+     "Eve L. Ewing",
+     "Evan Narcisse"
+    ],
+    "artists": [
+     "Ruairí Coleman"
+    ]
+   },
+   "seq": 1900
+  },
+  {
+   "issueId": "x-men-2024-37",
+   "series": "X-Men",
+   "vol": "2024",
+   "num": "37",
+   "title": "X-Men (2024) #37",
+   "era": "shadows-of-tomorrow",
+   "arc": "x-men",
+   "date": {
+    "cover": "2026-11",
+    "onsale": "2026-09-16",
+    "source": "Marvel Database, \"X-Men Vol 7 37\" (rev 11339905, fetched 2027-01-01): cover November 2026; Marvel Database, \"X-Men Vol 7 37\" (rev 11339905, fetched 2027-01-01): release date September 16, 2026; Grand Comics Database, \"X-Men (2024 series) #37 (337)\" (https://www.comics.org/issue/2867183/, fetched 2027-01-01): on sale 2026-09-16; on sale 2026-09-16: both sources agree"
+   },
+   "credits": {
+    "writers": [
+     "Jed MacKay"
+    ],
+    "artists": [
+     "Netho Diaz"
+    ]
+   },
+   "seq": 800
+  },
+  {
+   "issueId": "x-men-outback-2026-3",
+   "series": "X-Men: Outback",
+   "vol": "2026",
+   "num": "3",
+   "title": "X-Men: Outback #3",
+   "era": "shadows-of-tomorrow",
+   "arc": "x-men-outback",
+   "date": {
+    "cover": "2026-10",
+    "onsale": "2026-08-26",
+    "source": "Marvel Database, \"X-Men: Outback Vol 1 3\" (rev 11339965, fetched 2027-01-01): cover October 2026; Marvel Database, \"X-Men: Outback Vol 1 3\" (rev 11339965, fetched 2027-01-01): release date August 26, 2026; Grand Comics Database, \"X-Men: Outback (2026 series) #3\" (https://www.comics.org/issue/2862092/, fetched 2027-01-01): on sale 2026-08-26; on sale 2026-08-26: both sources agree"
+   },
+   "credits": {
+    "writers": [
+     "Steve Orlando"
+    ],
+    "artists": [
+     "Stephen Segovia",
+     "Roi Mercado"
+    ]
+   },
+   "seq": 1600
+  },
+  {
+   "issueId": "jean-grey-2027-2",
+   "series": "Jean Grey",
+   "vol": "2027",
+   "num": "2",
+   "title": "Jean Grey (2027) #2",
+   "era": "shadows-of-tomorrow",
+   "arc": "jean-grey-shadows-of-tomorrow",
+   "date": {
+    "cover": "2027-02",
+    "onsale": "2026-12-30",
+    "source": "Marvel Database, \"Jean Grey Vol 3 2\" (rev 11376460, fetched 2027-01-01): cover February 2027; Marvel Database, \"Jean Grey Vol 3 2\" (rev 11376460, fetched 2027-01-01): release date December 30, 2026; on sale 2026-12-30: one source (Marvel Database)"
+   },
+   "credits": {
+    "writers": [
+     "Jed MacKay"
+    ],
+    "artists": [
+     "Rogê Antônio"
+    ]
+   },
+   "seq": 1400
+  },
+  {
+   "issueId": "tomb-of-apocalypse-2026-4",
+   "series": "Tomb of Apocalypse",
+   "vol": "2026",
+   "num": "4",
+   "title": "Tomb of Apocalypse #4",
+   "era": "shadows-of-tomorrow",
+   "arc": "tomb-of-apocalypse",
+   "date": {
+    "cover": "2027-01",
+    "onsale": "2026-11-18",
+    "source": "Marvel Database, \"Tomb of Apocalypse Vol 1 4\" (rev 11339872, fetched 2027-01-01): cover January 2027; Marvel Database, \"Tomb of Apocalypse Vol 1 4\" (rev 11339872, fetched 2027-01-01): release date November 18, 2026; Grand Comics Database, \"Tomb of Apocalypse (2026 series) #4\" (https://www.comics.org/issue/2884387/, fetched 2027-01-01): on sale 2026-11-18; on sale 2026-11-18: both sources agree"
+   },
+   "credits": {
+    "writers": [
+     "Ashley Allen"
+    ],
+    "artists": [
+     "Domenico Carbone"
+    ]
+   },
+   "seq": 1200
+  },
+  {
+   "issueId": "uncanny-x-men-2024-38",
+   "series": "Uncanny X-Men",
+   "vol": "2024",
+   "num": "38",
+   "title": "Uncanny X-Men (2024) #38",
+   "era": "shadows-of-tomorrow",
+   "arc": "uncanny-x-men-33-40",
+   "date": {
+    "cover": "2027-01",
+    "onsale": "2026-11-04",
+    "source": "Marvel Database, \"Uncanny X-Men Vol 6 38\" (rev 11339938, fetched 2027-01-01): cover January 2027; Marvel Database, \"Uncanny X-Men Vol 6 38\" (rev 11339938, fetched 2027-01-01): release date November 4, 2026; Grand Comics Database, \"Uncanny X-Men (2024 series) #38 (738)\" (https://www.comics.org/issue/2879591/, fetched 2027-01-01): on sale 2026-11-04; on sale 2026-11-04: both sources agree"
+   },
+   "credits": {
+    "writers": [
+     "Gail Simone"
+    ],
+    "artists": [
+     "Luciano Vecchio"
+    ]
+   },
+   "seq": 400
+  },
+  {
+   "issueId": "wolverine-paradise-2026-1",
+   "series": "Wolverine: Paradise",
+   "vol": "2026",
+   "num": "1",
+   "title": "Wolverine: Paradise #1",
+   "era": "shadows-of-tomorrow",
+   "arc": "wolverine-paradise",
+   "date": {
+    "cover": "2026-12",
+    "onsale": "2026-10-14",
+    "source": "Marvel Database, \"Wolverine: Paradise Vol 1 1\" (rev 11340027, fetched 2027-01-01): cover December 2026; Marvel Database, \"Wolverine: Paradise Vol 1 1\" (rev 11340027, fetched 2027-01-01): release date October 14, 2026; Grand Comics Database, \"Wolverine: Paradise (2026 series) #1\" (https://www.comics.org/issue/2872249/, fetched 2027-01-01): on sale 2026-10-14; on sale 2026-10-14: both sources agree"
+   },
+   "credits": {
+    "writers": [
+     "Dan Panosian"
+    ],
+    "artists": [
+     "Dan Panosian"
+    ]
+   },
+   "seq": 500
+  },
+  {
+   "issueId": "x-men-2024-38",
+   "series": "X-Men",
+   "vol": "2024",
+   "num": "38",
+   "title": "X-Men (2024) #38",
+   "era": "shadows-of-tomorrow",
+   "arc": "x-men",
+   "date": {
+    "cover": "2026-11",
+    "onsale": "2026-09-30",
+    "source": "Marvel Database, \"X-Men Vol 7 38\" (rev 11347244, fetched 2027-01-01): cover November 2026; Marvel Database, \"X-Men Vol 7 38\" (rev 11347244, fetched 2027-01-01): release date September 30, 2026; Grand Comics Database, \"X-Men (2024 series) #38 (338)\" (https://www.comics.org/issue/2869940/, fetched 2027-01-01): on sale 2026-09-30; on sale 2026-09-30: both sources agree"
+   },
+   "credits": {
+    "writers": [
+     "Jed MacKay"
+    ],
+    "artists": [
+     "Tony S. Daniel"
+    ]
+   },
+   "seq": 2000
+  },
+  {
+   "issueId": "x-men-outback-2026-4",
+   "series": "X-Men: Outback",
+   "vol": "2026",
+   "num": "4",
+   "title": "X-Men: Outback #4",
+   "era": "shadows-of-tomorrow",
+   "arc": "x-men-outback",
+   "date": {
+    "cover": "2026-11",
+    "onsale": "2026-09-16",
+    "source": "Marvel Database, \"X-Men: Outback Vol 1 4\" (rev 11339966, fetched 2027-01-01): cover November 2026; Marvel Database, \"X-Men: Outback Vol 1 4\" (rev 11339966, fetched 2027-01-01): release date September 16, 2026; Grand Comics Database, \"X-Men: Outback (2026 series) #4\" (https://www.comics.org/issue/2867179/, fetched 2027-01-01): on sale 2026-09-16; on sale 2026-09-16: both sources agree"
+   },
+   "credits": {
+    "writers": [
+     "Steve Orlando"
+    ],
+    "artists": [
+     "Roi Mercado"
+    ]
+   },
+   "seq": 900
+  },
+  {
+   "issueId": "tomb-of-apocalypse-2026-5",
+   "series": "Tomb of Apocalypse",
+   "vol": "2026",
+   "num": "5",
+   "title": "Tomb of Apocalypse #5",
+   "era": "shadows-of-tomorrow",
+   "arc": "tomb-of-apocalypse",
+   "date": {
+    "cover": "2027-02",
+    "onsale": "2026-12-16",
+    "source": "Marvel Database, \"Tomb of Apocalypse Vol 1 5\" (rev 11360287, fetched 2027-01-01): cover February 2027; Marvel Database, \"Tomb of Apocalypse Vol 1 5\" (rev 11360287, fetched 2027-01-01): release date December 16, 2026; Grand Comics Database, \"Tomb of Apocalypse (2026 series) #5\" (https://www.comics.org/issue/2892776/, fetched 2027-01-01): on sale 2026-12-16; on sale 2026-12-16: both sources agree"
+   },
+   "credits": {
+    "writers": [
+     "Ashley Allen"
+    ],
+    "artists": [
+     "Domenico Carbone"
+    ]
+   },
+   "seq": 900
+  },
+  {
+   "issueId": "uncanny-x-men-2024-39",
+   "series": "Uncanny X-Men",
+   "vol": "2024",
+   "num": "39",
+   "title": "Uncanny X-Men (2024) #39",
+   "era": "shadows-of-tomorrow",
+   "arc": "uncanny-x-men-33-40",
+   "date": {
+    "cover": "2027-01",
+    "onsale": "2026-11-25",
+    "source": "Marvel Database, \"Uncanny X-Men Vol 6 39\" (rev 11363272, fetched 2027-01-01): cover January 2027; Marvel Database, \"Uncanny X-Men Vol 6 39\" (rev 11363272, fetched 2027-01-01): release date November 25, 2026; Grand Comics Database, \"Uncanny X-Men (2024 series) #39 (739)\" (https://www.comics.org/issue/2887007/, fetched 2027-01-01): on sale 2026-11-25; on sale 2026-11-25: both sources agree"
+   },
+   "credits": {
+    "writers": [
+     "Gail Simone"
+    ],
+    "artists": [
+     "Juan Frigeri"
+    ]
+   },
+   "seq": 1700
+  },
+  {
+   "issueId": "wade-wilson-deadpool-2026-10",
+   "series": "Wade Wilson: Deadpool",
+   "vol": "2026",
+   "num": "10",
+   "title": "Wade Wilson: Deadpool #10",
+   "era": "shadows-of-tomorrow",
+   "arc": "wade-wilson-deadpool",
+   "date": {
+    "cover": "2027-01",
+    "onsale": "2026-11-11",
+    "source": "Marvel Database, \"Wade Wilson: Deadpool Vol 1 10\" (rev 11339910, fetched 2027-01-01): cover January 2027; Marvel Database, \"Wade Wilson: Deadpool Vol 1 10\" (rev 11339910, fetched 2027-01-01): release date November 11, 2026; Grand Comics Database, \"Wade Wilson: Deadpool (2026 series) #10 (360)\" (https://www.comics.org/issue/2882101/, fetched 2027-01-01): on sale 2026-11-11; on sale 2026-11-11: both sources agree"
+   },
+   "credits": {
+    "writers": [
+     "Benjamin Percy"
+    ],
+    "artists": [
+     "Gabriel Guzman"
+    ]
+   },
+   "seq": 700
+  },
+  {
+   "issueId": "wolverine-2024-29",
+   "series": "Wolverine",
+   "vol": "2024",
+   "num": "29",
+   "title": "Wolverine (2024) #29",
+   "era": "shadows-of-tomorrow",
+   "arc": "wolverine-29-30",
+   "date": {
+    "cover": "2027-01",
+    "onsale": "2026-11-04",
+    "source": "Marvel Database, \"Wolverine Vol 8 29\" (rev 11339942, fetched 2027-01-01): cover January 2027; Marvel Database, \"Wolverine Vol 8 29\" (rev 11339942, fetched 2027-01-01): release date November 4, 2026; Grand Comics Database, \"Wolverine (2024 series) #29 (421)\" (https://www.comics.org/issue/2879594/, fetched 2027-01-01): on sale 2026-11-04; on sale 2026-11-04: both sources agree"
+   },
+   "credits": {
+    "writers": [
+     "Saladin Ahmed"
+    ],
+    "artists": [
+     "Julius Ohta"
+    ]
+   },
+   "seq": 500
+  },
+  {
+   "issueId": "x-men-united-2026-8",
+   "series": "X-Men United",
+   "vol": "2026",
+   "num": "8",
+   "title": "X-Men United #8",
+   "era": "shadows-of-tomorrow",
+   "arc": "x-men-united",
+   "date": {
+    "cover": "2026-12",
+    "onsale": "2026-10-21",
+    "source": "Marvel Database, \"X-Men United Vol 1 8\" (rev 11374566, fetched 2027-01-01): cover December 2026; Marvel Database, \"X-Men United Vol 1 8\" (rev 11374566, fetched 2027-01-01): release date October 21, 2026; Grand Comics Database, \"X-Men United (2026 series) #8\" (https://www.comics.org/issue/2874378/, fetched 2027-01-01): on sale 2026-10-21; on sale 2026-10-21: both sources agree"
+   },
+   "credits": {
+    "writers": [
+     "Eve L. Ewing",
+     "Evan Narcisse"
+    ],
+    "artists": [
+     "Tiago Palma"
+    ]
+   },
+   "seq": 1000
+  },
+  {
+   "issueId": "x-men-2024-39",
+   "series": "X-Men",
+   "vol": "2024",
+   "num": "39",
+   "title": "X-Men (2024) #39",
+   "era": "shadows-of-tomorrow",
+   "arc": "x-men",
+   "date": {
+    "cover": "2026-12",
+    "onsale": "2026-10-14",
+    "source": "Marvel Database, \"X-Men Vol 7 39\" (rev 11347248, fetched 2027-01-01): cover December 2026; Marvel Database, \"X-Men Vol 7 39\" (rev 11347248, fetched 2027-01-01): release date October 14, 2026; Grand Comics Database, \"X-Men (2024 series) #39 (339)\" (https://www.comics.org/issue/2872336/, fetched 2027-01-01): on sale 2026-10-14; on sale 2026-10-14: both sources agree"
+   },
+   "credits": {
+    "writers": [
+     "Jed MacKay"
+    ],
+    "artists": [
+     "Netho Diaz"
+    ]
+   },
+   "seq": 600
+  },
+  {
+   "issueId": "uncanny-x-men-2024-40",
+   "series": "Uncanny X-Men",
+   "vol": "2024",
+   "num": "40",
+   "title": "Uncanny X-Men (2024) #40",
+   "era": "shadows-of-tomorrow",
+   "arc": "uncanny-x-men-33-40",
+   "date": {
+    "cover": "2027-02",
+    "onsale": "2026-12-23",
+    "source": "Marvel Database, \"Uncanny X-Men Vol 6 40\" (rev 11370589, fetched 2027-01-01): cover February 2027; Marvel Database, \"Uncanny X-Men Vol 6 40\" (rev 11370589, fetched 2027-01-01): release date December 23, 2026; on sale 2026-12-23: one source (Marvel Database)"
+   },
+   "credits": {
+    "writers": [
+     "Gail Simone"
+    ],
+    "artists": [
+     "Luciano Vecchio"
+    ]
+   },
+   "seq": 1100
+  },
+  {
+   "issueId": "wade-wilson-deadpool-2026-11",
+   "series": "Wade Wilson: Deadpool",
+   "vol": "2026",
+   "num": "11",
+   "title": "Wade Wilson: Deadpool #11",
+   "era": "shadows-of-tomorrow",
+   "arc": "wade-wilson-deadpool",
+   "date": {
+    "cover": "2027-02",
+    "onsale": "2026-12-09",
+    "source": "Marvel Database, \"Wade Wilson: Deadpool Vol 1 11\" (rev 11358068, fetched 2027-01-01): cover February 2027; Marvel Database, \"Wade Wilson: Deadpool Vol 1 11\" (rev 11358068, fetched 2027-01-01): release date December 9, 2026; Grand Comics Database, \"Wade Wilson: Deadpool (2026 series) #11 (361)\" (https://www.comics.org/issue/2890771/, fetched 2027-01-01): on sale 2026-12-09; on sale 2026-12-09: both sources agree"
+   },
+   "credits": {
+    "writers": [
+     "Benjamin Percy"
+    ],
+    "artists": [
+     "Gabriel Guzman"
+    ]
+   },
+   "seq": 600
+  },
+  {
+   "issueId": "wolverine-2024-30",
+   "series": "Wolverine",
+   "vol": "2024",
+   "num": "30",
+   "title": "Wolverine (2024) #30",
+   "era": "shadows-of-tomorrow",
+   "arc": "wolverine-29-30",
+   "date": {
+    "cover": "2027-02",
+    "onsale": "2026-12-02",
+    "source": "Marvel Database, \"Wolverine Vol 8 30\" (rev 11354765, fetched 2027-01-01): cover February 2027; Marvel Database, \"Wolverine Vol 8 30\" (rev 11354765, fetched 2027-01-01): release date December 2, 2026; Grand Comics Database, \"Wolverine (2024 series) #30 (422)\" (https://www.comics.org/issue/2888500/, fetched 2027-01-01): on sale 2026-12-02; on sale 2026-12-02: both sources agree"
+   },
+   "credits": {
+    "writers": [
+     "Saladin Ahmed"
+    ],
+    "artists": [
+     "Martin Coccolo"
+    ]
+   },
+   "seq": 200
+  },
+  {
+   "issueId": "x-men-united-2026-9",
+   "series": "X-Men United",
+   "vol": "2026",
+   "num": "9",
+   "title": "X-Men United #9",
+   "era": "shadows-of-tomorrow",
+   "arc": "x-men-united",
+   "date": {
+    "cover": "2027-01",
+    "onsale": "2026-11-11",
+    "source": "Marvel Database, \"X-Men United Vol 1 9\" (rev 11374568, fetched 2027-01-01): cover January 2027; Marvel Database, \"X-Men United Vol 1 9\" (rev 11374568, fetched 2027-01-01): release date November 11, 2026; Grand Comics Database, \"X-Men United (2026 series) #9\" (https://www.comics.org/issue/2882096/, fetched 2027-01-01): on sale 2026-11-11; on sale 2026-11-11: both sources agree"
+   },
+   "credits": {
+    "writers": [
+     "Eve L. Ewing",
+     "Evan Narcisse"
+    ],
+    "artists": [
+     "Tiago Palma"
+    ]
+   },
+   "seq": 800
+  },
+  {
+   "issueId": "x-men-2024-40",
+   "series": "X-Men",
+   "vol": "2024",
+   "num": "40",
+   "title": "X-Men (2024) #40",
+   "era": "shadows-of-tomorrow",
+   "arc": "x-men",
+   "date": {
+    "cover": "2026-12",
+    "onsale": "2026-10-28",
+    "source": "Marvel Database, \"X-Men Vol 7 40\" (rev 11339908, fetched 2027-01-01): cover December 2026; Marvel Database, \"X-Men Vol 7 40\" (rev 11339908, fetched 2027-01-01): release date October 28, 2026; Grand Comics Database, \"X-Men (2024 series) #40 (340)\" (https://www.comics.org/issue/2875740/, fetched 2027-01-01): on sale 2026-10-28; on sale 2026-10-28: both sources agree"
+   },
+   "credits": {
+    "writers": [
+     "Jed MacKay"
+    ],
+    "artists": [
+     "Lucas Werneck"
+    ]
+   },
+   "seq": 1600
+  },
+  {
+   "issueId": "x-men-outback-2026-5",
+   "series": "X-Men: Outback",
+   "vol": "2026",
+   "num": "5",
+   "title": "X-Men: Outback #5",
+   "era": "shadows-of-tomorrow",
+   "arc": "x-men-outback",
+   "date": {
+    "cover": "2026-12",
+    "onsale": "2026-10-21",
+    "source": "Marvel Database, \"X-Men: Outback Vol 1 5\" (rev 11339967, fetched 2027-01-01): cover December 2026; Marvel Database, \"X-Men: Outback Vol 1 5\" (rev 11339967, fetched 2027-01-01): release date October 21, 2026; Grand Comics Database, \"X-Men: Outback (2026 series) #5\" (https://www.comics.org/issue/2874345/, fetched 2027-01-01): on sale 2026-10-21; on sale 2026-10-21: both sources agree"
+   },
+   "credits": {
+    "writers": [
+     "Steve Orlando"
+    ],
+    "artists": [
+     "Stephen Segovia"
+    ]
+   },
+   "seq": 1100
+  },
+  {
+   "issueId": "wolverine-origin-iii-the-dark-age-2027-1",
+   "series": "Wolverine: Origin III - The Dark Age",
+   "vol": "2027",
+   "num": "1",
+   "title": "Wolverine: Origin III - The Dark Age #1",
+   "era": "shadows-of-tomorrow",
+   "arc": "wolverine-origin-iii-the-dark-age",
+   "date": {
+    "cover": "2027-02",
+    "onsale": "2026-12-16",
+    "source": "Marvel Database, \"Wolverine: Origin III - The Dark Age Vol 1 1\" (rev 11370526, fetched 2027-01-01): cover February 2027; Marvel Database, \"Wolverine: Origin III - The Dark Age Vol 1 1\" (rev 11370526, fetched 2027-01-01): release date December 16, 2026; Grand Comics Database, \"Wolverine: Origin III - The Dark Age (2027 series) #1\" (https://www.comics.org/issue/2892788/, fetched 2027-01-01): on sale 2026-12-16; on sale 2026-12-16: both sources agree"
+   },
+   "credits": {
+    "writers": [
+     "Paul Jenkins"
+    ],
+    "artists": [
+     "CAFU"
+    ]
+   },
+   "seq": 1000
+  },
+  {
+   "issueId": "wolverine-paradise-2026-2",
+   "series": "Wolverine: Paradise",
+   "vol": "2026",
+   "num": "2",
+   "title": "Wolverine: Paradise #2",
+   "era": "shadows-of-tomorrow",
+   "arc": "wolverine-paradise",
+   "date": {
+    "cover": "2027-02",
+    "onsale": "2026-12-02",
+    "source": "Marvel Database, \"Wolverine: Paradise Vol 1 2\" (rev 11377113, fetched 2027-01-01): cover February 2027; Marvel Database, \"Wolverine: Paradise Vol 1 2\" (rev 11377113, fetched 2027-01-01): release date December 2, 2026; Grand Comics Database, \"Wolverine: Paradise (2026 series) #2\" (https://www.comics.org/issue/2888496/, fetched 2027-01-01): on sale 2026-12-02; on sale 2026-12-02: both sources agree"
+   },
+   "credits": {
+    "writers": [
+     "Dan Panosian"
+    ],
+    "artists": [
+     "Dan Panosian"
+    ]
+   },
+   "seq": 300
+  },
+  {
+   "issueId": "x-men-2024-41",
+   "series": "X-Men",
+   "vol": "2024",
+   "num": "41",
+   "title": "X-Men (2024) #41",
+   "era": "shadows-of-tomorrow",
+   "arc": "x-men",
+   "date": {
+    "cover": "2027-01",
+    "onsale": "2026-11-11",
+    "source": "Marvel Database, \"X-Men Vol 7 41\" (rev 11339909, fetched 2027-01-01): cover January 2027; Marvel Database, \"X-Men Vol 7 41\" (rev 11339909, fetched 2027-01-01): release date November 11, 2026; Grand Comics Database, \"X-Men (2024 series) #41 (341)\" (https://www.comics.org/issue/2882095/, fetched 2027-01-01): on sale 2026-11-11; on sale 2026-11-11: both sources agree"
+   },
+   "credits": {
+    "writers": [
+     "Jed MacKay"
+    ],
+    "artists": [
+     "Netho Diaz"
+    ]
+   },
+   "seq": 900
+  },
+  {
+   "issueId": "wolverine-paradise-2026-3",
+   "series": "Wolverine: Paradise",
+   "vol": "2026",
+   "num": "3",
+   "title": "Wolverine: Paradise #3",
+   "era": "shadows-of-tomorrow",
+   "arc": "wolverine-paradise",
+   "date": {
+    "cover": "2027-02",
+    "onsale": "2026-12-30",
+    "source": "Marvel Database, \"Wolverine: Paradise Vol 1 3\" (rev 11373776, fetched 2027-01-01): cover February 2027; Marvel Database, \"Wolverine: Paradise Vol 1 3\" (rev 11373776, fetched 2027-01-01): release date December 30, 2026; on sale 2026-12-30: one source (Marvel Database)"
+   },
+   "credits": {
+    "writers": [
+     "Dan Panosian"
+    ],
+    "artists": [
+     "Dan Panosian"
+    ]
+   },
+   "seq": 1500
+  },
+  {
+   "issueId": "x-men-2024-42",
+   "series": "X-Men",
+   "vol": "2024",
+   "num": "42",
+   "title": "X-Men (2024) #42",
+   "era": "shadows-of-tomorrow",
+   "arc": "x-men",
+   "date": {
+    "cover": "2027-02",
+    "onsale": "2026-12-09",
+    "source": "Marvel Database, \"X-Men Vol 7 42\" (rev 11359109, fetched 2027-01-01): cover February 2027; Marvel Database, \"X-Men Vol 7 42\" (rev 11359109, fetched 2027-01-01): release date December 9, 2026; Grand Comics Database, \"X-Men (2024 series) #42 (342)\" (https://www.comics.org/issue/2890769/, fetched 2027-01-01): on sale 2026-12-09; on sale 2026-12-09: both sources agree"
+   },
+   "credits": {
+    "writers": [
+     "Jed MacKay"
+    ],
+    "artists": [
+     "Vincenzo Carratù"
+    ]
+   },
+   "seq": 700
+  },
+  {
+   "issueId": "x-men-incursions-2027-1",
+   "series": "X-Men: Incursions",
+   "vol": "2027",
+   "num": "1",
+   "title": "X-Men: Incursions #1",
+   "era": "shadows-of-tomorrow",
+   "arc": "x-men-incursions",
+   "date": {
+    "cover": "2027-01",
+    "onsale": "2026-11-18",
+    "source": "Marvel Database, \"X-Men: Incursions Vol 1 1\" (rev 11340050, fetched 2027-01-01): cover January 2027; Marvel Database, \"X-Men: Incursions Vol 1 1\" (rev 11340050, fetched 2027-01-01): release date November 18, 2026; Grand Comics Database, \"X-Men: Incursions (2027 series) #1\" (https://www.comics.org/issue/2874402/, fetched 2027-01-01): on sale 2026-11-18; on sale 2026-11-18: both sources agree"
+   },
+   "credits": {
+    "writers": [
+     "Alex Paknadel"
+    ],
+    "artists": [
+     "Jim Towe"
+    ]
+   },
+   "seq": 1300
+  },
+  {
+   "issueId": "x-men-2024-43",
+   "series": "X-Men",
+   "vol": "2024",
+   "num": "43",
+   "title": "X-Men (2024) #43",
+   "era": "shadows-of-tomorrow",
+   "arc": "x-men",
+   "date": {
+    "cover": "2027-02",
+    "onsale": "2026-12-23",
+    "source": "Marvel Database, \"X-Men Vol 7 43\" (rev 11370588, fetched 2027-01-01): cover February 2027; Marvel Database, \"X-Men Vol 7 43\" (rev 11370588, fetched 2027-01-01): release date December 23, 2026; on sale 2026-12-23: one source (Marvel Database)"
+   },
+   "credits": {
+    "writers": [
+     "Jed MacKay"
+    ],
+    "artists": [
+     "Vincenzo Carratù"
+    ]
+   },
+   "seq": 1200
+  },
+  {
+   "issueId": "x-orcists-2027-1",
+   "series": "X-Orcists",
+   "vol": "2027",
+   "num": "1",
+   "title": "X-Orcists #1",
+   "era": "shadows-of-tomorrow",
+   "arc": "x-orcists",
+   "date": {
+    "cover": "2027-01",
+    "onsale": "2026-11-18",
+    "source": "Marvel Database, \"X-Orcists Vol 1 1\" (rev 11370259, fetched 2027-01-01): cover January 2027; Marvel Database, \"X-Orcists Vol 1 1\" (rev 11370259, fetched 2027-01-01): release date November 18, 2026; Grand Comics Database, \"X-Orcists (2027 series) #1\" (https://www.comics.org/issue/2884362/, fetched 2027-01-01): on sale 2026-11-18; on sale 2026-11-18: both sources agree"
+   },
+   "credits": {
+    "writers": [
+     "Ashley Allen"
+    ],
+    "artists": [
+     "Germán Peralta"
+    ]
+   },
+   "seq": 1400
+  },
+  {
+   "issueId": "x-orcists-2027-2",
+   "series": "X-Orcists",
+   "vol": "2027",
+   "num": "2",
+   "title": "X-Orcists #2",
+   "era": "shadows-of-tomorrow",
+   "arc": "x-orcists",
+   "date": {
+    "cover": "2027-02",
+    "onsale": "2026-12-23",
+    "source": "Marvel Database, \"X-Orcists Vol 1 2\" (rev 11370275, fetched 2027-01-01): cover February 2027; Marvel Database, \"X-Orcists Vol 1 2\" (rev 11370275, fetched 2027-01-01): release date December 23, 2026; Grand Comics Database, \"X-Orcists (2027 series) #2\" (https://www.comics.org/issue/2896488/, fetched 2027-01-01): on sale 2026-12-23; on sale 2026-12-23: both sources agree"
+   },
+   "credits": {
+    "writers": [
+     "Ashley Allen"
+    ],
+    "artists": [
+     "Germán Peralta"
+    ]
+   },
+   "seq": 1300
   }
  ]
 }
