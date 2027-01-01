@@ -4512,6 +4512,261 @@
    "seq": 200
   },
   {
+   "issueId": "alpha-flight-in-the-beginning-1997-minus-1",
+   "series": "Alpha Flight: In the Beginning",
+   "vol": "1997",
+   "num": "-1",
+   "title": "Alpha Flight: In the Beginning #-1",
+   "era": "foundations",
+   "arc": "alpha-flight-in-the-beginning",
+   "date": {
+    "cover": "1997-07",
+    "onsale": "1997-05-14",
+    "source": "Marvel Database, \"Alpha Flight: In the Beginning Vol 1 -1\" (rev 10525821, fetched 2026-12-26): cover July 1997; Marvel Database, \"Alpha Flight: In the Beginning Vol 1 -1\" (rev 10525821, fetched 2026-12-26): release date May 14, 1997; on sale 1997-05-14: one source (Marvel Database)"
+   },
+   "credits": {
+    "writers": [
+     "Steve Seagle"
+    ],
+    "artists": [
+     "Anthony Winn"
+    ]
+   },
+   "flags": [
+    "SPECIAL_NUMBERING",
+    "FB"
+   ],
+   "place": {
+    "after": "wolverine-1988-minus-1",
+    "source": "John, 29 Dec (PLAN.md): stories set in the past read at their story time, by a cited place in the target's era, flagged FB; John, 31 Dec: \"First in stage 12, before its new rows\": \"Alpha Flight: In the Beginning #-1 ... (find the issue each note points to)\"; Marvel Database, \"Alpha Flight: In the Beginning Vol 1 -1\" (rev 10525821, fetched 2026-12-26): \"the events of the issue take place before the formation of Alpha Flight\"; for Wolverine they \"take place between a flashback scene in X-Men Vol 1 140 (December, 1980) and Free Comic Book Day 2009 (Wolverine: Origin of an X-Man) Vol 1 1 (May, 2009). The latter followed by the first 16 pages of X-Men Origins: Wolverine Vol 1 1\"; Crushing Krisis, https://crushingkrisis.com/crushing-comics-guide-collecting-marvel-comic-books/x-men-reading-order-guide/x-men-reading-order-guide-era-01/ (fetched 2026-12-26): its Logan section reads \"Wolverine (1988) #-1 AKA Flashback, Alpha Flight (1997) #-1 AKA Flashback, Wolverine FCBD 2009\", then X-Men: Origins - Wolverine and Before the Fantastic Four, all \"before the beginning of Silver Age stories\" in strict story order (default S12-D2)"
+   },
+   "seq": 200
+  },
+  {
+   "issueId": "uncanny-x-men-1981-minus-1",
+   "series": "Uncanny X-Men",
+   "vol": "1981",
+   "num": "-1",
+   "title": "Uncanny X-Men #-1",
+   "era": "foundations",
+   "arc": "uncanny-x-men-1",
+   "date": {
+    "cover": "1997-07",
+    "onsale": "1997-05-07",
+    "source": "Marvel Database, \"Uncanny X-Men Vol 1 -1\" (rev 11334160, fetched 2026-12-26): cover July 1997; Marvel Database, \"Uncanny X-Men Vol 1 -1\" (rev 11334160, fetched 2026-12-26): release date May 7, 1997; Grand Comics Database, \"The Uncanny X-Men (1981 series) #-1\" (https://www.comics.org/issue/60543/, fetched 2026-12-26): on sale 1997-05-07; on sale 1997-05-07: both sources agree"
+   },
+   "credits": {
+    "writers": [
+     "Scott Lobdell"
+    ],
+    "artists": [
+     "Bryan Hitch"
+    ]
+   },
+   "flags": [
+    "SPECIAL_NUMBERING",
+    "FB"
+   ],
+   "place": {
+    "after": "x-men-1991-minus-1",
+    "source": "John, 31 Dec: \"Marvel's July 1997 Flashback Month: every #-1 issue is set years before its series began ... Find each one's story time with a cited source and place it there\"; Marvel Database, \"Uncanny X-Men Vol 1 -1\" (rev 11334160, fetched 2026-12-26): after one opening panel where Uncanny X-Men Vol 1 345 ended and Stan Lee's tour, \"He then starts a flashback tale\", set when Jean is 11 and \"in approximately three years' time, the Sentinels will roam the streets\"; its chronology note: Jean Grey \"Her next full appearance is in X-Men Vol 1 1\"; Crushing Krisis, https://crushingkrisis.com/crushing-comics-guide-collecting-marvel-comic-books/x-men-reading-order-guide/x-men-reading-order-guide-era-00/ (fetched 2026-12-26): \"Optional: Read Uncanny X-Men (1963) #-1\", after X-Men (1991) #-1, before X-Men #1; Crushing Krisis, https://crushingkrisis.com/crushing-comics-guide-collecting-marvel-comic-books/x-men-reading-order-guide/x-men-reading-order-guide-era-01/ (fetched 2026-12-26): it works \"as a prologue to the Silver Age series\" (default S12-D1: mostly set in the past)"
+   },
+   "seq": 100
+  },
+  {
+   "issueId": "excalibur-1988-minus-1",
+   "series": "Excalibur",
+   "vol": "1988",
+   "num": "-1",
+   "title": "Excalibur #-1",
+   "era": "foundations",
+   "arc": "excalibur-1",
+   "date": {
+    "cover": "1997-07",
+    "onsale": "1997-05-21",
+    "source": "Marvel Database, \"Excalibur Vol 1 -1\" (rev 11313336, fetched 2026-12-26): cover July 1997; Marvel Database, \"Excalibur Vol 1 -1\" (rev 11313336, fetched 2026-12-26): release date May 21, 1997; Grand Comics Database, \"Excalibur (1988 series) #-1\" (https://www.comics.org/issue/85459/, fetched 2026-12-26): on sale 1997-05-21; on sale 1997-05-21: both sources agree"
+   },
+   "credits": {
+    "writers": [
+     "Ben Raab"
+    ],
+    "artists": [
+     "Rob Haynes",
+     "Casey Jones"
+    ]
+   },
+   "flags": [
+    "SPECIAL_NUMBERING",
+    "FB"
+   ],
+   "place": {
+    "before": "giant-size-x-men-1975-1",
+    "source": "John, 31 Dec: \"Marvel's July 1997 Flashback Month: every #-1 issue is set years before its series began ... Find each one's story time with a cited source and place it there\"; Marvel Database, \"Giant-Size X-Men Vol 1 1\" (rev 11315774, fetched 2026-12-16): Nightcrawler's previous appearance in story order is \"Excalibur Vol 1 -1\"; Marvel Database, \"Kurt Wagner (Earth-616)\" (rev 11353332, fetched 2026-12-20): he \"performed as a trapeze artist at the carnival\" (Excalibur Vol 1 -1) \"until he was hunted down and lynched by a mob\" (X-Men Annual Vol 1 4), then joined the X-Men (Giant-Size X-Men Vol 1 1); Marvel Database, \"Excalibur Vol 1 -1\" (rev 11313336, fetched 2026-12-26): \"dealing with Nightcrawler's past in the German circus\""
+   },
+   "seq": 500
+  },
+  {
+   "issueId": "generation-x-1994-minus-1",
+   "series": "Generation X",
+   "vol": "1994",
+   "num": "-1",
+   "title": "Generation X #-1",
+   "era": "foundations",
+   "arc": "generation-x-1",
+   "date": {
+    "cover": "1997-07",
+    "onsale": "1997-05-14",
+    "source": "Marvel Database, \"Generation X Vol 1 -1\" (rev 11315262, fetched 2026-12-26): cover July 1997; Marvel Database, \"Generation X Vol 1 -1\" (rev 11315262, fetched 2026-12-26): release date May 14, 1997; on sale 1997-05-14: one source (Marvel Database)"
+   },
+   "credits": {
+    "writers": [
+     "James Robinson"
+    ],
+    "artists": [
+     "Chris Bachalo"
+    ]
+   },
+   "flags": [
+    "SPECIAL_NUMBERING",
+    "FB"
+   ],
+   "place": {
+    "before": "x-men-1963-28",
+    "source": "John, 31 Dec: \"Marvel's July 1997 Flashback Month: every #-1 issue is set years before its series began ... Find each one's story time with a cited source and place it there\"; Marvel Database, \"X-Men Vol 1 28\" (rev 11338566, fetched 2026-12-16), Banshee's first appearance: his previous appearance in story order is \"Generation X Vol 1 -1\"; Marvel Database, \"Generation X Vol 1 -1\" (rev 11315262, fetched 2026-12-26): \"The young and untrained Emma Frost is on the streets ... Banshee seems to think differently\""
+   },
+   "seq": 300
+  },
+  {
+   "issueId": "x-factor-1986-minus-1",
+   "series": "X-Factor",
+   "vol": "1986",
+   "num": "-1",
+   "title": "X-Factor #-1",
+   "era": "foundations",
+   "arc": "x-factor-1",
+   "date": {
+    "cover": "1997-07",
+    "onsale": "1997-05-14",
+    "source": "Marvel Database, \"X-Factor Vol 1 -1\" (rev 11370451, fetched 2026-12-26): cover July 1997; Marvel Database, \"X-Factor Vol 1 -1\" (rev 11370451, fetched 2026-12-26): release date May 14, 1997; Grand Comics Database, \"X-Factor (1986 series) #-1\" (https://www.comics.org/issue/103011/, fetched 2026-12-26): on sale 1997-05-14; on sale 1997-05-14: both sources agree"
+   },
+   "credits": {
+    "writers": [
+     "Howard Mackie"
+    ],
+    "artists": [
+     "Jeff Matsuda"
+    ]
+   },
+   "flags": [
+    "SPECIAL_NUMBERING",
+    "FB"
+   ],
+   "place": {
+    "before": "x-men-1963-54",
+    "source": "John, 31 Dec: \"Marvel's July 1997 Flashback Month: every #-1 issue is set years before its series began ... Find each one's story time with a cited source and place it there\"; Marvel Database, \"X-Men Vol 1 54\" (rev 11338596, fetched 2026-12-16), Alex Summers's first appearance: his previous appearance in story order is \"X-Factor Vol 1 -1\"; Marvel Database, \"Alexander Summers (Earth-616)\" (rev 11285497): Sinister activates the teenage Alex's powers and blocks the memory (Marvel Database, \"X-Factor Vol 1 -1\" (rev 11370451, fetched 2026-12-26))"
+   },
+   "seq": 400
+  },
+  {
+   "issueId": "x-force-1991-minus-1",
+   "series": "X-Force",
+   "vol": "1991",
+   "num": "-1",
+   "title": "X-Force #-1",
+   "era": "foundations",
+   "arc": "x-force-1",
+   "date": {
+    "cover": "1997-07",
+    "onsale": "1997-05-21",
+    "source": "Marvel Database, \"X-Force Vol 1 -1\" (rev 11337660, fetched 2026-12-26): cover July 1997; Marvel Database, \"X-Force Vol 1 -1\" (rev 11337660, fetched 2026-12-26): release date May 21, 1997; on sale 1997-05-21: one source (Marvel Database)"
+   },
+   "credits": {
+    "writers": [
+     "John Francis Moore"
+    ],
+    "artists": [
+     "Adam Pollina"
+    ]
+   },
+   "flags": [
+    "SPECIAL_NUMBERING",
+    "FB"
+   ],
+   "place": {
+    "before": "giant-size-x-men-1975-1",
+    "source": "John, 31 Dec: \"Marvel's July 1997 Flashback Month: every #-1 issue is set years before its series began ... Find each one's story time with a cited source and place it there\"; Marvel Database, \"Giant-Size X-Men Vol 1 1\" (rev 11315774, fetched 2026-12-16): Thunderbird's previous appearance in story order is \"X-Force Vol 1 -1\"; Marvel Database, \"James Proudstar (Earth-616)\" (rev 11290231): after this issue \"John was soon recruited to the X-Men\"; Marvel Database, \"X-Force Vol 1 -1\" (rev 11337660, fetched 2026-12-26): John Proudstar \"newly back from military service\""
+   },
+   "seq": 600
+  },
+  {
+   "issueId": "x-men-1991-minus-1",
+   "series": "X-Men",
+   "vol": "1991",
+   "num": "-1",
+   "title": "X-Men (1991) #-1",
+   "era": "foundations",
+   "arc": "x-men-1",
+   "date": {
+    "cover": "1997-07",
+    "onsale": "1997-05-21",
+    "source": "Marvel Database, \"X-Men Vol 2 -1\" (rev 11338619, fetched 2026-12-26): cover July 1997; Marvel Database, \"X-Men Vol 2 -1\" (rev 11338619, fetched 2026-12-26): release date May 21, 1997; Grand Comics Database, \"X-Men (1991 series) #-1\" (https://www.comics.org/issue/125295/, fetched 2026-12-26): on sale 1997-05-21; on sale 1997-05-21: both sources agree"
+   },
+   "credits": {
+    "writers": [
+     "Scott Lobdell"
+    ],
+    "artists": [
+     "Carlos Pacheco"
+    ]
+   },
+   "flags": [
+    "SPECIAL_NUMBERING",
+    "FB"
+   ],
+   "place": {
+    "after": "wolverine-the-origin-2001-6",
+    "source": "John, 31 Dec: \"Marvel's July 1997 Flashback Month: every #-1 issue is set years before its series began ... Find each one's story time with a cited source and place it there\"; Marvel Database, \"X-Men Vol 2 -1\" (rev 11338619, fetched 2026-12-26): \"He introduces a flashback to a time before the formation of the X-men\"; Marvel Database, \"Charles Xavier (Earth-616)\" (rev 11364934, fetched 2026-12-20): after this issue \"Xavier continued to teach Jean to control her powers\" (before X-Men #1); Crushing Krisis, https://crushingkrisis.com/crushing-comics-guide-collecting-marvel-comic-books/x-men-reading-order-guide/x-men-reading-order-guide-era-00/ (fetched 2026-12-26): among the stories before X-Men #1, \"Optional: Read Uncanny Origins #2 (Legion) and X-Men (1991) #-1\", ahead of its Uncanny X-Men (1963) #-1; after Wolverine: The Origin, the first of the stories X-Men reads before X-Men #1 (v1)"
+   },
+   "seq": 700
+  },
+  {
+   "issueId": "wolverine-1988-minus-1",
+   "series": "Wolverine",
+   "vol": "1988",
+   "num": "-1",
+   "title": "Wolverine #-1",
+   "era": "foundations",
+   "arc": "wolverine-1",
+   "date": {
+    "cover": "1997-07",
+    "onsale": "1997-05-29",
+    "source": "Marvel Database, \"Wolverine Vol 2 -1\" (rev 11336458, fetched 2026-12-16): cover July 1997; Marvel Database, \"Wolverine Vol 2 -1\" (rev 11336458, fetched 2026-12-16): release date May 21, 1997; Grand Comics Database, \"Wolverine (1988 series) #-1\" (https://www.comics.org/issue/68751/, fetched 2026-12-17): on sale 1997-05-29; on sale 1997-05-29: the sources disagree; both fall 0-4 months before the cover month, and Marvel.com, the check John named, refuses this session's requests (403), so GCD's, as before (default S11-D1)"
+   },
+   "credits": {
+    "writers": [
+     "Larry Hama"
+    ],
+    "artists": [
+     "Cary Nord"
+    ]
+   },
+   "flags": [
+    "SKIP",
+    "SPECIAL_NUMBERING",
+    "FB"
+   ],
+   "note": "Flashback Month",
+   "legacy": {
+    "key": "N90||Wolverine #-1",
+    "arc": "N90||Wolverine: Patch and beyond"
+   },
+   "place": {
+    "after": "uncanny-x-men-1981-minus-1",
+    "source": "John, 31 Dec: \"Marvel's July 1997 Flashback Month: every #-1 issue is set years before its series began ... Find each one's story time with a cited source and place it there\"; Marvel Database, \"Wolverine Vol 2 -1\" (rev 11336458, fetched 2026-12-16): \"this issue is set a few years before the Age of Heroes and alongside an adult Ben Grimm and Carol Danvers\"; Crushing Krisis, https://crushingkrisis.com/crushing-comics-guide-collecting-marvel-comic-books/x-men-reading-order-guide/x-men-reading-order-guide-era-01/ (fetched 2026-12-26): \"To read in strict chronological story order, you should read the Weapon X saga and Logan & Ben Grimm here, before the beginning of Silver Age stories\", its Logan & Ben Grimm section naming \"Wolverine (1988) #-1 AKA Flashback\"; Marvel Database, \"Before the Fantastic Four: Ben Grimm and Logan Vol 1 1\" (rev 11307224, fetched 2026-12-19): Ben and Logan \"recognise each other from a previous mission\", this issue; its own arc, as the run now reads apart (Q26) (default S12-D2: before X-Men #1, the strict story time Crushing Krisis gives, not its preferred place before Incredible Hulk #180)"
+   },
+   "seq": 800
+  },
+  {
    "issueId": "x-men-legends-2022-1",
    "series": "X-Men Legends",
    "vol": "2022",

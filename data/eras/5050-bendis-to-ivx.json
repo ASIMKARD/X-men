@@ -3899,6 +3899,13 @@
     "key": "BEN||Deadpool (2012) Annual #1",
     "arc": "BEN||Deadpool (2012): Posehn and Duggan"
    },
+   "place": {
+    "before": "deadpool-2013-1",
+    "source": "John, 29 Dec (PLAN.md): stories set in the past read at their story time, by a cited place in the target's era, flagged FB; John, 31 Dec: \"First in stage 12, before its new rows\": \"Deadpool (2012) Annual #1 (find the issue each note points to)\"; Marvel Database, \"Deadpool Annual Vol 2 1\" (rev 11311499, fetched 2026-12-16): \"This issue explains how did they merge and how did they separate. The first part of the issue takes place before Deadpool Vol 3 1 and the second part takes place before Deadpool Vol 4 1\" (default S12-D4: the second part, so the reveal about Daniel Way's run reads after it)"
+   },
+   "flags": [
+    "FB"
+   ],
    "seq": 1700
   },
   {

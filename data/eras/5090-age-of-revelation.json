@@ -3,6 +3,29 @@
  "era": "age-of-revelation",
  "rows": [
   {
+   "issueId": "wolverines-and-deadpools-2025-2",
+   "series": "Wolverines & Deadpools",
+   "vol": "2025",
+   "num": "2",
+   "title": "Wolverines & Deadpools #2",
+   "era": "age-of-revelation",
+   "arc": "wolverines-and-deadpools-claws-and-mercs-age-of-revelation",
+   "date": {
+    "cover": "2025-10",
+    "onsale": "2025-08-06",
+    "source": "Marvel Database, \"Wolverines & Deadpools Vol 1 2\" (rev 11337187, fetched 2026-12-31): cover October 2025; Marvel Database, \"Wolverines & Deadpools Vol 1 2\" (rev 11337187, fetched 2026-12-31): release date August 6, 2025; Grand Comics Database, \"Wolverines & Deadpools (2025 series) #2\" (https://www.comics.org/issue/2760388/, fetched 2026-12-31): on sale 2025-08-06; on sale 2025-08-06: both sources agree"
+   },
+   "credits": {
+    "writers": [
+     "Cody Ziglar"
+    ],
+    "artists": [
+     "Rogê Antônio"
+    ]
+   },
+   "seq": 1400
+  },
+  {
    "issueId": "x-men-age-of-revelation-overture-2025-1",
    "series": "X-Men: Age of Revelation Overture",
    "vol": "2025",
@@ -29,7 +52,7 @@
     "key": "AOR||X-Men: Age of Revelation Overture #1",
     "arc": "AOR||Overture"
    },
-   "seq": 200
+   "seq": 300
   },
   {
    "issueId": "x-men-book-of-revelation-2025-1",
@@ -58,7 +81,7 @@
     "key": "AOR||X-Men: Book of Revelation #1",
     "arc": "AOR||Book of Revelation"
    },
-   "seq": 1200
+   "seq": 1400
   },
   {
    "issueId": "amazing-x-men-2025-1",
@@ -86,7 +109,7 @@
     "key": "AOR||Amazing X-Men (2025) #1",
     "arc": "AOR||Amazing X-Men v3"
    },
-   "seq": 300
+   "seq": 400
   },
   {
    "issueId": "unbreakable-x-men-2025-1",
@@ -113,7 +136,7 @@
     "key": "AOR||Unbreakable X-Men #1",
     "arc": "AOR||Unbreakable X-Men"
    },
-   "seq": 800
+   "seq": 1000
   },
   {
    "issueId": "binary-2025-1",
@@ -140,7 +163,7 @@
     "key": "AOR||Binary (2025) #1",
     "arc": "AOR||Binary"
    },
-   "seq": 400
+   "seq": 500
   },
   {
    "issueId": "laura-kinney-sabretooth-2025-1",
@@ -167,7 +190,7 @@
     "key": "AOR||Laura Kinney: Sabretooth #1",
     "arc": "AOR||Laura Kinney: Sabretooth"
    },
-   "seq": 500
+   "seq": 600
   },
   {
    "issueId": "iron-and-frost-2025-1",
@@ -194,7 +217,7 @@
     "key": "AOR||Iron and Frost #1",
     "arc": "AOR||Iron and Frost"
    },
-   "seq": 900
+   "seq": 1100
   },
   {
    "issueId": "cloak-or-dagger-2025-1",
@@ -221,7 +244,7 @@
     "key": "AOR||Cloak or Dagger #1",
     "arc": "AOR||Cloak or Dagger"
    },
-   "seq": 1600
+   "seq": 1800
   },
   {
    "issueId": "longshots-2025-1",
@@ -249,7 +272,7 @@
     "key": "AOR||Longshots #1",
     "arc": "AOR||Longshots"
    },
-   "seq": 600
+   "seq": 700
   },
   {
    "issueId": "radioactive-spider-man-2025-1",
@@ -276,7 +299,7 @@
     "key": "AOR||Radioactive Spider-Man #1",
     "arc": "AOR||Radioactive Spider-Man"
    },
-   "seq": 1300
+   "seq": 1500
   },
   {
    "issueId": "rogue-storm-2025-1",
@@ -303,7 +326,7 @@
     "key": "AOR||Rogue Storm #1",
     "arc": "AOR||Rogue Storm"
    },
-   "seq": 1000
+   "seq": 1200
   },
   {
    "issueId": "expatriate-x-men-2025-1",
@@ -330,7 +353,7 @@
     "key": "AOR||Expatriate X-Men #1",
     "arc": "AOR||Expatriate X-Men"
    },
-   "seq": 1700
+   "seq": 1900
   },
   {
    "issueId": "last-wolverine-2025-1",
@@ -357,7 +380,7 @@
     "key": "AOR||The Last Wolverine #1",
     "arc": "AOR||The Last Wolverine"
    },
-   "seq": 1400
+   "seq": 1600
   },
   {
    "issueId": "undeadpool-2025-1",
@@ -384,7 +407,7 @@
     "key": "AOR||Undeadpool #1",
     "arc": "AOR||Undeadpool"
    },
-   "seq": 1800
+   "seq": 2000
   },
   {
    "issueId": "x-vengers-2025-1",
@@ -411,7 +434,7 @@
     "key": "AOR||X-Vengers #1",
     "arc": "AOR||X-Vengers"
    },
-   "seq": 1900
+   "seq": 2100
   },
   {
    "issueId": "sinisters-six-2025-1",
@@ -438,7 +461,7 @@
     "key": "AOR||Sinister's Six #1",
     "arc": "AOR||Sinister's Six"
    },
-   "seq": 1100
+   "seq": 1300
   },
   {
    "issueId": "omega-kids-2025-1",
@@ -465,7 +488,7 @@
     "key": "AOR||Omega Kids #1",
     "arc": "AOR||Omega Kids"
    },
-   "seq": 1500
+   "seq": 1700
   },
   {
    "issueId": "x-men-2024-20",
@@ -492,7 +515,30 @@
     "key": "AOR||X-Men (2024) #20",
     "arc": "AOR||X-Men v7"
    },
-   "seq": 1200
+   "seq": 1500
+  },
+  {
+   "issueId": "spider-man-and-wolverine-2025-4",
+   "series": "Spider-Man & Wolverine",
+   "vol": "2025",
+   "num": "4",
+   "title": "Spider-Man & Wolverine #4",
+   "era": "age-of-revelation",
+   "arc": "spider-man-and-wolverine-the-janus-directory-age-of-revelation",
+   "date": {
+    "cover": "2025-10",
+    "onsale": "2025-08-13",
+    "source": "Marvel Database, \"Spider-Man & Wolverine Vol 1 4\" (rev 11328559, fetched 2026-12-31): cover October 2025; Marvel Database, \"Spider-Man & Wolverine Vol 1 4\" (rev 11328559, fetched 2026-12-31): release date August 13, 2025; Grand Comics Database, \"Spider-Man & Wolverine (2025 series) #4\" (https://www.comics.org/issue/2763394/, fetched 2026-12-31): on sale 2025-08-13; on sale 2025-08-13: both sources agree"
+   },
+   "credits": {
+    "writers": [
+     "Marc Guggenheim"
+    ],
+    "artists": [
+     "Gerardo Sandoval"
+    ]
+   },
+   "seq": 1600
   },
   {
    "issueId": "x-men-book-of-revelation-2025-2",
@@ -519,7 +565,7 @@
     "key": "AOR||X-Men: Book of Revelation #2",
     "arc": "AOR||Book of Revelation"
    },
-   "seq": 800
+   "seq": 900
   },
   {
    "issueId": "amazing-x-men-2025-2",
@@ -579,7 +625,7 @@
     "key": "AOR||Unbreakable X-Men #2",
     "arc": "AOR||Unbreakable X-Men"
    },
-   "seq": 900
+   "seq": 1000
   },
   {
    "issueId": "binary-2025-2",
@@ -687,7 +733,7 @@
     "key": "AOR||Cloak or Dagger #2",
     "arc": "AOR||Cloak or Dagger"
    },
-   "seq": 1300
+   "seq": 1600
   },
   {
    "issueId": "longshots-2025-2",
@@ -742,7 +788,7 @@
     "key": "AOR||Radioactive Spider-Man #2",
     "arc": "AOR||Radioactive Spider-Man"
    },
-   "seq": 1000
+   "seq": 1100
   },
   {
    "issueId": "rogue-storm-2025-2",
@@ -796,7 +842,7 @@
     "key": "AOR||Expatriate X-Men #2",
     "arc": "AOR||Expatriate X-Men"
    },
-   "seq": 1400
+   "seq": 1700
   },
   {
    "issueId": "last-wolverine-2025-2",
@@ -823,7 +869,7 @@
     "key": "AOR||The Last Wolverine #2",
     "arc": "AOR||The Last Wolverine"
    },
-   "seq": 1100
+   "seq": 1200
   },
   {
    "issueId": "undeadpool-2025-2",
@@ -850,7 +896,7 @@
     "key": "AOR||Undeadpool #2",
     "arc": "AOR||Undeadpool"
    },
-   "seq": 1500
+   "seq": 1800
   },
   {
    "issueId": "x-vengers-2025-2",
@@ -877,7 +923,7 @@
     "key": "AOR||X-Vengers #2",
     "arc": "AOR||X-Vengers"
    },
-   "seq": 1600
+   "seq": 1900
   },
   {
    "issueId": "sinisters-six-2025-2",
@@ -931,7 +977,7 @@
     "key": "AOR||Omega Kids #2",
     "arc": "AOR||Omega Kids"
    },
-   "seq": 1200
+   "seq": 1300
   },
   {
    "issueId": "world-of-revelation-2025-1",
@@ -962,7 +1008,7 @@
     "key": "AOR||World of Revelation #1 (anthology)",
     "arc": "AOR||World of Revelation"
    },
-   "seq": 700
+   "seq": 800
   },
   {
    "issueId": "x-men-2024-21",
@@ -989,7 +1035,55 @@
     "key": "AOR||X-Men (2024) #21",
     "arc": "AOR||X-Men v7"
    },
-   "seq": 1300
+   "seq": 1700
+  },
+  {
+   "issueId": "astonishing-x-men-infinity-comic-2024-39",
+   "series": "Astonishing X-Men Infinity Comic",
+   "vol": "2024",
+   "num": "39",
+   "title": "Astonishing X-Men Infinity Comic #39",
+   "era": "age-of-revelation",
+   "arc": "astonishing-x-men-infinity-comic-age-of-revelation",
+   "date": {
+    "cover": "2025-10",
+    "onsale": "2025-10-06",
+    "source": "Marvel Database, \"Astonishing X-Men Infinity Comic Vol 1 39\" (rev 11305237, fetched 2026-12-31): cover October 2025; Marvel Database, \"Astonishing X-Men Infinity Comic Vol 1 39\" (rev 11305237, fetched 2026-12-31): release date October 6, 2025; on sale 2025-10-06: one source (Marvel Database)"
+   },
+   "credits": {
+    "writers": [
+     "Alex Paknadel",
+     "Tim Seeley"
+    ],
+    "artists": [
+     "Phillip Sevy"
+    ]
+   },
+   "seq": 1800
+  },
+  {
+   "issueId": "astonishing-x-men-infinity-comic-2024-40",
+   "series": "Astonishing X-Men Infinity Comic",
+   "vol": "2024",
+   "num": "40",
+   "title": "Astonishing X-Men Infinity Comic #40",
+   "era": "age-of-revelation",
+   "arc": "astonishing-x-men-infinity-comic-age-of-revelation",
+   "date": {
+    "cover": "2025-10",
+    "onsale": "2025-10-13",
+    "source": "Marvel Database, \"Astonishing X-Men Infinity Comic Vol 1 40\" (rev 11305239, fetched 2026-12-31): cover October 2025; Marvel Database, \"Astonishing X-Men Infinity Comic Vol 1 40\" (rev 11305239, fetched 2026-12-31): release date October 13, 2025; on sale 2025-10-13: one source (Marvel Database)"
+   },
+   "credits": {
+    "writers": [
+     "Alex Paknadel",
+     "Tim Seeley"
+    ],
+    "artists": [
+     "Phillip Sevy"
+    ]
+   },
+   "seq": 1900
   },
   {
    "issueId": "x-men-book-of-revelation-2025-3",
@@ -1016,7 +1110,55 @@
     "key": "AOR||X-Men: Book of Revelation #3",
     "arc": "AOR||Book of Revelation"
    },
-   "seq": 800
+   "seq": 1000
+  },
+  {
+   "issueId": "astonishing-x-men-infinity-comic-2024-41",
+   "series": "Astonishing X-Men Infinity Comic",
+   "vol": "2024",
+   "num": "41",
+   "title": "Astonishing X-Men Infinity Comic #41",
+   "era": "age-of-revelation",
+   "arc": "astonishing-x-men-infinity-comic-age-of-revelation",
+   "date": {
+    "cover": "2025-10",
+    "onsale": "2025-10-20",
+    "source": "Marvel Database, \"Astonishing X-Men Infinity Comic Vol 1 41\" (rev 11305240, fetched 2026-12-31): cover October 2025; Marvel Database, \"Astonishing X-Men Infinity Comic Vol 1 41\" (rev 11305240, fetched 2026-12-31): release date October 20, 2025; on sale 2025-10-20: one source (Marvel Database)"
+   },
+   "credits": {
+    "writers": [
+     "Alex Paknadel",
+     "Tim Seeley"
+    ],
+    "artists": [
+     "Phillip Sevy"
+    ]
+   },
+   "seq": 2000
+  },
+  {
+   "issueId": "astonishing-x-men-infinity-comic-2024-42",
+   "series": "Astonishing X-Men Infinity Comic",
+   "vol": "2024",
+   "num": "42",
+   "title": "Astonishing X-Men Infinity Comic #42",
+   "era": "age-of-revelation",
+   "arc": "astonishing-x-men-infinity-comic-age-of-revelation",
+   "date": {
+    "cover": "2025-10",
+    "onsale": "2025-10-27",
+    "source": "Marvel Database, \"Astonishing X-Men Infinity Comic Vol 1 42\" (rev 11305241, fetched 2026-12-31): cover October 2025; Marvel Database, \"Astonishing X-Men Infinity Comic Vol 1 42\" (rev 11305241, fetched 2026-12-31): release date October 27, 2025; on sale 2025-10-27: one source (Marvel Database)"
+   },
+   "credits": {
+    "writers": [
+     "Alex Paknadel",
+     "Tim Seeley"
+    ],
+    "artists": [
+     "Phillip Sevy"
+    ]
+   },
+   "seq": 2100
   },
   {
    "issueId": "amazing-x-men-2025-3",
@@ -1044,6 +1186,111 @@
     "arc": "AOR||Amazing X-Men v3"
    },
    "seq": 100
+  },
+  {
+   "issueId": "exceptional-x-men-2024-13",
+   "series": "Exceptional X-Men",
+   "vol": "2024",
+   "num": "13",
+   "title": "Exceptional X-Men #13",
+   "era": "age-of-revelation",
+   "arc": "exceptional-x-men-age-of-revelation",
+   "date": {
+    "cover": "2025-11",
+    "onsale": "2025-09-10",
+    "source": "Marvel Database, \"Exceptional X-Men Vol 1 13\" (rev 11313529, fetched 2026-12-31): cover November 2025; Marvel Database, \"Exceptional X-Men Vol 1 13\" (rev 11313529, fetched 2026-12-31): release date September 10, 2025; Grand Comics Database, \"Exceptional X-Men (2024 series) #13\" (https://www.comics.org/issue/2769374/, fetched 2026-12-31): on sale 2025-09-10; on sale 2025-09-10: both sources agree"
+   },
+   "credits": {
+    "writers": [
+     "Eve Ewing"
+    ],
+    "artists": [
+     "Federica Mancin"
+    ]
+   },
+   "seq": 1300
+  },
+  {
+   "issueId": "imperial-war-exiles-2025-1",
+   "series": "Imperial War: Exiles",
+   "vol": "2025",
+   "num": "1",
+   "title": "Imperial War: Exiles #1",
+   "era": "age-of-revelation",
+   "arc": "imperial-war-exiles",
+   "date": {
+    "cover": "2025-11",
+    "onsale": "2025-09-03",
+    "source": "Marvel Database, \"Imperial War: Exiles Vol 1 1\" (rev 11317147, fetched 2026-12-31): cover November 2025; Marvel Database, \"Imperial War: Exiles Vol 1 1\" (rev 11317147, fetched 2026-12-31): release date September 3, 2025; Grand Comics Database, \"Imperial War: Exiles (2025 series) #1\" (https://www.comics.org/issue/2763160/, fetched 2026-12-31): on sale 2025-09-03; on sale 2025-09-03: both sources agree"
+   },
+   "credits": {
+    "writers": [
+     "Steve Foxe",
+     "Jonathan Hickman"
+    ],
+    "artists": [
+     "Francesco Manna"
+    ]
+   },
+   "seq": 1200
+  },
+  {
+   "issueId": "marvel-dc-deadpool-batman-2025-1",
+   "series": "Marvel / DC: Deadpool / Batman",
+   "vol": "2025",
+   "num": "1",
+   "title": "Marvel/DC: Deadpool/Batman #1",
+   "era": "age-of-revelation",
+   "arc": "marvel-dc-deadpool-batman",
+   "date": {
+    "cover": "2025-11",
+    "onsale": "2025-09-17",
+    "source": "Marvel Database, \"Marvel/DC: Deadpool/Batman Vol 1 1\" (rev 11322382, fetched 2026-12-31): cover November 2025; Marvel Database, \"Marvel/DC: Deadpool/Batman Vol 1 1\" (rev 11322382, fetched 2026-12-31): release date September 17, 2025; Grand Comics Database, \"Marvel / DC: Deadpool / Batman (2025 series) #1\" (https://www.comics.org/issue/2766187/, fetched 2026-12-31): on sale 2025-09-17; on sale 2025-09-17: both sources agree"
+   },
+   "credits": {
+    "writers": [
+     "Zeb Wells",
+     "Chip Zdarsky",
+     "Kelly Thompson",
+     "Kevin Smith",
+     "Al Ewing",
+     "Frank Miller",
+     "Ryan North"
+    ],
+    "artists": [
+     "Greg Capullo",
+     "Terry Dodson",
+     "Gurihiru",
+     "Adam Kubert",
+     "Dike Ruan",
+     "Frank Miller",
+     "Ryan Stegman"
+    ]
+   },
+   "seq": 1500
+  },
+  {
+   "issueId": "wolverines-and-deadpools-2025-3",
+   "series": "Wolverines & Deadpools",
+   "vol": "2025",
+   "num": "3",
+   "title": "Wolverines & Deadpools #3",
+   "era": "age-of-revelation",
+   "arc": "wolverines-and-deadpools-claws-and-mercs-age-of-revelation",
+   "date": {
+    "cover": "2025-11",
+    "onsale": "2025-09-10",
+    "source": "Marvel Database, \"Wolverines & Deadpools Vol 1 3\" (rev 11337188, fetched 2026-12-31): cover November 2025; Marvel Database, \"Wolverines & Deadpools Vol 1 3\" (rev 11337188, fetched 2026-12-31): release date September 10, 2025; Grand Comics Database, \"Wolverines & Deadpools (2025 series) #3\" (https://www.comics.org/issue/2768905/, fetched 2026-12-31): on sale 2025-09-10; on sale 2025-09-10: both sources agree"
+   },
+   "credits": {
+    "writers": [
+     "Cody Ziglar"
+    ],
+    "artists": [
+     "Rogê Antônio"
+    ]
+   },
+   "seq": 1400
   },
   {
    "issueId": "unbreakable-x-men-2025-3",
@@ -1183,7 +1430,7 @@
     "key": "AOR||Cloak or Dagger #3",
     "arc": "AOR||Cloak or Dagger"
    },
-   "seq": 1300
+   "seq": 1500
   },
   {
    "issueId": "longshots-2025-3",
@@ -1238,7 +1485,7 @@
     "key": "AOR||Radioactive Spider-Man #3",
     "arc": "AOR||Radioactive Spider-Man"
    },
-   "seq": 900
+   "seq": 1100
   },
   {
    "issueId": "rogue-storm-2025-3",
@@ -1265,7 +1512,7 @@
     "key": "AOR||Rogue Storm #3",
     "arc": "AOR||Rogue Storm"
    },
-   "seq": 1000
+   "seq": 1200
   },
   {
    "issueId": "expatriate-x-men-2025-3",
@@ -1292,7 +1539,7 @@
     "key": "AOR||Expatriate X-Men #3",
     "arc": "AOR||Expatriate X-Men"
    },
-   "seq": 1400
+   "seq": 1600
   },
   {
    "issueId": "last-wolverine-2025-3",
@@ -1319,7 +1566,7 @@
     "key": "AOR||The Last Wolverine #3",
     "arc": "AOR||The Last Wolverine"
    },
-   "seq": 1100
+   "seq": 1300
   },
   {
    "issueId": "undeadpool-2025-3",
@@ -1346,7 +1593,7 @@
     "key": "AOR||Undeadpool #3",
     "arc": "AOR||Undeadpool"
    },
-   "seq": 1500
+   "seq": 1700
   },
   {
    "issueId": "x-vengers-2025-3",
@@ -1373,7 +1620,7 @@
     "key": "AOR||X-Vengers #3",
     "arc": "AOR||X-Vengers"
    },
-   "seq": 1600
+   "seq": 1800
   },
   {
    "issueId": "sinisters-six-2025-3",
@@ -1427,7 +1674,7 @@
     "key": "AOR||Omega Kids #3",
     "arc": "AOR||Omega Kids"
    },
-   "seq": 1200
+   "seq": 1400
   },
   {
    "issueId": "x-men-2024-22",
@@ -1455,7 +1702,109 @@
     "key": "AOR||X-Men (2024) #22",
     "arc": "AOR||X-Men v7"
    },
-   "seq": 1100
+   "seq": 1600
+  },
+  {
+   "issueId": "dc-marvel-batman-deadpool-2025-1",
+   "series": "DC / Marvel: Batman / Deadpool",
+   "vol": "2025",
+   "num": "1",
+   "title": "DC/Marvel: Batman/Deadpool #1",
+   "era": "age-of-revelation",
+   "arc": "dc-marvel-batman-deadpool",
+   "date": {
+    "cover": "2026-01",
+    "onsale": "2025-11-19",
+    "source": "Marvel Database, \"DC/Marvel: Batman/Deadpool Vol 1 1\" (rev 11167279, fetched 2026-12-31): cover January 2026; Marvel Database, \"DC/Marvel: Batman/Deadpool Vol 1 1\" (rev 11167279, fetched 2026-12-31): release date November 19, 2025; Grand Comics Database, \"DC / Marvel: Batman / Deadpool (2025 series) #1\" (https://www.comics.org/issue/2770903/, fetched 2026-12-31): on sale 2025-11-19; on sale 2025-11-19: both sources agree"
+   },
+   "credits": {
+    "writers": [
+     "Grant Morrison",
+     "Scott Snyder",
+     "James Tynion IV",
+     "Joshua Williamson",
+     "Tom Taylor",
+     "Mariko Tamaki",
+     "G. Willow Wilson"
+    ],
+    "artists": [
+     "Dan Mora",
+     "Hayden Sherman",
+     "Bruno Redondo",
+     "Amanda Conner",
+     "Denys Cowan"
+    ]
+   },
+   "seq": 1400
+  },
+  {
+   "issueId": "spider-man-and-wolverine-2025-5",
+   "series": "Spider-Man & Wolverine",
+   "vol": "2025",
+   "num": "5",
+   "title": "Spider-Man & Wolverine #5",
+   "era": "age-of-revelation",
+   "arc": "spider-man-and-wolverine-the-janus-directory-age-of-revelation",
+   "date": {
+    "cover": "2025-11",
+    "onsale": "2025-09-24",
+    "source": "Marvel Database, \"Spider-Man & Wolverine Vol 1 5\" (rev 11328560, fetched 2026-12-31): cover November 2025; Marvel Database, \"Spider-Man & Wolverine Vol 1 5\" (rev 11328560, fetched 2026-12-31): release date September 24, 2025; Grand Comics Database, \"Spider-Man & Wolverine (2025 series) #5\" (https://www.comics.org/issue/2771994/, fetched 2026-12-31): on sale 2025-09-24; on sale 2025-09-24: both sources agree"
+   },
+   "credits": {
+    "writers": [
+     "Marc Guggenheim"
+    ],
+    "artists": [
+     "Kaare Andrews"
+    ]
+   },
+   "seq": 1700
+  },
+  {
+   "issueId": "spider-man-and-wolverine-2025-6",
+   "series": "Spider-Man & Wolverine",
+   "vol": "2025",
+   "num": "6",
+   "title": "Spider-Man & Wolverine #6",
+   "era": "age-of-revelation",
+   "arc": "spider-man-and-wolverine-life-and-death-choices",
+   "date": {
+    "cover": "2025-12",
+    "onsale": "2025-10-08",
+    "source": "Marvel Database, \"Spider-Man & Wolverine Vol 1 6\" (rev 11328561, fetched 2026-12-31): cover December 2025; Marvel Database, \"Spider-Man & Wolverine Vol 1 6\" (rev 11328561, fetched 2026-12-31): release date October 8, 2025; Grand Comics Database, \"Spider-Man & Wolverine (2025 series) #6\" (https://www.comics.org/issue/2774182/, fetched 2026-12-31): on sale 2025-10-08; on sale 2025-10-08: both sources agree"
+   },
+   "credits": {
+    "writers": [
+     "Marc Guggenheim"
+    ],
+    "artists": [
+     "Gerardo Sandoval"
+    ]
+   },
+   "seq": 900
+  },
+  {
+   "issueId": "x-men-age-of-revelation-infinity-comic-2025-1",
+   "series": "X-Men: Age of Revelation Infinity Comic",
+   "vol": "2025",
+   "num": "1",
+   "title": "X-Men: Age of Revelation Infinity Comic #1",
+   "era": "age-of-revelation",
+   "arc": "x-men-age-of-revelation-infinity-comic",
+   "date": {
+    "cover": "2025-11",
+    "onsale": "2025-11-03",
+    "source": "Marvel Database, \"X-Men: Age of Revelation Infinity Comic Vol 1 1\" (rev 11363507, fetched 2026-12-31): cover November 2025; Marvel Database, \"X-Men: Age of Revelation Infinity Comic Vol 1 1\" (rev 11363507, fetched 2026-12-31): release date November 3, 2025; on sale 2025-11-03: one source (Marvel Database)"
+   },
+   "credits": {
+    "writers": [
+     "Tim Seeley"
+    ],
+    "artists": [
+     "Phillip Sevy"
+    ]
+   },
+   "seq": 1800
   },
   {
    "issueId": "x-men-age-of-revelation-finale-2026-1",
@@ -1485,7 +1834,447 @@
     "key": "AOR||X-Men: Age of Revelation Finale #1",
     "arc": "AOR||Finale"
    },
-   "seq": 1700
+   "seq": 1900
+  },
+  {
+   "issueId": "spider-man-and-wolverine-2025-7",
+   "series": "Spider-Man & Wolverine",
+   "vol": "2025",
+   "num": "7",
+   "title": "Spider-Man & Wolverine #7",
+   "era": "age-of-revelation",
+   "arc": "spider-man-and-wolverine-life-and-death-choices",
+   "date": {
+    "cover": "2026-01",
+    "onsale": "2025-11-12",
+    "source": "Marvel Database, \"Spider-Man & Wolverine Vol 1 7\" (rev 11328562, fetched 2026-12-31): cover January 2026; Marvel Database, \"Spider-Man & Wolverine Vol 1 7\" (rev 11328562, fetched 2026-12-31): release date November 12, 2025; Grand Comics Database, \"Spider-Man & Wolverine (2025 series) #7\" (https://www.comics.org/issue/2783233/, fetched 2026-12-31): on sale 2025-11-12; on sale 2025-11-12: both sources agree"
+   },
+   "credits": {
+    "writers": [
+     "Marc Guggenheim"
+    ],
+    "artists": [
+     "Kaare Andrews"
+    ]
+   },
+   "seq": 800
+  },
+  {
+   "issueId": "x-men-age-of-revelation-infinity-comic-2025-2",
+   "series": "X-Men: Age of Revelation Infinity Comic",
+   "vol": "2025",
+   "num": "2",
+   "title": "X-Men: Age of Revelation Infinity Comic #2",
+   "era": "age-of-revelation",
+   "arc": "x-men-age-of-revelation-infinity-comic",
+   "date": {
+    "cover": "2025-11",
+    "onsale": "2025-11-10",
+    "source": "Marvel Database, \"X-Men: Age of Revelation Infinity Comic Vol 1 2\" (rev 11339000, fetched 2026-12-31): cover November 2025; Marvel Database, \"X-Men: Age of Revelation Infinity Comic Vol 1 2\" (rev 11339000, fetched 2026-12-31): release date November 10, 2025; on sale 2025-11-10: one source (Marvel Database)"
+   },
+   "credits": {
+    "writers": [
+     "Tim Seeley"
+    ],
+    "artists": [
+     "Phillip Sevy"
+    ]
+   },
+   "seq": 1900
+  },
+  {
+   "issueId": "spider-man-and-wolverine-2025-8",
+   "series": "Spider-Man & Wolverine",
+   "vol": "2025",
+   "num": "8",
+   "title": "Spider-Man & Wolverine #8",
+   "era": "age-of-revelation",
+   "arc": "spider-man-and-wolverine-life-and-death-choices",
+   "date": {
+    "cover": "2026-02",
+    "onsale": "2025-12-10",
+    "source": "Marvel Database, \"Spider-Man & Wolverine Vol 1 8\" (rev 11328563, fetched 2026-12-31): cover February 2026; Marvel Database, \"Spider-Man & Wolverine Vol 1 8\" (rev 11328563, fetched 2026-12-31): release date December 10, 2025; Grand Comics Database, \"Spider-Man & Wolverine (2025 series) #8\" (https://www.comics.org/issue/2793173/, fetched 2026-12-31): on sale 2025-12-10; on sale 2025-12-10: both sources agree"
+   },
+   "credits": {
+    "writers": [
+     "Marc Guggenheim"
+    ],
+    "artists": [
+     "Kaare Andrews"
+    ]
+   },
+   "seq": 800
+  },
+  {
+   "issueId": "x-men-infinity-comic-2026-1",
+   "series": "X-Men Infinity Comic",
+   "vol": "2026",
+   "num": "1",
+   "title": "X-Men Infinity Comic #1",
+   "era": "age-of-revelation",
+   "arc": "x-men-infinity-comic",
+   "date": {
+    "cover": "2026-01",
+    "onsale": "2026-01-05",
+    "source": "Marvel Database, \"X-Men Infinity Comic Vol 1 1\" (rev 11338232, fetched 2026-12-31): cover January 2026; Marvel Database, \"X-Men Infinity Comic Vol 1 1\" (rev 11338232, fetched 2026-12-31): release date January 05, 2026; on sale 2026-01-05: one source (Marvel Database)"
+   },
+   "credits": {
+    "writers": [
+     "Steve Orlando"
+    ],
+    "artists": [
+     "Alan Robinson"
+    ]
+   },
+   "seq": 2000
+  },
+  {
+   "issueId": "x-men-of-apocalypse-2026-1",
+   "series": "X-Men of Apocalypse",
+   "vol": "2026",
+   "num": "1",
+   "title": "X-Men of Apocalypse #1",
+   "era": "age-of-revelation",
+   "arc": "x-men-of-apocalypse",
+   "date": {
+    "cover": "2026-01",
+    "onsale": "2025-11-19",
+    "source": "Marvel Database, \"X-Men of Apocalypse Vol 1 1\" (rev 11338955, fetched 2026-12-31): cover January 2026; Marvel Database, \"X-Men of Apocalypse Vol 1 1\" (rev 11338955, fetched 2026-12-31): release date November 19, 2025; Grand Comics Database, \"X-Men of Apocalypse (2026 series) #1\" (https://www.comics.org/issue/2785275/, fetched 2026-12-31): on sale 2025-11-19; on sale 2025-11-19: both sources agree"
+   },
+   "credits": {
+    "writers": [
+     "Jeph Loeb"
+    ],
+    "artists": [
+     "Simone Di Meo"
+    ]
+   },
+   "seq": 1500
+  },
+  {
+   "issueId": "x-men-age-of-revelation-infinity-comic-2025-3",
+   "series": "X-Men: Age of Revelation Infinity Comic",
+   "vol": "2025",
+   "num": "3",
+   "title": "X-Men: Age of Revelation Infinity Comic #3",
+   "era": "age-of-revelation",
+   "arc": "x-men-age-of-revelation-infinity-comic",
+   "date": {
+    "cover": "2025-11",
+    "onsale": "2025-11-17",
+    "source": "Marvel Database, \"X-Men: Age of Revelation Infinity Comic Vol 1 3\" (rev 11339001, fetched 2026-12-31): cover November 2025; Marvel Database, \"X-Men: Age of Revelation Infinity Comic Vol 1 3\" (rev 11339001, fetched 2026-12-31): release date November 17, 2025; on sale 2025-11-17: one source (Marvel Database)"
+   },
+   "credits": {
+    "writers": [
+     "Tim Seeley"
+    ],
+    "artists": [
+     "Phillip Sevy"
+    ]
+   },
+   "seq": 2000
+  },
+  {
+   "issueId": "end-2099-2026-1",
+   "series": "End 2099",
+   "vol": "2026",
+   "num": "1",
+   "title": "The End 2099 #1",
+   "era": "age-of-revelation",
+   "arc": "the-end-2099",
+   "date": {
+    "cover": "2026-02",
+    "onsale": "2025-12-10",
+    "source": "Marvel Database, \"The End 2099 Vol 1 1\" (rev 11331599, fetched 2026-12-31): cover February 2026; Marvel Database, \"The End 2099 Vol 1 1\" (rev 11331599, fetched 2026-12-31): release date December 10, 2025; Grand Comics Database, \"The End 2099 (2026 series) #1\" (https://www.comics.org/issue/2793864/, fetched 2026-12-31): on sale 2025-12-10; on sale 2025-12-10: both sources agree"
+   },
+   "credits": {
+    "writers": [
+     "Steve Orlando"
+    ],
+    "artists": [
+     "Ibraim Roberson"
+    ]
+   },
+   "complete": {
+    "source": "John, 21 Dec: every issue from another hero's book added as an extra is Complete only (T-X9); Form 4 Q3: Major guest stories (not cameos) for each of your 31 characters, as the research finds them"
+   },
+   "seq": 900
+  },
+  {
+   "issueId": "x-men-infinity-comic-2026-2",
+   "series": "X-Men Infinity Comic",
+   "vol": "2026",
+   "num": "2",
+   "title": "X-Men Infinity Comic #2",
+   "era": "age-of-revelation",
+   "arc": "x-men-infinity-comic",
+   "date": {
+    "cover": "2026-01",
+    "onsale": "2026-01-12",
+    "source": "Marvel Database, \"X-Men Infinity Comic Vol 1 2\" (rev 11338244, fetched 2026-12-31): cover January 2026; Marvel Database, \"X-Men Infinity Comic Vol 1 2\" (rev 11338244, fetched 2026-12-31): release date January 12, 2026; on sale 2026-01-12: one source (Marvel Database)"
+   },
+   "credits": {
+    "writers": [
+     "Steve Orlando"
+    ],
+    "artists": [
+     "Alan Robinson"
+    ]
+   },
+   "seq": 2100
+  },
+  {
+   "issueId": "x-men-age-of-revelation-infinity-comic-2025-4",
+   "series": "X-Men: Age of Revelation Infinity Comic",
+   "vol": "2025",
+   "num": "4",
+   "title": "X-Men: Age of Revelation Infinity Comic #4",
+   "era": "age-of-revelation",
+   "arc": "x-men-age-of-revelation-infinity-comic",
+   "date": {
+    "cover": "2025-11",
+    "onsale": "2025-11-24",
+    "source": "Marvel Database, \"X-Men: Age of Revelation Infinity Comic Vol 1 4\" (rev 11339002, fetched 2026-12-31): cover November 2025; Marvel Database, \"X-Men: Age of Revelation Infinity Comic Vol 1 4\" (rev 11339002, fetched 2026-12-31): release date November 24, 2025; on sale 2025-11-24: one source (Marvel Database)"
+   },
+   "credits": {
+    "writers": [
+     "Tim Seeley"
+    ],
+    "artists": [
+     "Phillip Sevy"
+    ]
+   },
+   "seq": 2100
+  },
+  {
+   "issueId": "x-men-infinity-comic-2026-3",
+   "series": "X-Men Infinity Comic",
+   "vol": "2026",
+   "num": "3",
+   "title": "X-Men Infinity Comic #3",
+   "era": "age-of-revelation",
+   "arc": "x-men-infinity-comic",
+   "date": {
+    "cover": "2026-01",
+    "onsale": "2026-01-19",
+    "source": "Marvel Database, \"X-Men Infinity Comic Vol 1 3\" (rev 11338246, fetched 2026-12-31): cover January 2026; Marvel Database, \"X-Men Infinity Comic Vol 1 3\" (rev 11338246, fetched 2026-12-31): release date January 19, 2026; on sale 2026-01-19: one source (Marvel Database)"
+   },
+   "credits": {
+    "writers": [
+     "Steve Orlando"
+    ],
+    "artists": [
+     "Alan Robinson"
+    ]
+   },
+   "seq": 2200
+  },
+  {
+   "issueId": "x-men-age-of-revelation-infinity-comic-2025-5",
+   "series": "X-Men: Age of Revelation Infinity Comic",
+   "vol": "2025",
+   "num": "5",
+   "title": "X-Men: Age of Revelation Infinity Comic #5",
+   "era": "age-of-revelation",
+   "arc": "x-men-age-of-revelation-infinity-comic",
+   "date": {
+    "cover": "2025-12",
+    "onsale": "2025-12-01",
+    "source": "Marvel Database, \"X-Men: Age of Revelation Infinity Comic Vol 1 5\" (rev 11339003, fetched 2026-12-31): cover December 2025; Marvel Database, \"X-Men: Age of Revelation Infinity Comic Vol 1 5\" (rev 11339003, fetched 2026-12-31): release date December 1, 2025; on sale 2025-12-01: one source (Marvel Database)"
+   },
+   "credits": {
+    "writers": [
+     "Tim Seeley"
+    ],
+    "artists": [
+     "Phillip Sevy"
+    ]
+   },
+   "seq": 2200
+  },
+  {
+   "issueId": "x-men-infinity-comic-2026-4",
+   "series": "X-Men Infinity Comic",
+   "vol": "2026",
+   "num": "4",
+   "title": "X-Men Infinity Comic #4",
+   "era": "age-of-revelation",
+   "arc": "x-men-infinity-comic",
+   "date": {
+    "cover": "2026-01",
+    "onsale": "2026-01-26",
+    "source": "Marvel Database, \"X-Men Infinity Comic Vol 1 4\" (rev 11338247, fetched 2026-12-31): cover January 2026; Marvel Database, \"X-Men Infinity Comic Vol 1 4\" (rev 11338247, fetched 2026-12-31): release date January 26, 2026; on sale 2026-01-26: one source (Marvel Database)"
+   },
+   "credits": {
+    "writers": [
+     "Steve Orlando"
+    ],
+    "artists": [
+     "Minkyu Jung"
+    ]
+   },
+   "seq": 2300
+  },
+  {
+   "issueId": "x-men-age-of-revelation-infinity-comic-2025-6",
+   "series": "X-Men: Age of Revelation Infinity Comic",
+   "vol": "2025",
+   "num": "6",
+   "title": "X-Men: Age of Revelation Infinity Comic #6",
+   "era": "age-of-revelation",
+   "arc": "x-men-age-of-revelation-infinity-comic",
+   "date": {
+    "cover": "2025-12",
+    "onsale": "2025-12-08",
+    "source": "Marvel Database, \"X-Men: Age of Revelation Infinity Comic Vol 1 6\" (rev 11339004, fetched 2026-12-31): cover December 2025; Marvel Database, \"X-Men: Age of Revelation Infinity Comic Vol 1 6\" (rev 11339004, fetched 2026-12-31): release date December 8, 2025; on sale 2025-12-08: one source (Marvel Database)"
+   },
+   "credits": {
+    "writers": [
+     "Tim Seeley"
+    ],
+    "artists": [
+     "Phillip Sevy"
+    ]
+   },
+   "seq": 2300
+  },
+  {
+   "issueId": "x-men-infinity-comic-2026-5",
+   "series": "X-Men Infinity Comic",
+   "vol": "2026",
+   "num": "5",
+   "title": "X-Men Infinity Comic #5",
+   "era": "age-of-revelation",
+   "arc": "x-men-infinity-comic",
+   "date": {
+    "cover": "2026-02",
+    "onsale": "2026-02-02",
+    "source": "Marvel Database, \"X-Men Infinity Comic Vol 1 5\" (rev 11338248, fetched 2026-12-31): cover February 2026; Marvel Database, \"X-Men Infinity Comic Vol 1 5\" (rev 11338248, fetched 2026-12-31): release date February 2, 2026; on sale 2026-02-02: one source (Marvel Database)"
+   },
+   "credits": {
+    "writers": [
+     "Steve Orlando"
+    ],
+    "artists": [
+     "Minkyu Jung"
+    ]
+   },
+   "seq": 2000
+  },
+  {
+   "issueId": "x-men-age-of-revelation-infinity-comic-2025-7",
+   "series": "X-Men: Age of Revelation Infinity Comic",
+   "vol": "2025",
+   "num": "7",
+   "title": "X-Men: Age of Revelation Infinity Comic #7",
+   "era": "age-of-revelation",
+   "arc": "x-men-age-of-revelation-infinity-comic",
+   "date": {
+    "cover": "2025-12",
+    "onsale": "2025-12-15",
+    "source": "Marvel Database, \"X-Men: Age of Revelation Infinity Comic Vol 1 7\" (rev 11339005, fetched 2026-12-31): cover December 2025; Marvel Database, \"X-Men: Age of Revelation Infinity Comic Vol 1 7\" (rev 11339005, fetched 2026-12-31): release date December 15, 2025; on sale 2025-12-15: one source (Marvel Database)"
+   },
+   "credits": {
+    "writers": [
+     "Alex Paknadel"
+    ],
+    "artists": [
+     "Edoardo Audino"
+    ]
+   },
+   "seq": 2400
+  },
+  {
+   "issueId": "x-men-infinity-comic-2026-6",
+   "series": "X-Men Infinity Comic",
+   "vol": "2026",
+   "num": "6",
+   "title": "X-Men Infinity Comic #6",
+   "era": "age-of-revelation",
+   "arc": "x-men-infinity-comic",
+   "date": {
+    "cover": "2026-02",
+    "onsale": "2026-02-16",
+    "source": "Marvel Database, \"X-Men Infinity Comic Vol 1 6\" (rev 11338249, fetched 2026-12-31): cover February 2026; Marvel Database, \"X-Men Infinity Comic Vol 1 6\" (rev 11338249, fetched 2026-12-31): release date February 16, 2026; on sale 2026-02-16: one source (Marvel Database)"
+   },
+   "credits": {
+    "writers": [
+     "Steve Orlando"
+    ],
+    "artists": [
+     "Minkyu Jung"
+    ]
+   },
+   "seq": 2100
+  },
+  {
+   "issueId": "x-men-age-of-revelation-infinity-comic-2025-8",
+   "series": "X-Men: Age of Revelation Infinity Comic",
+   "vol": "2025",
+   "num": "8",
+   "title": "X-Men: Age of Revelation Infinity Comic #8",
+   "era": "age-of-revelation",
+   "arc": "x-men-age-of-revelation-infinity-comic",
+   "date": {
+    "cover": "2025-12",
+    "onsale": "2025-12-22",
+    "source": "Marvel Database, \"X-Men: Age of Revelation Infinity Comic Vol 1 8\" (rev 11339006, fetched 2026-12-31): cover December 2025; Marvel Database, \"X-Men: Age of Revelation Infinity Comic Vol 1 8\" (rev 11339006, fetched 2026-12-31): release date December 22, 2025; on sale 2025-12-22: one source (Marvel Database)"
+   },
+   "credits": {
+    "writers": [
+     "Alex Paknadel"
+    ],
+    "artists": [
+     "Edoardo Audino"
+    ]
+   },
+   "seq": 2500
+  },
+  {
+   "issueId": "x-men-infinity-comic-2026-7",
+   "series": "X-Men Infinity Comic",
+   "vol": "2026",
+   "num": "7",
+   "title": "X-Men Infinity Comic #7",
+   "era": "age-of-revelation",
+   "arc": "x-men-infinity-comic",
+   "date": {
+    "cover": "2026-02",
+    "onsale": "2026-02-23",
+    "source": "Marvel Database, \"X-Men Infinity Comic Vol 1 7\" (rev 11338250, fetched 2026-12-31): cover February 2026; Marvel Database, \"X-Men Infinity Comic Vol 1 7\" (rev 11338250, fetched 2026-12-31): release date February 23, 2026; on sale 2026-02-23: one source (Marvel Database)"
+   },
+   "credits": {
+    "writers": [
+     "Steve Orlando"
+    ],
+    "artists": [
+     "Alan Robinson"
+    ]
+   },
+   "seq": 2200
+  },
+  {
+   "issueId": "x-men-age-of-revelation-infinity-comic-2025-9",
+   "series": "X-Men: Age of Revelation Infinity Comic",
+   "vol": "2025",
+   "num": "9",
+   "title": "X-Men: Age of Revelation Infinity Comic #9",
+   "era": "age-of-revelation",
+   "arc": "x-men-age-of-revelation-infinity-comic",
+   "date": {
+    "cover": "2025-12",
+    "onsale": "2025-12-29",
+    "source": "Marvel Database, \"X-Men: Age of Revelation Infinity Comic Vol 1 9\" (rev 11339007, fetched 2026-12-31): cover December 2025; Marvel Database, \"X-Men: Age of Revelation Infinity Comic Vol 1 9\" (rev 11339007, fetched 2026-12-31): release date December 29, 2025; on sale 2025-12-29: one source (Marvel Database)"
+   },
+   "credits": {
+    "writers": [
+     "Alex Paknadel"
+    ],
+    "artists": [
+     "Edoardo Audino"
+    ]
+   },
+   "seq": 2600
   }
  ]
 }
