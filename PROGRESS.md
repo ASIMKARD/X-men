@@ -34,7 +34,27 @@ approved plan and John's answers are Research-Repo `sessions/2026-12-16-x-men-1/
     take a letter after the year) and #37 (the event masters after stage 8) on 29 Dec. T-X14's five files and every
     event file equal this repo's `main` byte for byte (checked 29 Dec).
 
-## Where it stands (31 Dec): stage 12, the Age of Revelation, built as v12 with John's past-set rows and the 1997 Flashback Month
+## Where it stands (1 Jan 2027): stage 13, Shadows of Tomorrow, begins
+
+Stage 13 adds Shadows of Tomorrow, the last era (cover months from March 2026), on defaults asked together at the end
+(John, 20 Dec). The research is Research-Repo `sessions/2026-12-16-x-men-1` ("Stage 13").
+- **The era's issues:** 160 to add. They are the plan's 154; Marvel Swimsuit Special: Brand New Beach Day #1 (Repeated
+  events rule 3); and 5 the plan of 21 Dec found "not out" that came out on 23 and 30 Dec (Uncanny X-Men (2024) #40,
+  X-Men (2024) #43, X-Orcists #2, Jean Grey #2, Wolverine: Paradise #3; default S13-D1, Q19).
+- **Types:** 23 new volumes typed by X-Men's rules (one-character books SOLO, pairs MINI, several characters MINI, X-Force's
+  own book SPIN-OFF); the seven carried runs keep their types.
+- **Story time:** Captain Britain 50th Anniversary Special #1's first story is set in 1976, but it has two more, so it
+  reads at its date (John, 31 Dec: an issue with one earlier story stays).
+- **Next:** GCD's dates, the build, the order rule, blurbs, reports and gates.
+
+## Stage 12 live as v12 (1 Jan 2027, 06:50 UTC)
+
+Template #42 (T-X16) merged as `f0929d6` (31 Dec 13:05 UTC); X-Men #11 merged as `beacb8e` (1 Jan 06:40 UTC). Every live
+file by hash: 312 of 312 served files match (the two not served are `.github/workflows/`); the page opens as v12, build
+`d0ad5b446199`; the tag `v12` is `beacb8e`, and `v1` is still `663fe46` (Research-Repo `proofs/live-v12.json`,
+`proofs/live-v12-page.json`). This repo's T-X16 files are template `main`'s.
+
+## Stage 12 (31 Dec): stage 12, the Age of Revelation, built as v12 with John's past-set rows and the 1997 Flashback Month
 
 **First in stage 12 (John, 31 Dec), before its new rows:** each at its story time by a cited place, flagged FB
 (Research-Repo `story-time-31dec.json`; John's 29 Dec ruling).
