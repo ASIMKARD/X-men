@@ -22946,6 +22946,30 @@
    "year": "2025"
   },
   {
+   "id": "avengers-30",
+   "name": "Avengers #30",
+   "era": "age-of-revelation",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2025"
+  },
+  {
+   "id": "avengers-32",
+   "name": "Avengers #32",
+   "era": "age-of-revelation",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2026"
+  },
+  {
    "id": "dc-marvel-batman-deadpool",
    "name": "DC/Marvel: Batman/Deadpool",
    "era": "age-of-revelation",
@@ -23146,6 +23170,18 @@
   {
    "id": "catpool-mousepool-infinity-comic",
    "name": "Catpool/Mousepool Infinity Comic",
+   "era": "shadows-of-tomorrow",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2026"
+  },
+  {
+   "id": "comics-giveaway-day-2026-amazing-spider-man-queen-in-black",
+   "name": "Comics Giveaway Day 2026: Amazing Spider-Man/Queen in Black",
    "era": "shadows-of-tomorrow",
    "strands": [
     "X-Men"

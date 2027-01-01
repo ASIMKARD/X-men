@@ -45,13 +45,20 @@ Stage 13 adds Shadows of Tomorrow, the last era (cover months from March 2026), 
   own book SPIN-OFF); the seven carried runs keep their types.
 - **Story time:** Captain Britain 50th Anniversary Special #1's first story is set in 1976, but it has two more, so it
   reads at its date (John, 31 Dec: an issue with one earlier story stays).
-- **The build** (`c9b37fae62ff`, v13): 9,326 rows (9,224 checkable), 12 eras, 47 events, 2,074 creators. 160 added, none
+- **The first build** (`c9b37fae62ff`, v13): 9,326 rows (9,224 checkable), 12 eras, 47 events, 2,074 creators. 160 added, none
   removed, 48 moved by `seq` alone; 43 arcs added, 4 with a blurb. The order rule finds nothing 4+ sources agree on (no
   site has a guide to the era yet); the event files are unchanged; rule 3 adds the swimsuit special.
-- **Gates** on `c9b37fae62ff`: `--check` fresh; harness 2227, 0 failed; the verify gate passes (28 warnings: two more, the
+- **Gates** on that build, `c9b37fae62ff`: `--check` fresh; harness 2227, 0 failed; the verify gate passes (28 warnings: two more, the
   new Avengers guest issues too few to interleave, T-X10); the upgrade proof from v1 in Chromium, 53 checks, 0 failed;
   the layout suite (on a copy of this tree), 753 assertions, 0 failed, in 41 minutes.
-- **Questions for John** (Research-Repo `stage13-questions.md`): S13-D1, with its default. The plan's 2 ideas wait for him.
+- **John's answer and additions (1 Jan 2027):**
+  - S13-D1 "A".
+  - Avengers (2023) #30 and #32 are added from the ideas list (the X-Men team guest-stars, as in #34), in the Age of
+    Revelation, as guest stories (EVENT, Complete only); #29, #35 and #36 are skipped.
+  - Comics Giveaway Day 2026: Armageddon/X-Men takes the Free Comic Book Day tag in stage 15. Its other Marvel giveaway
+    books went through rule 3 (S7-D1; default S13-D2, to ask), which adds Amazing Spider-Man/Queen in Black #1 (Jubilee).
+- **Rebuilt as `8927f5f0281a`** (9,329 rows, 163 added): `--check` fresh; harness 2227, 0 failed; the verify gate passes
+  (28 warnings); the upgrade proof 53/53; the layout suite (on a copy of this tree), 753 assertions, 0 failed, in 48 minutes.
 
 ## Stage 12 live as v12 (1 Jan 2027, 06:50 UTC)
 

@@ -565,7 +565,7 @@
     "key": "AOR||X-Men: Book of Revelation #2",
     "arc": "AOR||Book of Revelation"
    },
-   "seq": 900
+   "seq": 1000
   },
   {
    "issueId": "amazing-x-men-2025-2",
@@ -625,7 +625,7 @@
     "key": "AOR||Unbreakable X-Men #2",
     "arc": "AOR||Unbreakable X-Men"
    },
-   "seq": 1000
+   "seq": 1100
   },
   {
    "issueId": "binary-2025-2",
@@ -706,7 +706,7 @@
     "key": "AOR||Iron and Frost #2",
     "arc": "AOR||Iron and Frost"
    },
-   "seq": 500
+   "seq": 600
   },
   {
    "issueId": "cloak-or-dagger-2025-2",
@@ -733,7 +733,7 @@
     "key": "AOR||Cloak or Dagger #2",
     "arc": "AOR||Cloak or Dagger"
    },
-   "seq": 1600
+   "seq": 1700
   },
   {
    "issueId": "longshots-2025-2",
@@ -788,7 +788,7 @@
     "key": "AOR||Radioactive Spider-Man #2",
     "arc": "AOR||Radioactive Spider-Man"
    },
-   "seq": 1100
+   "seq": 1200
   },
   {
    "issueId": "rogue-storm-2025-2",
@@ -815,7 +815,7 @@
     "key": "AOR||Rogue Storm #2",
     "arc": "AOR||Rogue Storm"
    },
-   "seq": 600
+   "seq": 700
   },
   {
    "issueId": "expatriate-x-men-2025-2",
@@ -842,7 +842,7 @@
     "key": "AOR||Expatriate X-Men #2",
     "arc": "AOR||Expatriate X-Men"
    },
-   "seq": 1700
+   "seq": 1800
   },
   {
    "issueId": "last-wolverine-2025-2",
@@ -869,7 +869,7 @@
     "key": "AOR||The Last Wolverine #2",
     "arc": "AOR||The Last Wolverine"
    },
-   "seq": 1200
+   "seq": 1300
   },
   {
    "issueId": "undeadpool-2025-2",
@@ -896,7 +896,7 @@
     "key": "AOR||Undeadpool #2",
     "arc": "AOR||Undeadpool"
    },
-   "seq": 1800
+   "seq": 1900
   },
   {
    "issueId": "x-vengers-2025-2",
@@ -923,7 +923,7 @@
     "key": "AOR||X-Vengers #2",
     "arc": "AOR||X-Vengers"
    },
-   "seq": 1900
+   "seq": 2000
   },
   {
    "issueId": "sinisters-six-2025-2",
@@ -950,7 +950,7 @@
     "key": "AOR||Sinister's Six #2",
     "arc": "AOR||Sinister's Six"
    },
-   "seq": 700
+   "seq": 800
   },
   {
    "issueId": "omega-kids-2025-2",
@@ -977,7 +977,7 @@
     "key": "AOR||Omega Kids #2",
     "arc": "AOR||Omega Kids"
    },
-   "seq": 1300
+   "seq": 1400
   },
   {
    "issueId": "world-of-revelation-2025-1",
@@ -1188,6 +1188,32 @@
    "seq": 100
   },
   {
+   "issueId": "avengers-2023-30",
+   "series": "Avengers",
+   "vol": "2023",
+   "num": "30",
+   "title": "Avengers (2023) #30",
+   "era": "age-of-revelation",
+   "arc": "avengers-30",
+   "date": {
+    "cover": "2025-11",
+    "onsale": "2025-09-03",
+    "source": "Marvel Database, \"Avengers Vol 9 30\" (rev 11306805, fetched 2027-01-01): cover November 2025; Marvel Database, \"Avengers Vol 9 30\" (rev 11306805, fetched 2027-01-01): release date September 3, 2025; Grand Comics Database, \"Avengers (2023 series) #30 (796)\" (https://www.comics.org/issue/2767852/, fetched 2027-01-01): on sale 2025-09-03; on sale 2025-09-03: both sources agree"
+   },
+   "credits": {
+    "writers": [
+     "Jed MacKay"
+    ],
+    "artists": [
+     "Farid Karami"
+    ]
+   },
+   "complete": {
+    "source": "John, 21 Dec: every issue from another hero's book added as an extra is Complete only (by the same rule, S3-D1) (T-X9); John, 1 Jan 2027: \"Ideas list: add Avengers (2023) #30 and #32. The X-Men team guest-stars in both, as in #34, which this stage adds. Skip #29, #35 and #36, which have only Storm as an Avenger (plus Professor X in #36).\""
+   },
+   "seq": 1200
+  },
+  {
    "issueId": "exceptional-x-men-2024-13",
    "series": "Exceptional X-Men",
    "vol": "2024",
@@ -1208,7 +1234,7 @@
      "Federica Mancin"
     ]
    },
-   "seq": 1300
+   "seq": 1400
   },
   {
    "issueId": "imperial-war-exiles-2025-1",
@@ -1232,7 +1258,38 @@
      "Francesco Manna"
     ]
    },
-   "seq": 1200
+   "seq": 1300
+  },
+  {
+   "issueId": "unbreakable-x-men-2025-3",
+   "series": "Unbreakable X-Men",
+   "vol": "2025",
+   "num": "3",
+   "title": "Unbreakable X-Men #3",
+   "era": "age-of-revelation",
+   "arc": "unbreakable-x-men",
+   "date": {
+    "cover": "2026-02",
+    "onsale": "2025-12-10",
+    "source": "Marvel Database, \"Unbreakable X-Men Vol 1 3\" (rev 11333964, fetched 2026-12-16): cover February 2026; Marvel Database, \"Unbreakable X-Men Vol 1 3\" (rev 11333964, fetched 2026-12-16): release date December 10, 2025; Grand Comics Database, \"Unbreakable X-Men (2025 series) #3\" (https://www.comics.org/issue/2793157/, fetched 2026-12-16): on sale 2025-12-10; on sale 2025-12-10: both sources agree"
+   },
+   "credits": {
+    "writers": [
+     "Gail Simone"
+    ],
+    "artists": [
+     "Mario Santoro",
+     "Luciano Vecchio",
+     "Tiago Palma",
+     "Davide Tinto",
+     "R.B. Silva"
+    ]
+   },
+   "legacy": {
+    "key": "AOR||Unbreakable X-Men #3",
+    "arc": "AOR||Unbreakable X-Men"
+   },
+   "seq": 400
   },
   {
    "issueId": "marvel-dc-deadpool-batman-2025-1",
@@ -1267,7 +1324,7 @@
      "Ryan Stegman"
     ]
    },
-   "seq": 1500
+   "seq": 1600
   },
   {
    "issueId": "wolverines-and-deadpools-2025-3",
@@ -1290,38 +1347,7 @@
      "Rogê Antônio"
     ]
    },
-   "seq": 1400
-  },
-  {
-   "issueId": "unbreakable-x-men-2025-3",
-   "series": "Unbreakable X-Men",
-   "vol": "2025",
-   "num": "3",
-   "title": "Unbreakable X-Men #3",
-   "era": "age-of-revelation",
-   "arc": "unbreakable-x-men",
-   "date": {
-    "cover": "2026-02",
-    "onsale": "2025-12-10",
-    "source": "Marvel Database, \"Unbreakable X-Men Vol 1 3\" (rev 11333964, fetched 2026-12-16): cover February 2026; Marvel Database, \"Unbreakable X-Men Vol 1 3\" (rev 11333964, fetched 2026-12-16): release date December 10, 2025; Grand Comics Database, \"Unbreakable X-Men (2025 series) #3\" (https://www.comics.org/issue/2793157/, fetched 2026-12-16): on sale 2025-12-10; on sale 2025-12-10: both sources agree"
-   },
-   "credits": {
-    "writers": [
-     "Gail Simone"
-    ],
-    "artists": [
-     "Mario Santoro",
-     "Luciano Vecchio",
-     "Tiago Palma",
-     "Davide Tinto",
-     "R.B. Silva"
-    ]
-   },
-   "legacy": {
-    "key": "AOR||Unbreakable X-Men #3",
-    "arc": "AOR||Unbreakable X-Men"
-   },
-   "seq": 400
+   "seq": 1500
   },
   {
    "issueId": "binary-2025-3",
@@ -1702,7 +1728,56 @@
     "key": "AOR||X-Men (2024) #22",
     "arc": "AOR||X-Men v7"
    },
-   "seq": 1600
+   "seq": 1700
+  },
+  {
+   "issueId": "avengers-2023-32",
+   "series": "Avengers",
+   "vol": "2023",
+   "num": "32",
+   "title": "Avengers (2023) #32",
+   "era": "age-of-revelation",
+   "arc": "avengers-32",
+   "date": {
+    "cover": "2026-01",
+    "onsale": "2025-11-05",
+    "source": "Marvel Database, \"Avengers Vol 9 32\" (rev 11306808, fetched 2027-01-01): cover January 2026; Marvel Database, \"Avengers Vol 9 32\" (rev 11306808, fetched 2027-01-01): release date November 5, 2025; Grand Comics Database, \"Avengers (2023 series) #32 (798)\" (https://www.comics.org/issue/2781806/, fetched 2027-01-01): on sale 2025-11-05; on sale 2025-11-05: both sources agree"
+   },
+   "credits": {
+    "writers": [
+     "Jed MacKay"
+    ],
+    "artists": [
+     "Farid Karami"
+    ]
+   },
+   "complete": {
+    "source": "John, 21 Dec: every issue from another hero's book added as an extra is Complete only (by the same rule, S3-D1) (T-X9); John, 1 Jan 2027: \"Ideas list: add Avengers (2023) #30 and #32. The X-Men team guest-stars in both, as in #34, which this stage adds. Skip #29, #35 and #36, which have only Storm as an Avenger (plus Professor X in #36).\""
+   },
+   "seq": 500
+  },
+  {
+   "issueId": "spider-man-and-wolverine-2025-5",
+   "series": "Spider-Man & Wolverine",
+   "vol": "2025",
+   "num": "5",
+   "title": "Spider-Man & Wolverine #5",
+   "era": "age-of-revelation",
+   "arc": "spider-man-and-wolverine-the-janus-directory-age-of-revelation",
+   "date": {
+    "cover": "2025-11",
+    "onsale": "2025-09-24",
+    "source": "Marvel Database, \"Spider-Man & Wolverine Vol 1 5\" (rev 11328560, fetched 2026-12-31): cover November 2025; Marvel Database, \"Spider-Man & Wolverine Vol 1 5\" (rev 11328560, fetched 2026-12-31): release date September 24, 2025; Grand Comics Database, \"Spider-Man & Wolverine (2025 series) #5\" (https://www.comics.org/issue/2771994/, fetched 2026-12-31): on sale 2025-09-24; on sale 2025-09-24: both sources agree"
+   },
+   "credits": {
+    "writers": [
+     "Marc Guggenheim"
+    ],
+    "artists": [
+     "Kaare Andrews"
+    ]
+   },
+   "seq": 1800
   },
   {
    "issueId": "dc-marvel-batman-deadpool-2025-1",
@@ -1735,30 +1810,7 @@
      "Denys Cowan"
     ]
    },
-   "seq": 1400
-  },
-  {
-   "issueId": "spider-man-and-wolverine-2025-5",
-   "series": "Spider-Man & Wolverine",
-   "vol": "2025",
-   "num": "5",
-   "title": "Spider-Man & Wolverine #5",
-   "era": "age-of-revelation",
-   "arc": "spider-man-and-wolverine-the-janus-directory-age-of-revelation",
-   "date": {
-    "cover": "2025-11",
-    "onsale": "2025-09-24",
-    "source": "Marvel Database, \"Spider-Man & Wolverine Vol 1 5\" (rev 11328560, fetched 2026-12-31): cover November 2025; Marvel Database, \"Spider-Man & Wolverine Vol 1 5\" (rev 11328560, fetched 2026-12-31): release date September 24, 2025; Grand Comics Database, \"Spider-Man & Wolverine (2025 series) #5\" (https://www.comics.org/issue/2771994/, fetched 2026-12-31): on sale 2025-09-24; on sale 2025-09-24: both sources agree"
-   },
-   "credits": {
-    "writers": [
-     "Marc Guggenheim"
-    ],
-    "artists": [
-     "Kaare Andrews"
-    ]
-   },
-   "seq": 1700
+   "seq": 1500
   },
   {
    "issueId": "spider-man-and-wolverine-2025-6",
@@ -1804,7 +1856,7 @@
      "Phillip Sevy"
     ]
    },
-   "seq": 1800
+   "seq": 1900
   },
   {
    "issueId": "x-men-age-of-revelation-finale-2026-1",
@@ -1857,7 +1909,7 @@
      "Kaare Andrews"
     ]
    },
-   "seq": 800
+   "seq": 900
   },
   {
    "issueId": "x-men-age-of-revelation-infinity-comic-2025-2",
@@ -1880,7 +1932,7 @@
      "Phillip Sevy"
     ]
    },
-   "seq": 1900
+   "seq": 2000
   },
   {
    "issueId": "spider-man-and-wolverine-2025-8",
@@ -1926,7 +1978,7 @@
      "Alan Robinson"
     ]
    },
-   "seq": 2000
+   "seq": 2100
   },
   {
    "issueId": "x-men-of-apocalypse-2026-1",
@@ -1949,7 +2001,7 @@
      "Simone Di Meo"
     ]
    },
-   "seq": 1500
+   "seq": 1600
   },
   {
    "issueId": "x-men-age-of-revelation-infinity-comic-2025-3",
@@ -1972,7 +2024,7 @@
      "Phillip Sevy"
     ]
    },
-   "seq": 2000
+   "seq": 2100
   },
   {
    "issueId": "end-2099-2026-1",
@@ -2021,7 +2073,7 @@
      "Alan Robinson"
     ]
    },
-   "seq": 2100
+   "seq": 2200
   },
   {
    "issueId": "x-men-age-of-revelation-infinity-comic-2025-4",
@@ -2044,7 +2096,7 @@
      "Phillip Sevy"
     ]
    },
-   "seq": 2100
+   "seq": 2200
   },
   {
    "issueId": "x-men-infinity-comic-2026-3",
@@ -2067,7 +2119,7 @@
      "Alan Robinson"
     ]
    },
-   "seq": 2200
+   "seq": 2300
   },
   {
    "issueId": "x-men-age-of-revelation-infinity-comic-2025-5",
@@ -2113,7 +2165,7 @@
      "Minkyu Jung"
     ]
    },
-   "seq": 2300
+   "seq": 2400
   },
   {
    "issueId": "x-men-age-of-revelation-infinity-comic-2025-6",

@@ -1838,30 +1838,32 @@
    "seq": 100
   },
   {
-   "issueId": "comics-giveaway-day-2026-armageddon-x-men-2026-1",
-   "series": "Comics Giveaway Day 2026: Armageddon/X-Men",
+   "issueId": "comics-giveaway-day-2026-amazing-spider-man-queen-in-black-2026-1",
+   "series": "Comics Giveaway Day 2026: Amazing Spider-Man/Queen in Black",
    "vol": "2026",
    "num": "1",
-   "title": "Comics Giveaway Day 2026: Armageddon/X-Men #1",
+   "title": "Comics Giveaway Day 2026: Amazing Spider-Man/Queen in Black #1",
    "era": "shadows-of-tomorrow",
-   "arc": "comics-giveaway-day-2026-armageddon-x-men",
+   "arc": "comics-giveaway-day-2026-amazing-spider-man-queen-in-black",
    "date": {
     "cover": "2026-07",
     "onsale": "2026-05-02",
-    "source": "Marvel Database, \"Comics Giveaway Day 2026: Armageddon/X-Men Vol 1 1\" (rev 11310018, fetched 2027-01-01): cover July 2026; Marvel Database, \"Comics Giveaway Day 2026: Armageddon/X-Men Vol 1 1\" (rev 11310018, fetched 2027-01-01): release date May 2, 2026; Grand Comics Database, \"Armageddon / X-Men CGD 2026 (2026 series) #1\" (https://www.comics.org/issue/2827769/, fetched 2027-01-01): on sale 2026-05-02; on sale 2026-05-02: both sources agree"
+    "source": "Marvel Database, \"Comics Giveaway Day 2026: Amazing Spider-Man/Queen in Black Vol 1 1\" (rev 11369224, fetched 2027-01-01): cover July 2026; Marvel Database, \"Comics Giveaway Day 2026: Amazing Spider-Man/Queen in Black Vol 1 1\" (rev 11369224, fetched 2027-01-01): release date May 2, 2026; Grand Comics Database, \"Amazing Spider-Man 1000 / Queen in Black CGD 2026 (2026 series) #1\" (https://www.comics.org/issue/2827767/, fetched 2027-01-01): on sale 2026-05-02; on sale 2026-05-02: both sources agree"
    },
    "credits": {
     "writers": [
-     "Chip Zdarsky",
-     "Jed MacKay",
-     "Ryan North"
+     "Joe Kelly",
+     "Al Ewing",
+     "Phillip Kennedy Johnson"
     ],
     "artists": [
-     "Delio Diaz",
-     "Frank Alpizar",
-     "Federico Vicentini",
-     "Francesco Mobili"
+     "John Romita Jr.",
+     "Iban Coello",
+     "Nic Klein"
     ]
+   },
+   "complete": {
+    "source": "John, 21 Dec: every issue from another hero's book added as an extra is Complete only (default S5-D2: a tagged Marvel-wide special is such a book) (T-X9); John, 26 Dec (Repeated events, rule 3): a tagged book X-Men lacks, with an X-Men member in a new story (repeated-events.json): Free Comic Book Day"
    },
    "seq": 100
   },
@@ -1886,6 +1888,34 @@
      "C.F. Villa",
      "Robert Gill",
      "Ig Guara"
+    ]
+   },
+   "seq": 200
+  },
+  {
+   "issueId": "comics-giveaway-day-2026-armageddon-x-men-2026-1",
+   "series": "Comics Giveaway Day 2026: Armageddon/X-Men",
+   "vol": "2026",
+   "num": "1",
+   "title": "Comics Giveaway Day 2026: Armageddon/X-Men #1",
+   "era": "shadows-of-tomorrow",
+   "arc": "comics-giveaway-day-2026-armageddon-x-men",
+   "date": {
+    "cover": "2026-07",
+    "onsale": "2026-05-02",
+    "source": "Marvel Database, \"Comics Giveaway Day 2026: Armageddon/X-Men Vol 1 1\" (rev 11310018, fetched 2027-01-01): cover July 2026; Marvel Database, \"Comics Giveaway Day 2026: Armageddon/X-Men Vol 1 1\" (rev 11310018, fetched 2027-01-01): release date May 2, 2026; Grand Comics Database, \"Armageddon / X-Men CGD 2026 (2026 series) #1\" (https://www.comics.org/issue/2827769/, fetched 2027-01-01): on sale 2026-05-02; on sale 2026-05-02: both sources agree"
+   },
+   "credits": {
+    "writers": [
+     "Chip Zdarsky",
+     "Jed MacKay",
+     "Ryan North"
+    ],
+    "artists": [
+     "Delio Diaz",
+     "Frank Alpizar",
+     "Federico Vicentini",
+     "Francesco Mobili"
     ]
    },
    "seq": 200
@@ -1942,7 +1972,7 @@
     "key": "SOT||X-Men (2024) #29",
     "arc": "SOT||X-Men v7 continues"
    },
-   "seq": 200
+   "seq": 300
   },
   {
    "issueId": "moonstar-2026-2",
@@ -2015,7 +2045,7 @@
     "key": "SOT||Cyclops (2026) #4",
     "arc": "SOT||Cyclops solo"
    },
-   "seq": 300
+   "seq": 400
   },
   {
    "issueId": "rogue-2026-4",
@@ -2140,7 +2170,7 @@
     "key": "SOT||Magik and Colossus #4",
     "arc": "SOT||Magik and Colossus"
    },
-   "seq": 700
+   "seq": 800
   },
   {
    "issueId": "x-men-infinity-comic-2026-19",
@@ -2213,7 +2243,7 @@
     "key": "SOT||Wade Wilson: Deadpool #4",
     "arc": "SOT||Wade Wilson: Deadpool"
    },
-   "seq": 400
+   "seq": 500
   },
   {
    "issueId": "jubilee-deadly-reunion-2026-1",
@@ -2236,7 +2266,7 @@
      "Michael YG"
     ]
    },
-   "seq": 500
+   "seq": 600
   },
   {
    "issueId": "storm-earths-mightiest-mutant-2026-4",
@@ -2259,7 +2289,7 @@
      "Federica Mancin"
     ]
    },
-   "seq": 600
+   "seq": 700
   },
   {
    "issueId": "x-men-united-2026-3",
@@ -2286,7 +2316,7 @@
     "key": "SOT||X-Men United #3",
     "arc": "SOT||X-Men United"
    },
-   "seq": 1000
+   "seq": 1100
   },
   {
    "issueId": "generation-x-23-2026-4",
@@ -2313,7 +2343,7 @@
     "key": "SOT||Generation X-23 #4",
     "arc": "SOT||Generation X-23"
    },
-   "seq": 1500
+   "seq": 1600
   },
   {
    "issueId": "inglorious-x-force-2026-5",
@@ -2341,7 +2371,7 @@
     "key": "SOT||Inglorious X-Force #5",
     "arc": "SOT||Inglorious X-Force"
    },
-   "seq": 1100
+   "seq": 1200
   },
   {
    "issueId": "wolverine-2024-20",
@@ -2368,7 +2398,7 @@
     "key": "SOT||Wolverine (2024) #20",
     "arc": "SOT||Wolverine v8 continues"
    },
-   "seq": 800
+   "seq": 900
   },
   {
    "issueId": "wolverine-2024-21",
@@ -2422,7 +2452,7 @@
     "key": "SOT||Uncanny X-Men (2024) #28",
     "arc": "SOT||Uncanny X-Men v6 continues"
    },
-   "seq": 900
+   "seq": 1000
   },
   {
    "issueId": "moonstar-2026-3",
@@ -2445,7 +2475,7 @@
      "Edoardo Audino"
     ]
    },
-   "seq": 1200
+   "seq": 1300
   },
   {
    "issueId": "rogue-2026-5",
@@ -2468,7 +2498,7 @@
      "Luigi Zagaria"
     ]
    },
-   "seq": 1300
+   "seq": 1400
   },
   {
    "issueId": "uncanny-x-men-2024-29",
@@ -2518,7 +2548,7 @@
      "Luca Maresca"
     ]
    },
-   "seq": 1400
+   "seq": 1500
   },
   {
    "issueId": "x-men-2024-30",
@@ -2545,7 +2575,7 @@
     "key": "SOT||X-Men (2024) #30",
     "arc": "SOT||X-Men v7 continues"
    },
-   "seq": 1600
+   "seq": 1700
   },
   {
    "issueId": "doomquest-2026-1",
@@ -2571,7 +2601,7 @@
    "complete": {
     "source": "John, 21 Dec: every issue from another hero's book added as an extra is Complete only (T-X9); Form 4 Q3: Major guest stories (not cameos) for each of your 31 characters, as the research finds them"
    },
-   "seq": 1700
+   "seq": 1800
   },
   {
    "issueId": "infernal-hulk-2026-7",
@@ -2597,7 +2627,7 @@
    "complete": {
     "source": "John, 21 Dec: every issue from another hero's book added as an extra is Complete only (T-X9); Form 4 Q3: Major guest stories (not cameos) for each of your 31 characters, as the research finds them"
    },
-   "seq": 1800
+   "seq": 1900
   },
   {
    "issueId": "x-men-2024-31",
@@ -2647,7 +2677,7 @@
      "Nico Leon"
     ]
    },
-   "seq": 1900
+   "seq": 2000
   },
   {
    "issueId": "cyclops-2026-5",
