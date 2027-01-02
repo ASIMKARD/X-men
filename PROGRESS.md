@@ -34,7 +34,19 @@ approved plan and John's answers are Research-Repo `sessions/2026-12-16-x-men-1/
     take a letter after the year) and #37 (the event masters after stage 8) on 29 Dec. T-X14's five files and every
     event file equal this repo's `main` byte for byte (checked 29 Dec).
 
-## Where it stands (1 Jan 2027): stage 13, Shadows of Tomorrow, built as v13
+## Where it stands (2 Jan 2027): stage 14, the ALT era, begins
+
+Stage 14 adds the ALT era's books (the plan's 795: Age of Apocalypse, Exiles, What If...?, X-Men 2099, Mutant X, X-Men
+Forever, the First Class books, the Noir and MAX lines, other publishers' crossovers), on defaults asked together at the
+end (John, 20 Dec). The research is Research-Repo `sessions/2026-12-16-x-men-1` ("Stage 14").
+
+## Stage 13 live as v13 (2 Jan 2027, 04:08 UTC)
+
+X-Men #12 merged as `80aad8e` (2 Jan 02:40 UTC). Every live file by hash: 312 of 312 served files match (the two not
+served are `.github/workflows/`); the page opens as v13, build `8927f5f0281a`; the tag `v13` is `80aad8e`, and `v1` is still
+`663fe46` (Research-Repo `proofs/live-v13.json`, `proofs/live-v13-page.json`). John's S13-D2 (2 Jan): "Add it (Recommended)".
+
+## Stage 13 (1 Jan 2027): stage 13, Shadows of Tomorrow, built as v13
 
 Stage 13 adds Shadows of Tomorrow, the last era (cover months from March 2026), on defaults asked together at the end
 (John, 20 Dec). The research is Research-Repo `sessions/2026-12-16-x-men-1` ("Stage 13").
@@ -56,7 +68,7 @@ Stage 13 adds Shadows of Tomorrow, the last era (cover months from March 2026), 
   - Avengers (2023) #30 and #32 are added from the ideas list (the X-Men team guest-stars, as in #34), in the Age of
     Revelation, as guest stories (EVENT, Complete only); #29, #35 and #36 are skipped.
   - Comics Giveaway Day 2026: Armageddon/X-Men takes the Free Comic Book Day tag in stage 15. Its other Marvel giveaway
-    books went through rule 3 (S7-D1; default S13-D2, to ask), which adds Amazing Spider-Man/Queen in Black #1 (Jubilee).
+    books went through rule 3 (S7-D1; default S13-D2, kept 2 Jan), which adds Amazing Spider-Man/Queen in Black #1 (Jubilee).
 - **Rebuilt as `8927f5f0281a`** (9,329 rows, 163 added): `--check` fresh; harness 2227, 0 failed; the verify gate passes
   (28 warnings); the upgrade proof 53/53; the layout suite (on a copy of this tree), 753 assertions, 0 failed, in 48 minutes.
 
