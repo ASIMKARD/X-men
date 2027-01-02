@@ -1324,7 +1324,7 @@
      "Ryan Stegman"
     ]
    },
-   "seq": 1600
+   "seq": 1700
   },
   {
    "issueId": "wolverines-and-deadpools-2025-3",
@@ -1348,6 +1348,29 @@
     ]
    },
    "seq": 1500
+  },
+  {
+   "issueId": "x-men-of-apocalypse-alpha-2025-1",
+   "series": "X-Men of Apocalypse Alpha",
+   "vol": "2025",
+   "num": "1",
+   "title": "X-Men of Apocalypse Alpha #1",
+   "era": "age-of-revelation",
+   "arc": "x-men-of-apocalypse-alpha",
+   "date": {
+    "cover": "2025-11",
+    "onsale": "2025-09-10",
+    "source": "Marvel Database, \"X-Men of Apocalypse Alpha Vol 1 1\" (rev 11338953, fetched 2027-01-02): cover November 2025; Marvel Database, \"X-Men of Apocalypse Alpha Vol 1 1\" (rev 11338953, fetched 2027-01-02): release date September 10, 2025; Grand Comics Database, \"X-Men of Apocalypse Alpha (2025 series) #1\" (https://www.comics.org/issue/2764215/, fetched 2027-01-02): on sale 2025-09-10; on sale 2025-09-10: both sources agree"
+   },
+   "credits": {
+    "writers": [
+     "Jeph Loeb"
+    ],
+    "artists": [
+     "Simone Di Meo"
+    ]
+   },
+   "seq": 1600
   },
   {
    "issueId": "binary-2025-3",
@@ -1728,7 +1751,7 @@
     "key": "AOR||X-Men (2024) #22",
     "arc": "AOR||X-Men v7"
    },
-   "seq": 1700
+   "seq": 1800
   },
   {
    "issueId": "avengers-2023-32",
@@ -1777,7 +1800,7 @@
      "Kaare Andrews"
     ]
    },
-   "seq": 1800
+   "seq": 1900
   },
   {
    "issueId": "dc-marvel-batman-deadpool-2025-1",
@@ -1856,7 +1879,7 @@
      "Phillip Sevy"
     ]
    },
-   "seq": 1900
+   "seq": 2000
   },
   {
    "issueId": "x-men-age-of-revelation-finale-2026-1",
@@ -1932,7 +1955,7 @@
      "Phillip Sevy"
     ]
    },
-   "seq": 2000
+   "seq": 2100
   },
   {
    "issueId": "spider-man-and-wolverine-2025-8",
@@ -2024,7 +2047,7 @@
      "Phillip Sevy"
     ]
    },
-   "seq": 2100
+   "seq": 2200
   },
   {
    "issueId": "end-2099-2026-1",
@@ -2096,7 +2119,7 @@
      "Phillip Sevy"
     ]
    },
-   "seq": 2200
+   "seq": 2300
   },
   {
    "issueId": "x-men-infinity-comic-2026-3",

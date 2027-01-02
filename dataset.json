@@ -155,12 +155,14 @@
  ],
  "creatorMononyms": [
   "ACO",
+  "Bengal",
   "CAFU",
   "ChrisCross",
   "D'Israeli",
   "Esoteric",
   "Gurihiru",
   "Jock",
+  "Justiniano",
   "Lewis",
   "Nelson",
   "Pacella",
@@ -23082,6 +23084,18 @@
    "year": "2026"
   },
   {
+   "id": "x-men-of-apocalypse-alpha",
+   "name": "X-Men of Apocalypse Alpha",
+   "era": "age-of-revelation",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "MINI",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2025"
+  },
+  {
    "id": "x-men-of-apocalypse",
    "name": "X-Men of Apocalypse",
    "era": "age-of-revelation",
@@ -23590,6 +23604,18 @@
    "year": "2026"
   },
   {
+   "id": "x-men-of-apocalypse-omega",
+   "name": "X-Men of Apocalypse Omega",
+   "era": "shadows-of-tomorrow",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "MINI",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2026"
+  },
+  {
    "id": "x-men-of-apocalypse-shadows-of-tomorrow",
    "name": "X-Men of Apocalypse",
    "era": "shadows-of-tomorrow",
@@ -23636,6 +23662,3014 @@
    "mo": "O",
    "tier": "Everything",
    "year": "2027"
+  },
+  {
+   "id": "100th-anniversary-special-x-men",
+   "name": "100th Anniversary Special - X-Men",
+   "era": "alt",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "MINI",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2014"
+  },
+  {
+   "id": "alien-vs-x-men",
+   "name": "Alien vs. X-Men",
+   "era": "alt",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "MINI",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2026"
+  },
+  {
+   "id": "all-new-exiles-1-11",
+   "name": "All New Exiles #1–11",
+   "era": "alt",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SPIN-OFF",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "1995",
+   "blurb": "The hunt for the Exiles ends where it began, at Ground Zero in New York, with bounty hunters and Maxis closing in."
+  },
+  {
+   "id": "all-new-exiles",
+   "name": "All New Exiles #∞",
+   "era": "alt",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SPIN-OFF",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "1995"
+  },
+  {
+   "id": "all-new-exiles-vs-x-men",
+   "name": "All New Exiles Vs. X-Men",
+   "era": "alt",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "MINI",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "1995"
+  },
+  {
+   "id": "badrock-wolverine",
+   "name": "Badrock/Wolverine",
+   "era": "alt",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "MINI",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "1996",
+   "blurb": "Intruders threaten the Savage Land's untouched wilds as Tyrax and Brainchild plot aboard the Arcadia."
+  },
+  {
+   "id": "blink",
+   "name": "Blink",
+   "era": "alt",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SOLO",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2001"
+  },
+  {
+   "id": "cyberforce-x-men",
+   "name": "Cyberforce/X-Men",
+   "era": "alt",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "MINI",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2007",
+   "blurb": "In a Tokyo temple, Ripclaw fights through the Hand to rescue Cyblade."
+  },
+  {
+   "id": "cyclops-alt",
+   "name": "Cyclops",
+   "era": "alt",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SOLO",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2011"
+  },
+  {
+   "id": "dc-versus-marvel",
+   "name": "DC Versus Marvel",
+   "era": "alt",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "1996",
+   "blurb": "A light from a box in a Manhattan alley sends people between two universes, dropping Spider-Man in Gotham City."
+  },
+  {
+   "id": "dc-marvel-all-access",
+   "name": "DC/Marvel: All Access",
+   "era": "alt",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "1997"
+  },
+  {
+   "id": "darkness-wolverine",
+   "name": "Darkness/Wolverine",
+   "era": "alt",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "MINI",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2006"
+  },
+  {
+   "id": "deadpool-annual-alt",
+   "name": "Deadpool Annual",
+   "era": "alt",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SOLO",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2011"
+  },
+  {
+   "id": "deadpool-verse-deadpool-corps",
+   "name": "Deadpool-Verse: Deadpool Corps",
+   "era": "alt",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SPIN-OFF",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2010"
+  },
+  {
+   "id": "you-say-you-want-a-revolution",
+   "name": "You Say You Want a Revolution",
+   "era": "alt",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SPIN-OFF",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2010"
+  },
+  {
+   "id": "so-you-want-a-revolution",
+   "name": "So You Want a Revolution",
+   "era": "alt",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SPIN-OFF",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2011"
+  },
+  {
+   "id": "deadpool-corps-rank-and-foul",
+   "name": "Deadpool Corps: Rank and Foul",
+   "era": "alt",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "MINI",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2010"
+  },
+  {
+   "id": "deadpool-kills-deadpool",
+   "name": "Deadpool Kills Deadpool",
+   "era": "alt",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SOLO",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2013",
+   "blurb": "A leather-clad Deadpool murders his way through the Deadpool Corps."
+  },
+  {
+   "id": "deadpool-kills-the-marvel-universe-again",
+   "name": "Deadpool Kills the Marvel Universe Again",
+   "era": "alt",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SOLO",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2017",
+   "blurb": "Police in New Orleans find Gambit dead in a bar."
+  },
+  {
+   "id": "deadpool-kills-the-marvel-universe-one-last-time",
+   "name": "Deadpool Kills the Marvel Universe One Last Time",
+   "era": "alt",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SOLO",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2025"
+  },
+  {
+   "id": "deadpool-kills-the-marvel-universe",
+   "name": "Deadpool Kills the Marvel Universe",
+   "era": "alt",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SOLO",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2012",
+   "blurb": "Uatu tells how every hero of this world meets their end, as Sue Storm mourns Reed."
+  },
+  {
+   "id": "deadpool-max-2",
+   "name": "Deadpool Max 2",
+   "era": "alt",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SOLO",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2011"
+  },
+  {
+   "id": "deadpool-max",
+   "name": "Deadpool Max",
+   "era": "alt",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SOLO",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2010",
+   "blurb": "Bob tells his boss how he and Deadpool killed Hammerhead."
+  },
+  {
+   "id": "deadpool-max-x-mas-special",
+   "name": "Deadpool Max X-Mas Special",
+   "era": "alt",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SOLO",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2012"
+  },
+  {
+   "id": "deadpool-pulp",
+   "name": "Deadpool Pulp",
+   "era": "alt",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SOLO",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2010",
+   "blurb": "A rogue CIA agent steals a nuclear briefcase, and J. Edgar Hoover briefs Generals Stryfe and Cable."
+  },
+  {
+   "id": "deadpool-vs-old-man-logan",
+   "name": "Deadpool vs. Old Man Logan",
+   "era": "alt",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "MINI",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2017"
+  },
+  {
+   "id": "deadpool-vs-x-force",
+   "name": "Deadpool vs. X-Force",
+   "era": "alt",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "MINI",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2014"
+  },
+  {
+   "id": "deadpools-art-of-war",
+   "name": "Deadpool's Art of War",
+   "era": "alt",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SOLO",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2014"
+  },
+  {
+   "id": "deadpool-back-in-black",
+   "name": "Deadpool: Back in Black",
+   "era": "alt",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "MINI",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2016",
+   "blurb": "The alien costume leaves Spider-Man in a church bell tower and crawls away to find a new host."
+  },
+  {
+   "id": "deadpool-killustrated",
+   "name": "Deadpool: Killustrated",
+   "era": "alt",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SOLO",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2013",
+   "blurb": "Sure that he and every hero are fictional, Deadpool decides the only way out is to kill everyone."
+  },
+  {
+   "id": "deadpool-samurai",
+   "name": "Deadpool: Samurai",
+   "era": "alt",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SOLO",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2020",
+   "blurb": "In Tokyo, a cab driver asks his costumed passenger what brings him to Japan."
+  },
+  {
+   "id": "deadpool-wade-wilsons-war",
+   "name": "Deadpool: Wade Wilson's War",
+   "era": "alt",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SOLO",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2010"
+  },
+  {
+   "id": "deathblow-wolverine",
+   "name": "Deathblow/Wolverine",
+   "era": "alt",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "MINI",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "1996"
+  },
+  {
+   "id": "demon-days-x-men",
+   "name": "Demon Days: X-Men",
+   "era": "alt",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "MINI",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2021"
+  },
+  {
+   "id": "exiles-point-of-no-return",
+   "name": "Exiles: Point of No Return",
+   "era": "alt",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SPIN-OFF",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2009"
+  },
+  {
+   "id": "exiles-test-of-time",
+   "name": "Exiles: Test of Time",
+   "era": "alt",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SPIN-OFF",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2018"
+  },
+  {
+   "id": "exiles-the-trial-of-the-exiles",
+   "name": "Exiles: The Trial of the Exiles",
+   "era": "alt",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SPIN-OFF",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2018"
+  },
+  {
+   "id": "exiles-days-of-then-and-now",
+   "name": "Exiles: Days of Then and Now",
+   "era": "alt",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "MINI",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2008",
+   "blurb": "Blink finds a world the Exiles failed to save while they chased Proteus."
+  },
+  {
+   "id": "fantomex-max",
+   "name": "Fantomex Max",
+   "era": "alt",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SOLO",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2013"
+  },
+  {
+   "id": "generation-x-gen13",
+   "name": "Generation X/Gen¹³",
+   "era": "alt",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "MINI",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "1998"
+  },
+  {
+   "id": "gen13-generation-x",
+   "name": "Gen¹³/Generation X",
+   "era": "alt",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "MINI",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "1997",
+   "blurb": "Trance and his Freaks abduct the being Vortex, and Emplate senses it and starts to hunt it."
+  },
+  {
+   "id": "godzilla-vs-avengers",
+   "name": "Godzilla vs. Avengers",
+   "era": "alt",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2025"
+  },
+  {
+   "id": "godzilla-vs-x-men",
+   "name": "Godzilla vs. X-Men",
+   "era": "alt",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "MINI",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2025"
+  },
+  {
+   "id": "heroes-reborn-magneto-and-the-mutant-force",
+   "name": "Heroes Reborn: Magneto & The Mutant Force",
+   "era": "alt",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "MINI",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2021"
+  },
+  {
+   "id": "heroes-reborn-weapon-x-and-final-flight",
+   "name": "Heroes Reborn: Weapon X & Final Flight",
+   "era": "alt",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "MINI",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2021"
+  },
+  {
+   "id": "jla-avengers",
+   "name": "JLA/Avengers",
+   "era": "alt",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2003",
+   "blurb": "The two universes start to merge: Hawkeye, now one of the JLA, vanishes in the first dimensional glitch."
+  },
+  {
+   "id": "jay-and-silent-bob-jays-of-future-past",
+   "name": "Jay & Silent Bob: Jays of Future Past",
+   "era": "alt",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2026"
+  },
+  {
+   "id": "lady-deadpool",
+   "name": "Lady Deadpool",
+   "era": "alt",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SOLO",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2010"
+  },
+  {
+   "id": "magnetic-men-featuring-magneto",
+   "name": "Magnetic Men Featuring Magneto",
+   "era": "alt",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "MINI",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "1997"
+  },
+  {
+   "id": "magneto-and-the-magnetic-men",
+   "name": "Magneto and the Magnetic Men",
+   "era": "alt",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "MINI",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "1996"
+  },
+  {
+   "id": "marvel-and-disney-what-if-donald-duck-became-wolverine",
+   "name": "Marvel & Disney: What If...? Donald Duck Became Wolverine",
+   "era": "alt",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SOLO",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2024",
+   "blurb": "In a future Duckburg ruled by Pete-Skull, only Donald-Wolverine can help, and he'd rather sleep."
+  },
+  {
+   "id": "marvel-megamorphs-wolverine",
+   "name": "Marvel MegaMorphs: Wolverine",
+   "era": "alt",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SOLO",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2005"
+  },
+  {
+   "id": "marvel-universe-vs-wolverine",
+   "name": "Marvel Universe Vs. Wolverine",
+   "era": "alt",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SOLO",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2011"
+  },
+  {
+   "id": "marvel-versus-dc",
+   "name": "Marvel Versus DC",
+   "era": "alt",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "1996",
+   "blurb": "Jubilee writes in her diary about the two universes now fighting for survival."
+  },
+  {
+   "id": "marvel-and-dc-present-featuring-the-uncanny-x-men-and-the-new-teen-titans",
+   "name": "Marvel and DC Present featuring The Uncanny X-Men and The New Teen Titans",
+   "era": "alt",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "MINI",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "1982",
+   "blurb": "Phoenix's image haunts the dreams of the X-Men and the Titans' Raven, while Robin finds Deathstroke working with one of Darkseid's Parademons."
+  },
+  {
+   "id": "marvelous-adventures-of-gus-beezer-x-men",
+   "name": "Marvelous Adventures of Gus Beezer: X-Men",
+   "era": "alt",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "MINI",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2003"
+  },
+  {
+   "id": "midnight-x-men",
+   "name": "Midnight X-Men",
+   "era": "alt",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "MINI",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2026"
+  },
+  {
+   "id": "mutant-x-annual",
+   "name": "Mutant X Annual",
+   "era": "alt",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SPIN-OFF",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "1999",
+   "blurb": "On the Goblin Queen's orders S.H.I.E.L.D. raids the Everglades, as the president brings back the Sentinels."
+  },
+  {
+   "id": "mutant-x",
+   "name": "Mutant X",
+   "era": "alt",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SPIN-OFF",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "1998",
+   "blurb": "Havok wakes in the body of another Alex Summers, in a parallel world where everything is different."
+  },
+  {
+   "id": "mythos",
+   "name": "Mythos",
+   "era": "alt",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "MINI",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2006",
+   "blurb": "Magneto kills the men who murdered a mutant girl, while Xavier sends his first students to the Danger Room."
+  },
+  {
+   "id": "new-exiles-annual",
+   "name": "New Exiles Annual",
+   "era": "alt",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SPIN-OFF",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2009"
+  },
+  {
+   "id": "new-exiles-0",
+   "name": "New Exiles #0",
+   "era": "alt",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SPIN-OFF",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2008"
+  },
+  {
+   "id": "new-exiles-new-life-new-gambit",
+   "name": "New Exiles: New Life, New Gambit",
+   "era": "alt",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SPIN-OFF",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2008"
+  },
+  {
+   "id": "new-exiles-soul-awakening",
+   "name": "New Exiles: Soul Awakening",
+   "era": "alt",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SPIN-OFF",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2008"
+  },
+  {
+   "id": "new-exiles-the-enemy-within",
+   "name": "New Exiles: The Enemy Within",
+   "era": "alt",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SPIN-OFF",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2008"
+  },
+  {
+   "id": "new-exiles-away-we-go",
+   "name": "New Exiles: Away We Go",
+   "era": "alt",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SPIN-OFF",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2009"
+  },
+  {
+   "id": "the-fall-of-nova-roma",
+   "name": "The Fall of Nova Roma",
+   "era": "alt",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "MINI",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2010"
+  },
+  {
+   "id": "night-man-gambit",
+   "name": "Night Man/Gambit",
+   "era": "alt",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "MINI",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "1996"
+  },
+  {
+   "id": "night-of-the-living-deadpool",
+   "name": "Night of the Living Deadpool",
+   "era": "alt",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SOLO",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2014",
+   "blurb": "Deadpool wakes from a food coma to find the streets empty and zombies outside."
+  },
+  {
+   "id": "not-brand-echh-the-complete-collection-alt",
+   "name": "Not Brand Echh: The Complete Collection",
+   "era": "alt",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "1967",
+   "blurb": "A parody of Thor's origin: hiking in Norway, Dr. Darn Bloke slams down a moth-eaten umbrella and it turns into a hammer."
+  },
+  {
+   "id": "old-man-logan-annual",
+   "name": "Old Man Logan Annual",
+   "era": "alt",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SOLO",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2018"
+  },
+  {
+   "id": "berserker",
+   "name": "Berserker",
+   "era": "alt",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SOLO",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2016"
+  },
+  {
+   "id": "bordertown",
+   "name": "Bordertown",
+   "era": "alt",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SOLO",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2016"
+  },
+  {
+   "id": "wolverine-old-man-logan-bordertown",
+   "name": "Wolverine: Old Man Logan: Bordertown",
+   "era": "alt",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SOLO",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2016"
+  },
+  {
+   "id": "the-last-ronin",
+   "name": "The Last Ronin",
+   "era": "alt",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SOLO",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2016"
+  },
+  {
+   "id": "monster-war",
+   "name": "Monster War",
+   "era": "alt",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SOLO",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2017"
+  },
+  {
+   "id": "return-to-the-wastelands",
+   "name": "Return to the Wastelands",
+   "era": "alt",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SOLO",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2017"
+  },
+  {
+   "id": "gone-real-bad",
+   "name": "Gone Real Bad",
+   "era": "alt",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SOLO",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2017"
+  },
+  {
+   "id": "past-lives",
+   "name": "Past Lives",
+   "era": "alt",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SOLO",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2017",
+   "blurb": "Sent into his own past in the Wastelands, Logan learns he can't change the big events and must watch his family die again."
+  },
+  {
+   "id": "days-of-anger",
+   "name": "Days of Anger",
+   "era": "alt",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SOLO",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2017"
+  },
+  {
+   "id": "scarlet-samurai",
+   "name": "Scarlet Samurai",
+   "era": "alt",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SOLO",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2018"
+  },
+  {
+   "id": "moon-over-madripoor",
+   "name": "Moon Over Madripoor",
+   "era": "alt",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SOLO",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2018"
+  },
+  {
+   "id": "moving-target",
+   "name": "Moving Target",
+   "era": "alt",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SOLO",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2018"
+  },
+  {
+   "id": "glob-loves-man-kills",
+   "name": "Glob Loves, Man Kills",
+   "era": "alt",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SOLO",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2018"
+  },
+  {
+   "id": "logan-the-hunted",
+   "name": "Logan the Hunted",
+   "era": "alt",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SOLO",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2018"
+  },
+  {
+   "id": "bullseye-returns",
+   "name": "Bullseye Returns",
+   "era": "alt",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SOLO",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2018"
+  },
+  {
+   "id": "northern-flight",
+   "name": "Northern Flight",
+   "era": "alt",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SOLO",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2018"
+  },
+  {
+   "id": "king-of-nothing",
+   "name": "King of Nothing",
+   "era": "alt",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SOLO",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2018"
+  },
+  {
+   "id": "phoenix-resurrection-genesis",
+   "name": "Phoenix Resurrection: Genesis",
+   "era": "alt",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "MINI",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "1995"
+  },
+  {
+   "id": "phoenix-the-untold-story",
+   "name": "Phoenix: The Untold Story",
+   "era": "alt",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "MINI",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "1984",
+   "blurb": "X-Men #137 with a different ending: aboard a Shi'ar cruiser, Lilandra must tell Xavier that Phoenix will answer for the D'Bari system."
+  },
+  {
+   "id": "power-pack-into-the-storm",
+   "name": "Power Pack: Into the Storm",
+   "era": "alt",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "MINI",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2024"
+  },
+  {
+   "id": "predator-vs-wolverine",
+   "name": "Predator vs. Wolverine",
+   "era": "alt",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "MINI",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2023"
+  },
+  {
+   "id": "prelude-to-deadpool-corps",
+   "name": "Prelude to Deadpool Corps",
+   "era": "alt",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "MINI",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2010"
+  },
+  {
+   "id": "professor-xavier-and-the-x-men",
+   "name": "Professor Xavier and the X-Men",
+   "era": "alt",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SPIN-OFF",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "1995"
+  },
+  {
+   "id": "return-of-the-living-deadpool",
+   "name": "Return of the Living Deadpool",
+   "era": "alt",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SOLO",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2015"
+  },
+  {
+   "id": "sai-dimensional-rivals",
+   "name": "Sai: Dimensional Rivals",
+   "era": "alt",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SOLO",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2026"
+  },
+  {
+   "id": "spider-man-fire-star-and-iceman-at-the-dallas-ballet-nutcracker",
+   "name": "Spider-Man, Fire-Star and Iceman at The Dallas Ballet Nutcracker",
+   "era": "alt",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "MINI",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "1983",
+   "blurb": "Spider-Man, Firestar and Iceman foil Daddy Longlegs' plot to steal the Dallas Ballet's props and costumes, then stay to watch The Nutcracker."
+  },
+  {
+   "id": "star-trek-x-men",
+   "name": "Star Trek/X-Men",
+   "era": "alt",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "MINI",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "1996"
+  },
+  {
+   "id": "star-trek-x-men-2nd-contact",
+   "name": "Star Trek/X-Men: 2nd Contact",
+   "era": "alt",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "MINI",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "1998"
+  },
+  {
+   "id": "team-x-2000",
+   "name": "Team X 2000",
+   "era": "alt",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "MINI",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "1999",
+   "blurb": "Bishop and Deathbird are sent to a future where Team X fights to free Earth from Alanna, daughter of Lilandra and Xavier."
+  },
+  {
+   "id": "the-muppets-take-the-marvel-universe",
+   "name": "The Muppets Take the Marvel Universe",
+   "era": "alt",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2026",
+   "blurb": "After Mojo kidnaps one of the Muppets' own, they come to Earth-616 for help."
+  },
+  {
+   "id": "timestorm-2009-2099",
+   "name": "Timestorm 2009/2099",
+   "era": "alt",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "MINI",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2009",
+   "blurb": "Jake Gallows travels back to present-day Manhattan to kill its heroes, guided by a voice he believes is Thor's."
+  },
+  {
+   "id": "timestorm-2009-2099-x-men-one-shot",
+   "name": "Timestorm 2009/2099: X-Men One-Shot",
+   "era": "alt",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SOLO",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2009",
+   "blurb": "Logan meets his future self and his X-Men as they try to stop the Hulks' advance on Baltimore."
+  },
+  {
+   "id": "ultraverse-exiles",
+   "name": "Ultraverse Exiles",
+   "era": "alt",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "MINI",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "1993"
+  },
+  {
+   "id": "uncanny-x-men-days-of-future-fun",
+   "name": "Uncanny X-Men: Days of Future Fun",
+   "era": "alt",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "MINI",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2025"
+  },
+  {
+   "id": "uncanny-x-men-first-class-giant-size-special",
+   "name": "Uncanny X-Men: First Class Giant-Size Special",
+   "era": "alt",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SPIN-OFF",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2009"
+  },
+  {
+   "id": "uncanny-x-men-first-class-hated-and-feared",
+   "name": "Uncanny X-Men: First Class - Hated and Feared",
+   "era": "alt",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SPIN-OFF",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2009",
+   "blurb": "Banshee follows what seems to be his late wife Maeve's ghost to Belfast."
+  },
+  {
+   "id": "uncanny-x-men-first-class-knights-of-hykon",
+   "name": "Uncanny X-Men: First Class - Knights of Hykon",
+   "era": "alt",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SPIN-OFF",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2010"
+  },
+  {
+   "id": "unlimited-access",
+   "name": "Unlimited Access",
+   "era": "alt",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "1998",
+   "blurb": "Darkseid and Magneto team up to conquer Marvel's Earth, and the JLA, the Avengers, the X-Men and Young Justice join forces against them."
+  },
+  {
+   "id": "wastelanders-wolverine",
+   "name": "Wastelanders: Wolverine",
+   "era": "alt",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SOLO",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2022"
+  },
+  {
+   "id": "weapon-x-noir",
+   "name": "Weapon X Noir",
+   "era": "alt",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "MINI",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2010"
+  },
+  {
+   "id": "weapon-x-days-of-future-now",
+   "name": "Weapon X: Days of Future Now",
+   "era": "alt",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "MINI",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2005",
+   "blurb": "Colcord holds the X-Men hostage to force Wolverine's surrender, then kills them, and the Sentinels turn on every mutant."
+  },
+  {
+   "id": "weapon-x-first-class",
+   "name": "Weapon X: First Class",
+   "era": "alt",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SOLO",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2009",
+   "blurb": "Wolverine and Xavier go into his mind on the astral plane to search for his past."
+  },
+  {
+   "id": "what-if-magneto-had-formed-the-x-men-with-professor-x",
+   "name": "What If Magneto Had Formed the X-Men With Professor X?",
+   "era": "alt",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "MINI",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2005"
+  },
+  {
+   "id": "what-if-galactus-galactus-transformed-gambit",
+   "name": "What If...? Galactus: Galactus Transformed Gambit?",
+   "era": "alt",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SOLO",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2025"
+  },
+  {
+   "id": "what-if-galactus-galactus-transformed-rogue",
+   "name": "What If...? Galactus: Galactus Transformed Rogue?",
+   "era": "alt",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SOLO",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2025"
+  },
+  {
+   "id": "what-if-uncanny-x-men",
+   "name": "What If...? Uncanny X-Men",
+   "era": "alt",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "MINI",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2026"
+  },
+  {
+   "id": "what-if-1",
+   "name": "What If...? #-1",
+   "era": "alt",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "1997",
+   "blurb": "Trevor Fitzroy travels back to talk Professor Xavier out of founding the X-Men."
+  },
+  {
+   "id": "what-if-3-4",
+   "name": "What If...? #3–4",
+   "era": "alt",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "1989",
+   "blurb": "In a world that turns on the alien costume saga, Black Cat urges an ever more tired Peter Parker to get himself looked at."
+  },
+  {
+   "id": "what-if-6-7",
+   "name": "What If...? #6–7",
+   "era": "alt",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "1989",
+   "blurb": "Loaned to S.H.I.E.L.D. after fighting the Hulk and the Wendigo, Wolverine hunts Hydra's stolen Life Model Decoys and goes berserk."
+  },
+  {
+   "id": "what-if-9",
+   "name": "What If...? #9",
+   "era": "alt",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "1990",
+   "blurb": "Both X-Men teams die on Krakoa; a grieving Xavier blames himself as Beast fetches Moira MacTaggert to help."
+  },
+  {
+   "id": "what-if-12-13",
+   "name": "What If...? #12–13",
+   "era": "alt",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "1990",
+   "blurb": "Loki lets the X-Men and New Mutants vote on staying in Asgard, then sends the losers home and keeps the rest."
+  },
+  {
+   "id": "what-if-16",
+   "name": "What If...? #16",
+   "era": "alt",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "1990",
+   "blurb": "Thrown into the Hyborian Age, Wolverine meets Red Sonja and fights Conan before the two team up against a demon."
+  },
+  {
+   "id": "what-if-20-21",
+   "name": "What If...? #20–21",
+   "era": "alt",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "1990",
+   "blurb": "Peter Parker leaves his bride at the altar, goes to work for Silver Sable and takes up again with the Black Cat."
+  },
+  {
+   "id": "what-if-23",
+   "name": "What If...? #23",
+   "era": "alt",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "1991",
+   "blurb": "Jean Grey helps Polaris hurl Krakoa into space, so the X-Men are never captured and no new team is needed."
+  },
+  {
+   "id": "what-if-25-27",
+   "name": "What If...? #25–27",
+   "era": "alt",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "1991",
+   "blurb": "Everything goes wrong: nearly every hero and villain is dead or a slave of Set, and a few survivors make a last stand."
+  },
+  {
+   "id": "what-if-29-33",
+   "name": "What If...? #29–33",
+   "era": "alt",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "1991",
+   "blurb": "Thawed from the ice, Captain America finds an impostor in the White House and forms the Avengers with Namor and S.H.I.E.L.D.'s agents."
+  },
+  {
+   "id": "timequake",
+   "name": "Timequake",
+   "era": "alt",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "1992",
+   "blurb": "Uatu tells how the Time-Keepers made Immortus keeper of the time stream, charged with pruning alternate realities."
+  },
+  {
+   "id": "what-if-40-43",
+   "name": "What If...? #40–43",
+   "era": "alt",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "1992",
+   "blurb": "Reed Richards' rocket crashes and kills its crew, so the Fantastic Four never form and Doctor Doom becomes an ally of the West."
+  },
+  {
+   "id": "what-if-46-47",
+   "name": "What If...? #46–47",
+   "era": "alt",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "1993",
+   "blurb": "Back on Earth, Xavier clashes with Cable over what his teams have become, and Cable later kills him, Jean and Scott."
+  },
+  {
+   "id": "what-if-50",
+   "name": "What If...? #50",
+   "era": "alt",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "1993",
+   "blurb": "With Wolverine killed by the Hulk, the X-Men face the Adversary without him and four of them die."
+  },
+  {
+   "id": "what-if-53",
+   "name": "What If...? #53",
+   "era": "alt",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "1993"
+  },
+  {
+   "id": "what-if-55-56",
+   "name": "What If...? #55–56",
+   "era": "alt",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "1993"
+  },
+  {
+   "id": "what-if-58-62",
+   "name": "What If...? #58–62",
+   "era": "alt",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "1994",
+   "blurb": "Set on Spider-Man by the Jackal, the Punisher learns how to get past his spider-sense and tries again."
+  },
+  {
+   "id": "what-if-65",
+   "name": "What If...? #65",
+   "era": "alt",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "1994",
+   "blurb": "Archangel stays the Angel of Death, cuts down X-Factor and joins N'Astirh to open Inferno's door."
+  },
+  {
+   "id": "what-if-72",
+   "name": "What If...? #72",
+   "era": "alt",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "1995",
+   "blurb": "Peter Parker kills the burglar who shot his uncle, and the city soon learns what he has done."
+  },
+  {
+   "id": "what-if-74-79",
+   "name": "What If...? #74–79",
+   "era": "alt",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "1995",
+   "blurb": "Mister Sinister's last test sets his X-Men against Xavier's, and Jean Grey starts to win Cyclops over."
+  },
+  {
+   "id": "what-if-81-82",
+   "name": "What If...? #81–82",
+   "era": "alt",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "1996",
+   "blurb": "In the Age of Apocalypse, the heroes defeat Apocalypse only to face Galactus."
+  },
+  {
+   "id": "what-if-85",
+   "name": "What If...? #85",
+   "era": "alt",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "1996",
+   "blurb": "A decade after Magneto founds Avalon, its Acolytes split into two warring camps."
+  },
+  {
+   "id": "what-if-87-88",
+   "name": "What If...? #87–88",
+   "era": "alt",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "1996",
+   "blurb": "Spider-Man's powers turn him into a monster, and his son Ben has inherited them."
+  },
+  {
+   "id": "what-if-90",
+   "name": "What If...? #90",
+   "era": "alt",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "1996"
+  },
+  {
+   "id": "what-if-93-94",
+   "name": "What If...? #93–94",
+   "era": "alt",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "1997",
+   "blurb": "The Juggernaut stands amid the remains of the Avengers in a world where nearly everyone is dead."
+  },
+  {
+   "id": "what-if-99-101",
+   "name": "What If...? #99–101",
+   "era": "alt",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "1997"
+  },
+  {
+   "id": "what-if-106",
+   "name": "What If...? #106",
+   "era": "alt",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "1998",
+   "blurb": "Gambit's part in the Mutant Massacre comes out, and the X-Men split over him, Archangel most of all."
+  },
+  {
+   "id": "what-if-108",
+   "name": "What If...? #108",
+   "era": "alt",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "1998"
+  },
+  {
+   "id": "what-if-110",
+   "name": "What If...? #110",
+   "era": "alt",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "1998"
+  },
+  {
+   "id": "what-if-x-men",
+   "name": "What If...? X-Men",
+   "era": "alt",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "MINI",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2026"
+  },
+  {
+   "id": "what-if-wolverine",
+   "name": "What If: Wolverine",
+   "era": "alt",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SOLO",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2006"
+  },
+  {
+   "id": "what-if-200",
+   "name": "What If? 200",
+   "era": "alt",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2011",
+   "blurb": "Ares tries to kill Norman Osborn before the Siege of Asgard; the Sentry kills him, then the Avengers."
+  },
+  {
+   "id": "what-if-astonishing-x-men",
+   "name": "What If? Astonishing X-Men",
+   "era": "alt",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "MINI",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2010"
+  },
+  {
+   "id": "what-if-infinity-x-men",
+   "name": "What If? Infinity - X-Men",
+   "era": "alt",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "MINI",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2015"
+  },
+  {
+   "id": "what-if-magik",
+   "name": "What If? Magik",
+   "era": "alt",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SOLO",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2018"
+  },
+  {
+   "id": "what-if-spider-man-vs-wolverine",
+   "name": "What If? Spider-Man Vs. Wolverine",
+   "era": "alt",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "MINI",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2008",
+   "blurb": "Spider-Man and Wolverine stay in Europe to protect Charlemagne's sister Alex, and join Nebo against terrorists."
+  },
+  {
+   "id": "what-if-classic-the-complete-collection-vol-1",
+   "name": "What If? Classic: The Complete Collection Vol. 1",
+   "era": "alt",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "1977",
+   "blurb": "Uatu shows a world where Spider-Man, short of money, joins the Fantastic Four."
+  },
+  {
+   "id": "what-if-classic-the-complete-collection-vol-2",
+   "name": "What If? Classic: The Complete Collection Vol. 2",
+   "era": "alt",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "1979",
+   "blurb": "Uatu tells of four realities where Nova's power went to someone else."
+  },
+  {
+   "id": "what-if-classic-the-complete-collection-vol-3",
+   "name": "What If? Classic: The Complete Collection Vol. 3",
+   "era": "alt",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "1980",
+   "blurb": "Spider-Man leaps from the Brooklyn Bridge to save Gwen Stacy, then tells her who he is and proposes."
+  },
+  {
+   "id": "what-if-classic-the-complete-collection-vol-4",
+   "name": "What If? Classic: The Complete Collection Vol. 4",
+   "era": "alt",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "1983",
+   "blurb": "The Thing storms off alone and goes on mutating from Virus X while Giant-Man and Captain America raid M.O.D.O.K.'s base for the antidote."
+  },
+  {
+   "id": "enemy-of-the-state-alt",
+   "name": "Enemy of the State",
+   "era": "alt",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "MINI",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2007"
+  },
+  {
+   "id": "what-if-wolverine-father",
+   "name": "What If? Wolverine: Father",
+   "era": "alt",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SOLO",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2011",
+   "blurb": "Wolverine kills the Winter Soldier, who has killed Itsu, and saves their newborn son John."
+  },
+  {
+   "id": "what-if-x-men-rise-and-fall-of-the-shiar-empire",
+   "name": "What If? X-Men - Rise and Fall of the Shi'ar Empire",
+   "era": "alt",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "MINI",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2008"
+  },
+  {
+   "id": "what-if-x-men-age-of-apocalypse",
+   "name": "What If? X-Men Age of Apocalypse",
+   "era": "alt",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "MINI",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2007",
+   "blurb": "With Magneto and Xavier both dead, Nate Grey kills Apocalypse and takes his armour."
+  },
+  {
+   "id": "what-if-x-men-deadly-genesis",
+   "name": "What If? X-Men Deadly Genesis",
+   "era": "alt",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SOLO",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2007",
+   "blurb": "Vulcan watches a television show about his life, from the X-Men's fight with the Brotherhood to his escape from the Shi'ar."
+  },
+  {
+   "id": "what-if-x-men-alt",
+   "name": "What If? X-Men",
+   "era": "alt",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "MINI",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2018"
+  },
+  {
+   "id": "what-the-1-5",
+   "name": "What The--?! #1–5",
+   "era": "alt",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "1988",
+   "blurb": "The Pulverizer, a send-up of the Punisher, turns his arsenal on the city's crooks."
+  },
+  {
+   "id": "what-the-7",
+   "name": "What The--?! #7",
+   "era": "alt",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "1990"
+  },
+  {
+   "id": "what-the-9-11",
+   "name": "What The--?! #9–11",
+   "era": "alt",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "1990"
+  },
+  {
+   "id": "what-the-13",
+   "name": "What The--?! #13",
+   "era": "alt",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "1991"
+  },
+  {
+   "id": "what-the-15",
+   "name": "What The--?! #15",
+   "era": "alt",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "1991"
+  },
+  {
+   "id": "what-the-20-22",
+   "name": "What The--?! #20–22",
+   "era": "alt",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "1992"
+  },
+  {
+   "id": "what-the-25-26",
+   "name": "What The--?! #25–26",
+   "era": "alt",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "EVENT",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "1993"
+  },
+  {
+   "id": "wildc-a-t-s-x-men-the-dark-age",
+   "name": "WildC.A.T.s/X-Men: The Dark Age",
+   "era": "alt",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "MINI",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "1998"
+  },
+  {
+   "id": "wildc-a-t-s-x-men-the-golden-age",
+   "name": "WildC.A.T.s/X-Men: The Golden Age",
+   "era": "alt",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "MINI",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "1997"
+  },
+  {
+   "id": "wildc-a-t-s-x-men-the-modern-age",
+   "name": "WildC.A.T.s/X-Men: The Modern Age",
+   "era": "alt",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "MINI",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "1997"
+  },
+  {
+   "id": "wildc-a-t-s-x-men-the-silver-age",
+   "name": "WildC.A.T.s/X-Men: The Silver Age",
+   "era": "alt",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "MINI",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "1997"
+  },
+  {
+   "id": "witchblade-wolverine",
+   "name": "Witchblade/Wolverine",
+   "era": "alt",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "MINI",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2004",
+   "blurb": "Sara Pezzini wakes up married to Wolverine in Las Vegas, then finds a briefcase full of money in their limo."
+  },
+  {
+   "id": "permanent-rage",
+   "name": "Permanent Rage",
+   "era": "alt",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SOLO",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2012",
+   "blurb": "The only survivor of a plane crash off Japan, a man called John Grant can't remember who he is."
+  },
+  {
+   "id": "the-protector",
+   "name": "The Protector",
+   "era": "alt",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SOLO",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2013",
+   "blurb": "Settled in Los Angeles as Jake Douglas, Logan is hired by a mysterious model named Candy."
+  },
+  {
+   "id": "long-road",
+   "name": "Long Road",
+   "era": "alt",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SOLO",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2013",
+   "blurb": "A note sends Logan riding across the California desert toward Las Vegas."
+  },
+  {
+   "id": "extreme-logan",
+   "name": "Extreme Logan",
+   "era": "alt",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SOLO",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2013",
+   "blurb": "Cage fighting in Las Vegas, Logan falls under the hypnotic control of Mother Night."
+  },
+  {
+   "id": "wolverine-noir",
+   "name": "Wolverine Noir",
+   "era": "alt",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SOLO",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2009",
+   "blurb": "In the Bowery in 1937, Jim Logan Howlett runs a detective agency with his brother Dog."
+  },
+  {
+   "id": "wolverine-and-power-pack-the-wild-pack",
+   "name": "Wolverine and Power Pack: The Wild Pack",
+   "era": "alt",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "MINI",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2009",
+   "blurb": "Power Pack turns on Wolverine at Sauron's command during a fight in a museum."
+  },
+  {
+   "id": "wolverine-witchblade",
+   "name": "Wolverine/Witchblade",
+   "era": "alt",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "MINI",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "1997"
+  },
+  {
+   "id": "wolverine-days-of-future-past",
+   "name": "Wolverine: Days of Future Past",
+   "era": "alt",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SOLO",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "1997"
+  },
+  {
+   "id": "wolverine-first-class-the-rookie",
+   "name": "Wolverine: First Class - The Rookie",
+   "era": "alt",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "MINI",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2008",
+   "blurb": "Before Kitty Pryde's first class at Xavier's school, a volleyball game ends on Wolverine's claws."
+  },
+  {
+   "id": "the-last-knights-of-wundagore",
+   "name": "The Last Knights of Wundagore",
+   "era": "alt",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "MINI",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2008",
+   "blurb": "A New Men storyteller tells how the High Evolutionary made their kind and how Man-Beast rose."
+  },
+  {
+   "id": "wolverine-first-class-to-russia-with-love",
+   "name": "Wolverine: First Class - To Russia, With Love",
+   "era": "alt",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "MINI",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2008",
+   "blurb": "Wolverine takes Kitty and the Blackbird north to Canada, telling of a mission from his Alpha Flight days."
+  },
+  {
+   "id": "zone-of-alienation",
+   "name": "Zone of Alienation",
+   "era": "alt",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "MINI",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2008",
+   "blurb": "Wolverine frees caged animals from men in hazmat suits and tastes radiation in the air."
+  },
+  {
+   "id": "wolverine-first-class-wolverine-by-night",
+   "name": "Wolverine: First Class - Wolverine-By-Night",
+   "era": "alt",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "MINI",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2009",
+   "blurb": "In Madripoor, Wolverine asks Shang-Chi to teach him to beat a foe who has haunted him for years."
+  },
+  {
+   "id": "the-pack",
+   "name": "The Pack",
+   "era": "alt",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "MINI",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2009",
+   "blurb": "Wolverine leaves Kitty in the Illinois woods with a map and a compass to find her family's cabin."
+  },
+  {
+   "id": "wolverine-first-class-ninjas-gods-and-divas",
+   "name": "Wolverine: First Class - Ninjas, Gods and Divas",
+   "era": "alt",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "MINI",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2009",
+   "blurb": "At a Japanese museum, Kitty and her friend Sarah run into Matt Murdock as Hand ninjas creep through the vents."
+  },
+  {
+   "id": "wolverine-first-class-class-actions",
+   "name": "Wolverine: First Class - Class Actions",
+   "era": "alt",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "MINI",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2009",
+   "blurb": "Kitty watches candidate Benjamin Wong speak while Wolverine, dressed as Patch, recalls knowing him in Madripoor."
+  },
+  {
+   "id": "discreet-invasion",
+   "name": "Discreet Invasion",
+   "era": "alt",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "MINI",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2009"
+  },
+  {
+   "id": "wolverine-revenge",
+   "name": "Wolverine: Revenge",
+   "era": "alt",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SOLO",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2024"
+  },
+  {
+   "id": "wolverine-season-one",
+   "name": "Wolverine: Season One",
+   "era": "alt",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SOLO",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2013"
+  },
+  {
+   "id": "wolverine-the-end",
+   "name": "Wolverine: The End",
+   "era": "alt",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SOLO",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2004",
+   "blurb": "On a snowy night in Canada, a barkeeper drives boxes out to the old recluse by River Road."
+  },
+  {
+   "id": "x-babies-reborn",
+   "name": "X-Babies Reborn",
+   "era": "alt",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "MINI",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2000",
+   "blurb": "A training session in the Danger Playpen turns deadly for the X-Babies when Shadowkitty phases into the controls."
+  },
+  {
+   "id": "x-babies",
+   "name": "X-Babies",
+   "era": "alt",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "MINI",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2009"
+  },
+  {
+   "id": "x-babies-murderama",
+   "name": "X-Babies: Murderama",
+   "era": "alt",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "MINI",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "1998",
+   "blurb": "On Mojoworld the X-Babies save villagers from the Brotherhood of Mutant Bullies, and Mojo wants the footage."
+  },
+  {
+   "id": "x-campus",
+   "name": "X-Campus",
+   "era": "alt",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "MINI",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2010",
+   "blurb": "Rogue won't talk at the sheriff's office after her kiss puts her boyfriend in a coma, until someone comes offering help."
+  },
+  {
+   "id": "x-factor-forever",
+   "name": "X-Factor Forever",
+   "era": "alt",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "MINI",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2010"
+  },
+  {
+   "id": "x-men-92-1-5",
+   "name": "X-Men '92 #1–5",
+   "era": "alt",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SPIN-OFF",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2016"
+  },
+  {
+   "id": "lilapalooza",
+   "name": "Lilapalooza",
+   "era": "alt",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SPIN-OFF",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2016"
+  },
+  {
+   "id": "x-men-92-house-of-xcii",
+   "name": "X-Men '92: House of XCII",
+   "era": "alt",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "MINI",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2022",
+   "blurb": "The X-Men's raid on the Master Mold satellite goes wrong, and several of them die."
+  },
+  {
+   "id": "x-men-2099-special",
+   "name": "X-Men 2099 Special",
+   "era": "alt",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SPIN-OFF",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "1995",
+   "blurb": "Dreams of death lead Shakti to a town where a broken Sentinel has taught generations to kill their mutant children."
+  },
+  {
+   "id": "x-men-2099-1-25",
+   "name": "X-Men 2099 #1–25",
+   "era": "alt",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SPIN-OFF",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "1993",
+   "blurb": "In 2099, drifters in the Las Vegas desert take in Timothy Fitzgerald and tell him of the healer they follow, the Desert Ghost."
+  },
+  {
+   "id": "city-of-the-dead",
+   "name": "City of the Dead",
+   "era": "alt",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SPIN-OFF",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "1995"
+  },
+  {
+   "id": "x-men-2099-30-35",
+   "name": "X-Men 2099 #30–35",
+   "era": "alt",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SPIN-OFF",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "1996"
+  },
+  {
+   "id": "x-men-2099-oasis",
+   "name": "X-Men 2099: Oasis",
+   "era": "alt",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SPIN-OFF",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "1996"
+  },
+  {
+   "id": "x-men-fairy-tales",
+   "name": "X-Men Fairy Tales",
+   "era": "alt",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "MINI",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2006"
+  },
+  {
+   "id": "x-men-first-class-special",
+   "name": "X-Men First Class Special",
+   "era": "alt",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "MINI",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2007",
+   "blurb": "Beast and Iceman look into strange happenings at a museum of oddities."
+  },
+  {
+   "id": "x-men-first-class",
+   "name": "X-Men First Class",
+   "era": "alt",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "MINI",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2006",
+   "blurb": "In a letter home, Iceman tells of an early case: strange voices in Beast's head."
+  },
+  {
+   "id": "x-men-first-class-1",
+   "name": "X-Men First Class #1",
+   "era": "alt",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SPIN-OFF",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2007"
+  },
+  {
+   "id": "island-x",
+   "name": "Island X",
+   "era": "alt",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SPIN-OFF",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2007"
+  },
+  {
+   "id": "x-men-first-class-4-5",
+   "name": "X-Men First Class #4–5",
+   "era": "alt",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SPIN-OFF",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2007"
+  },
+  {
+   "id": "the-catalyst",
+   "name": "The Catalyst",
+   "era": "alt",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SPIN-OFF",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2008"
+  },
+  {
+   "id": "x-men-first-class-8-12",
+   "name": "X-Men First Class #8–12",
+   "era": "alt",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SPIN-OFF",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2008"
+  },
+  {
+   "id": "rise-robot-rise",
+   "name": "Rise, Robot, Rise",
+   "era": "alt",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SPIN-OFF",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2008",
+   "blurb": "With Machine Man, the team learns more about the Lava Men, and Machine Man about himself."
+  },
+  {
+   "id": "x-men-first-class-15-16",
+   "name": "X-Men First Class #15–16",
+   "era": "alt",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SPIN-OFF",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2008",
+   "blurb": "Scolded by their teams, the Human Torch and Iceman go on patrol together and stop two armoured truck robbers."
+  },
+  {
+   "id": "x-men-first-class-the-high-hand",
+   "name": "X-Men First Class: The High Hand",
+   "era": "alt",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "MINI",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2011"
+  },
+  {
+   "id": "x-men-forever-2",
+   "name": "X-Men Forever 2",
+   "era": "alt",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SPIN-OFF",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2010",
+   "blurb": "Kitty Pryde has the X-Men plant capsules of Shi'ar technology and Lila Cheney's Tesseract, as Rogue keeps tripping over her new tail."
+  },
+  {
+   "id": "x-men-forever-annual",
+   "name": "X-Men Forever Annual",
+   "era": "alt",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SPIN-OFF",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2010"
+  },
+  {
+   "id": "x-men-forever-giant-size",
+   "name": "X-Men Forever Giant-Size",
+   "era": "alt",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SPIN-OFF",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2010"
+  },
+  {
+   "id": "x-men-forever",
+   "name": "X-Men Forever",
+   "era": "alt",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SPIN-OFF",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2001",
+   "blurb": "Shadowcat, Nightcrawler and Gambit play baseball in the Danger Room until Cyclops steps in."
+  },
+  {
+   "id": "x-men-forever-alpha",
+   "name": "X-Men Forever: Alpha",
+   "era": "alt",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SPIN-OFF",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2009"
+  },
+  {
+   "id": "x-men-noir",
+   "name": "X-Men Noir",
+   "era": "alt",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "MINI",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2009",
+   "blurb": "Magnus confronts Anne-Marie Rankin on the police station's roof as the Angel's case comes to a head."
+  },
+  {
+   "id": "mark-of-cain",
+   "name": "Mark of Cain",
+   "era": "alt",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "MINI",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2010",
+   "blurb": "Lawmakers move to close the Genosha Bay prison, and Senator Robert Kelly defends it."
+  },
+  {
+   "id": "x-men-origins-nightcrawler",
+   "name": "X-Men Origins: Nightcrawler",
+   "era": "alt",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SOLO",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2010",
+   "blurb": "Years ago, a drugged Kurt Wagner is made to perform on the trapeze in a travelling circus."
+  },
+  {
+   "id": "x-men-and-power-pack-the-power-of-x",
+   "name": "X-Men and Power Pack: The Power of X",
+   "era": "alt",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "MINI",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2005",
+   "blurb": "Jack Power, dressed as Wolverine, ambushes his princess-costumed sister Katie in the woods."
+  },
+  {
+   "id": "x-men-elsewhen",
+   "name": "X-Men: Elsewhen",
+   "era": "alt",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "MINI",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2026"
+  },
+  {
+   "id": "x-men-first-class-finals",
+   "name": "X-Men: First Class Finals",
+   "era": "alt",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "MINI",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2009"
+  },
+  {
+   "id": "x-men-first-class-giant-size-special",
+   "name": "X-Men: First Class Giant-Size Special",
+   "era": "alt",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "MINI",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2008"
+  },
+  {
+   "id": "x-men-grand-design-second-genesis",
+   "name": "X-Men: Grand Design - Second Genesis",
+   "era": "alt",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "MINI",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2018"
+  },
+  {
+   "id": "x-men-grand-design-x-tinction",
+   "name": "X-Men: Grand Design - X-Tinction",
+   "era": "alt",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "MINI",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2019"
+  },
+  {
+   "id": "x-men-grand-design",
+   "name": "X-Men: Grand Design",
+   "era": "alt",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "MINI",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2018"
+  },
+  {
+   "id": "x-men-millennial-visions",
+   "name": "X-Men: Millennial Visions",
+   "era": "alt",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "MINI",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2000",
+   "blurb": "In a future where Xavier's dream has come true, Jean and Scott run a new police force and a brain-injured Wolverine turns terrorist."
+  },
+  {
+   "id": "x-men-season-one",
+   "name": "X-Men: Season One",
+   "era": "alt",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "MINI",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2012",
+   "blurb": "The X-Men's first year: Xavier's five recruits are powerful, and they are teenagers."
+  },
+  {
+   "id": "x-men-the-end",
+   "name": "X-Men: The End",
+   "era": "alt",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "MINI",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2004",
+   "blurb": "X-Force makes its last stand as an old foe joins the attack."
+  },
+  {
+   "id": "x-men-the-ravages-of-apocalypse",
+   "name": "X-Men: The Ravages of Apocalypse",
+   "era": "alt",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "MINI",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "1997"
+  },
+  {
+   "id": "x-men-worst-x-man-ever",
+   "name": "X-Men: Worst X-Man Ever",
+   "era": "alt",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SOLO",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2016"
+  },
+  {
+   "id": "x-nation-2099",
+   "name": "X-Nation 2099",
+   "era": "alt",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SPIN-OFF",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "1996",
+   "blurb": "Cerebra and the kids run the runaway centre as the search for the Messiah goes on and Herod sends Falconer after X-Nation."
+  },
+  {
+   "id": "x-patrol",
+   "name": "X-Patrol",
+   "era": "alt",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "MINI",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "1996"
+  },
+  {
+   "id": "you-are-deadpool",
+   "name": "You Are Deadpool",
+   "era": "alt",
+   "strands": [
+    "X-Men"
+   ],
+   "type": "SOLO",
+   "mo": "O",
+   "tier": "Everything",
+   "year": "2018",
+   "blurb": "A comic you play: Deadpool walks the reader through choosing panels."
   },
   {
    "id": "secret-wars-1984-tie-ins",
