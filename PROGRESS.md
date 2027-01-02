@@ -34,7 +34,46 @@ approved plan and John's answers are Research-Repo `sessions/2026-12-16-x-men-1/
     take a letter after the year) and #37 (the event masters after stage 8) on 29 Dec. T-X14's five files and every
     event file equal this repo's `main` byte for byte (checked 29 Dec).
 
-## Where it stands (1 Jan 2027): stage 13, Shadows of Tomorrow, built as v13
+## Where it stands (2 Jan 2027): stage 14, the ALT era, built as v14
+
+Stage 14 adds the ALT era's books (the plan's 795: Age of Apocalypse, Exiles, What If...?, X-Men 2099, Mutant X, X-Men
+Forever, the First Class books, the Noir and MAX lines, other publishers' crossovers), on defaults asked together at the
+end (John, 20 Dec). The research is Research-Repo `sessions/2026-12-16-x-men-1` ("Stage 14").
+- **The era's issues:** 771 new ALT rows, the plan's 795 less the 21 stages 6-8 built at their dates (the Age of
+  Apocalypse returns of 2005 and 2012, rule 3), the two moved to their dates and Spider-Man, Fire-Star and Iceman (1983),
+  a giveaway with only a year on Marvel Database and GCD (Q19). X-Men of Apocalypse Alpha #1 (Age of Revelation) and
+  Omega #1 (Shadows of Tomorrow) read at their dates with #1-4 (default S14-D1). Every ALT-era row is flagged ALT.
+- **Dates:** GCD places 740 of the 771 (37 volumes found by hand, from any publisher); 6 volumes aren't on GCD and take
+  Marvel Database's dates. What The--?! #25-26 take GCD's cover month (S4-D5, first used here). X-Men: Worst X-Man Ever
+  #1-5 take GCD's cover months, April to August 2016 (default S14-D2, as John's 30 Dec cover fixes): Marvel Database
+  reads March for #1-4, and on it the gate failed ("#2 after #3").
+- **All New Exiles #∞:** the number rule can't spell ∞; the row has no number, its id ends `-infinity`.
+- **Blurbs:** 104 of the 242 new arcs (the rest have no story synopsis on Marvel Database).
+- **T-X17 (template PR ASIMKARD/Pull-List-template#43, not merged yet):** verify.py called What The--?! (1988) and Power
+  Pack (1984) "blocked, not interleaved": #1-4 came out August to November 1988, Power Pack #42-44 (Inferno chapters)
+  December 1988 to March 1989, no month shared. The gate now lists a "blocked" pair whose sides share no cover month in
+  the window as a warning; one that shares a month still fails. Its three files (`tools/verify_gate.py`,
+  `test/suites/23-verify-gate.test.js`, `BUILD-NOTES.md`) are copied here byte for byte from its branch (`d103194`).
+- **The event masters (template PR ASIMKARD/Pull-List-template#44):** `age-of-apocalypse` and `secret-wars-2015` change
+  in `seq` only.
+- **The build** (`258c794ab750`, v14): 10,102 rows (10,000 checkable), 12 eras, 47 events, 2,232 creators. 773 added, none
+  removed; 69 rows change `seq` only, and 6 a credit (Ethan Van Sciver's spelling follows most rows: capital V).
+- **Gates:** `--check` fresh; harness 2229, 0 failed (+2, T-X17); verify gate passed, 0 failures, 33 warnings;
+  layout suite 753, 0 failed (48 minutes); upgrade proof from v1 in Chromium, 53 checks, 0 failed
+  (Research-Repo `proofs/upgrade-v1-stage14.json`).
+- **Reports** (Research-Repo): `change-report-stage14.md`, `crosscheck-stage14.md` (CBRO; 5 pairs read the other way,
+  each at its date, since the template refuses a place on an ALT row), `extras-stage14.md`, `stage14-questions.md`
+  (S14-D1, S14-D2, T-X17), and the phone page `phone14/`.
+- **Next:** the stage 14 form; CI; John merges template #43 and #44 and this stage's X-Men PR; then v14 live by hash, the
+  tag, and stage 15 (Characters and Teams, and the Repeated events tag group).
+
+## Stage 13 live as v13 (2 Jan 2027, 04:08 UTC)
+
+X-Men #12 merged as `80aad8e` (2 Jan 02:40 UTC). Every live file by hash: 312 of 312 served files match (the two not
+served are `.github/workflows/`); the page opens as v13, build `8927f5f0281a`; the tag `v13` is `80aad8e`, and `v1` is still
+`663fe46` (Research-Repo `proofs/live-v13.json`, `proofs/live-v13-page.json`). John's S13-D2 (2 Jan): "Add it (Recommended)".
+
+## Stage 13 (1 Jan 2027): stage 13, Shadows of Tomorrow, built as v13
 
 Stage 13 adds Shadows of Tomorrow, the last era (cover months from March 2026), on defaults asked together at the end
 (John, 20 Dec). The research is Research-Repo `sessions/2026-12-16-x-men-1` ("Stage 13").
@@ -56,7 +95,7 @@ Stage 13 adds Shadows of Tomorrow, the last era (cover months from March 2026), 
   - Avengers (2023) #30 and #32 are added from the ideas list (the X-Men team guest-stars, as in #34), in the Age of
     Revelation, as guest stories (EVENT, Complete only); #29, #35 and #36 are skipped.
   - Comics Giveaway Day 2026: Armageddon/X-Men takes the Free Comic Book Day tag in stage 15. Its other Marvel giveaway
-    books went through rule 3 (S7-D1; default S13-D2, to ask), which adds Amazing Spider-Man/Queen in Black #1 (Jubilee).
+    books went through rule 3 (S7-D1; default S13-D2, kept 2 Jan), which adds Amazing Spider-Man/Queen in Black #1 (Jubilee).
 - **Rebuilt as `8927f5f0281a`** (9,329 rows, 163 added): `--check` fresh; harness 2227, 0 failed; the verify gate passes
   (28 warnings); the upgrade proof 53/53; the layout suite (on a copy of this tree), 753 assertions, 0 failed, in 48 minutes.
 

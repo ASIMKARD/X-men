@@ -3179,7 +3179,7 @@
    "complete": {
     "source": "John, 21 Dec: every issue from another hero's book added as an extra is Complete only (T-X9); Form 4 Q3: Major guest stories (not cameos) for each of your 31 characters, as the research finds them"
    },
-   "seq": 700
+   "seq": 800
   },
   {
    "issueId": "bishop-2026-2",
@@ -3373,7 +3373,7 @@
      "Reese Hannigan"
     ]
    },
-   "seq": 800
+   "seq": 900
   },
   {
    "issueId": "generation-x-23-2026-6",
@@ -3516,7 +3516,7 @@
    "complete": {
     "source": "John, 21 Dec: every issue from another hero's book added as an extra is Complete only (T-X9); Form 4 Q3: Major guest stories (not cameos) for each of your 31 characters, as the research finds them"
    },
-   "seq": 1700
+   "seq": 1800
   },
   {
    "issueId": "gambit-wanted-2026-2",
@@ -3539,7 +3539,7 @@
      "Robert Gill"
     ]
    },
-   "seq": 1200
+   "seq": 1300
   },
   {
    "issueId": "generation-x-23-2026-7",
@@ -3562,7 +3562,7 @@
      "Marco Renna"
     ]
    },
-   "seq": 300
+   "seq": 400
   },
   {
    "issueId": "queen-in-black-defenders-of-light-and-dark-2026-1",
@@ -3737,7 +3737,7 @@
      "Luca Maresca"
     ]
    },
-   "seq": 900
+   "seq": 1000
   },
   {
    "issueId": "uncanny-x-men-2024-33",
@@ -3913,7 +3913,7 @@
    "complete": {
     "source": "John, 21 Dec: every issue from another hero's book added as an extra is Complete only (T-X9); Form 4 Q3: Major guest stories (not cameos) for each of your 31 characters, as the research finds them"
    },
-   "seq": 1000
+   "seq": 1100
   },
   {
    "issueId": "wade-wilson-deadpool-2026-7",
@@ -4077,7 +4077,7 @@
      "Domenico Carbone"
     ]
    },
-   "seq": 1300
+   "seq": 1400
   },
   {
    "issueId": "uncanny-x-men-2024-34",
@@ -4100,7 +4100,7 @@
      "Luciano Vecchio"
     ]
    },
-   "seq": 1100
+   "seq": 1200
   },
   {
    "issueId": "wolverine-2024-25",
@@ -4123,7 +4123,30 @@
      "Martin Coccolo"
     ]
    },
-   "seq": 400
+   "seq": 500
+  },
+  {
+   "issueId": "x-men-of-apocalypse-omega-2026-1",
+   "series": "X-Men of Apocalypse Omega",
+   "vol": "2026",
+   "num": "1",
+   "title": "X-Men of Apocalypse Omega #1",
+   "era": "shadows-of-tomorrow",
+   "arc": "x-men-of-apocalypse-omega",
+   "date": {
+    "cover": "2026-10",
+    "onsale": "2026-08-05",
+    "source": "Marvel Database, \"X-Men of Apocalypse Omega Vol 1 1\" (rev 11338954, fetched 2027-01-02): cover October 2026; Marvel Database, \"X-Men of Apocalypse Omega Vol 1 1\" (rev 11338954, fetched 2027-01-02): release date August 5, 2026; Grand Comics Database, \"X-Men of Apocalypse Omega (2026 series) #1\" (https://www.comics.org/issue/2851840/, fetched 2027-01-02): on sale 2026-08-05; on sale 2026-08-05: both sources agree"
+   },
+   "credits": {
+    "writers": [
+     "Jeph Loeb"
+    ],
+    "artists": [
+     "Simone Di Meo"
+    ]
+   },
+   "seq": 300
   },
   {
    "issueId": "x-men-outback-2026-2",
@@ -4311,7 +4334,7 @@
      "Julius Ohta"
     ]
    },
-   "seq": 1400
+   "seq": 1500
   },
   {
    "issueId": "x-men-united-2026-6",
@@ -4336,7 +4359,7 @@
      "Eduardo Pansica"
     ]
    },
-   "seq": 500
+   "seq": 600
   },
   {
    "issueId": "dnx-2026-5",
@@ -4497,7 +4520,7 @@
      "Tony S. Daniel"
     ]
    },
-   "seq": 600
+   "seq": 700
   },
   {
    "issueId": "fugitive-x-force-2027-1",
@@ -4685,7 +4708,7 @@
      "Netho Diaz"
     ]
    },
-   "seq": 1500
+   "seq": 1600
   },
   {
    "issueId": "gambit-gone-2026-4",
@@ -4898,7 +4921,7 @@
      "Roi Mercado"
     ]
    },
-   "seq": 1600
+   "seq": 1700
   },
   {
    "issueId": "jean-grey-2027-2",
